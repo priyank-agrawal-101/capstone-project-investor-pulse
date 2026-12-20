@@ -1,0 +1,143 @@
+{
+  "checked_at": "2026-12-20T16:13:17.643912+00:00",
+  "sources": [
+    {
+      "source_id": "src_ebb697400714",
+      "url": "https://www.amfiindia.com/investor/knowledge-center-info?zoneName=MythsAndFactsAboutMutualFunds",
+      "checked_at": "2026-12-20T16:13:17.644081+00:00",
+      "status": "fetched",
+      "http_status": 200,
+      "resolved_url": "https://www.amfiindia.com/investor/knowledge-center-info?zoneName=MythsAndFactsAboutMutualFunds",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "bytes": 210781,
+      "sha256": "1537fd2ad8df7345482fd06c2075ad6d86166d04a52a9978b8ff0e0506e9d532",
+      "elapsed_ms": 600,
+      "redirects": [],
+      "authority": "AMFI",
+      "role": "home_insight",
+      "extraction_status": "page_text"
+    },
+    {
+      "source_id": "src_00e6bec78541",
+      "url": "https://www.amfiindia.com/investor/knowledge-center-info?zoneName=DirectPlan",
+      "checked_at": "2026-12-20T16:13:18.281149+00:00",
+      "status": "fetched",
+      "http_status": 200,
+      "resolved_url": "https://www.amfiindia.com/investor/knowledge-center-info?zoneName=DirectPlan",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "bytes": 189855,
+      "sha256": "c96821cdd95eaa5224bb8aec88822df895994a5461ddb5c5aaf3c8732dbd3e4a",
+      "elapsed_ms": 598,
+      "redirects": [],
+      "authority": "AMFI",
+      "role": "home_insight",
+      "extraction_status": "page_text"
+    },
+    {
+      "source_id": "src_169dc480d914",
+      "url": "https://groww.in/updates/groww-now-shows-base-expense-ratio-instead-of-total-expense-ratio",
+      "checked_at": "2026-12-20T16:13:18.893247+00:00",
+      "status": "fetched",
+      "http_status": 200,
+      "resolved_url": "https://groww.in/updates/groww-now-shows-base-expense-ratio-instead-of-total-expense-ratio",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "bytes": 140339,
+      "sha256": "34371971546115f3187340bf31a6a41fc484dacd03b617065a4b2d51f317c214",
+      "elapsed_ms": 499,
+      "redirects": [],
+      "authority": "Groww",
+      "role": "home_insight",
+      "extraction_status": "page_text"
+    }
+  ],
+  "records": [
+    {
+      "id": "insight-nav",
+      "type": "myth_fact",
+      "url": "https://www.amfiindia.com/investor/knowledge-center-info?zoneName=MythsAndFactsAboutMutualFunds",
+      "authority": "AMFI",
+      "myth": "A fund with a lower NAV is a better deal than one with a higher NAV.",
+      "fact": "AMFI says NAV is the market value of a fund's investments, not a price tag, so the current NAV has no impact on returns.",
+      "ask": "What is NAV in a mutual fund?",
+      "source_id": "src_ebb697400714",
+      "checked_at": "2026-12-20T16:13:17.643912+00:00",
+      "source_quote": [
+        "NAV of a fund is irrelevant",
+        "the current NAV of a fund does not have any impact on the returns"
+      ],
+      "quote_verified": true,
+      "missing_fragments": []
+    },
+    {
+      "id": "insight-minimum",
+      "type": "myth_fact",
+      "url": "https://www.amfiindia.com/investor/knowledge-center-info?zoneName=MythsAndFactsAboutMutualFunds",
+      "authority": "AMFI",
+      "myth": "You need a large sum of money to start investing in mutual funds.",
+      "fact": "AMFI says a SIP can start at ₹500 a month, and a lump sum at ₹5,000 in most schemes. Minimums vary by scheme.",
+      "ask": "What is the minimum SIP amount?",
+      "source_id": "src_ebb697400714",
+      "checked_at": "2026-12-20T16:13:17.643912+00:00",
+      "source_quote": [
+        "as little as ₹500 per month",
+        "₹5000 for a lump-sum / one-time investment"
+      ],
+      "quote_verified": true,
+      "missing_fragments": []
+    },
+    {
+      "id": "insight-demat",
+      "type": "myth_fact",
+      "url": "https://www.amfiindia.com/investor/knowledge-center-info?zoneName=MythsAndFactsAboutMutualFunds",
+      "authority": "AMFI",
+      "myth": "You need a demat account to invest in mutual funds.",
+      "fact": "AMFI says holding units in demat form is optional, except for Exchange Traded Funds.",
+      "ask": "Do I need a demat account to invest in mutual funds?",
+      "source_id": "src_ebb697400714",
+      "checked_at": "2026-12-20T16:13:17.643912+00:00",
+      "source_quote": [
+        "Holding mutual fund Units in Demat mode is absolutely optional, except in respect of Exchange Traded Funds"
+      ],
+      "quote_verified": true,
+      "missing_fragments": []
+    },
+    {
+      "id": "insight-direct",
+      "type": "did_you_know",
+      "url": "https://www.amfiindia.com/investor/knowledge-center-info?zoneName=DirectPlan",
+      "authority": "AMFI",
+      "headline": "Direct and Regular plans are the same scheme.",
+      "fact": "AMFI says both share a portfolio and fund manager. Only the expense ratio differs, because a Direct Plan has no distributor or agent.",
+      "ask": "What is the difference between a direct plan and a regular plan?",
+      "source_id": "src_00e6bec78541",
+      "checked_at": "2026-12-20T16:13:17.643912+00:00",
+      "source_quote": [
+        "managed by the same fund manager",
+        "Direct Plan has lower expense ratio than the Regular Plan, as there is no distributor/agent involved"
+      ],
+      "quote_verified": true,
+      "missing_fragments": []
+    },
+    {
+      "id": "insight-ber",
+      "type": "did_you_know",
+      "url": "https://groww.in/updates/groww-now-shows-base-expense-ratio-instead-of-total-expense-ratio",
+      "authority": "Groww",
+      "publisher_date": "2026-10-01",
+      "headline": "Fund costs have two labels: BER and TER.",
+      "fact": "Groww explains that TER is BER plus brokerage, transaction cost and statutory levies, and that its funds page now shows BER up front.",
+      "ask": "What is the difference between BER and TER?",
+      "source_id": "src_169dc480d914",
+      "checked_at": "2026-12-20T16:13:17.643912+00:00",
+      "source_quote": [
+        "the expense ratio number shown up front is now the Base Expense Ratio (BER), not the Total Expense Ratio (TER)",
+        "TER = Base Expense Ratio (BER) + Brokerage cost + Transaction cost + Statutory levies"
+      ],
+      "quote_verified": true,
+      "missing_fragments": []
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{"batch": "fixture-run", "attempts": 1, "candidates": 0}
+{"batch": "fixture-run", "attempts": 1, "candidates": 0}
+{"official_candidate_sources": 4, "source_records": 4}
+{"official_candidate_sources": 4, "source_records": 4}
+======================================================================
+ERROR: test_original_manifest_renderer_preserves_acquisitions_and_owned_sections (test_acquisition.AcquisitionTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/priyank/Downloads/Priyank Explore/capstone-project/evals/tests/test_acquisition.py", line 199, in test_original_manifest_renderer_preserves_acquisitions_and_owned_sections
+    source["rows"] = [row | {"TER Date": "2"}]
+NameError: name 'row' is not defined
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.016s
+
+FAILED (errors=1)

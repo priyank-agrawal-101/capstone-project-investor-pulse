@@ -1,0 +1,73 @@
+{
+  "source": {
+    "source_id": "src_50480c276103",
+    "url": "https://www.growwmf.in/mutual-funds/groww-silver-etf-fof-direct-growth",
+    "checked_at": "2026-12-20T16:00:04.182444+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://www.growwmf.in/mutual-funds/groww-silver-etf-fof-direct-growth",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 89213,
+    "sha256": "0a90239cc0d64c1a1374aceaeb6588d02eb56cf3d5079fc613b23d6d2390db16",
+    "elapsed_ms": 1695,
+    "redirects": [],
+    "kind": "amc_fund_snapshot",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "scheme_ids": [
+      "groww-silver-etf-fof-direct-growth"
+    ],
+    "discovered_from": "data/acquisition/p1-20261220-catalogs/records.json",
+    "extractor_version": "p1.acquire.v1",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "p1-20261220-core:src_50480c276103",
+    "snapshot_path": "data/acquisition/p1-20261220-core/snapshots/0a90239cc0d64c1a1374aceaeb6588d02eb56cf3d5079fc613b23d6d2390db16.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "canonical_url": "https://growwmf.in/mutual-funds/groww-silver-etf-fof-direct-growth",
+    "title": "Groww Silver ETF FOF Direct Growth",
+    "source_effective_date": "2026-12-17",
+    "extraction_status": "identity_matched_fields"
+  },
+  "record": {
+    "source_id": "src_50480c276103",
+    "url": "https://www.growwmf.in/mutual-funds/groww-silver-etf-fof-direct-growth",
+    "kind": "amc_fund_snapshot",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "snapshot_path": "data/acquisition/p1-20261220-core/snapshots/0a90239cc0d64c1a1374aceaeb6588d02eb56cf3d5079fc613b23d6d2390db16.bin",
+    "checked_at": "2026-12-20T16:00:04.182444+00:00",
+    "scheme_ids": [
+      "groww-silver-etf-fof-direct-growth"
+    ],
+    "discovered_from": "data/acquisition/p1-20261220-catalogs/records.json",
+    "canonical_url": "https://growwmf.in/mutual-funds/groww-silver-etf-fof-direct-growth",
+    "title": "Groww Silver ETF FOF Direct Growth",
+    "identity_match": true,
+    "expected_isin": "INF666M01KQ9",
+    "expected_scheme_code": "153525",
+    "plan_identity": "AMFI-linked code/ISIN; AMC plan label retained",
+    "fields": {
+      "isin": "INF666M01KQ9",
+      "schemeCode": "153525",
+      "fundName": "Groww Silver ETF FOF Direct Growth",
+      "plan": "G1",
+      "nav": 14.6479,
+      "navDate": "2026-12-17",
+      "minSipAmount": null,
+      "minLumpsumAmount": 500,
+      "exitLoadDesc": "* 1% is payable if units are redeemed/switched-out within 30 days from the date of allotment. Nil - After 30 days",
+      "expenseRatio": null,
+      "lockInPeriod": null
+    },
+    "source_effective_date": "2026-12-17",
+    "expense_history": [],
+    "exclusions": [
+      "returns/rankings/peer comparisons",
+      "category_info/tax helper",
+      "historical nfo_risk",
+      "manager/contact metadata"
+    ]
+  }
+}

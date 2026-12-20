@@ -1,0 +1,13 @@
+{
+  "status": "private candidate; privacy/context and reuse review pending",
+  "week": {
+    "start": "2026-12-07",
+    "end_exclusive": "2026-12-14",
+    "timezone": "Asia/Kolkata"
+  },
+  "records": 830,
+  "sha256": "de0f248331adb1d4e97a9d08eac08b27e55f4366ec7ad33aa51a99353f1f7534",
+  "source_url": "https://play.google.com/store/apps/details?id=com.nextbillion.groww&hl=en_IN",
+  "raw_identity_fields": false,
+  "delivery_method": "authenticated reviewer import into persistent backend; not public frontend assets"
+}

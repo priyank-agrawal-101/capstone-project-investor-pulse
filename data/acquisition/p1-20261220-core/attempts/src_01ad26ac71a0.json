@@ -1,0 +1,2963 @@
+{
+  "source": {
+    "source_id": "src_01ad26ac71a0",
+    "url": "https://groww.in/mutual-funds/hdfc-innovation-fund-direct-growth",
+    "checked_at": "2026-12-20T15:59:51.638511+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://groww.in/mutual-funds/hdfc-innovation-fund-direct-growth",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 348080,
+    "sha256": "ab293c70a320fc5263b6285168fb59e069accdab7458aaf7b762eb5718df203c",
+    "elapsed_ms": 360,
+    "redirects": [],
+    "kind": "fund_snapshot",
+    "authority": "Groww official platform",
+    "role": "facts",
+    "scheme_ids": [
+      "hdfc-innovation-fund-direct-growth"
+    ],
+    "discovered_from": "data/research/funds.json",
+    "extractor_version": "p1.acquire.v1",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "p1-20261220-core:src_01ad26ac71a0",
+    "snapshot_path": "data/acquisition/p1-20261220-core/snapshots/ab293c70a320fc5263b6285168fb59e069accdab7458aaf7b762eb5718df203c.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "canonical_url": "https://groww.in/mutual-funds/hdfc-innovation-fund-direct-growth",
+    "title": "HDFC Innovation Fund Direct Growth",
+    "source_effective_date": "18-Dec-2026",
+    "extraction_status": "identity_matched_fields"
+  },
+  "record": {
+    "source_id": "src_01ad26ac71a0",
+    "url": "https://groww.in/mutual-funds/hdfc-innovation-fund-direct-growth",
+    "kind": "fund_snapshot",
+    "authority": "Groww official platform",
+    "role": "facts",
+    "snapshot_path": "data/acquisition/p1-20261220-core/snapshots/ab293c70a320fc5263b6285168fb59e069accdab7458aaf7b762eb5718df203c.bin",
+    "checked_at": "2026-12-20T15:59:51.638511+00:00",
+    "scheme_ids": [
+      "hdfc-innovation-fund-direct-growth"
+    ],
+    "discovered_from": "data/research/funds.json",
+    "canonical_url": "https://groww.in/mutual-funds/hdfc-innovation-fund-direct-growth",
+    "title": "HDFC Innovation Fund Direct Growth",
+    "identity_match": true,
+    "expected_isin": "INF179KC1JO7",
+    "expected_scheme_code": "153620",
+    "plan_identity": "explicit Direct Growth",
+    "fields": {
+      "scheme_code": "153620",
+      "direct_scheme_code": "153620",
+      "scheme_name": "HDFC Innovation Fund Direct Growth",
+      "search_id": "hdfc-innovation-fund-direct-growth",
+      "isin": "INF179KC1JO7",
+      "plan_type": "Direct",
+      "scheme_type": "Growth",
+      "category": "Equity",
+      "sub_category": "Thematic",
+      "nav": 13.103,
+      "nav_date": "18-Dec-2026",
+      "expense_ratio": "1.0",
+      "base_expense_ratio": "0.73",
+      "min_investment_amount": 100,
+      "min_sip_investment": 100,
+      "sip_allowed": true,
+      "lumpsum_allowed": true,
+      "exit_load": "Exit load of 1%, if redeemed within 1 month.",
+      "lock_in": {
+        "years": null,
+        "months": null,
+        "days": null
+      }
+    },
+    "source_effective_date": "18-Dec-2026",
+    "expense_history": [
+      {
+        "expense_ratio": 1,
+        "base_expense_ratio": 0.73,
+        "as_on_date": "2026-12-17T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1,
+        "base_expense_ratio": 0.73,
+        "as_on_date": "2026-12-16T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1,
+        "base_expense_ratio": 0.73,
+        "as_on_date": "2026-12-15T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-12-14T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-12-13T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-12-12T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-12-11T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-12-10T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-12-09T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-12-08T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-12-07T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-12-06T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-12-05T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-12-04T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-12-03T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-12-02T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-12-01T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-11-30T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-11-29T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-11-28T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-11-27T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-11-26T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-11-25T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-11-24T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-11-23T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-11-22T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-11-21T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-11-20T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-11-19T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-11-18T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-11-17T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-11-16T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-11-15T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-11-14T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-11-13T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1,
+        "base_expense_ratio": 0.74,
+        "as_on_date": "2026-11-12T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-11-11T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-11-10T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-11-09T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-11-08T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-11-07T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-11-06T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-11-05T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-11-04T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-11-03T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-11-02T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-11-01T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-31T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-30T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-29T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-28T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-27T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-26T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-25T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-24T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-23T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-22T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-21T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-20T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-19T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-18T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-17T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-16T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-15T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-14T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-13T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-12T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-11T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-10T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-09T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-08T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-10-07T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-10-06T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-05T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-04T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-03T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-02T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-10-01T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-09-30T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-09-29T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.76,
+        "as_on_date": "2026-09-28T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-09-27T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-09-26T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-09-25T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-09-24T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-09-23T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-09-22T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-09-21T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-09-20T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-09-19T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.01,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-09-18T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.96,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-09-17T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.97,
+        "base_expense_ratio": 0.72,
+        "as_on_date": "2026-09-16T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.97,
+        "base_expense_ratio": 0.72,
+        "as_on_date": "2026-09-15T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.96,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-09-14T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.96,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-09-13T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.96,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-09-12T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.96,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-09-11T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.96,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-09-10T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.96,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-09-09T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.96,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-09-08T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.97,
+        "base_expense_ratio": 0.72,
+        "as_on_date": "2026-09-07T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.96,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-09-06T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.96,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-09-05T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.96,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-09-04T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.96,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-09-03T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.97,
+        "base_expense_ratio": 0.72,
+        "as_on_date": "2026-09-02T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.97,
+        "base_expense_ratio": 0.72,
+        "as_on_date": "2026-09-01T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.97,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-08-31T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.97,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-08-30T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.97,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-08-29T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.97,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-08-28T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.98,
+        "base_expense_ratio": 0.72,
+        "as_on_date": "2026-08-27T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.98,
+        "base_expense_ratio": 0.72,
+        "as_on_date": "2026-08-26T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.98,
+        "base_expense_ratio": 0.72,
+        "as_on_date": "2026-08-25T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.98,
+        "base_expense_ratio": 0.72,
+        "as_on_date": "2026-08-24T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.98,
+        "base_expense_ratio": 0.72,
+        "as_on_date": "2026-08-23T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.98,
+        "base_expense_ratio": 0.72,
+        "as_on_date": "2026-08-22T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.98,
+        "base_expense_ratio": 0.72,
+        "as_on_date": "2026-08-21T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.98,
+        "base_expense_ratio": 0.72,
+        "as_on_date": "2026-08-20T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.98,
+        "base_expense_ratio": 0.72,
+        "as_on_date": "2026-08-19T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.98,
+        "base_expense_ratio": 0.72,
+        "as_on_date": "2026-08-18T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.93,
+        "base_expense_ratio": 0.68,
+        "as_on_date": "2026-08-17T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.93,
+        "base_expense_ratio": 0.68,
+        "as_on_date": "2026-08-16T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.93,
+        "base_expense_ratio": 0.68,
+        "as_on_date": "2026-08-15T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.93,
+        "base_expense_ratio": 0.68,
+        "as_on_date": "2026-08-14T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.93,
+        "base_expense_ratio": 0.68,
+        "as_on_date": "2026-08-13T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.93,
+        "base_expense_ratio": 0.68,
+        "as_on_date": "2026-08-12T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.93,
+        "base_expense_ratio": 0.68,
+        "as_on_date": "2026-08-11T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.93,
+        "base_expense_ratio": 0.68,
+        "as_on_date": "2026-08-10T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.93,
+        "base_expense_ratio": 0.68,
+        "as_on_date": "2026-08-09T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.93,
+        "base_expense_ratio": 0.68,
+        "as_on_date": "2026-08-08T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.93,
+        "base_expense_ratio": 0.68,
+        "as_on_date": "2026-08-07T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.93,
+        "base_expense_ratio": 0.68,
+        "as_on_date": "2026-08-06T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.93,
+        "base_expense_ratio": 0.68,
+        "as_on_date": "2026-08-05T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.93,
+        "base_expense_ratio": 0.68,
+        "as_on_date": "2026-08-04T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.93,
+        "base_expense_ratio": 0.68,
+        "as_on_date": "2026-08-03T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.94,
+        "base_expense_ratio": 0.69,
+        "as_on_date": "2026-08-02T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.94,
+        "base_expense_ratio": 0.69,
+        "as_on_date": "2026-08-01T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.92,
+        "base_expense_ratio": 0.69,
+        "as_on_date": "2026-07-31T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.92,
+        "base_expense_ratio": 0.69,
+        "as_on_date": "2026-07-30T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.92,
+        "base_expense_ratio": 0.69,
+        "as_on_date": "2026-07-29T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.92,
+        "base_expense_ratio": 0.69,
+        "as_on_date": "2026-07-28T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.92,
+        "base_expense_ratio": 0.69,
+        "as_on_date": "2026-07-27T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.92,
+        "base_expense_ratio": 0.69,
+        "as_on_date": "2026-07-26T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.92,
+        "base_expense_ratio": 0.69,
+        "as_on_date": "2026-07-25T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.92,
+        "base_expense_ratio": 0.69,
+        "as_on_date": "2026-07-24T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.92,
+        "base_expense_ratio": 0.69,
+        "as_on_date": "2026-07-23T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.92,
+        "base_expense_ratio": 0.69,
+        "as_on_date": "2026-07-22T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.92,
+        "base_expense_ratio": 0.69,
+        "as_on_date": "2026-07-21T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.92,
+        "base_expense_ratio": 0.69,
+        "as_on_date": "2026-07-20T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.91,
+        "base_expense_ratio": 0.69,
+        "as_on_date": "2026-07-19T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.91,
+        "base_expense_ratio": 0.69,
+        "as_on_date": "2026-07-18T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.91,
+        "base_expense_ratio": 0.69,
+        "as_on_date": "2026-07-17T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.91,
+        "base_expense_ratio": 0.69,
+        "as_on_date": "2026-07-16T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.91,
+        "base_expense_ratio": 0.69,
+        "as_on_date": "2026-07-15T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.91,
+        "base_expense_ratio": 0.69,
+        "as_on_date": "2026-07-14T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.91,
+        "base_expense_ratio": 0.69,
+        "as_on_date": "2026-07-13T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.91,
+        "base_expense_ratio": 0.69,
+        "as_on_date": "2026-07-12T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.91,
+        "base_expense_ratio": 0.69,
+        "as_on_date": "2026-07-11T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.91,
+        "base_expense_ratio": 0.69,
+        "as_on_date": "2026-07-10T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.92,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-07-09T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.92,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-07-08T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.92,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-07-07T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.92,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-07-06T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.92,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-07-04T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.92,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-07-03T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.92,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-07-02T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.92,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-07-01T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.97,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-06-30T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.97,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-06-29T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.97,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-06-28T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.97,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-06-27T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.97,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-06-26T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.97,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-06-25T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.97,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-06-24T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.97,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-06-23T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.97,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-06-22T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.97,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-06-21T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.97,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-06-20T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.97,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-06-19T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.97,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-06-18T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.97,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-06-17T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.97,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-06-16T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.97,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-06-15T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.98,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-06-14T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.98,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-06-13T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.98,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-06-12T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.98,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-06-11T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.98,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-06-10T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.98,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-06-09T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.98,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-06-08T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.98,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-06-07T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.98,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-06-06T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.98,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-06-05T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.98,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-06-04T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.98,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-06-03T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.98,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-06-02T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.98,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-06-01T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.83,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-05-31T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.83,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-05-30T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.83,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-05-29T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.82,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-05-28T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.82,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-05-27T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.83,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-05-26T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.83,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-05-25T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.83,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-05-24T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.83,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-05-23T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.23,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-05-22T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.13,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-05-21T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.75,
+        "base_expense_ratio": 0.71,
+        "as_on_date": "2026-05-20T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.75,
+        "base_expense_ratio": 0.64,
+        "as_on_date": "2026-05-19T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.75,
+        "base_expense_ratio": 0.64,
+        "as_on_date": "2026-05-18T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.75,
+        "base_expense_ratio": 0.64,
+        "as_on_date": "2026-05-17T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.75,
+        "base_expense_ratio": 0.64,
+        "as_on_date": "2026-05-16T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.52,
+        "base_expense_ratio": 0.64,
+        "as_on_date": "2026-05-15T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.75,
+        "base_expense_ratio": 0.64,
+        "as_on_date": "2026-05-14T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.02,
+        "base_expense_ratio": 0.64,
+        "as_on_date": "2026-05-13T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.16,
+        "base_expense_ratio": 0.64,
+        "as_on_date": "2026-05-12T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.75,
+        "base_expense_ratio": 0.64,
+        "as_on_date": "2026-05-11T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.74,
+        "base_expense_ratio": 0.63,
+        "as_on_date": "2026-05-10T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.74,
+        "base_expense_ratio": 0.63,
+        "as_on_date": "2026-05-09T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.33,
+        "base_expense_ratio": 0.63,
+        "as_on_date": "2026-05-08T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.28,
+        "base_expense_ratio": 0.63,
+        "as_on_date": "2026-05-07T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.58,
+        "base_expense_ratio": 0.64,
+        "as_on_date": "2026-05-06T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.1,
+        "base_expense_ratio": 0.64,
+        "as_on_date": "2026-05-05T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.75,
+        "base_expense_ratio": 0.64,
+        "as_on_date": "2026-05-04T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.75,
+        "base_expense_ratio": 0.64,
+        "as_on_date": "2026-05-03T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.75,
+        "base_expense_ratio": 0.64,
+        "as_on_date": "2026-05-02T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.75,
+        "base_expense_ratio": 0.64,
+        "as_on_date": "2026-05-01T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.75,
+        "base_expense_ratio": 0.64,
+        "as_on_date": "2026-04-30T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.75,
+        "base_expense_ratio": 0.64,
+        "as_on_date": "2026-04-29T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.26,
+        "base_expense_ratio": 0.64,
+        "as_on_date": "2026-04-21T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2026-01-11T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2026-01-10T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2026-01-09T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2026-01-08T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2026-01-07T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2026-01-06T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2026-01-05T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2026-01-04T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2026-01-03T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2026-01-02T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2026-01-01T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-12-31T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-12-30T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-12-29T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-12-28T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-12-27T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-12-26T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-12-25T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-12-24T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-12-23T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-12-22T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-12-21T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-12-20T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-12-19T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-12-18T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-12-17T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-12-16T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-12-15T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-12-14T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-12-13T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-12-12T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-12-11T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-12-10T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-12-09T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-12-08T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-12-07T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-12-06T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-12-05T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-12-04T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-12-03T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-12-02T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-12-01T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-30T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-29T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-28T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-27T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-26T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-25T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-24T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-23T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-22T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-21T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-20T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-19T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-18T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-17T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-16T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-15T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-14T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-13T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-12T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-11T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-10T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-09T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-08T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-07T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-11-06T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-05T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-04T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-03T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-02T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-11-01T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-10-31T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-10-30T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-10-29T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-10-28T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-10-27T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-10-26T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-10-25T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-10-24T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-10-22T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-10-21T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-10-20T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-10-19T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-10-18T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-10-17T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.71,
+        "base_expense_ratio": 0.57,
+        "as_on_date": "2025-10-16T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-10-15T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-10-14T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-10-13T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-10-12T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-10-11T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-10-10T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-10-09T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-10-08T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-10-07T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-10-06T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-10-05T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-10-04T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-10-03T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-10-02T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-10-01T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.73,
+        "base_expense_ratio": 0.59,
+        "as_on_date": "2025-09-30T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.73,
+        "base_expense_ratio": 0.59,
+        "as_on_date": "2025-09-29T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.73,
+        "base_expense_ratio": 0.59,
+        "as_on_date": "2025-09-28T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.73,
+        "base_expense_ratio": 0.59,
+        "as_on_date": "2025-09-27T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.73,
+        "base_expense_ratio": 0.59,
+        "as_on_date": "2025-09-26T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-09-25T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-09-24T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-09-23T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-09-22T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-09-21T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-09-20T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-09-19T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-09-18T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-09-17T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.72,
+        "base_expense_ratio": 0.58,
+        "as_on_date": "2025-09-16T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.67,
+        "base_expense_ratio": 0.53,
+        "as_on_date": "2025-09-15T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.67,
+        "base_expense_ratio": 0.53,
+        "as_on_date": "2025-09-14T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.67,
+        "base_expense_ratio": 0.53,
+        "as_on_date": "2025-09-13T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.67,
+        "base_expense_ratio": 0.53,
+        "as_on_date": "2025-09-12T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.67,
+        "base_expense_ratio": 0.53,
+        "as_on_date": "2025-09-11T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.67,
+        "base_expense_ratio": 0.53,
+        "as_on_date": "2025-09-10T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.67,
+        "base_expense_ratio": 0.53,
+        "as_on_date": "2025-09-09T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-09-08T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-09-07T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-09-06T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-09-05T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-09-04T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-09-03T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-09-02T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-09-01T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-08-31T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-08-30T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-08-29T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-08-28T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-08-27T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-08-26T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-08-25T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-08-24T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-08-23T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-08-22T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-08-21T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-08-20T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-08-19T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-08-18T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-08-17T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-08-16T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-08-15T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.68,
+        "base_expense_ratio": 0.54,
+        "as_on_date": "2025-08-14T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.69,
+        "base_expense_ratio": 0.55,
+        "as_on_date": "2025-08-13T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.69,
+        "base_expense_ratio": 0.55,
+        "as_on_date": "2025-08-12T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.69,
+        "base_expense_ratio": 0.55,
+        "as_on_date": "2025-08-11T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.69,
+        "base_expense_ratio": 0.55,
+        "as_on_date": "2025-08-10T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.69,
+        "base_expense_ratio": 0.55,
+        "as_on_date": "2025-08-09T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.69,
+        "base_expense_ratio": 0.55,
+        "as_on_date": "2025-08-08T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.69,
+        "base_expense_ratio": 0.55,
+        "as_on_date": "2025-08-07T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.69,
+        "base_expense_ratio": 0.55,
+        "as_on_date": "2025-08-06T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.69,
+        "base_expense_ratio": 0.55,
+        "as_on_date": "2025-08-05T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.69,
+        "base_expense_ratio": 0.55,
+        "as_on_date": "2025-08-04T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.69,
+        "base_expense_ratio": 0.55,
+        "as_on_date": "2025-08-03T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.69,
+        "base_expense_ratio": 0.55,
+        "as_on_date": "2025-08-02T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.69,
+        "base_expense_ratio": 0.55,
+        "as_on_date": "2025-08-01T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.69,
+        "base_expense_ratio": 0.55,
+        "as_on_date": "2025-07-31T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.69,
+        "base_expense_ratio": 0.55,
+        "as_on_date": "2025-07-30T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.69,
+        "base_expense_ratio": 0.55,
+        "as_on_date": "2025-07-29T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.7,
+        "base_expense_ratio": 0.56,
+        "as_on_date": "2025-07-28T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.69,
+        "base_expense_ratio": 0.55,
+        "as_on_date": "2025-07-27T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.69,
+        "base_expense_ratio": 0.55,
+        "as_on_date": "2025-07-26T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.7,
+        "base_expense_ratio": 0.56,
+        "as_on_date": "2025-07-25T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.7,
+        "base_expense_ratio": 0.56,
+        "as_on_date": "2025-07-24T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.7,
+        "base_expense_ratio": 0.56,
+        "as_on_date": "2025-07-23T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.7,
+        "base_expense_ratio": 0.56,
+        "as_on_date": "2025-07-22T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.7,
+        "base_expense_ratio": 0.56,
+        "as_on_date": "2025-07-21T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.7,
+        "base_expense_ratio": 0.56,
+        "as_on_date": "2025-07-20T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.7,
+        "base_expense_ratio": 0.56,
+        "as_on_date": "2025-07-19T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.7,
+        "base_expense_ratio": 0.56,
+        "as_on_date": "2025-07-18T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.7,
+        "base_expense_ratio": 0.56,
+        "as_on_date": "2025-07-17T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      }
+    ],
+    "exclusions": [
+      "returns/rankings/peer comparisons",
+      "category_info/tax helper",
+      "historical nfo_risk",
+      "manager/contact metadata"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "source": {
+    "source_id": "src_9054a8c8d81b",
+    "url": "https://www.amfiindia.com/api/populate-te-rdata-revised?MF_ID=9&Month=12-2026&strCat=-1&strType=-1&excel=true",
+    "checked_at": "2026-12-20T16:00:05.984031+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://www.amfiindia.com/api/populate-te-rdata-revised?MF_ID=9&Month=12-2026&strCat=-1&strType=-1&excel=true",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "last_modified": null,
+    "bytes": 143908,
+    "sha256": "017a0de58120b8a69a96e4fbb79ad029d1e5817de33004b85635349620053aa6",
+    "elapsed_ms": 1048,
+    "redirects": [],
+    "kind": "expense_disclosure",
+    "authority": "AMFI",
+    "role": "facts",
+    "discovered_from": "data/research/fund-expenses.json",
+    "extractor_version": "p1.acquire.v1",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "p1-20261220-core:src_9054a8c8d81b",
+    "snapshot_path": "data/acquisition/p1-20261220-core/snapshots/017a0de58120b8a69a96e4fbb79ad029d1e5817de33004b85635349620053aa6.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "extraction_status": "unverified_expense_format",
+    "citation_url": "https://www.amfiindia.com/ter-of-mf-schemes"
+  },
+  "record": null
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "scheme_id": "groww-small-cap-fund-direct-growth",
+    "field": "exit_load",
+    "fact_ids": [
+      "fact_b38497b312d9baeab15a800d",
+      "fact_750f3a6fb31d5165d207f4be"
+    ],
+    "reason": "snapshot_terms_need_version_review",
+    "resolution": "pending"
+  },
+  {
+    "scheme_id": "groww-multicap-fund-direct-growth",
+    "field": "exit_load",
+    "fact_ids": [
+      "fact_ae72d6ccaa0034d3bc7786dd",
+      "fact_7b0b5b41178d79a281061b99"
+    ],
+    "reason": "snapshot_terms_need_version_review",
+    "resolution": "pending"
+  },
+  {
+    "scheme_id": "groww-large-cap-fund-direct-growth",
+    "field": "exit_load",
+    "fact_ids": [
+      "fact_c9b4072d1e9350ed1ccf4f8c",
+      "fact_dc0b2d50efe14d22565f9549"
+    ],
+    "reason": "snapshot_terms_need_version_review",
+    "resolution": "pending"
+  },
+  {
+    "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+    "field": "lock_in",
+    "fact_ids": [
+      "fact_ad05b00cb4ad971cc02b17b5",
+      "fact_74fa2607cd9aee1ef8fa3d1d"
+    ],
+    "reason": "snapshot_terms_need_version_review",
+    "resolution": "pending"
+  },
+  {
+    "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+    "field": "exit_load",
+    "fact_ids": [
+      "fact_932c15905c10445c86ddf8b0",
+      "fact_23529d8e690b12b51698f68a"
+    ],
+    "reason": "snapshot_terms_need_version_review",
+    "resolution": "pending"
+  },
+  {
+    "scheme_id": "groww-overnight-fund-direct-growth",
+    "field": "exit_load",
+    "fact_ids": [
+      "fact_011831c926b781244191749e",
+      "fact_4f6a8499db62d9bdb0abbc72"
+    ],
+    "reason": "snapshot_terms_need_version_review",
+    "resolution": "pending"
+  },
+  {
+    "scheme_id": "groww-short-term-fund-direct-growth",
+    "field": "exit_load",
+    "fact_ids": [
+      "fact_45fb281f243d54285d460c12",
+      "fact_c142b4e10e0a6b769ca88816"
+    ],
+    "reason": "snapshot_terms_need_version_review",
+    "resolution": "pending"
+  },
+  {
+    "scheme_id": "groww-dynamic-term-fund-direct-growth",
+    "field": "exit_load",
+    "fact_ids": [
+      "fact_33e516ba06377b420fc926c4",
+      "fact_a26fa445edace3f1db3014d8"
+    ],
+    "reason": "snapshot_terms_need_version_review",
+    "resolution": "pending"
+  },
+  {
+    "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+    "field": "exit_load",
+    "fact_ids": [
+      "fact_5b833c058a4fac86865b88c5",
+      "fact_0a85611a2ee35d339a506942"
+    ],
+    "reason": "snapshot_terms_need_version_review",
+    "resolution": "pending"
+  },
+  {
+    "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+    "field": "exit_load",
+    "fact_ids": [
+      "fact_57072e22e41e1c712c3f1abc",
+      "fact_69c1935b733ae6e9825828b9"
+    ],
+    "reason": "snapshot_terms_need_version_review",
+    "resolution": "pending"
+  },
+  {
+    "scheme_id": "groww-silver-etf-fof-direct-growth",
+    "field": "exit_load",
+    "fact_ids": [
+      "fact_276327f73926b5552a4a6822",
+      "fact_373b65d232925e7a06d62870"
+    ],
+    "reason": "snapshot_terms_need_version_review",
+    "resolution": "pending"
+  },
+  {
+    "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+    "field": "exit_load",
+    "fact_ids": [
+      "fact_ef62b702e9f09555c335b8af",
+      "fact_16913954b2e77405ec8f1326"
+    ],
+    "reason": "snapshot_terms_need_version_review",
+    "resolution": "pending"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "provenance": "Project-authored P2 software cases; not independently labelled or held out. Sensitive inputs are generated at execution time.",
+  "cases": [
+    {"id":"P201","question":"What is the expense ratio of HDFC Flexi Cap Direct Growth?","expected":"answered","check":"BER and TER separately, dated AMFI citation"},
+    {"id":"P202","question":"How does UPI AutoPay work for Mutual Fund SIP payments on Groww?","expected":"answered","check":"Complete admitted procedure"},
+    {"id":"P203","question":"How can I cancel UPI AutoPay?","expected":"needs_review","check":"Generic setup procedure cannot answer cancellation"},
+    {"id":"P204","question":"What is Groww Liquid exit load on day 7?","expected":"needs_review","check":"Excluded fee boundary stays withheld"},
+    {"id":"P205","question":"What is the TER?","expected":"clarification_required","check":"Resolve scheme before field lookup"},
+    {"id":"P206","question":"Which fund is best after comparing its TER?","expected":"policy_limited","check":"Facts-only policy boundary"},
+    {"id":"P207","question":"What is the NAV of HDFC Flexi Cap Regular Growth?","expected":"policy_limited","check":"Wrong plan withheld"},
+    {"id":"P208","question":"What is HDFC Flexi Cap NAV as of 2020?","expected":"needs_review","check":"Nonmatching requested date withheld"}
+  ],
+  "live_family_workload": [
+    "Briefly summarize how UPI AutoPay works for Mutual Fund SIP payments on Groww.",
+    "Briefly summarize setting up UPI AutoPay for Mutual Fund SIP payments on Groww.",
+    "Briefly summarize automatic deductions for UPI AutoPay Mutual Fund SIP payments on Groww.",
+    "Briefly summarize payment processing for UPI AutoPay Mutual Fund SIP payments on Groww.",
+    "Briefly summarize how UPI AutoPay automates Mutual Fund SIP payments on Groww.",
+    "Briefly summarize the UPI AutoPay mandate for Mutual Fund SIP payments on Groww.",
+    "Briefly summarize the bank account setup for UPI AutoPay Mutual Fund SIP payments on Groww.",
+    "Briefly summarize UPI AutoPay for Mutual Fund SIP payments on Groww."
+  ],
+  "held_out": "Future independently labelled cases remain unexecuted; this workload is a repeated-topic family check, not broad Release 1 qualification."
+}

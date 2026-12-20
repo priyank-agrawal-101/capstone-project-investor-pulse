@@ -1,0 +1,80 @@
+{
+  "source": {
+    "source_id": "src_0cb0743d2fa8",
+    "url": "https://www.amfiindia.com/investor",
+    "checked_at": "2026-12-20T16:01:10.551045+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://www.amfiindia.com/investor",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 247992,
+    "sha256": "96186e508b33ea2d40faa1c58a823229f36bbec782eb6a65d1e7a592b1fb3662",
+    "elapsed_ms": 534,
+    "redirects": [],
+    "kind": "official_catalog",
+    "authority": "AMFI",
+    "role": "discovery",
+    "discovered_from": "https://www.amfiindia.com/",
+    "extractor_version": "p1.acquire.v1",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "p1-20261220-amfi-investor:src_0cb0743d2fa8",
+    "snapshot_path": "data/acquisition/p1-20261220-amfi-investor/snapshots/96186e508b33ea2d40faa1c58a823229f36bbec782eb6a65d1e7a592b1fb3662.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "title": "Investor Corner | AMFI",
+    "extraction_status": "catalog_captured"
+  },
+  "record": {
+    "source_id": "src_0cb0743d2fa8",
+    "url": "https://www.amfiindia.com/investor",
+    "title": "Investor Corner | AMFI",
+    "links": [
+      {
+        "url": "https://www.amfiindia.com/",
+        "label": ""
+      },
+      {
+        "url": "https://www.amfiindia.com/online-center/scheme-wise-annual-report",
+        "label": "Scheme-Wise Annual Reports Download detailed annual reports for any mutual fund scheme with complete financials and performance data."
+      },
+      {
+        "url": "https://www.amfiindia.com/online-center/portfolio-disclosure",
+        "label": "Portfolio Disclosure Get transparent data on portfolio holdings for all mutual fund schemes."
+      },
+      {
+        "url": "https://www.amfiindia.com/online-center/locate-amc-branch",
+        "label": "Locate an AMC Branch Find the nearest AMC branch for in-person support and services."
+      },
+      {
+        "url": "https://www.amfiindia.com/online-center/investonlineInMF",
+        "label": "Invest Online in Mutual Funds + MFU + MF Central Start investing today through multiple secure platforms - MFU, MF Central, and direct AMC portals."
+      },
+      {
+        "url": "https://www.amfiindia.com/locate-distributor",
+        "label": "Locate a Mutual Fund Distributor Find a mutual fund distributor close to you."
+      },
+      {
+        "url": "https://www.amfiindia.com/online-center/unclaimed-dividend",
+        "label": "Checkout Unclaimed Dividend Amount Check and claim any unclaimed dividends from mutual fund investments."
+      },
+      {
+        "url": "https://www.amfiindia.com/aboutamfi",
+        "label": "About AMFI"
+      },
+      {
+        "url": "https://www.amfiindia.com/contact",
+        "label": "Contact Us"
+      },
+      {
+        "url": "https://www.amfiindia.com/terms-of-use",
+        "label": "TERMS OF USE"
+      },
+      {
+        "url": "https://www.amfiindia.com/privacy-notice",
+        "label": "PRIVACY NOTICE"
+      }
+    ],
+    "props": {}
+  }
+}

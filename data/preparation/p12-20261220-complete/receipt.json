@@ -1,0 +1,64 @@
+{
+  "schema_version": "p1.preparation.v1",
+  "created_at": "2026-12-20T16:31:32.480764+00:00",
+  "source_batch": "p1-20261220-verified",
+  "extractor_version": "p1.extract.v1",
+  "normalizer_version": "p1.normalize.v1",
+  "max_passage_characters": 16000,
+  "runtime": {
+    "python": "3.9.6",
+    "packages": {
+      "beautifulsoup4": "4.15.0",
+      "pypdf": "6.21.4",
+      "fonttools": "4.60.2"
+    }
+  },
+  "metrics": {
+    "sources": 118,
+    "identities": 30,
+    "facts": 380,
+    "passages": 440,
+    "documents": 39,
+    "quarantine": 181,
+    "conflicts": 12,
+    "gaps": 100,
+    "coverage": 30,
+    "fact_dispositions": {
+      "reviewable": 282,
+      "gap": 70,
+      "quarantined": 28
+    },
+    "passage_dispositions": {
+      "reviewable": 378,
+      "quarantined": 62
+    },
+    "admitted": 0,
+    "network_requests": 0,
+    "model_calls": 0,
+    "external_writes": 0
+  },
+  "input_hashes": {
+    "data/acquisition/p1-20261220-verified/receipt.json": "7d8bdf53b6ee41e97dd26b39a8795c33182f04541e2ba8719ec86f78d85e2678",
+    "data/acquisition/p1-20261220-verified/candidate-records.json": "e3e2fd2515bcd29e6cde12760bf0c7a807526679251d1cfa71e75ba8504f79ed",
+    "data/research/funds.json": "1e72ca0878f578459fb66a1422d0ead5a14f0dd37c8558641a1bcb8ee9ad988e",
+    "data/research/fund-expenses.json": "3950d90d226a9233314ceb4a77b6fc10912c9358c9d931ee3a5b8aeeff6c02fe",
+    "data/research/kyc-pdf-evidence.json": "c343dc2fb67632a78564090397f85cdc5bfb7442332148555a12ded5ac0a1d30"
+  },
+  "code_hashes": {
+    "research_prepare_p1.py": "747fff79395fa546893010f1c5869824667f970d32a927b30ea7c5c567ae9cb5",
+    "candidate_extraction.py": "159cb991495b2da551256f0960d4df3e3a638903a855c1810a3ae76149a53c88",
+    "candidate_normalization.py": "e0f4f29b4614e0dc555a3c0e13c60e06fba48a8cce0664fc2a9d00b0faacdce9"
+  },
+  "output_hashes": {
+    "passages.json": "466deab969d5ccdbb104e964d6207b154e20af93ed2d2326397c73c44bbdeb3b",
+    "sources.json": "267cbb284ad7e452cf547199c1a39b2c79332fda26b9c06a82eb7ff86f9948cd",
+    "identities.json": "88e9b8d154c4d0d02f577f98d2b422eee8aea8ae6f47dbf70ccbbdfe78bf5652",
+    "quarantine.json": "bc17f4cd470140619e9ebb19654480005cee50914d51ca27c8e7a4288797c249",
+    "gaps.json": "223258337d60690d1d0a0fa981236cfe45494902e30ae62f5c6e191543c424b6",
+    "documents.json": "364e6f2c4139bba12ac47defd06faa5c4f26e2a607e606e51f633a3191b8b230",
+    "coverage.json": "26e07b88ae8d1c0c9d2294a3ffc8ec02383a48eb013ab4055aacecc2590dc6bc",
+    "facts.json": "4ab28fba1bfd1f40e5ef385aac044d2ebf3d0b8f8072de1e92a7ca7128ad37f3",
+    "conflicts.json": "9458630e338c43c51d1c23db6415c9691a140e510b5bcb843cbff26bb1ceadd0"
+  },
+  "next_package": "P1.3 human admission and versioned corpus activation"
+}

@@ -1,0 +1,2248 @@
+{
+  "source": {
+    "source_id": "src_81176dbd5385",
+    "url": "https://groww.in/help/mutual-funds",
+    "checked_at": "2026-12-20T15:57:24.227912+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://groww.in/help/mutual-funds",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 115214,
+    "sha256": "b55d38f1cf8ca20f88e40a39d4843ab57bcfae844e5fa7c90bb4b11afd39e08e",
+    "elapsed_ms": 573,
+    "redirects": [],
+    "kind": "official_catalog",
+    "authority": "Groww",
+    "role": "discovery",
+    "extractor_version": "p1.acquire.v1",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "p1-20261220-catalogs:src_81176dbd5385",
+    "snapshot_path": "data/acquisition/p1-20261220-catalogs/snapshots/b55d38f1cf8ca20f88e40a39d4843ab57bcfae844e5fa7c90bb4b11afd39e08e.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "title": "Help & Support | Groww",
+    "extraction_status": "catalog_captured"
+  },
+  "record": {
+    "source_id": "src_81176dbd5385",
+    "url": "https://groww.in/help/mutual-funds",
+    "title": "Help & Support | Groww",
+    "links": [
+      {
+        "url": "https://groww.in/help/my-account/searchable/how-to-call-groww-customer-care",
+        "label": "Contact Us"
+      },
+      {
+        "url": "https://groww.in/about-us",
+        "label": "About Us"
+      },
+      {
+        "url": "https://groww.in/pricing",
+        "label": "Pricing"
+      },
+      {
+        "url": "https://groww.in/blog",
+        "label": "Blog"
+      },
+      {
+        "url": "https://groww.in/press",
+        "label": "Media & Press"
+      },
+      {
+        "url": "https://groww.in/careers",
+        "label": "Careers"
+      },
+      {
+        "url": "https://groww.in/help",
+        "label": "Help & Support"
+      },
+      {
+        "url": "https://groww.in/trust-and-safety",
+        "label": "Trust & Safety"
+      },
+      {
+        "url": "https://groww.in/investor-relations",
+        "label": "Investor Relations"
+      },
+      {
+        "url": "https://groww.in/stocks",
+        "label": "Stocks"
+      },
+      {
+        "url": "https://groww.in/futures-and-options",
+        "label": "FO"
+      },
+      {
+        "url": "https://groww.in/stocks/mtf",
+        "label": "MTF"
+      },
+      {
+        "url": "https://groww.in/invest-in-etfs",
+        "label": "ETF"
+      },
+      {
+        "url": "https://groww.in/ipo",
+        "label": "Open IPOs"
+      },
+      {
+        "url": "https://groww.in/mutual-funds",
+        "label": "Mutual Funds"
+      },
+      {
+        "url": "https://groww.in/commodities",
+        "label": "Commodities"
+      },
+      {
+        "url": "https://groww.in/charts",
+        "label": "Groww Terminal"
+      },
+      {
+        "url": "https://groww.in/stocks/screens",
+        "label": "Stock Screens"
+      },
+      {
+        "url": "https://groww.in/trade-api",
+        "label": "Algo Trading"
+      },
+      {
+        "url": "https://groww.in/groww-charts",
+        "label": "Groww Charts"
+      },
+      {
+        "url": "https://groww.in/digest",
+        "label": "Groww Digest"
+      },
+      {
+        "url": "https://groww.in/open-demat-account",
+        "label": "Demat Account"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc",
+        "label": "Mutual Fund Houses"
+      },
+      {
+        "url": "https://groww.in/pms",
+        "label": "PMS"
+      },
+      {
+        "url": "https://groww.in/bonds",
+        "label": "Bonds"
+      },
+      {
+        "url": "https://groww.in/us-stocks",
+        "label": "US Stocks"
+      },
+      {
+        "url": "https://groww.in/markets/top-gainers",
+        "label": "Top Gainers Stocks"
+      },
+      {
+        "url": "https://groww.in/markets/52-week-high",
+        "label": "52 Weeks High Stocks"
+      },
+      {
+        "url": "https://groww.in/stocks/tata-motors-ltd",
+        "label": "Tata Motors"
+      },
+      {
+        "url": "https://groww.in/stocks/nhpc-ltd",
+        "label": "NHPC"
+      },
+      {
+        "url": "https://groww.in/stocks/itc-ltd",
+        "label": "ITC"
+      },
+      {
+        "url": "https://groww.in/stocks/wipro-ltd",
+        "label": "Wipro"
+      },
+      {
+        "url": "https://groww.in/stocks/bse-ltd",
+        "label": "BSE"
+      },
+      {
+        "url": "https://groww.in/stocks/ntpc-green-energy-ltd",
+        "label": "NTPC"
+      },
+      {
+        "url": "https://groww.in/markets/top-losers",
+        "label": "Top Losers Stocks"
+      },
+      {
+        "url": "https://groww.in/markets/52-week-low",
+        "label": "52 Weeks Low Stocks"
+      },
+      {
+        "url": "https://groww.in/stocks/indian-renewable-energy-development-agency-ltd-1569588972606",
+        "label": "IREDA"
+      },
+      {
+        "url": "https://groww.in/stocks/state-bank-of-india",
+        "label": "State Bank of India"
+      },
+      {
+        "url": "https://groww.in/stocks/adani-power-ltd",
+        "label": "Adani Power"
+      },
+      {
+        "url": "https://groww.in/stocks/central-depository-services-india-ltd",
+        "label": "CDSL"
+      },
+      {
+        "url": "https://groww.in/stocks/cochin-shipyard-ltd",
+        "label": "Cochin Shipyard"
+      },
+      {
+        "url": "https://groww.in/stocks/sjvn-ltd",
+        "label": "SJVN"
+      },
+      {
+        "url": "https://groww.in/stocks/most-bought-stocks-on-groww",
+        "label": "Most Traded Stocks"
+      },
+      {
+        "url": "https://groww.in/stocks/calendar",
+        "label": "Stocks Market Calender"
+      },
+      {
+        "url": "https://groww.in/stocks/tata-steel-ltd",
+        "label": "Tata Steel"
+      },
+      {
+        "url": "https://groww.in/stocks/tata-power-company-ltd",
+        "label": "Tata Power"
+      },
+      {
+        "url": "https://groww.in/stocks/bharat-heavy-electricals-ltd",
+        "label": "Bharat Heavy Electricals"
+      },
+      {
+        "url": "https://groww.in/stocks/indian-oil-corporation-ltd",
+        "label": "Indian Oil Corporation"
+      },
+      {
+        "url": "https://groww.in/stocks/housing-urban-development-corporation-ltd",
+        "label": "HUDCO"
+      },
+      {
+        "url": "https://groww.in/stocks/steel-authority-of-india-ltd",
+        "label": "SAIL"
+      },
+      {
+        "url": "https://groww.in/stock-feed",
+        "label": "Stocks Feed"
+      },
+      {
+        "url": "https://groww.in/stocks/suzlon-energy-ltd",
+        "label": "Suzlon Energy"
+      },
+      {
+        "url": "https://groww.in/stocks/zomato-ltd",
+        "label": "Zomato (Eternal)"
+      },
+      {
+        "url": "https://groww.in/stocks/yes-bank-ltd",
+        "label": "Yes Bank"
+      },
+      {
+        "url": "https://groww.in/stocks/infosys-ltd",
+        "label": "Infosys"
+      },
+      {
+        "url": "https://groww.in/stocks/nbcc-india-ltd",
+        "label": "NBCC"
+      },
+      {
+        "url": "https://groww.in/stocks/indian-railway-catering-tourism-corpn-ltd",
+        "label": "IRCTC"
+      },
+      {
+        "url": "https://groww.in/share-market-today",
+        "label": "Share Market Live Update"
+      },
+      {
+        "url": "https://groww.in/fii-dii-data",
+        "label": "FII DII Activity"
+      },
+      {
+        "url": "https://groww.in/stocks/indian-railway-finance-corporation-ltd",
+        "label": "IRFC"
+      },
+      {
+        "url": "https://groww.in/stocks/bharat-electronics-ltd",
+        "label": "Bharat Electronics"
+      },
+      {
+        "url": "https://groww.in/stocks/hdfc-bank-ltd",
+        "label": "HDFC Bank"
+      },
+      {
+        "url": "https://groww.in/stocks/vedanta-ltd",
+        "label": "Vedanta"
+      },
+      {
+        "url": "https://groww.in/stocks/reliance-power-ltd",
+        "label": "Reliance Power"
+      },
+      {
+        "url": "https://groww.in/stocks/jaiprakash-power-ventures-ltd",
+        "label": "Jaiprakash Power Ventures"
+      },
+      {
+        "url": "https://groww.in/stocks/sectors",
+        "label": "Stocks Sectors"
+      },
+      {
+        "url": "https://groww.in/indices/nifty",
+        "label": "NIFTY 50"
+      },
+      {
+        "url": "https://groww.in/indices/nifty-midcap",
+        "label": "NIFTY Midcap 100"
+      },
+      {
+        "url": "https://groww.in/indices/nifty-218500",
+        "label": "NIFTY 100"
+      },
+      {
+        "url": "https://groww.in/indices/global-indices/nasdaq",
+        "label": "US Tech 100"
+      },
+      {
+        "url": "https://groww.in/indices/nifty-realty",
+        "label": "NIFTY Realty"
+      },
+      {
+        "url": "https://groww.in/indices/global-indices/nikkei",
+        "label": "Nikkei index"
+      },
+      {
+        "url": "https://groww.in/indices/sp-bse-sensex",
+        "label": "SENSEX"
+      },
+      {
+        "url": "https://groww.in/indices/nifty-smallcap-100",
+        "label": "NIFTY Smallcap 100"
+      },
+      {
+        "url": "https://groww.in/indices/nifty-auto",
+        "label": "NIFTY Auto"
+      },
+      {
+        "url": "https://groww.in/indices/global-indices/dow-jones-futures",
+        "label": "Dow Jones Futures"
+      },
+      {
+        "url": "https://groww.in/indices/nifty-psu-bank",
+        "label": "NIFTY PSU Bank"
+      },
+      {
+        "url": "https://groww.in/indices/nifty-fmcg",
+        "label": "NIFTY FMCG"
+      },
+      {
+        "url": "https://groww.in/indices/nifty-bank",
+        "label": "NIFTY BANK"
+      },
+      {
+        "url": "https://groww.in/indices/nifty-midcap-150",
+        "label": "NIFTY MIDCAP 150"
+      },
+      {
+        "url": "https://groww.in/indices/global-indices/kospi",
+        "label": "KOSPI Index"
+      },
+      {
+        "url": "https://groww.in/indices/global-indices/dow-jones",
+        "label": "Dow Jones Index"
+      },
+      {
+        "url": "https://groww.in/indices/global-indices/sgx-nifty",
+        "label": "Gift Nifty"
+      },
+      {
+        "url": "https://groww.in/indices/sp-bse-bankex",
+        "label": "BSE BANKEX"
+      },
+      {
+        "url": "https://groww.in/indices/india-vix",
+        "label": "India VIX"
+      },
+      {
+        "url": "https://groww.in/indices/nifty-pharma",
+        "label": "NIFTY Pharma"
+      },
+      {
+        "url": "https://groww.in/indices/global-indices/hang-seng",
+        "label": "HANG SENG Index"
+      },
+      {
+        "url": "https://groww.in/indices/bse-100",
+        "label": "BSE 100"
+      },
+      {
+        "url": "https://groww.in/indices/global-indices/ftse",
+        "label": "FTSE 100 Index"
+      },
+      {
+        "url": "https://groww.in/indices/global-indices/sp-500",
+        "label": "S&P 500"
+      },
+      {
+        "url": "https://groww.in/indices/nifty-next",
+        "label": "NIFTY NEXT 50"
+      },
+      {
+        "url": "https://groww.in/indices/nifty-metal",
+        "label": "NIFTY Metal"
+      },
+      {
+        "url": "https://groww.in/indices/global-indices/dax",
+        "label": "DAX Index"
+      },
+      {
+        "url": "https://groww.in/indices/nifty-financial-services",
+        "label": "NIFTY Fin Service"
+      },
+      {
+        "url": "https://groww.in/indices/global-indices/cac",
+        "label": "CAC Index"
+      },
+      {
+        "url": "https://groww.in/indices/nifty-pvt-bank",
+        "label": "Nifty Pvt Bank"
+      },
+      {
+        "url": "https://groww.in/options/nifty-bank",
+        "label": "NIFTY Bank Options"
+      },
+      {
+        "url": "https://groww.in/options/state-bank-of-india",
+        "label": "SBI Options"
+      },
+      {
+        "url": "https://groww.in/options/bajaj-finance-ltd",
+        "label": "Bajaj Finance Options"
+      },
+      {
+        "url": "https://groww.in/options/axis-bank-ltd",
+        "label": "Axis Bank Options"
+      },
+      {
+        "url": "https://groww.in/options/hindustan-unilever-ltd",
+        "label": "Hindustan Unilever Options"
+      },
+      {
+        "url": "https://groww.in/futures/nifty-bank",
+        "label": "NIFTY Bank Futures"
+      },
+      {
+        "url": "https://groww.in/futures/nifty-financial-services",
+        "label": "Finnifty Futures"
+      },
+      {
+        "url": "https://groww.in/futures/itc-ltd",
+        "label": "ITC Futures"
+      },
+      {
+        "url": "https://groww.in/futures/icici-bank-ltd",
+        "label": "ICICI Bank Futures"
+      },
+      {
+        "url": "https://groww.in/futures/biocon-ltd",
+        "label": "Biocon Futures"
+      },
+      {
+        "url": "https://groww.in/futures/indusind-bank-ltd",
+        "label": "Indusind Bank Futures"
+      },
+      {
+        "url": "https://groww.in/commodities/futures/mcx_crudeoilm",
+        "label": "Crude Oil Mini Future Price"
+      },
+      {
+        "url": "https://groww.in/commodities/futures/mcx_goldpetal",
+        "label": "Gold Petal Future Price"
+      },
+      {
+        "url": "https://groww.in/commodities/futures/mcx_silvermic",
+        "label": "Silver Micro Future Price"
+      },
+      {
+        "url": "https://groww.in/commodities/futures/mcx_nickel",
+        "label": "Nickel Future Price"
+      },
+      {
+        "url": "https://groww.in/commodities/options/mcx_natgasmini",
+        "label": "Natural Gas Mini MCX Option Chain"
+      },
+      {
+        "url": "https://groww.in/commodities/options/mcx_copper",
+        "label": "Copper MCX Option Chain"
+      },
+      {
+        "url": "https://groww.in/options/nifty",
+        "label": "NIFTY 50 Options"
+      },
+      {
+        "url": "https://groww.in/options/hdfc-bank-ltd",
+        "label": "HDFC Bank Options"
+      },
+      {
+        "url": "https://groww.in/options/wipro-ltd",
+        "label": "Wipro Options"
+      },
+      {
+        "url": "https://groww.in/options/dlf-ltd",
+        "label": "DLF Options"
+      },
+      {
+        "url": "https://groww.in/options/rec-ltd",
+        "label": "REC Options"
+      },
+      {
+        "url": "https://groww.in/futures/yes-bank-ltd",
+        "label": "Yes Bank Futures"
+      },
+      {
+        "url": "https://groww.in/futures/zomato-ltd",
+        "label": "Zomato Futures"
+      },
+      {
+        "url": "https://groww.in/futures/ashok-leyland-ltd",
+        "label": "Ashok Leyland Futures"
+      },
+      {
+        "url": "https://groww.in/futures/hdfc-bank-ltd",
+        "label": "HDFC Bank Futures"
+      },
+      {
+        "url": "https://groww.in/futures/upl-ltd",
+        "label": "UPL Futures"
+      },
+      {
+        "url": "https://groww.in/futures/adani-enterprises-ltd",
+        "label": "Adani Enterprises Futures"
+      },
+      {
+        "url": "https://groww.in/commodities/futures/mcx_gold",
+        "label": "Gold Future Price"
+      },
+      {
+        "url": "https://groww.in/commodities/futures/mcx_naturalgas",
+        "label": "Natural Gas Future Price"
+      },
+      {
+        "url": "https://groww.in/commodities/futures/mcx_zinc",
+        "label": "Zinc Future Price"
+      },
+      {
+        "url": "https://groww.in/commodities/options/mcx_gold",
+        "label": "Gold MCX Option Chain"
+      },
+      {
+        "url": "https://groww.in/commodities/options/mcx_goldm",
+        "label": "Gold Mini MCX Option Chain"
+      },
+      {
+        "url": "https://groww.in/commodities/calendar",
+        "label": "Commodities Expiry Calendar"
+      },
+      {
+        "url": "https://groww.in/options/sp-bse-sensex",
+        "label": "Bse Sensex Options"
+      },
+      {
+        "url": "https://groww.in/options/tata-steel-ltd",
+        "label": "Tata Steel Options"
+      },
+      {
+        "url": "https://groww.in/options/ntpc-ltd",
+        "label": "NTPC Options"
+      },
+      {
+        "url": "https://groww.in/options/bajaj-auto-ltd",
+        "label": "Bajaj Auto Options"
+      },
+      {
+        "url": "https://groww.in/options/indusind-bank-ltd",
+        "label": "Indusind Bank Options"
+      },
+      {
+        "url": "https://groww.in/futures/tata-motors-ltd",
+        "label": "Tata Motors Futures"
+      },
+      {
+        "url": "https://groww.in/futures/infosys-ltd",
+        "label": "Infosys Futures"
+      },
+      {
+        "url": "https://groww.in/futures/asian-paints-ltd",
+        "label": "Asian Paints Futures"
+      },
+      {
+        "url": "https://groww.in/futures/lupin-ltd",
+        "label": "Lupin Futures"
+      },
+      {
+        "url": "https://groww.in/futures/cipla-ltd",
+        "label": "Cipla Futures"
+      },
+      {
+        "url": "https://groww.in/futures/idfc-bank-ltd",
+        "label": "IDFC First Bank Futures"
+      },
+      {
+        "url": "https://groww.in/commodities/futures/mcx_goldm",
+        "label": "Gold Mini Future Price"
+      },
+      {
+        "url": "https://groww.in/commodities/futures/mcx_natgasmini",
+        "label": "Natural Gas Mini Future Price"
+      },
+      {
+        "url": "https://groww.in/commodities/futures/mcx_copper",
+        "label": "Copper Future Price"
+      },
+      {
+        "url": "https://groww.in/commodities/options/mcx_crudeoil",
+        "label": "Crude Oil MCX Option Chain"
+      },
+      {
+        "url": "https://groww.in/commodities/options/mcx_silver",
+        "label": "Silver MCX Option Chain"
+      },
+      {
+        "url": "https://groww.in/options/nifty-financial-services",
+        "label": "Finnifty Options"
+      },
+      {
+        "url": "https://groww.in/options/infosys-ltd",
+        "label": "Infosys Options"
+      },
+      {
+        "url": "https://groww.in/options/asian-paints-ltd",
+        "label": "Asian Paints Options"
+      },
+      {
+        "url": "https://groww.in/options/coal-india-ltd",
+        "label": "Coal India Options"
+      },
+      {
+        "url": "https://groww.in/options/ashok-leyland-ltd",
+        "label": "Ashok Leyland Options"
+      },
+      {
+        "url": "https://groww.in/futures/tata-steel-ltd",
+        "label": "Tata Steel Futures"
+      },
+      {
+        "url": "https://groww.in/futures/sp-bse-sensex",
+        "label": "BSE Sensex Futures"
+      },
+      {
+        "url": "https://groww.in/futures/wipro-ltd",
+        "label": "Wipro Futures"
+      },
+      {
+        "url": "https://groww.in/futures/dlf-ltd",
+        "label": "DLF Futures"
+      },
+      {
+        "url": "https://groww.in/futures/bajaj-finance-ltd",
+        "label": "Bajaj Finance Futures"
+      },
+      {
+        "url": "https://groww.in/futures/piramal-enterprises-ltd",
+        "label": "Piramal Enterprises Futures"
+      },
+      {
+        "url": "https://groww.in/commodities/futures/mcx_goldten",
+        "label": "Gold Ten Future Price"
+      },
+      {
+        "url": "https://groww.in/commodities/futures/mcx_silver",
+        "label": "Silver Future Price"
+      },
+      {
+        "url": "https://groww.in/commodities/futures/mcx_aluminium",
+        "label": "Aluminium Future Price"
+      },
+      {
+        "url": "https://groww.in/commodities/options/mcx_crudeoilm",
+        "label": "Crude Oil Mini MCX Option Chain"
+      },
+      {
+        "url": "https://groww.in/commodities/options/mcx_silverm",
+        "label": "Silver Mini MCX Option Chain"
+      },
+      {
+        "url": "https://groww.in/options/tata-motors-ltd",
+        "label": "Tata Motors Options"
+      },
+      {
+        "url": "https://groww.in/options/itc-ltd",
+        "label": "ITC Options"
+      },
+      {
+        "url": "https://groww.in/options/icici-bank-ltd",
+        "label": "ICICI Bank Options"
+      },
+      {
+        "url": "https://groww.in/options/adani-enterprises-ltd",
+        "label": "Adani Enterprises Options"
+      },
+      {
+        "url": "https://groww.in/futures/nifty",
+        "label": "NIFTY 50 Futures"
+      },
+      {
+        "url": "https://groww.in/futures/coal-india-ltd",
+        "label": "Coal India Futures"
+      },
+      {
+        "url": "https://groww.in/futures/axis-bank-ltd",
+        "label": "Axis Bank Futures"
+      },
+      {
+        "url": "https://groww.in/futures/vedanta-ltd",
+        "label": "Vedanta Futures"
+      },
+      {
+        "url": "https://groww.in/futures/reliance-industries-ltd",
+        "label": "Reliance Industries Futures"
+      },
+      {
+        "url": "https://groww.in/futures/hindustan-copper-ltd",
+        "label": "Hindustan Copper Futures"
+      },
+      {
+        "url": "https://groww.in/commodities/futures/mcx_crudeoil",
+        "label": "Crude Oil Future Price"
+      },
+      {
+        "url": "https://groww.in/commodities/futures/mcx_goldguinea",
+        "label": "Gold Guinea Future Price"
+      },
+      {
+        "url": "https://groww.in/commodities/futures/mcx_silverm",
+        "label": "Silver Mini Future Price"
+      },
+      {
+        "url": "https://groww.in/commodities/futures/mcx_elecdmbl",
+        "label": "Electricity Future Price"
+      },
+      {
+        "url": "https://groww.in/commodities/options/mcx_naturalgas",
+        "label": "Natural Gas MCX Option Chain"
+      },
+      {
+        "url": "https://groww.in/commodities/options/mcx_zinc",
+        "label": "Zinc MCX Option Chain"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/filter",
+        "label": "MF Screener"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/debt-funds",
+        "label": "Debt Mutual Funds"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/category/best-multi-cap-mutual-funds",
+        "label": "Best Multicap Mutual funds"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/category/best-contra-mutual-funds",
+        "label": "Best Contra Mutual funds"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/category/best-conservative-hybrid-mutual-funds",
+        "label": "Best Conservative Hybrid Mutual funds"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/sbi-contra-fund-direct-growth",
+        "label": "SBI Contra Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/nippon-india-nifty-500-momentum-50-index-fund-direct-growth",
+        "label": "Nippon India Nifty 500 Momentum 50 Index Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/hdfc-balanced-advantage-fund-direct-growth",
+        "label": "HDFC Balanced Advantage Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/quant-mid-cap-fund-direct-growth",
+        "label": "Quant Mid Cap Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/bank-of-india-small-cap-fund-direct-growth",
+        "label": "Bank of India Small Cap Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/quant-multi-asset-fund-direct-growth",
+        "label": "Quant Multi Asset Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/nippon-india-mutual-funds",
+        "label": "Nippon India"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/tata-mutual-funds",
+        "label": "TATA"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/bandhan-mutual-funds",
+        "label": "Bandhan"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/edelweiss-mutual-funds",
+        "label": "Edelweiss"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/hsbc-mutual-funds",
+        "label": "HSBC"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/union-mutual-funds",
+        "label": "Union"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/quantum-mutual-funds",
+        "label": "Quantum"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/shriram-mutual-funds",
+        "label": "Shriram"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/compare",
+        "label": "Compare Mutual Funds"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/category/best-debt-mutual-funds",
+        "label": "Best Debt Mutual funds"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/category/best-large-cap-mutual-funds",
+        "label": "Best Large Cap Mutual funds"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/category/best-value-oriented-mutual-funds",
+        "label": "Best Value Oriented Mutual funds"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/parag-parikh-long-term-value-fund-direct-growth",
+        "label": "Parag Parikh Flexi Cap Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/hdfc-mid-cap-opportunities-fund-direct-growth",
+        "label": "HDFC Mid Cap Opportunities Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/motilal-oswal-nifty-india-defence-index-fund-direct-growth",
+        "label": "Motilal Oswal Nifty India Defence Index Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/icici-prudential-india-opportunities-fund-direct-growth",
+        "label": "ICICI Prudential India Opportunities Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/kotak-midcap-fund-direct-growth",
+        "label": "Kotak Small Cap Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/canara-robeco-large-cap-fund-direct-growth",
+        "label": "Canara Robeco Bluechip Equity Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/groww-mutual-funds",
+        "label": "GrowwMF"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/motilal-oswal-mutual-funds",
+        "label": "Motilal Oswal"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/aditya-birla-sun-life-mutual-funds",
+        "label": "Aditya Birla"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/axis-mutual-funds",
+        "label": "Axis"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/bank-of-india-mutual-funds",
+        "label": "Bank of India"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/bajaj-finserv-mutual-funds",
+        "label": "Bajaj Finserv"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/helios-mutual-funds",
+        "label": "Helios"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/iti-mutual-funds",
+        "label": "ITI"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/trust-mutual-funds",
+        "label": "Trust"
+      },
+      {
+        "url": "https://groww.in/blog/category/mutual-funds",
+        "label": "MF Knowledge Centre"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/category/best-equity-mutual-funds",
+        "label": "Best Equity Mutual funds"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/category/best-small-cap-mutual-funds",
+        "label": "Best Small Cap Mutual funds"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/category/best-arbitrage-mutual-funds",
+        "label": "Best Arbitrage Mutual funds"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/motilal-oswal-most-focused-midcap-30-fund-direct-growth",
+        "label": "Motilal Oswal Midcap Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/sbi-small-midcap-fund-direct-growth",
+        "label": "SBI Small Cap Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
+        "label": "HDFC Small Cap Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/kotak-multicap-fund-direct-growth",
+        "label": "Kotak Multicap Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/icici-prudential-infrastructure-fund-direct-growth",
+        "label": "ICICI Prudential Infrastructure Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/bandhan-nifty-alpha-50-index-fund-direct-growth",
+        "label": "Bandhan Nifty Alpha 50 Index Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/sbi-mutual-funds",
+        "label": "SBI"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/quant-mutual-funds",
+        "label": "Quant"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/mirae-asset-mutual-funds",
+        "label": "Mirae Asset"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/dsp-mutual-funds",
+        "label": "DSP"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/baroda-bnp-paribas-mutual-funds",
+        "label": "Baroda BNP Paribas"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/mahindra-manulife-mutual-funds",
+        "label": "Mahindra Manulife"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/sundaram-mutual-funds",
+        "label": "Sundaram"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/samco-mutual-funds",
+        "label": "Samco"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/taurus-mutual-funds",
+        "label": "Taurus"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/category/best-hybrid-mutual-funds",
+        "label": "Best Hybrid Mutual funds"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/category/best-elss-mutual-funds",
+        "label": "Best ELSS Mutual funds"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/category/best-dividend-yield-mutual-funds",
+        "label": "Best Dividend Yield Mutual funds"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/nippon-india-small-cap-fund-direct-growth",
+        "label": "Nippon India Small Cap Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
+        "label": "HDFC Flexi Cap Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/tata-small-cap-fund-direct-growth",
+        "label": "Tata Small Cap Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/tata-ethical-fund-direct-growth",
+        "label": "Tata Ethical Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/mirae-asset-elss-tax-saver-fund-direct-growth",
+        "label": "Mirae Asset ELSS Tax Saver Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/quant-infrastructure-fund-direct-growth",
+        "label": "Quant Infrastructure Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
+        "label": "HDFC"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/ppfas-mutual-funds",
+        "label": "PPFAS"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/uti-mutual-funds",
+        "label": "UTI"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/kotak-mahindra-mutual-funds",
+        "label": "Kotak Mahindra"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/zerodha-mutual-funds",
+        "label": "Zerodha"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/invesco-mutual-funds",
+        "label": "Invesco"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/navi-mutual-funds",
+        "label": "Navi"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/pgim-india-mutual-funds",
+        "label": "PGIM"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/category",
+        "label": "Mutual Funds Categories"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/category/best-mid-cap-mutual-funds",
+        "label": "Best MidCap Mutual funds"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/category/best-sectoral-mutual-funds",
+        "label": "Best Sectoral Mutual funds"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/category/best-aggressive-hybrid-mutual-funds",
+        "label": "Best Aggressive Hybrid Mutual funds"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/quant-small-cap-fund-direct-plan-growth",
+        "label": "Quant Small Cap Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/sbi-magnum-children-benefit-plan-direct",
+        "label": "SBI Magnum Children's Benefit Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/uti-nifty-fund-direct-growth",
+        "label": "UTI Nifty 50 Index Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/jm-multi-strategy-fund-direct-growth",
+        "label": "JM Flexicap Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/hsbc-small-cap-fund-direct-growth",
+        "label": "HSBC Small Cap Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/franklin-india-multi-cap-fund-direct-growth",
+        "label": "Franklin India Multi Cap Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/icici-prudential-mutual-funds",
+        "label": "ICICI Prudential"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/lic-mutual-funds",
+        "label": "LIC"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/canara-robeco-mutual-funds",
+        "label": "Canara Robeco"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/whiteoak-capital-mutual-funds",
+        "label": "Whiteoak"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/franklin-templeton-mutual-funds",
+        "label": "Franklin Templeton"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/nj-mutual-funds",
+        "label": "NJ"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/jm-financial-mutual-funds",
+        "label": "JM"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/amc/360-one-mutual-funds",
+        "label": "360 One"
+      },
+      {
+        "url": "https://groww.in/etfs/international",
+        "label": "International"
+      },
+      {
+        "url": "https://groww.in/etfs/silver",
+        "label": "Silver"
+      },
+      {
+        "url": "https://groww.in/etfs/midcap",
+        "label": "Midcap"
+      },
+      {
+        "url": "https://groww.in/etfs/liquid",
+        "label": "Liquid"
+      },
+      {
+        "url": "https://groww.in/etfs/debt",
+        "label": "Debt"
+      },
+      {
+        "url": "https://groww.in/etfs/indices",
+        "label": "Index"
+      },
+      {
+        "url": "https://groww.in/etfs/bank-nifty",
+        "label": "Bank Nifty"
+      },
+      {
+        "url": "https://groww.in/etfs/nifty-it",
+        "label": "Nifty IT"
+      },
+      {
+        "url": "https://groww.in/etfs/equity",
+        "label": "Equity"
+      },
+      {
+        "url": "https://groww.in/etfs/nifty-50",
+        "label": "Nifty 50"
+      },
+      {
+        "url": "https://groww.in/etfs/nifty-metal",
+        "label": "Nifty Metal"
+      },
+      {
+        "url": "https://groww.in/etfs/nifty-auto",
+        "label": "Nifty Auto"
+      },
+      {
+        "url": "https://groww.in/etfs/commodities",
+        "label": "Commodity"
+      },
+      {
+        "url": "https://groww.in/etfs/nifty-next-50",
+        "label": "Nifty Next 50"
+      },
+      {
+        "url": "https://groww.in/etfs/healthcare",
+        "label": "Healthcare"
+      },
+      {
+        "url": "https://groww.in/etfs/groww-etfs",
+        "label": "Groww"
+      },
+      {
+        "url": "https://groww.in/etfs/gold",
+        "label": "Gold"
+      },
+      {
+        "url": "https://groww.in/etfs/sensex",
+        "label": "Sensex"
+      },
+      {
+        "url": "https://groww.in/etfs/defence",
+        "label": "Defence"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/groww-arbitrage-fund-direct-growth",
+        "label": "Groww Arbitrage Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/groww-elss-tax-saver-fund-direct-growth",
+        "label": "Groww ELSS Tax Saver Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/groww-banking-financial-services-fund-direct-growth",
+        "label": "Groww Banking & Financial Services Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/groww-gold-etf-fof-direct-growth",
+        "label": "Groww Gold ETF FOF"
+      },
+      {
+        "url": "https://groww.in/etfs/groww-gold-etf",
+        "label": "Groww Gold ETF"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/groww-short-duration-fund-direct-growth",
+        "label": "Groww Short Duration Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/groww-aggressive-hybrid-fund-direct-growth",
+        "label": "Groww Aggressive Hybrid Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/groww-nifty-smallcap-250-index-fund-direct-growth",
+        "label": "Groww Nifty Smallcap 250 Index Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/groww-multicap-fund-direct-growth",
+        "label": "Groww Multicap Fund"
+      },
+      {
+        "url": "https://groww.in/etfs/groww-nifty-india-defence-etf",
+        "label": "Groww Nifty India Defence ETF"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/groww-liquid-fund-direct-growth",
+        "label": "Groww Liquid Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/groww-dynamic-bond-fund-direct-growth",
+        "label": "Groww Dynamic Bond Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/groww-nifty-non-cyclical-consumer-index-fund-direct-growth",
+        "label": "Groww Nifty Non Cyclical Consumer Index Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/groww-nifty-india-railways-psu-index-fund-direct-growth",
+        "label": "Groww Nifty India Railways PSU Index Fund"
+      },
+      {
+        "url": "https://groww.in/etfs/groww-nifty-india-railways-psu-etf",
+        "label": "Groww Nifty India Railways ETF"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/groww-large-cap-fund-direct-growth",
+        "label": "Groww Large Cap Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/groww-overnight-fund-direct-growth",
+        "label": "Groww Overnight Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+        "label": "Groww Nifty EV & New Age Automotive ETF FoF"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/groww-nifty-200-etf-fof-direct-growth",
+        "label": "Groww Nifty 200 ETF FoF"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/groww-value-fund-direct-growth",
+        "label": "Groww Value Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/groww-nifty-total-market-index-fund-direct-growth",
+        "label": "Groww Nifty Total Market Index Fund"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/groww-nifty-india-defence-etf-fof-direct-growth",
+        "label": "Groww Nifty India Defence ETF FoF"
+      },
+      {
+        "url": "https://groww.in/etfs/groww-silver-etf",
+        "label": "Groww Silver ETF"
+      },
+      {
+        "url": "https://groww.in/calculators/sip-calculator",
+        "label": "SIP Calculator"
+      },
+      {
+        "url": "https://groww.in/calculators/brokerage-calculator",
+        "label": "Brokerage Calculator"
+      },
+      {
+        "url": "https://groww.in/calculators/rd-calculator",
+        "label": "RD Calculator"
+      },
+      {
+        "url": "https://groww.in/calculators/hra-calculator",
+        "label": "HRA Calculator"
+      },
+      {
+        "url": "https://groww.in/calculators/home-loan-emi-calculator",
+        "label": "Home Loan EMI Calculator"
+      },
+      {
+        "url": "https://groww.in/calculators/lumpsum-calculator",
+        "label": "Lumpsum Calculator"
+      },
+      {
+        "url": "https://groww.in/calculators/margin-calculator",
+        "label": "Margin Calculator"
+      },
+      {
+        "url": "https://groww.in/calculators/fd-calculator",
+        "label": "FD Calculator"
+      },
+      {
+        "url": "https://groww.in/calculators/salary-calculator",
+        "label": "Salary Calculator"
+      },
+      {
+        "url": "https://groww.in/calculators/roi-calculator",
+        "label": "ROI Calculator"
+      },
+      {
+        "url": "https://groww.in/calculators/swp-calculator",
+        "label": "SWP Calculator"
+      },
+      {
+        "url": "https://groww.in/calculators/stock-average-calculator",
+        "label": "Stock Average Calculator"
+      },
+      {
+        "url": "https://groww.in/calculators/epf-calculator",
+        "label": "EPF Calculator"
+      },
+      {
+        "url": "https://groww.in/calculators/tds-calculator",
+        "label": "TDS Calculator"
+      },
+      {
+        "url": "https://groww.in/calculators/mutual-fund-returns-calculator",
+        "label": "MF Calculator"
+      },
+      {
+        "url": "https://groww.in/calculators/sukanya-samriddhi-yojana-calculator",
+        "label": "SSY Calculator"
+      },
+      {
+        "url": "https://groww.in/calculators/income-tax-calculator",
+        "label": "Income Tax Calculator"
+      },
+      {
+        "url": "https://groww.in/calculators/emi-calculator",
+        "label": "EMI Calculator"
+      },
+      {
+        "url": "https://groww.in/calculators/step-up-sip-calculator",
+        "label": "Step-Up SIP Calculator"
+      },
+      {
+        "url": "https://groww.in/calculators/ppf-calculator",
+        "label": "PPF Calculator"
+      },
+      {
+        "url": "https://groww.in/calculators/gst-calculator",
+        "label": "GST Calculator"
+      },
+      {
+        "url": "https://groww.in/calculators/car-loan-emi-calculator",
+        "label": "Car Loan EMI Calculator"
+      },
+      {
+        "url": "https://groww.in/p/what-is-ipo",
+        "label": "What is IPO?"
+      },
+      {
+        "url": "https://groww.in/blog/how-to-invest-in-an-ipo-online",
+        "label": "How to Apply for an IPO"
+      },
+      {
+        "url": "https://groww.in/p/what-is-grey-market",
+        "label": "What is Grey Market Premium?"
+      },
+      {
+        "url": "https://groww.in/ipo/upcoming",
+        "label": "Upcoming IPOs"
+      },
+      {
+        "url": "https://groww.in/ipo/mainboard",
+        "label": "Mainboard IPOs"
+      },
+      {
+        "url": "https://groww.in/ipo/closed",
+        "label": "Closed IPOs"
+      },
+      {
+        "url": "https://groww.in/ipo/sme",
+        "label": "SME IPOs"
+      },
+      {
+        "url": "https://groww.in/ipo/subscription",
+        "label": "IPO Subscription Status"
+      },
+      {
+        "url": "https://groww.in/ipo/allotment",
+        "label": "IPO Allotment Status"
+      },
+      {
+        "url": "https://groww.in/nfo",
+        "label": "NFO"
+      },
+      {
+        "url": "https://groww.in/open-minor-demat-account",
+        "label": "Minor Demat Account"
+      },
+      {
+        "url": "https://groww.in/stocks/intraday",
+        "label": "Intraday"
+      },
+      {
+        "url": "https://groww.in/gold",
+        "label": "Invest in Gold"
+      },
+      {
+        "url": "https://groww.in/bonds/ipo",
+        "label": "Corporate Bonds"
+      },
+      {
+        "url": "https://groww.in/gold-rates",
+        "label": "Gold Rates"
+      },
+      {
+        "url": "https://groww.in/silver",
+        "label": "Invest in Silver"
+      },
+      {
+        "url": "https://groww.in/open-huf-demat-account",
+        "label": "HUF Demat Account"
+      },
+      {
+        "url": "https://groww.in/silver-rates",
+        "label": "Silver Rates"
+      },
+      {
+        "url": "https://groww.in/sitemap",
+        "label": "Sitemap"
+      },
+      {
+        "url": "https://groww.in/p",
+        "label": "Glossary"
+      },
+      {
+        "url": "https://groww.in/open-nri-demat-account",
+        "label": "NRI Demat Account"
+      },
+      {
+        "url": "https://groww.in/terms-and-conditions/",
+        "label": "Terms and Conditions"
+      },
+      {
+        "url": "https://groww.in/p/policies/",
+        "label": "Policies and Procedures"
+      },
+      {
+        "url": "https://groww.in/regulatory-and-other-information",
+        "label": "Regulatory & Other Info"
+      },
+      {
+        "url": "https://groww.in/privacy-policy/",
+        "label": "Privacy Policy"
+      },
+      {
+        "url": "https://groww.in/p/disclosure/",
+        "label": "Disclosure"
+      },
+      {
+        "url": "https://groww.in/download-forms",
+        "label": "Download Forms"
+      },
+      {
+        "url": "https://groww.in/p/security",
+        "label": "Information Security Practices"
+      },
+      {
+        "url": "https://groww.in/investor-charters-and-grievance",
+        "label": "Investor Charter and Grievance"
+      },
+      {
+        "url": "https://groww.in/pages/groww-pay-terms-of-use",
+        "label": "Groww Pay - Terms of use"
+      },
+      {
+        "url": "https://groww.in/pages/groww-pay-privacy-policy",
+        "label": "Groww Pay - Privacy policy"
+      },
+      {
+        "url": "https://groww.in/pages/ifsc",
+        "label": "Groww IFSC"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/a",
+        "label": "A"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/b",
+        "label": "B"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/c",
+        "label": "C"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/d",
+        "label": "D"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/e",
+        "label": "E"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/f",
+        "label": "F"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/g",
+        "label": "G"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/h",
+        "label": "H"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/i",
+        "label": "I"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/j",
+        "label": "J"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/k",
+        "label": "K"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/l",
+        "label": "L"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/m",
+        "label": "M"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/n",
+        "label": "N"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/o",
+        "label": "O"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/p",
+        "label": "P"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/q",
+        "label": "Q"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/r",
+        "label": "R"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/s",
+        "label": "S"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/t",
+        "label": "T"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/u",
+        "label": "U"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/v",
+        "label": "V"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/w",
+        "label": "W"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/x",
+        "label": "X"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/y",
+        "label": "Y"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/z",
+        "label": "Z"
+      },
+      {
+        "url": "https://groww.in/mutual-funds/fund-list/others",
+        "label": "Others"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/a",
+        "label": "A"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/b",
+        "label": "B"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/c",
+        "label": "C"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/d",
+        "label": "D"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/e",
+        "label": "E"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/f",
+        "label": "F"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/g",
+        "label": "G"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/h",
+        "label": "H"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/i",
+        "label": "I"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/j",
+        "label": "J"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/k",
+        "label": "K"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/l",
+        "label": "L"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/m",
+        "label": "M"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/n",
+        "label": "N"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/o",
+        "label": "O"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/p",
+        "label": "P"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/q",
+        "label": "Q"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/r",
+        "label": "R"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/s",
+        "label": "S"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/t",
+        "label": "T"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/u",
+        "label": "U"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/v",
+        "label": "V"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/w",
+        "label": "W"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/x",
+        "label": "X"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/y",
+        "label": "Y"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/z",
+        "label": "Z"
+      },
+      {
+        "url": "https://groww.in/stocks/stocks-list/others",
+        "label": "Others"
+      }
+    ],
+    "props": {
+      "hnsLandingData": {
+        "caseDtoList": null,
+        "contactUsWidgetInfoDto": {
+          "call": "+91 9108800604",
+          "chat": "Get an instant reply",
+          "ticket": "support@groww.in"
+        },
+        "homePageInfo": "",
+        "inProgressCases": null,
+        "inProgressTickets": null,
+        "noOfCases": null,
+        "noOfTickets": null,
+        "openTickets": null,
+        "purgedQueryUserResponseDtos": null,
+        "recentCMBQuery": null,
+        "recentQueryMainPageResponseDto": null,
+        "superCategory": [
+          {
+            "categories": [
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreyscaleIcons/FD.png",
+                "categoryName": "MOSTASKEDFAQ",
+                "displayName": "Most Visited FAQs",
+                "displaySubNames": "Most asked questions ",
+                "featureConfigId": "MOSTASKEDFAQ-MOST_ASKED",
+                "isSeoEnable": true,
+                "subCategories": null
+              }
+            ],
+            "description": "Answers to frequently raised queries",
+            "featureConfigId": "MOST_ASKED",
+            "imageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_mostAsked_icon_mds.png",
+            "isSeo": null,
+            "superCategoryId": "MOST_ASKED",
+            "superCategoryName": "Most Asked"
+          },
+          {
+            "categories": [
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_myAccount_cat_KYC_icon_mds.png",
+                "categoryName": "MA_KYC",
+                "displayName": "KYC",
+                "displaySubNames": "Documents | eSign | PAN",
+                "featureConfigId": "MA_KYC-MY_ACCOUNT",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_myAccount_cat_growwAccount_icon_mds.png",
+                "categoryName": "MA_ACCOUNT_DETAILS",
+                "displayName": "Groww Account",
+                "displaySubNames": "Login | Password | Mobile No.",
+                "featureConfigId": "MA_ACCOUNT_DETAILS-MY_ACCOUNT",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_myAccount_cat_bankAccounts_icon_mds.png",
+                "categoryName": "MA_BANK_ACCOUNTS",
+                "displayName": "Bank Accounts",
+                "displaySubNames": "Primary Bank | NEFT | Bank verification",
+                "featureConfigId": "MA_BANK_ACCOUNTS-MY_ACCOUNT",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_myAccount_cat_others_icon_mds.png",
+                "categoryName": "MA_OTHERS",
+                "displayName": "Others",
+                "displaySubNames": "Reports | Login | Aadhaar PAN linking",
+                "featureConfigId": "MA_OTHERS-MY_ACCOUNT",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_loans_cat_loanApplication_icon_mds.png",
+                "categoryName": "NON_INDIVIDUAL_DEMAT_ACCOUNT",
+                "displayName": "Other Demat Accounts",
+                "displaySubNames": "Demat account for HUF, Minor, Corporate & Partnership",
+                "featureConfigId": "NON_INDIVIDUAL_DEMAT_ACCOUNT-MY_ACCOUNT",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_dematAccount_icon_mds.png",
+                "categoryName": "MY_ACCOUNT_NRI_ACCOUNTS",
+                "displayName": "NRI Accounts",
+                "displaySubNames": "NRI Onboarding",
+                "featureConfigId": "MY_ACCOUNT_NRI_ACCOUNTS-MY_ACCOUNT",
+                "isSeoEnable": true,
+                "subCategories": null
+              }
+            ],
+            "description": "KYC - Referral - Bank",
+            "featureConfigId": "MY_ACCOUNT",
+            "imageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_myAccount_icon_mds.png",
+            "isSeo": null,
+            "superCategoryId": "MY_ACCOUNT",
+            "superCategoryName": "My Account"
+          },
+          {
+            "categories": [
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_investments_icon_mds.png",
+                "categoryName": "SX_DASHBOARD",
+                "displayName": "Stocks & Intraday",
+                "displaySubNames": "Holdings | Positions",
+                "featureConfigId": "SX_DASHBOARD-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_futuresOptions_icon_mds.png",
+                "categoryName": "SX_FNO",
+                "displayName": "Futures & Options",
+                "displaySubNames": "High risk markets",
+                "featureConfigId": "SX_FNO-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_IPO_icon_mds.png",
+                "categoryName": "SX_IPO",
+                "displayName": "IPO",
+                "displaySubNames": "Status | Refund | UPI Mandate",
+                "featureConfigId": "SX_IPO-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_reports_icon_mds.png",
+                "categoryName": "SX_REPORTS",
+                "displayName": "Reports",
+                "displaySubNames": "P&L | Trades | Charges",
+                "featureConfigId": "SX_REPORTS-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_margin_icon_mds.png",
+                "categoryName": "SX_MARGIN",
+                "displayName": "Margin",
+                "displaySubNames": "Intraday | Margin | Negative Balance",
+                "featureConfigId": "SX_MARGIN-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_charges_icon_mds.png",
+                "categoryName": "SX_PRICING",
+                "displayName": "Charges",
+                "displaySubNames": "Brokerage | Tax | DP Charges",
+                "featureConfigId": "SX_PRICING-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_dematAccount_icon_mds.png",
+                "categoryName": "SX_DEMAT_ACCOUNT",
+                "displayName": "Demat Account",
+                "displaySubNames": "Demat details | BOID | TPIN",
+                "featureConfigId": "SX_DEMAT_ACCOUNT-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_corporateActions_icon_mds.png",
+                "categoryName": "CORPORATE_ACTION",
+                "displayName": "Corporate Action",
+                "displaySubNames": "Bonus | Split | Dividend | Buyback",
+                "featureConfigId": "CORPORATE_ACTION-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_pledge_icon_mds.png",
+                "categoryName": "PLEDGE",
+                "displayName": "Pledge",
+                "displaySubNames": "Margin | Pledge | Haircut | DPC",
+                "featureConfigId": "PLEDGE-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_SGB_icon_mds.png",
+                "categoryName": "STOCKS_SGB",
+                "displayName": "SGB",
+                "displaySubNames": "SGB Series | Status | Application",
+                "featureConfigId": "STOCKS_SGB-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_IPO_icon_mds.png",
+                "categoryName": "ETF_NFO",
+                "displayName": "ETF NFO",
+                "displaySubNames": "About | Orders | Charges",
+                "featureConfigId": "ETF_NFO-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_others_icon_mds.png",
+                "categoryName": "SX_FAQ",
+                "displayName": "Others",
+                "displaySubNames": "ETF | Demat Transfer",
+                "featureConfigId": "SX_FAQ-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_myOrders_icon_mds.png",
+                "categoryName": "STOCKS_COMMODITIES",
+                "displayName": "Commodities",
+                "displaySubNames": "Crude Oil - Gold - Futures & Options",
+                "featureConfigId": "STOCKS_COMMODITIES-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              }
+            ],
+            "description": "Orders - IPO - Holdings - Demat - Charges",
+            "featureConfigId": "STOCKS",
+            "imageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_icon_mds.png",
+            "isSeo": null,
+            "superCategoryId": "STOCKS",
+            "superCategoryName": "Stocks, F&O, IPO & MTF"
+          },
+          {
+            "categories": [
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_payments_cat_withdrawal_icon_mds.png",
+                "categoryName": "WITHDRAWAL",
+                "displayName": "Withdrawal",
+                "displaySubNames": "All about withdrawals from GB",
+                "featureConfigId": "WITHDRAWAL-PAYMENTS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_payments_cat_growwBalance_icon_mds.png",
+                "categoryName": "GROWW_BALANCE",
+                "displayName": "Groww Balance",
+                "displaySubNames": "Balances | Transactions",
+                "featureConfigId": "GROWW_BALANCE-PAYMENTS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/Groww%20balance%20(2).png",
+                "categoryName": "GROWW_UPI",
+                "displayName": "Groww Pay",
+                "displaySubNames": "General doubts | Transactions ",
+                "featureConfigId": "GROWW_UPI-PAYMENTS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_payments_cat_charges_icon_mds.png",
+                "categoryName": "PAYMENTS_CHARGES",
+                "displayName": "Charges",
+                "displaySubNames": "Brokerage | Regulatory Charges | DP Charges",
+                "featureConfigId": "PAYMENTS_CHARGES-PAYMENTS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_payments_cat_deposit_icon_mds.png",
+                "categoryName": "DEPOSIT",
+                "displayName": "Deposit",
+                "displaySubNames": "Netbanking | UPI | Other payment methods",
+                "featureConfigId": "DEPOSIT-PAYMENTS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_payments_cat_mandatesAutopay_icon_mds.png",
+                "categoryName": "MANDATES_AUTOPAY",
+                "displayName": "Mandates & Autopay",
+                "displaySubNames": "Autopay | Mandates | OTM",
+                "featureConfigId": "MANDATES_AUTOPAY-PAYMENTS",
+                "isSeoEnable": true,
+                "subCategories": null
+              }
+            ],
+            "description": "Groww Balance - Withdrawals - Groww Pay",
+            "featureConfigId": "PAYMENTS",
+            "imageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_payments_icon_mds.png",
+            "isSeo": null,
+            "superCategoryId": "PAYMENTS",
+            "superCategoryName": "Payments & Withdrawals"
+          },
+          {
+            "categories": [
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_mf_cat_mySIPs_icon_mds.png",
+                "categoryName": "MF_SIP",
+                "displayName": "My SIPs",
+                "displaySubNames": "Common SIP Issues",
+                "featureConfigId": "MF_SIP-MUTUAL_FUNDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_mf_cat_myInvestments_icon_mds.png",
+                "categoryName": "MF_DASHBOARD",
+                "displayName": "My Investments",
+                "displaySubNames": "Dashboard | NAV",
+                "featureConfigId": "MF_DASHBOARD-MUTUAL_FUNDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_mf_cat_autopay_icon_mds.png",
+                "categoryName": "MF_AUTOPAY",
+                "displayName": "AutoPay",
+                "displaySubNames": "Mandate | Missed SIPs",
+                "featureConfigId": "MF_AUTOPAY-MUTUAL_FUNDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_mf_cat_switchToDirect_icon_mds.png",
+                "categoryName": "SWITCH_TO_DIRECT",
+                "displayName": "Switch to Direct",
+                "displaySubNames": "Regular to Direct",
+                "featureConfigId": "SWITCH_TO_DIRECT-MUTUAL_FUNDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_mf_cat_importFunds_icon_mds.png",
+                "categoryName": "MF_TRACK_AND_SWITCH",
+                "displayName": "Import Funds",
+                "displaySubNames": "External Funds",
+                "featureConfigId": "MF_TRACK_AND_SWITCH-MUTUAL_FUNDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_mf_cat_others_icon_mds.png",
+                "categoryName": "MF_OTHERS",
+                "displayName": "Others",
+                "displaySubNames": "NFO | SmartSave | Tax",
+                "featureConfigId": "MF_OTHERS-MUTUAL_FUNDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              }
+            ],
+            "description": "Orders - SIP - AutoPay - External Funds",
+            "featureConfigId": "MUTUAL_FUNDS",
+            "imageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_mf_icon_mds.png",
+            "isSeo": null,
+            "superCategoryId": "MUTUAL_FUNDS",
+            "superCategoryName": "Mutual Funds"
+          },
+          {
+            "categories": [
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_fd_cat_aboutFDs_icon_mds.png",
+                "categoryName": "DP_FD_ABOUT",
+                "displayName": "About FDs",
+                "displaySubNames": "Getting Started | Eligibility",
+                "featureConfigId": "DP_FD_ABOUT-FDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreyscaleIcons/fd/Taxation.png",
+                "categoryName": "DP_FD_TAXATION",
+                "displayName": "Taxation",
+                "displaySubNames": "Form 15G 15H",
+                "featureConfigId": "DP_FD_TAXATION-FDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreyscaleIcons/fd/Withdrawal.png",
+                "categoryName": "DP_FD_WITHDRAW",
+                "displayName": "Withdrawal",
+                "displaySubNames": "Withdraw | Maturity",
+                "featureConfigId": "DP_FD_WITHDRAW-FDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_fd_cat_howTo_icon_mds.png",
+                "categoryName": "DP_FD_HOW_TO",
+                "displayName": "How To",
+                "displaySubNames": "How to Invest | Track KYC",
+                "featureConfigId": "DP_FD_HOW_TO-FDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              }
+            ],
+            "description": "About - Orders - Taxation - Withdrawal",
+            "featureConfigId": "FDS",
+            "imageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_fd_icon_mds.png",
+            "isSeo": null,
+            "superCategoryId": "FDS",
+            "superCategoryName": "FDs"
+          },
+          {
+            "categories": [
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreyscaleIcons/usstocks/AboutUSStocks.png",
+                "categoryName": "US_STOCKS_INVESTING",
+                "displayName": "Trading & Investing",
+                "displaySubNames": "Orders - Instruments - Market Data",
+                "featureConfigId": "US_STOCKS_INVESTING-US_STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreyscaleIcons/usstocks/MyUSStocksAccount.png",
+                "categoryName": "MY_US_STOCKS_ACCOUNT",
+                "displayName": "My Account",
+                "displaySubNames": "US stocks account",
+                "featureConfigId": "MY_US_STOCKS_ACCOUNT-US_STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreyscaleIcons/usstocks/FundingUSDBalance.png",
+                "categoryName": "FUNDING_USD_BALANCE",
+                "displayName": "Adding Dollars",
+                "displaySubNames": "Supported banks - Payments TAT",
+                "featureConfigId": "FUNDING_USD_BALANCE-US_STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreyscaleIcons/usstocks/ChargesTaxes.png",
+                "categoryName": "CHARGES_AND_TAXES",
+                "displayName": "Reports & Tax Filing",
+                "displaySubNames": "Order charges - Payment charges",
+                "featureConfigId": "CHARGES_AND_TAXES-US_STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_myAccount_cat_growwAccount_icon_mds.png",
+                "categoryName": "US_STOCKS_WITHDRAWAL",
+                "displayName": "Withdrawal",
+                "displaySubNames": "Redeeming dollars back to US",
+                "featureConfigId": "US_STOCKS_WITHDRAWAL-US_STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              }
+            ],
+            "description": "About - Getting Started - Withdrawal",
+            "featureConfigId": "US_STOCKS",
+            "imageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_usStocks_icon_mds.png",
+            "isSeo": null,
+            "superCategoryId": "US_STOCKS",
+            "superCategoryName": "US Stocks"
+          },
+          {
+            "categories": [
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_loans_cat_gettingStarted_icon_mds.png",
+                "categoryName": "BONDS_GETTING_STARTED",
+                "displayName": "Getting Started",
+                "displaySubNames": "Loan | Amount | Interest",
+                "featureConfigId": "BONDS_GETTING_STARTED-BONDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/Groww%20balance%20(2).png",
+                "categoryName": "MINIMUM_INVESTMENT",
+                "displayName": "Minimum investment",
+                "displaySubNames": "Minimum investment",
+                "featureConfigId": "MINIMUM_INVESTMENT-BONDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_payments_cat_withdrawal_icon_mds.png",
+                "categoryName": "PAYMENTS_UPI",
+                "displayName": "Payments & UPI",
+                "displaySubNames": "Payments & UPI",
+                "featureConfigId": "PAYMENTS_UPI-BONDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreyscaleIcons/usstocks/Insurance.png",
+                "categoryName": "APP_SAFETY_TRUST",
+                "displayName": "App safety & trust",
+                "displaySubNames": "App safety & trust",
+                "featureConfigId": "APP_SAFETY_TRUST-BONDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_loans_cat_repayment_icon_mds.png",
+                "categoryName": "RETURNS_OPERATIONS",
+                "displayName": "Returns & operations",
+                "displaySubNames": "Returns & operations",
+                "featureConfigId": "RETURNS_OPERATIONS-BONDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_IPO_icon_mds.png",
+                "categoryName": "BOND_IPO",
+                "displayName": "Bond IPO",
+                "displaySubNames": "Bond IPO",
+                "featureConfigId": "BOND_IPO-BONDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_charges_icon_mds.png",
+                "categoryName": "FEES",
+                "displayName": "Fees",
+                "displaySubNames": "Fees",
+                "featureConfigId": "FEES-BONDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              }
+            ],
+            "description": "Bonds",
+            "featureConfigId": "BONDS",
+            "imageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_others_icon_mds.png",
+            "isSeo": null,
+            "superCategoryId": "BONDS",
+            "superCategoryName": "Bonds"
+          }
+        ]
+      },
+      "isUserLoggedIn": false
+    }
+  }
+}

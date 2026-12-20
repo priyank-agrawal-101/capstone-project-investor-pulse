@@ -1,0 +1,71 @@
+{
+  "source": {
+    "source_id": "src_d113c7fb8a67",
+    "url": "https://www.amfiindia.com/",
+    "checked_at": "2026-12-20T15:57:23.574172+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://www.amfiindia.com/",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 249034,
+    "sha256": "a3982d2630ba7b4539fb5bea309ff26eeb1ea6c316b3f41ad8c7e3d614fc7ed1",
+    "elapsed_ms": 626,
+    "redirects": [],
+    "kind": "official_catalog",
+    "authority": "AMFI",
+    "role": "discovery",
+    "extractor_version": "p1.acquire.v1",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "p1-20261220-catalogs:src_d113c7fb8a67",
+    "snapshot_path": "data/acquisition/p1-20261220-catalogs/snapshots/a3982d2630ba7b4539fb5bea309ff26eeb1ea6c316b3f41ad8c7e3d614fc7ed1.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "title": "AMFI | Association of Mutual Funds in India",
+    "extraction_status": "catalog_captured"
+  },
+  "record": {
+    "source_id": "src_d113c7fb8a67",
+    "url": "https://www.amfiindia.com/",
+    "title": "AMFI | Association of Mutual Funds in India",
+    "links": [
+      {
+        "url": "https://www.amfiindia.com/articles/indian-mutual",
+        "label": ""
+      },
+      {
+        "url": "https://www.amfiindia.com/mutual-fund",
+        "label": ""
+      },
+      {
+        "url": "https://www.amfiindia.com/important-updates",
+        "label": "View All"
+      },
+      {
+        "url": "https://www.mutualfundssahihai.com/en",
+        "label": "Explore"
+      },
+      {
+        "url": "https://www.amfiindia.com/",
+        "label": ""
+      },
+      {
+        "url": "https://www.amfiindia.com/aboutamfi",
+        "label": "About AMFI"
+      },
+      {
+        "url": "https://www.amfiindia.com/contact",
+        "label": "Contact Us"
+      },
+      {
+        "url": "https://www.amfiindia.com/terms-of-use",
+        "label": "TERMS OF USE"
+      },
+      {
+        "url": "https://www.amfiindia.com/privacy-notice",
+        "label": "PRIVACY NOTICE"
+      }
+    ],
+    "props": {}
+  }
+}

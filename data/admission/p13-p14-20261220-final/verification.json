@@ -1,0 +1,86 @@
+{
+  "schema_version": "p13.verification.v1",
+  "scope": "local deterministic corpus/services and browser checks; no live-model or hosted acceptance",
+  "checks": [
+    {
+      "command": "backend/.venv/bin/python -m pytest -c backend/pyproject.toml backend/tests -q",
+      "status": "passed",
+      "tests": 45,
+      "elapsed_seconds": 1.25
+    },
+    {
+      "command": ".venv/bin/python -m unittest discover -s evals/tests -q",
+      "status": "passed",
+      "tests": 38,
+      "elapsed_seconds": 3.502,
+      "environment": "separate research environment"
+    },
+    {
+      "command": "npm --prefix frontend run contracts",
+      "status": "passed"
+    },
+    {
+      "command": "npm --prefix frontend run typecheck",
+      "status": "passed"
+    },
+    {
+      "command": "npm --prefix frontend run build",
+      "status": "passed"
+    },
+    {
+      "command": "npm --prefix frontend run test:e2e",
+      "status": "passed",
+      "tests": 8,
+      "elapsed_seconds": 4.6,
+      "configuration": "INVESTORPULSE_LIVE_CORPUS=1; existing local server and server-only reviewer credentials",
+      "live_tests": 1,
+      "fixture_tests": 7
+    },
+    {
+      "command": "backend/.venv/bin/python scripts/admit_p1_corpus.py --output-name p13-p14-20261220-final",
+      "status": "passed",
+      "typed_checks": 90,
+      "complete_procedure": "answered",
+      "excluded_term": "needs_review",
+      "questions_store": "isolated temporary store"
+    },
+    {
+      "check": "Final receipt code hashes match implementation",
+      "status": "passed"
+    },
+    {
+      "check": "Documentation local links",
+      "status": "passed"
+    }
+  ],
+  "preserved_failures": [
+    {
+      "command": "backend/.venv/bin/python -m pytest -c backend/pyproject.toml backend/tests evals/tests -q",
+      "status": "collection_failed",
+      "reason": "Research-only BeautifulSoup not installed in backend environment; research suite passed in documented .venv."
+    },
+    {
+      "check": "Initial backend regression after schema migration",
+      "status": "failed",
+      "reason": "P0 preflight asserted schema version 1; updated the executable probe to migrated version 2; final 45 tests pass."
+    }
+  ],
+  "source_roles": {
+    "admitted_facts": 90,
+    "admitted_support_procedures": 1,
+    "preserved_legacy": {
+      "insight": 5
+    },
+    "legacy_insights_in_reply_index": false
+  },
+  "limits": [
+    "No real feedback activation or import",
+    "No model call or live-agent qualification",
+    "No authenticated MCP effect",
+    "No deployment or Docker build qualification",
+    "Other source terms/education/support families excluded or gaps",
+    "The broader used-source/assembled/hosted release gates remain incomplete"
+  ],
+  "model_calls": 0,
+  "external_writes": 0
+}

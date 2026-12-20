@@ -1,0 +1,732 @@
+{
+  "sources": [
+    {
+      "source_id": "src_9054a8c8d81b",
+      "url": "https://www.amfiindia.com/api/populate-te-rdata-revised?MF_ID=9&Month=12-2026&strCat=-1&strType=-1&excel=true",
+      "checked_at": "2026-12-20T12:01:22.491022+00:00",
+      "status": "fetched",
+      "http_status": 200,
+      "resolved_url": "https://www.amfiindia.com/api/populate-te-rdata-revised?MF_ID=9&Month=12-2026&strCat=-1&strType=-1&excel=true",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "bytes": 143908,
+      "sha256": "e58342595d5bfb21088a9b0d96b6cbb9422d04fba2c34b9399899e3a508e5d5b",
+      "elapsed_ms": 1203,
+      "kind": "expense_disclosure",
+      "authority": "AMFI",
+      "role": "facts",
+      "citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "extraction_status": "expense_rows_extracted",
+      "row_count": 1916
+    },
+    {
+      "source_id": "src_30905c1f7a5e",
+      "url": "https://www.amfiindia.com/api/populate-te-rdata-revised?MF_ID=63&Month=12-2026&strCat=-1&strType=-1&excel=true",
+      "checked_at": "2026-12-20T12:01:22.491022+00:00",
+      "status": "fetched",
+      "http_status": 200,
+      "resolved_url": "https://www.amfiindia.com/api/populate-te-rdata-revised?MF_ID=63&Month=12-2026&strCat=-1&strType=-1&excel=true",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "bytes": 81397,
+      "sha256": "359a438fb26d76e52a71fde42e8caa1c72296a96028e676353a973979b613a2d",
+      "elapsed_ms": 2248,
+      "kind": "expense_disclosure",
+      "authority": "AMFI",
+      "role": "facts",
+      "citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "extraction_status": "expense_rows_extracted",
+      "row_count": 1066
+    }
+  ],
+  "records": [
+    {
+      "identity": "INF179KC1HO1:Direct:Growth",
+      "scheme_name": "HDFC Pharma And Healthcare Fund Direct Growth",
+      "isin": "INF179KC1HO1",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-17",
+      "amfi_nsdl_scheme_code": "HDFC/O/E/SEC/23/03/0129",
+      "amfi_source_id": "src_9054a8c8d81b",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "1.04",
+        "base_expense_ratio": "0.73"
+      },
+      "ber_percent": "0.73",
+      "ter_percent": "1.04",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "HDFC Pharma and Healthcare Fund"
+      ]
+    },
+    {
+      "identity": "INF179K01UT0:Direct:Growth",
+      "scheme_name": "HDFC Flexi Cap Direct Plan Growth",
+      "isin": "INF179K01UT0",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-17",
+      "amfi_nsdl_scheme_code": "HDFC/O/E/FCF/94/12/0002",
+      "amfi_source_id": "src_9054a8c8d81b",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "0.73",
+        "base_expense_ratio": "0.55"
+      },
+      "ber_percent": "0.55",
+      "ter_percent": "0.73",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "HDFC Flexi Cap Fund"
+      ]
+    },
+    {
+      "identity": "INF179KC1GI5:Direct:Growth",
+      "scheme_name": "HDFC Defence Fund Direct Growth",
+      "isin": "INF179KC1GI5",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-17",
+      "amfi_nsdl_scheme_code": "HDFC/O/E/SEC/23/01/0123",
+      "amfi_source_id": "src_9054a8c8d81b",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "0.88",
+        "base_expense_ratio": "0.69"
+      },
+      "ber_percent": "0.69",
+      "ter_percent": "0.88",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "HDFC Defence Fund"
+      ]
+    },
+    {
+      "identity": "INF179K01XQ0:Direct:Growth",
+      "scheme_name": "HDFC Mid Cap Fund Direct Growth",
+      "isin": "INF179K01XQ0",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-16",
+      "amfi_nsdl_scheme_code": "HDFC/O/E/MIF/07/04/0015",
+      "amfi_source_id": "src_9054a8c8d81b",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "0.73",
+        "base_expense_ratio": "0.59"
+      },
+      "ber_percent": "0.59",
+      "ter_percent": "0.73",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "HDFC Mid Cap Fund"
+      ]
+    },
+    {
+      "identity": "INF179KC1DU7:Direct:Growth",
+      "scheme_name": "HDFC Silver ETF FoF Direct Growth",
+      "isin": "INF179KC1DU7",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-17",
+      "amfi_nsdl_scheme_code": "HDFC/O/O/FOD/22/08/0096",
+      "amfi_source_id": "src_9054a8c8d81b",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "0.22",
+        "base_expense_ratio": "0.18"
+      },
+      "ber_percent": "0.18",
+      "ter_percent": "0.22",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "HDFC Silver ETF Fund of Fund"
+      ]
+    },
+    {
+      "identity": "INF179KA1RW5:Direct:Growth",
+      "scheme_name": "HDFC Small Cap Fund Direct Growth",
+      "isin": "INF179KA1RW5",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-17",
+      "amfi_nsdl_scheme_code": "HDFC/O/E/SCF/07/03/0014",
+      "amfi_source_id": "src_9054a8c8d81b",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "0.79",
+        "base_expense_ratio": "0.64"
+      },
+      "ber_percent": "0.64",
+      "ter_percent": "0.79",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "HDFC Small Cap Fund"
+      ]
+    },
+    {
+      "identity": "INF179K01WM1:Direct:Growth",
+      "scheme_name": "HDFC NIFTY 50 Index Fund Direct Growth",
+      "isin": "INF179K01WM1",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-17",
+      "amfi_nsdl_scheme_code": "HDFC/O/O/EIN/02/06/0010",
+      "amfi_source_id": "src_9054a8c8d81b",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "0.29",
+        "base_expense_ratio": "0.22"
+      },
+      "ber_percent": "0.22",
+      "ter_percent": "0.29",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "HDFC Nifty 50 Index Fund"
+      ]
+    },
+    {
+      "identity": "INF179K01WA6:Direct:Growth",
+      "scheme_name": "HDFC Balanced Advantage Fund Direct Growth",
+      "isin": "INF179K01WA6",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-17",
+      "amfi_nsdl_scheme_code": "HDFC/O/H/BAF/18/03/0043",
+      "amfi_source_id": "src_9054a8c8d81b",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "0.77",
+        "base_expense_ratio": "0.64"
+      },
+      "ber_percent": "0.64",
+      "ter_percent": "0.77",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "HDFC Balanced Advantage Fund"
+      ]
+    },
+    {
+      "identity": "INF179KC1BS5:Direct:Growth",
+      "scheme_name": "HDFC Multi Cap Fund Direct Growth",
+      "isin": "INF179KC1BS5",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-16",
+      "amfi_nsdl_scheme_code": "HDFC/O/E/MCF/21/10/0080",
+      "amfi_source_id": "src_9054a8c8d81b",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "0.94",
+        "base_expense_ratio": "0.7"
+      },
+      "ber_percent": "0.7",
+      "ter_percent": "0.94",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "HDFC Multi Cap Fund"
+      ]
+    },
+    {
+      "identity": "INF179KC1JO7:Direct:Growth",
+      "scheme_name": "HDFC Innovation Fund Direct Growth",
+      "isin": "INF179KC1JO7",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-17",
+      "amfi_nsdl_scheme_code": "HDFC/O/E/THE/25/02/0141",
+      "amfi_source_id": "src_9054a8c8d81b",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "1.0",
+        "base_expense_ratio": "0.73"
+      },
+      "ber_percent": "0.73",
+      "ter_percent": "1",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "HDFC Innovation Fund"
+      ]
+    },
+    {
+      "identity": "INF179K01VK7:Direct:Growth",
+      "scheme_name": "HDFC Focused Fund Direct Growth",
+      "isin": "INF179K01VK7",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-16",
+      "amfi_nsdl_scheme_code": "HDFC/O/E/FOC/04/06/0012",
+      "amfi_source_id": "src_9054a8c8d81b",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "0.82",
+        "base_expense_ratio": "0.61"
+      },
+      "ber_percent": "0.61",
+      "ter_percent": "0.82",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "HDFC Focused Fund"
+      ]
+    },
+    {
+      "identity": "INF179KC1II1:Direct:Growth",
+      "scheme_name": "HDFC Manufacturing Fund Direct Growth",
+      "isin": "INF179KC1II1",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-17",
+      "amfi_nsdl_scheme_code": "HDFC/O/E/THE/24/02/0133",
+      "amfi_source_id": "src_9054a8c8d81b",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "0.93",
+        "base_expense_ratio": "0.72"
+      },
+      "ber_percent": "0.72",
+      "ter_percent": "0.93",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "HDFC Manufacturing Fund"
+      ]
+    },
+    {
+      "identity": "INF179KC1GU0:Direct:Growth",
+      "scheme_name": "HDFC Transportation and Logistics Fund Direct Growth",
+      "isin": "INF179KC1GU0",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-17",
+      "amfi_nsdl_scheme_code": "HDFC/O/E/THE/23/02/0126",
+      "amfi_source_id": "src_9054a8c8d81b",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "1.12",
+        "base_expense_ratio": "0.85"
+      },
+      "ber_percent": "0.85",
+      "ter_percent": "1.12",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "HDFC Transportation and Logistics Fund"
+      ]
+    },
+    {
+      "identity": "INF179K01YV8:Direct:Growth",
+      "scheme_name": "HDFC Large Cap Fund Direct Growth",
+      "isin": "INF179K01YV8",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-17",
+      "amfi_nsdl_scheme_code": "HDFC/O/E/LCF/96/10/0004",
+      "amfi_source_id": "src_9054a8c8d81b",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "1.0",
+        "base_expense_ratio": "0.81"
+      },
+      "ber_percent": "0.81",
+      "ter_percent": "1",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "HDFC Large Cap Fund"
+      ]
+    },
+    {
+      "identity": "INF179KB1HP9:Direct:Growth",
+      "scheme_name": "HDFC Liquid Direct Plan Growth",
+      "isin": "INF179KB1HP9",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-17",
+      "amfi_nsdl_scheme_code": "HDFC/O/D/LIF/00/10/0006",
+      "amfi_source_id": "src_9054a8c8d81b",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "0.2",
+        "base_expense_ratio": "0.17"
+      },
+      "ber_percent": "0.17",
+      "ter_percent": "0.2",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "HDFC Liquid Fund"
+      ]
+    },
+    {
+      "identity": "INF666M01NJ8:Direct:Growth",
+      "scheme_name": "Groww Small Cap Fund Direct Growth",
+      "isin": "INF666M01NJ8",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-17",
+      "amfi_nsdl_scheme_code": "GROW/O/E /SCF/25/10/0051",
+      "amfi_source_id": "src_30905c1f7a5e",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "0.97",
+        "base_expense_ratio": "0.45"
+      },
+      "ber_percent": "0.45",
+      "ter_percent": "0.97",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "Groww Small Cap Fund"
+      ]
+    },
+    {
+      "identity": "INF666M01JD9:Direct:Growth",
+      "scheme_name": "Groww Multicap Fund Direct Growth",
+      "isin": "INF666M01JD9",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-17",
+      "amfi_nsdl_scheme_code": "GROW/O/E /MCF/24/09/0022",
+      "amfi_source_id": "src_30905c1f7a5e",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "1.03",
+        "base_expense_ratio": "0.33"
+      },
+      "ber_percent": "0.33",
+      "ter_percent": "1.03",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "Groww Multicap Fund"
+      ]
+    },
+    {
+      "identity": "INF666M01600:Direct:Growth",
+      "scheme_name": "Groww Large Cap Fund Direct Growth",
+      "isin": "INF666M01600",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-16",
+      "amfi_nsdl_scheme_code": "INDB/O/E/LCF/11/11/0002",
+      "amfi_source_id": "src_30905c1f7a5e",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "1.81",
+        "base_expense_ratio": "1.18"
+      },
+      "ber_percent": "1.18",
+      "ter_percent": "1.81",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "Groww Large Cap Fund"
+      ]
+    },
+    {
+      "identity": "INF666M01DK7:Direct:Growth",
+      "scheme_name": "Groww ELSS Tax Saver Fund Direct Growth",
+      "isin": "INF666M01DK7",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-16",
+      "amfi_nsdl_scheme_code": "INDB/O/E/ELS/17/08/0006",
+      "amfi_source_id": "src_30905c1f7a5e",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "1.43",
+        "base_expense_ratio": "0.83"
+      },
+      "ber_percent": "0.83",
+      "ter_percent": "1.43",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "Groww ELSS Tax Saver Fund"
+      ]
+    },
+    {
+      "identity": "INF666M01FA3:Direct:Growth",
+      "scheme_name": "Groww Aggressive Hybrid Fund Direct Growth",
+      "isin": "INF666M01FA3",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-17",
+      "amfi_nsdl_scheme_code": "INDB/O/H/AHF/18/05/0008",
+      "amfi_source_id": "src_30905c1f7a5e",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "2.08",
+        "base_expense_ratio": "1.4"
+      },
+      "ber_percent": "1.4",
+      "ter_percent": "2.08",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "Groww Aggressive Hybrid Fund"
+      ]
+    },
+    {
+      "identity": "INF666M01ON8:Direct:Growth",
+      "scheme_name": "Groww Arbitrage Fund Direct Growth",
+      "isin": "INF666M01ON8",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-17",
+      "amfi_nsdl_scheme_code": "GROW/O/E /ARB/26/02/0059",
+      "amfi_source_id": "src_30905c1f7a5e",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "1.76",
+        "base_expense_ratio": "0.21"
+      },
+      "ber_percent": "0.21",
+      "ter_percent": "1.76",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "Groww Arbitrage Fund"
+      ]
+    },
+    {
+      "identity": "INF666M01451:Direct:Growth",
+      "scheme_name": "Groww Liquid Fund Direct Growth",
+      "isin": "INF666M01451",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-16",
+      "amfi_nsdl_scheme_code": "INDB/O/D/LIF/11/10/0001",
+      "amfi_source_id": "src_30905c1f7a5e",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "0.12",
+        "base_expense_ratio": "0.09"
+      },
+      "ber_percent": "0.09",
+      "ter_percent": "0.12",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "Groww Liquid Fund"
+      ]
+    },
+    {
+      "identity": "INF666M01GL8:Direct:Growth",
+      "scheme_name": "Groww Overnight Fund Direct Growth",
+      "isin": "INF666M01GL8",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-17",
+      "amfi_nsdl_scheme_code": "INDB/O/D/ONF/18/12/0010",
+      "amfi_source_id": "src_30905c1f7a5e",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "0.16",
+        "base_expense_ratio": "0.09"
+      },
+      "ber_percent": "0.09",
+      "ter_percent": "0.16",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "Groww Overnight Fund"
+      ]
+    },
+    {
+      "identity": "INF666M01AC0:Direct:Growth",
+      "scheme_name": "Groww Short Term Fund Direct Growth",
+      "isin": "INF666M01AC0",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-17",
+      "amfi_nsdl_scheme_code": "INDB/O/D/SDF/13/07/0003",
+      "amfi_source_id": "src_30905c1f7a5e",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "0.32",
+        "base_expense_ratio": "0.25"
+      },
+      "ber_percent": "0.25",
+      "ter_percent": "0.32",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "Groww Short Term Fund"
+      ]
+    },
+    {
+      "identity": "INF666M01EK5:Direct:Growth",
+      "scheme_name": "Groww Dynamic Term Fund Direct Growth",
+      "isin": "INF666M01EK5",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-16",
+      "amfi_nsdl_scheme_code": "INDB/O/D/DBF/18/05/0007",
+      "amfi_source_id": "src_30905c1f7a5e",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "0.45",
+        "base_expense_ratio": "0.37"
+      },
+      "ber_percent": "0.37",
+      "ter_percent": "0.45",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "Groww Dynamic Term Fund"
+      ]
+    },
+    {
+      "identity": "INF666M01HM4:Direct:Growth",
+      "scheme_name": "Groww Nifty Total Market Index Fund Direct Growth",
+      "isin": "INF666M01HM4",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-17",
+      "amfi_nsdl_scheme_code": "GROW/O/O/EIN/23/09/0011",
+      "amfi_source_id": "src_30905c1f7a5e",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "0.65",
+        "base_expense_ratio": "0.53"
+      },
+      "ber_percent": "0.53",
+      "ter_percent": "0.65",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "Groww Nifty Total Market Index Fund"
+      ]
+    },
+    {
+      "identity": "INF666M01HY9:Direct:Growth",
+      "scheme_name": "Groww Nifty Smallcap 250 Index Fund Direct Growth",
+      "isin": "INF666M01HY9",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-17",
+      "amfi_nsdl_scheme_code": "GROW/O/O/EIN/24/01/0013",
+      "amfi_source_id": "src_30905c1f7a5e",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "0.62",
+        "base_expense_ratio": "0.45"
+      },
+      "ber_percent": "0.45",
+      "ter_percent": "0.62",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "Groww Nifty Smallcap 250 Index Fund"
+      ]
+    },
+    {
+      "identity": "INF666M01KT3:Direct:Growth",
+      "scheme_name": "Groww Nifty 50 Index Fund Direct Growth",
+      "isin": "INF666M01KT3",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-17",
+      "amfi_nsdl_scheme_code": "GROW/O/O/EIN/25/06/0036",
+      "amfi_source_id": "src_30905c1f7a5e",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "0.46",
+        "base_expense_ratio": "0.3"
+      },
+      "ber_percent": "0.3",
+      "ter_percent": "0.46",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "Groww Nifty 50 Index Fund"
+      ]
+    },
+    {
+      "identity": "INF666M01KQ9:Direct:Growth",
+      "scheme_name": "Groww Silver ETF FoF Direct Growth",
+      "isin": "INF666M01KQ9",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-17",
+      "amfi_nsdl_scheme_code": "GROW/O/O/FOD/25/04/0031",
+      "amfi_source_id": "src_30905c1f7a5e",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "0.18",
+        "base_expense_ratio": "0.15"
+      },
+      "ber_percent": "0.15",
+      "ter_percent": "0.18",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "Groww Silver ETF FOF"
+      ]
+    },
+    {
+      "identity": "INF666M01IL4:Direct:Growth",
+      "scheme_name": "Groww Nifty EV & New Age Automotive ETF FoF Direct Growth",
+      "isin": "INF666M01IL4",
+      "match_method": "AMFI NAV scheme name / captured scheme name plus AMC, unique NSDL group, Direct Plan, same expense date",
+      "direct_isin_key_in_expense_export": false,
+      "expense_date": "2026-12-17",
+      "amfi_nsdl_scheme_code": "GROW/O/O/FOD/24/07/0016",
+      "amfi_source_id": "src_30905c1f7a5e",
+      "amfi_citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "captured_platform": {
+        "expense_ratio": "0.14",
+        "base_expense_ratio": "0.12"
+      },
+      "ber_percent": "0.12",
+      "ter_percent": "0.14",
+      "ber_matches_platform_base": true,
+      "ter_matches_platform_expense": true,
+      "expense_basis_verified": true,
+      "matching_candidate_names": [
+        "Groww Nifty EV & New Age Automotive ETF FOF"
+      ]
+    }
+  ]
+}

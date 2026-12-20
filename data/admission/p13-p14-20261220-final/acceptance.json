@@ -1,0 +1,553 @@
+{
+  "typed_checks": [
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_c23bcd983d00634c57d38562"
+    },
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_867f015522f6433fd4a2bc7e"
+    },
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_f8f4c7968909082c48f74ddc"
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_13214693d1b983277d9eaf05"
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_368f1b1b411e6de6561e2517"
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_903e80be3a4b71e0556966b7"
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_41fa63c36689434c8318e7d0"
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_b74fa573ffcb74bbd3c3733e"
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_4478f5e35a8f6daca4d37b9c"
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_0f5ba996a0d8a559a08f00ef"
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_5622fffab48334f022717783"
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_a313c09714fbd541a4858df4"
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_a911130c2e7eed44af71eb2a"
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_fcb9e4c13793e0b2a15b7ce5"
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_008386cb407153df3f016db0"
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_ace32f81079b56f06cadc1f8"
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_1b4aee5e34de66f09b7e76ae"
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_65c8012a3c6d6b346e85bb81"
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_9d1c8e0f4564cff8762066b5"
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_1bd990d607a8502c429ef5bf"
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_d2acbbb396a2f75b7956093b"
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_69efb8bc7f072d9b346cd9fe"
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_843a26244db0082e948bf074"
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_e70edea3a3a61e34e5bb586a"
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_e09dd361e114a5915c6e5dbf"
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_682bc13ac414245f49b96868"
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_5a88409757e86544005b15e5"
+    },
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_4e36038ade0d036a27a2603c"
+    },
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_8754399bf3bea423a9d26e8e"
+    },
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_e37ef3aeb83aa9629ea730a7"
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_baa8cf53175366c7611a9562"
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_847f7eb325554511ed3c03ba"
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_4b3c88b2b7b9db819d353bc2"
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_b123060c0a487f0487fc0cd6"
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_8296c9636504dda23baa2aee"
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_a85bdad3c103f35ba85ec740"
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_d136d1bfa5b43ad00a578b31"
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_e5ebd0c17928a850c7e8fad9"
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_67234f100b04a04491a62522"
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_5df56cc7f15d60a1c9a2eb69"
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_c2f9494db976747ed09ae497"
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_949efbc43908456adae95f7e"
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_e81f79283afdfee96029268f"
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_dfee78ff1ef33327826c5401"
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_06ed0725a2edca4f06c07e9a"
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_a62bd4abc7fdc78b37dc66db"
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_17f9af449c57f9eeb1e94d91"
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_932d4d2bcf4f06d045db142b"
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_a167a909c3e186eb1ddf63f3"
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_ab07a1b67556cf44d2380160"
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_4a1fc0580ddcaa7e9575a3d5"
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_6808bd5a97aac69faf1803fc"
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_8929130efdb44d3a1951ffa8"
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_6722c9d8aa924f747ff02fd6"
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_10e474dbb2ff4b843c4a6707"
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_bd9de2a6b15229dde3627f6a"
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_a2a35fa0d9b36fca1867cc24"
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_36dcdbdedf65a4822453c387"
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_b020e153c7f3d68e3dd0abae"
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_01f5bde8a849e085c614d135"
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_8b43b926a511374e25295b82"
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_a02c35ec29f09d15673328f3"
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_f7a9f3a810792529d7f1edfa"
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_7146522a956d836530222698"
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_73554496111429a2360c83ff"
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_aefe5e66500de8c818c3e2c7"
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_814f8fe3bce3286d81af8070"
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_7d6554d2d849b5d2857bcdba"
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_f3135ff92427147c165ebf1a"
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_f249393e0edfa221c11e73fc"
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_4e52567728453dc9daf0faaf"
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_0f93dcfbf9bb6e5f1bdcbb50"
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_6e4d50d3ca6a848f65afdf23"
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_281a9ca2c7f80539028801c2"
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_c1a2900e02e0c524e36758b6"
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_a450269c1eed7ae9114d77ae"
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_3233de359bf313c469b295b8"
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_6b70f8bc5690e65ba38a5a94"
+    },
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_0ee24f0b67f8c19ec0968f51"
+    },
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_e257d07f3afd96a9528c43d1"
+    },
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_85e9a61336fe628897f52c4f"
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_61e1023c6de2757cd62d5e45"
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_53bac8464e1525e124287c00"
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_5ce60dae2fda66650e2fbcca"
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_32c928b072af295867723839"
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_3b9514511e6060243cd8d918"
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_9af60a0d52d9f16bb9d9afc0"
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "source_id": "fact_2617353dfe002bc7ae716ba1"
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "source_id": "fact_a35356e8415564060fae80e7"
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "source_id": "fact_87a28c93a7047182f80652a5"
+    }
+  ],
+  "procedure": {
+    "status": "answered",
+    "source_id": "passage_39d75f6d4ff10dbd597fbb83"
+  },
+  "excluded_term": {
+    "status": "needs_review",
+    "reply_withheld": true
+  },
+  "scope": "real official corpus, deterministic services, isolated labelled questions; no live model"
+}

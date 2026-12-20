@@ -1,0 +1,25 @@
+{
+  "source": {
+    "source_id": "src_f287edbe8802",
+    "url": "https://www.growwmf.in/mutual-funds/groww-arbitrage-fund-direct-growth",
+    "checked_at": "2026-12-20T16:00:00.325135+00:00",
+    "status": "failed",
+    "error_type": "HTTPError",
+    "http_status": 500,
+    "elapsed_ms": 868,
+    "redirects": [],
+    "kind": "amc_fund_snapshot",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "scheme_ids": [
+      "groww-arbitrage-fund-direct-growth"
+    ],
+    "discovered_from": "data/acquisition/p1-20261220-catalogs/records.json",
+    "extractor_version": "p1.acquire.v1",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "p1-20261220-core:src_f287edbe8802",
+    "extraction_status": "unavailable"
+  },
+  "record": null
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "p1.preparation.validation.v1",
+  "created_at": "2026-12-20T16:34:15.946965+00:00",
+  "candidate_run": "data/preparation/p12-20261220-final",
+  "checks": {
+    "input_hashes_preserved": true,
+    "output_hashes_match": true,
+    "code_matches_preserved_extractors": true,
+    "referential_integrity": true,
+    "thirty_unique_schemes": true,
+    "thirty_dated_navs": true,
+    "thirty_verified_ber_ter_pairs": true,
+    "liquid_sid_day_seven": true,
+    "document_issue_not_financial_effective_date": true,
+    "sebi_page_one_date": true,
+    "defence_lumpsum_not_zero": true,
+    "pending_only": true,
+    "ocr_infographic_excluded": true,
+    "no_generation_or_admission": true,
+    "existing_output_refused": true,
+    "manifest_unchanged": true,
+    "all_eighteen_help_answers_retain_words": true,
+    "changed_document_file_links_resolve": true
+  },
+  "broken_links": [],
+  "test_evidence": "p12-complete-tests.txt",
+  "backend_regression": {
+    "command": "backend/.venv/bin/python -m pytest -c backend/pyproject.toml backend/tests -q",
+    "exit_code": 0,
+    "observed_passed": 33,
+    "observed_elapsed_seconds": 0.92
+  },
+  "preserved_intermediate_runs": [
+    "p12-20261220-initial",
+    "p12-20261220-verified",
+    "p12-20261220-complete"
+  ],
+  "test_hashes": {
+    "evals/tests/test_preparation.py": "f45bb2dc32753119643598dc344e5b8f3a9dafc2273746b7e8336c32e4581496",
+    "evals/tests/test_acquisition.py": "e40e6d6d713e558dc45f302ee621e7519d48ce74914e9033be71308ac86bf8e7"
+  }
+}

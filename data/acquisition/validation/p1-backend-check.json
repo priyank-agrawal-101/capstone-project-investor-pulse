@@ -1,0 +1,7 @@
+{
+  "command": "backend/.venv/bin/python -m pytest -c backend/pyproject.toml backend/tests -q",
+  "observed_exit_code": 0,
+  "observed_passed": 33,
+  "reported_seconds": 0.92,
+  "scope": "Final post-manifest backend/domain/P0 regression; observed session 64627"
+}

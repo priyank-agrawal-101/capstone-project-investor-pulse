@@ -1,0 +1,3789 @@
+{
+  "schema_version": "p13.admission.v1",
+  "import": {
+    "candidates": 703,
+    "snapshots": 118,
+    "preparation_hash": "ee5027dbef65a80e6acff8648a8eaaeb35a6cd327d7ad0680ec9711a53d2f75f"
+  },
+  "decisions": {
+    "exclude:fact": 290,
+    "approve:fact": 90,
+    "exclude:scheme_terms": 273,
+    "exclude:education": 30,
+    "exclude:support": 19,
+    "approve:support": 1
+  },
+  "build": {
+    "id": "corpus-3cae080834abc4726051f8d480a59a91818468de59f91c74c6a5b2336327f75f",
+    "build_hash": "3cae080834abc4726051f8d480a59a91818468de59f91c74c6a5b2336327f75f",
+    "receipt": {
+      "schema_version": "corpus.v1",
+      "created_at": "2026-12-20T16:42:33.435560+00:00",
+      "base_version": null,
+      "index_configuration": {
+        "algorithm": "scoped-bm25-v1",
+        "k1": 1.2,
+        "b": 0.75,
+        "tokenizer": "ascii-alphanumeric-v1"
+      },
+      "counts_by_role": {
+        "fact": 90,
+        "support": 1
+      },
+      "legacy_count": 5,
+      "candidate_hashes": {
+        "fact_008386cb407153df3f016db0": "124666780ae0f0f2456a88d975c705980cdb298a5b2fc4d84363e01b8dd7e4af",
+        "fact_01f5bde8a849e085c614d135": "7db0b378b1e964556bc14f54d46d77495f10b04f5f7b7724cb9817099e3ab6bb",
+        "fact_06ed0725a2edca4f06c07e9a": "48c48904e012edccc659b85e87065f55c07deb31164bb9fe22d9b5bec593d3ba",
+        "fact_0ee24f0b67f8c19ec0968f51": "bbd7a58066b77b099820d230b59223d41766db8a0507944570a9049485ec88c6",
+        "fact_0f5ba996a0d8a559a08f00ef": "931f38dda8c4143ca08ca2edbf2a6b4aa2c0f69d61d822d0a7b28bb9f19626c3",
+        "fact_0f93dcfbf9bb6e5f1bdcbb50": "0832b9bea09bfdaf0f5c2efa2936ae173393bde2fe230cafd0ad880df07c0122",
+        "fact_10e474dbb2ff4b843c4a6707": "096bc65b3326e7f11b0a0ff147ea174b3ac8cd350b207cf6524d68e4e2d0aa69",
+        "fact_13214693d1b983277d9eaf05": "de64d6e6f943bc9f77564555bfd63ec3b3d3b52223dc350558c2ea7db56b6801",
+        "fact_17f9af449c57f9eeb1e94d91": "7de3b01afd1197b5e3ddb98a5e449926103cd599633003161fbcb028dbe495bf",
+        "fact_1b4aee5e34de66f09b7e76ae": "22fc1dff999cbfc103d6c9861ddd76aaec5aa96a4b999d57a6db54b3615cb21b",
+        "fact_1bd990d607a8502c429ef5bf": "70aed12998660f9526b348a3ea7376b4dd04f269b731cea9843a295a2fe5a9c6",
+        "fact_2617353dfe002bc7ae716ba1": "2ad9dc1531d8ab8e0d1c1603e290937774e392f3e73eeb4db84a5b37eb5b629b",
+        "fact_281a9ca2c7f80539028801c2": "dde3310e9fe0e2a2df04c04e9d1f556aa3b821efcc580053cda397762689ede8",
+        "fact_3233de359bf313c469b295b8": "d9364a1dca7ad497796e280852581645971a11ca2b757c875bb5aac1b75ca203",
+        "fact_32c928b072af295867723839": "5724b2f0c7842815c4221a8c87c66b0c79156a834129b4bd8104d472896fcd21",
+        "fact_368f1b1b411e6de6561e2517": "c3b8791ab6b3992933a3c5e65833767f01bfe707a07fb3c225a52410227ea84b",
+        "fact_36dcdbdedf65a4822453c387": "601fc7f858477fed9e1f175ec69fa6bb3e63bd855763565fb3f4508dfbf42199",
+        "fact_3b9514511e6060243cd8d918": "5c827ba4d96f7a3d7aff67e183643f3214120662f9fdb901fde9349f7781ace8",
+        "fact_41fa63c36689434c8318e7d0": "f296b89390d83a35ae88602cc1a2ca490f6d2c521312a908a15aceb8cd79849c",
+        "fact_4478f5e35a8f6daca4d37b9c": "98eedc0941c79ccdb7cf193c9fe9d2a0d1bf0e866340a7e1f06372732e3ba585",
+        "fact_4a1fc0580ddcaa7e9575a3d5": "e308a1d55db87b69dd9eb68c72a0f46876c1a26453a9350debcfcee8e9742663",
+        "fact_4b3c88b2b7b9db819d353bc2": "42638dd49cd811288d226b99c79f176b22578d500e58cd1125bc6254f286aea4",
+        "fact_4e36038ade0d036a27a2603c": "a4af4a932313ea0f41528e0b09ca3338b50998cdc36b06a3e41f65fb61160d49",
+        "fact_4e52567728453dc9daf0faaf": "6e81348e22a65847574a2d469a69b03212b39c58e466f4796f63067122a6fdc4",
+        "fact_53bac8464e1525e124287c00": "072c69b48f3940ba89e59d4d8a8f6188796e7341e2700cf38e9fadb42cfc2ca5",
+        "fact_5622fffab48334f022717783": "b3381887371420ae6ba48f2355933f4a1ac4a0504697f2cd4bf8f804f41b3058",
+        "fact_5a88409757e86544005b15e5": "44018a90857caf2b75c7e23adf506c461093719f590af3bcf30ea3311809bf0d",
+        "fact_5ce60dae2fda66650e2fbcca": "f5c66dbc09ddb4635135db31f91f4f7afb75615bcb0f244b1320586f9bfb9b80",
+        "fact_5df56cc7f15d60a1c9a2eb69": "5667c44a651f6c17eae8fb64e67ce36576d4ee385f9446fc73c0d447c7ea13c9",
+        "fact_61e1023c6de2757cd62d5e45": "abe680a11f0818bfb6b2fd7e6db003513da18974d33793f97eb228e22e1d3d3f",
+        "fact_65c8012a3c6d6b346e85bb81": "cd4ef2dbb83d6009372c5d0eaa600bb980819a7c8606fe297915e03c2b458705",
+        "fact_6722c9d8aa924f747ff02fd6": "6070d51526e2365e7677740988389a6ad394399bbaeeed154c994976cb25d814",
+        "fact_67234f100b04a04491a62522": "b57454e92bc114a01aff53fa5cb80f6ffd05a75df7aa2809dcfe94bd727ffabc",
+        "fact_6808bd5a97aac69faf1803fc": "ec669a1b3547b651967a3f86b1d8eaf63159c865e70d27806220eb810d28f218",
+        "fact_682bc13ac414245f49b96868": "a77f0d23f6346e6866abfe23c150d29e17786db08559fb57d1172f6c75f4e450",
+        "fact_69efb8bc7f072d9b346cd9fe": "f2b80b23800c61139154fb93d47f04380dbfe0faaddad951e71ab169e50d0e30",
+        "fact_6b70f8bc5690e65ba38a5a94": "7296c66598ba5d16451f3cfadc0e03727432a225130c44583df7877cf19a98f6",
+        "fact_6e4d50d3ca6a848f65afdf23": "e17cfa7ea9109fcc1d7062f0507f265c92dc8987e072186f5c4e0dfc7b1c24d5",
+        "fact_7146522a956d836530222698": "df4fdee76fe6aed557afa16446b5cb96de071915437eb6f836f506f394ee193c",
+        "fact_73554496111429a2360c83ff": "e52d05b8726444b601e3305bfc190d3e682180ce1e3336b23cd0d0bac88b9647",
+        "fact_7d6554d2d849b5d2857bcdba": "7a9a6bfccd60fed4765fc2066081d3de6ff163e4d8c097c7d01904263e4e9b80",
+        "fact_814f8fe3bce3286d81af8070": "260baa17125408cada62032d417871d3031a7cecb85e4b32c819c97abca224b2",
+        "fact_8296c9636504dda23baa2aee": "a1e7e37c52ee640d57dcacc4c2e3f78d1cb0f98a9353ab39b23ff30fd746f18e",
+        "fact_843a26244db0082e948bf074": "8b3dd049a4807c5952f55f774df4c8c3e2a1940e337da920f62cc7cd4e059e7a",
+        "fact_847f7eb325554511ed3c03ba": "ca54b9175801a10a17388653e36a12a14e1b45a6b6046a2a1642c323b51bb85f",
+        "fact_85e9a61336fe628897f52c4f": "4dd3fe706f48a20a7411262e51979e97c9085a8a006730e1494acffa6950ea48",
+        "fact_867f015522f6433fd4a2bc7e": "9893ff6e6e02a3dc419092f8ce943dd1230190ded178cca523c02875fcb728de",
+        "fact_8754399bf3bea423a9d26e8e": "d989074f4886e0593eb6e7e53395e48d5c251ac9f0b16804ca33a0e9603b2eef",
+        "fact_87a28c93a7047182f80652a5": "423038448e34636d481a16f2d885aa8c2a9ce61db2dd8e7a0acd8cea65bddfbc",
+        "fact_8929130efdb44d3a1951ffa8": "5174a427fb866db8dcc906a28bb6de356510aac0d11b2117d4d37310295d167a",
+        "fact_8b43b926a511374e25295b82": "7b5972e7047bde67944a4f7e04f950219b8cf8bb762fc8bf0eacb0c6cde09dce",
+        "fact_903e80be3a4b71e0556966b7": "b3fc0801a2eea7adf6edc92a012f4d86defa79f94c59553ffce7c77fc9e54934",
+        "fact_932d4d2bcf4f06d045db142b": "eb18f3c033be07a5ab52e9b3850ea629f4697b483757ccaff25fd511319172f4",
+        "fact_949efbc43908456adae95f7e": "f4dcb0a361e2954dca05d1821a6d46b64c39d1ad5e200687f1e5a1eb130c30f5",
+        "fact_9af60a0d52d9f16bb9d9afc0": "33825b4aa89ae187d226e700cacf61aa38067983bb9e788ab532949e9c45b2d6",
+        "fact_9d1c8e0f4564cff8762066b5": "2da593b494ed33558f4cf6433f0a44759b1653c1021c71923f7540291af7705d",
+        "fact_a02c35ec29f09d15673328f3": "55b5f345ad3dfb9522315c8739397415a3b515d259a00a1779f166df0d79193a",
+        "fact_a167a909c3e186eb1ddf63f3": "f743a8438519f685a2618014f8c23cd87c5d85b8dbce0afe8773160b06bf6686",
+        "fact_a2a35fa0d9b36fca1867cc24": "dc06445915b53fd730e5e9b17e22ad069a94a0c1c3e3924697d4eda68d1c2cd0",
+        "fact_a313c09714fbd541a4858df4": "6f5cb339894eb6ff4d68ebd6a7f48cfcc95e4cdf098bb8cf6d90daa5c5b29524",
+        "fact_a35356e8415564060fae80e7": "41f5a61d9ed516726bd9245a255aa5cb5d94418ffd71ed5406df86322c817b49",
+        "fact_a450269c1eed7ae9114d77ae": "cc32bbab31a01edd99603d202dcfc36827c212476c74046d5dd6371ea8fdf8a3",
+        "fact_a62bd4abc7fdc78b37dc66db": "804e8618f82b4a7972798d4bd0e699b525bebf4641a9201703dc7e8cf92ed635",
+        "fact_a85bdad3c103f35ba85ec740": "c9dad994d0ff43d1d5d8d61dc840fe5c40e783b0846aa34beb91e28fa7fb1c0f",
+        "fact_a911130c2e7eed44af71eb2a": "9e04293ce3bba5e11caeca33bd8205c9823a1adc5a1046254ed8b048c31e74ac",
+        "fact_ab07a1b67556cf44d2380160": "e754b31032dc3c8b28c2b12839195e80e368a3fe8d1fdb2d494bbe8edc2fd801",
+        "fact_ace32f81079b56f06cadc1f8": "18d093865fd5f345df8dc91056e29d891362aab11e38bc7777e7ace45b12b160",
+        "fact_aefe5e66500de8c818c3e2c7": "08b1051d341f4ed511ba2f679da581872174cf56e2476e18ab2c50535f5d1156",
+        "fact_b020e153c7f3d68e3dd0abae": "d1a916ec8ea6beddd092ba66e18d2e20cdd1955763a69ed1e3f5593f67dcd687",
+        "fact_b123060c0a487f0487fc0cd6": "8c061886a76f21a550fce32c3e1dbbb55f71cf28069d86f2675d6720a51bd303",
+        "fact_b74fa573ffcb74bbd3c3733e": "d99e96ee36ae03c33e576b22a53637b6aad85d93c1fbaab95b715707d48527bf",
+        "fact_baa8cf53175366c7611a9562": "b12ffd24335e2078e74b530c046707a0310f2010b1cebfff586d4173d0fd11b0",
+        "fact_bd9de2a6b15229dde3627f6a": "a2069a48c11d391c9eb8e7133adff8fce7029f349c7d6933d68851d9c2b39850",
+        "fact_c1a2900e02e0c524e36758b6": "975d4e95264bd8597828105dd63c556fd018d4f99f6ed461417c65d2c1f7c884",
+        "fact_c23bcd983d00634c57d38562": "727645d06a35915068057a7971a76804e1ae0b13c0421cf45184cbe84437014b",
+        "fact_c2f9494db976747ed09ae497": "d2b35c3e95adbf285c40e0b6ba1bdc3999e95ed7738248bc708a871f637a9ac7",
+        "fact_d136d1bfa5b43ad00a578b31": "8b3f489d8b6a487abcdabc39d115148db2f025fa39b2bf18bee0ea35671c1a54",
+        "fact_d2acbbb396a2f75b7956093b": "118f4d524b4c66bd8047c1ea9907d03382fb10588c8299a4e7ff7d8953b3cbb7",
+        "fact_dfee78ff1ef33327826c5401": "9f2acec43ea955dcaada29fb18249b1ccc74cc6eef3951248f34644738e0b8af",
+        "fact_e09dd361e114a5915c6e5dbf": "87909066e52a1d2fb9607457f69c23e3b6bca3358ccda4b615d8a67a09f81030",
+        "fact_e257d07f3afd96a9528c43d1": "5774c8717baefc4bd5530f458f75514491996af5b569bab8d3b5b0ead117f874",
+        "fact_e37ef3aeb83aa9629ea730a7": "c358930c133d565a3b4f573cd65711b1efdb6155b43761a8cb54bcb6ad6c78d4",
+        "fact_e5ebd0c17928a850c7e8fad9": "6f34c55aaa9ef4ce30b9305239a9840ae16420f2c972e225d84d3e9b16421fb3",
+        "fact_e70edea3a3a61e34e5bb586a": "8f8c6c5ad09b4ae36bd7491e497d73ae4ebf3fb9744d52445569bea3f8706faf",
+        "fact_e81f79283afdfee96029268f": "faa8b02bcfa692957c78dd8861840c4a3f22e88ad6eef136236eb45193f8f0b5",
+        "fact_f249393e0edfa221c11e73fc": "0771b268652847ecdb52154f71998220f46ae70ec09c74fb4a40e61c53a810ce",
+        "fact_f3135ff92427147c165ebf1a": "6ea8b4302432f5be2a98f430be744fc7c7cdb0cfa7784f6378a35e040aee409a",
+        "fact_f7a9f3a810792529d7f1edfa": "33dbf3216e5c42d80f9366be90e7f90d7281aba0753fe2645d5f50bfed67beda",
+        "fact_f8f4c7968909082c48f74ddc": "66ffae75db83c5a937f77d565c48f793bfa9b10363fca7ca4111f2ff0e594d5c",
+        "fact_fcb9e4c13793e0b2a15b7ce5": "7c6c0b48f3f0101af114fa1fc452073d7f1e577a2839ae829319d270e6dd578d",
+        "passage_39d75f6d4ff10dbd597fbb83": "bdd6eb6d39c2e0dc192b31cdb675ad48bb1444af1e114e27f95b082e4f8c030a"
+      },
+      "source_hashes": {
+        "snapshot_3234594093ef7c9f0f6bf6cb": "98999328fbece7cacda8d6872690c85ccaaeadaf4206e9cf7697ecde607004cf",
+        "snapshot_0114019c053b08d115fa3bc1": "017a0de58120b8a69a96e4fbb79ad029d1e5817de33004b85635349620053aa6",
+        "snapshot_8e5bb196f4f1a3afa3b84547": "f9ea3d06b313b44c101d0c0f2f5c3809aec6b16d0ecf7f42b0b6ba1fa7310880",
+        "snapshot_eb919dfc84d164d988e43547": "d60351772b83b87d46369e1443e1e3d8be157a358ec52e97d2f8f0e20d130bf3"
+      },
+      "preparation_hashes": [
+        "ee5027dbef65a80e6acff8648a8eaaeb35a6cd327d7ad0680ec9711a53d2f75f"
+      ],
+      "scheme_coverage": [
+        {
+          "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": "HDFC primary documents unavailable; prior access denial preserved"
+        },
+        {
+          "scheme_id": "hdfc-equity-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": "HDFC primary documents unavailable; prior access denial preserved"
+        },
+        {
+          "scheme_id": "hdfc-defence-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": "HDFC primary documents unavailable; prior access denial preserved"
+        },
+        {
+          "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": "HDFC primary documents unavailable; prior access denial preserved"
+        },
+        {
+          "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": "HDFC primary documents unavailable; prior access denial preserved"
+        },
+        {
+          "scheme_id": "hdfc-small-cap-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": "HDFC primary documents unavailable; prior access denial preserved"
+        },
+        {
+          "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": "HDFC primary documents unavailable; prior access denial preserved"
+        },
+        {
+          "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": "HDFC primary documents unavailable; prior access denial preserved"
+        },
+        {
+          "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": "HDFC primary documents unavailable; prior access denial preserved"
+        },
+        {
+          "scheme_id": "hdfc-innovation-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": "HDFC primary documents unavailable; prior access denial preserved"
+        },
+        {
+          "scheme_id": "hdfc-focused-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": "HDFC primary documents unavailable; prior access denial preserved"
+        },
+        {
+          "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": "HDFC primary documents unavailable; prior access denial preserved"
+        },
+        {
+          "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": "HDFC primary documents unavailable; prior access denial preserved"
+        },
+        {
+          "scheme_id": "hdfc-large-cap-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": "HDFC primary documents unavailable; prior access denial preserved"
+        },
+        {
+          "scheme_id": "hdfc-liquid-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": "HDFC primary documents unavailable; prior access denial preserved"
+        },
+        {
+          "scheme_id": "groww-small-cap-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": null
+        },
+        {
+          "scheme_id": "groww-multicap-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": null
+        },
+        {
+          "scheme_id": "groww-large-cap-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": null
+        },
+        {
+          "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": null
+        },
+        {
+          "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": null
+        },
+        {
+          "scheme_id": "groww-arbitrage-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": null
+        },
+        {
+          "scheme_id": "groww-liquid-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": null
+        },
+        {
+          "scheme_id": "groww-overnight-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": null
+        },
+        {
+          "scheme_id": "groww-short-term-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": null
+        },
+        {
+          "scheme_id": "groww-dynamic-term-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": null
+        },
+        {
+          "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": null
+        },
+        {
+          "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": null
+        },
+        {
+          "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": null
+        },
+        {
+          "scheme_id": "groww-silver-etf-fof-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": null
+        },
+        {
+          "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+          "fields": {
+            "ber": "admitted",
+            "exit_load": "gap",
+            "lock_in": "gap",
+            "lumpsum_allowed": "gap",
+            "minimum_application": "gap",
+            "minimum_lumpsum": "gap",
+            "minimum_sip": "gap",
+            "nav": "admitted",
+            "sip_allowed": "gap",
+            "ter": "admitted"
+          },
+          "primary_corroboration": null
+        }
+      ],
+      "support_coverage": {
+        "KYC": "gap",
+        "SIP/AutoPay": "admitted",
+        "MF payments": "admitted",
+        "MF redemption": "gap",
+        "login": "gap",
+        "statements/CAS": "gap"
+      },
+      "excluded_or_pending": {
+        "exclude": 612
+      },
+      "gaps": [
+        {
+          "source_id": "src_f287edbe8802",
+          "reason": "unavailable"
+        },
+        {
+          "source_id": "src_53e5911185fc",
+          "reason": "unavailable"
+        },
+        {
+          "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_84688bbdd45995ddbd97751b",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "hdfc-equity-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_28950463fa137e5ff27817b6",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "hdfc-defence-fund-direct-growth",
+          "field": "minimum_lumpsum",
+          "fact_id": "fact_8f6da11c652cf8594c212d38",
+          "reason": [
+            "unavailable_mode"
+          ]
+        },
+        {
+          "scheme_id": "hdfc-defence-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_85eb6fe33c5f09b45557651e",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_e6f953aa4eda09fe717eb161",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_3e45d822e26551d9055199ad",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "hdfc-small-cap-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_b62e9ce2ee1b41ef1d9ac5bc",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_0a91f69a3f3d28bed0f425ce",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_5dc964ad0e90d1b8f0b2cfd2",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_4334f9e155b169e17a121502",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "hdfc-innovation-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_43052d92319aff2495ce2c48",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "hdfc-focused-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_a916c4fc5f24564f6a02c2fa",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_becf6b833ba3a214ac435bd3",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_d389c072808d826ba88257f0",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "hdfc-large-cap-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_ca860886bb6e0807c0262b8a",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "hdfc-liquid-fund-direct-growth",
+          "field": "exit_load",
+          "fact_id": "fact_a0b059e3c5704da4ee1e4ac5",
+          "reason": [
+            "incomplete_day_seven_boundary"
+          ]
+        },
+        {
+          "scheme_id": "hdfc-liquid-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_249b1f8e874eaeb8db2c9814",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-small-cap-fund-direct-growth",
+          "field": "exit_load",
+          "fact_id": "fact_d804032acd6ad6c25fd76bca",
+          "reason": [
+            "snapshot_terms_need_version_review"
+          ]
+        },
+        {
+          "scheme_id": "groww-small-cap-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_e349f92445a496df3fe04257",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-multicap-fund-direct-growth",
+          "field": "exit_load",
+          "fact_id": "fact_7d7f1410d1db3e9464f69914",
+          "reason": [
+            "snapshot_terms_need_version_review"
+          ]
+        },
+        {
+          "scheme_id": "groww-multicap-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_c8d3004c8e6454a859b3fc63",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-large-cap-fund-direct-growth",
+          "field": "exit_load",
+          "fact_id": "fact_8352f4421569d2282b4da1fa",
+          "reason": [
+            "snapshot_terms_need_version_review"
+          ]
+        },
+        {
+          "scheme_id": "groww-large-cap-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_54b016b07d146eecfe4b798a",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_0768c14710a14ddedf814d3d",
+          "reason": [
+            "snapshot_terms_need_version_review"
+          ]
+        },
+        {
+          "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+          "field": "exit_load",
+          "fact_id": "fact_de70f2b3594a15d8eaafe90f",
+          "reason": [
+            "snapshot_terms_need_version_review"
+          ]
+        },
+        {
+          "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_10b26bf06352ce70a8fd7cbb",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-arbitrage-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_05f82ff8e8a5740213feeb96",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-liquid-fund-direct-growth",
+          "field": "exit_load",
+          "fact_id": "fact_f0989944b0dcf772719eceec",
+          "reason": [
+            "incomplete_day_seven_boundary"
+          ]
+        },
+        {
+          "scheme_id": "groww-liquid-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_cb5cca03882405de61dd2561",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-overnight-fund-direct-growth",
+          "field": "exit_load",
+          "fact_id": "fact_3c8e57a9ac825d7f24e6fc6f",
+          "reason": [
+            "snapshot_terms_need_version_review"
+          ]
+        },
+        {
+          "scheme_id": "groww-overnight-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_36382777a0385faade2f95e5",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-short-term-fund-direct-growth",
+          "field": "exit_load",
+          "fact_id": "fact_9fc66793b3cbf2e2647f1acf",
+          "reason": [
+            "snapshot_terms_need_version_review"
+          ]
+        },
+        {
+          "scheme_id": "groww-short-term-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_5976d6a921d8df645fb5a741",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-dynamic-term-fund-direct-growth",
+          "field": "exit_load",
+          "fact_id": "fact_a2b2b04f032ee56447a91803",
+          "reason": [
+            "snapshot_terms_need_version_review"
+          ]
+        },
+        {
+          "scheme_id": "groww-dynamic-term-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_6b2c2e4519e7020be5d68278",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+          "field": "exit_load",
+          "fact_id": "fact_8739a1bd461a4fa145928262",
+          "reason": [
+            "snapshot_terms_need_version_review"
+          ]
+        },
+        {
+          "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_76f897ab3bc4e2f7037ae6cf",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+          "field": "exit_load",
+          "fact_id": "fact_68e107be039eceabcac61e63",
+          "reason": [
+            "snapshot_terms_need_version_review"
+          ]
+        },
+        {
+          "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_f081e2f660169c44406348d0",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_b47dc33b46f07d18ee57eae0",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-silver-etf-fof-direct-growth",
+          "field": "exit_load",
+          "fact_id": "fact_290e2357181a47793c13c66c",
+          "reason": [
+            "snapshot_terms_need_version_review"
+          ]
+        },
+        {
+          "scheme_id": "groww-silver-etf-fof-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_e905c76d1f5d9d03f0d5fe8f",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+          "field": "exit_load",
+          "fact_id": "fact_113a3131f35d739171857def",
+          "reason": [
+            "snapshot_terms_need_version_review"
+          ]
+        },
+        {
+          "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_74d01013f1586b1df08ac184",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-small-cap-fund-direct-growth",
+          "field": "sip_allowed",
+          "fact_id": "fact_2766bfd027e4d881fe5f8510",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-small-cap-fund-direct-growth",
+          "field": "lumpsum_allowed",
+          "fact_id": "fact_b431ac682098105b1162e3ea",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-small-cap-fund-direct-growth",
+          "field": "exit_load",
+          "fact_id": "fact_2d8dcd13db45e6d0d7489496",
+          "reason": [
+            "snapshot_terms_need_version_review"
+          ]
+        },
+        {
+          "scheme_id": "groww-small-cap-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_9099b74180a6122e274c0d64",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-multicap-fund-direct-growth",
+          "field": "minimum_sip",
+          "fact_id": "fact_7d84e50400416b6e54ca4159",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-multicap-fund-direct-growth",
+          "field": "sip_allowed",
+          "fact_id": "fact_91a16bd26e5ea3897a0561d9",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-multicap-fund-direct-growth",
+          "field": "lumpsum_allowed",
+          "fact_id": "fact_64800a33b19811e26e828177",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-multicap-fund-direct-growth",
+          "field": "exit_load",
+          "fact_id": "fact_57b782b3ff6b14094cb170f6",
+          "reason": [
+            "snapshot_terms_need_version_review"
+          ]
+        },
+        {
+          "scheme_id": "groww-multicap-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_1ee987cbd7643af80de6c002",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-large-cap-fund-direct-growth",
+          "field": "sip_allowed",
+          "fact_id": "fact_fe5ffa79e16663c8a6a2ee73",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-large-cap-fund-direct-growth",
+          "field": "lumpsum_allowed",
+          "fact_id": "fact_a1e47a509f246142fa2c5f0c",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-large-cap-fund-direct-growth",
+          "field": "exit_load",
+          "fact_id": "fact_5c6fb5730966cd53c090efd9",
+          "reason": [
+            "snapshot_terms_need_version_review"
+          ]
+        },
+        {
+          "scheme_id": "groww-large-cap-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_7ba3e28aa96c252942ce5311",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+          "field": "sip_allowed",
+          "fact_id": "fact_9444a820ba222a1162c45ca5",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+          "field": "lumpsum_allowed",
+          "fact_id": "fact_9b0284c99784211b6261510e",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_2942c36fbc9be69de918f05f",
+          "reason": [
+            "snapshot_terms_need_version_review"
+          ]
+        },
+        {
+          "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+          "field": "sip_allowed",
+          "fact_id": "fact_cd243276c45a4f0a3fe0e6ed",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+          "field": "lumpsum_allowed",
+          "fact_id": "fact_acac7a69f6da169c7c500e12",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+          "field": "exit_load",
+          "fact_id": "fact_226b3bd5accd6c5657a516ae",
+          "reason": [
+            "snapshot_terms_need_version_review"
+          ]
+        },
+        {
+          "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_b0b923e73e2e4e5ba3701f7c",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-liquid-fund-direct-growth",
+          "field": "sip_allowed",
+          "fact_id": "fact_bbc4d9b5d8ab308a29741887",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-liquid-fund-direct-growth",
+          "field": "lumpsum_allowed",
+          "fact_id": "fact_34956fa883f60dee5c767206",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-liquid-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_33b2ec2d3061fc502604ff06",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-overnight-fund-direct-growth",
+          "field": "sip_allowed",
+          "fact_id": "fact_9f9e256a8a65379addece045",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-overnight-fund-direct-growth",
+          "field": "lumpsum_allowed",
+          "fact_id": "fact_346c237a528855f0b965a6d6",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-overnight-fund-direct-growth",
+          "field": "exit_load",
+          "fact_id": "fact_283d48ed54766e8d8fc233e4",
+          "reason": [
+            "snapshot_terms_need_version_review"
+          ]
+        },
+        {
+          "scheme_id": "groww-overnight-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_3107fcfa2f184993d6c3598b",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-short-term-fund-direct-growth",
+          "field": "sip_allowed",
+          "fact_id": "fact_dae6c9eeb50bca0796139aa1",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-short-term-fund-direct-growth",
+          "field": "lumpsum_allowed",
+          "fact_id": "fact_a73278d50c9f4751db5fde8b",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-short-term-fund-direct-growth",
+          "field": "exit_load",
+          "fact_id": "fact_c4a3935f4ad0d436fc9e1639",
+          "reason": [
+            "snapshot_terms_need_version_review"
+          ]
+        },
+        {
+          "scheme_id": "groww-short-term-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_6120d4e7bbdb6f469d9fa43e",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-dynamic-term-fund-direct-growth",
+          "field": "sip_allowed",
+          "fact_id": "fact_a6520ca643a318052e7c9dcc",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-dynamic-term-fund-direct-growth",
+          "field": "lumpsum_allowed",
+          "fact_id": "fact_dbef8d0709ad1ff59fdaf032",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-dynamic-term-fund-direct-growth",
+          "field": "exit_load",
+          "fact_id": "fact_74edeb77ddb79e3d6a32b6cf",
+          "reason": [
+            "snapshot_terms_need_version_review"
+          ]
+        },
+        {
+          "scheme_id": "groww-dynamic-term-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_723d95e975c036979d681f65",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+          "field": "sip_allowed",
+          "fact_id": "fact_a5bfa6ba64feea8ba1a70849",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+          "field": "lumpsum_allowed",
+          "fact_id": "fact_9aaba44b5d601f574ae07f85",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+          "field": "exit_load",
+          "fact_id": "fact_8f0cbc8fa8b84baca0a3994f",
+          "reason": [
+            "snapshot_terms_need_version_review"
+          ]
+        },
+        {
+          "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_28941cab84353f84449fff8c",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+          "field": "sip_allowed",
+          "fact_id": "fact_910d7d67d81958de3b4c6062",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+          "field": "lumpsum_allowed",
+          "fact_id": "fact_0c99737f59f36b5c50ee6958",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+          "field": "exit_load",
+          "fact_id": "fact_b024eab04bc72415e6b11292",
+          "reason": [
+            "snapshot_terms_need_version_review"
+          ]
+        },
+        {
+          "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_8426b214384131185472f8d6",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-silver-etf-fof-direct-growth",
+          "field": "minimum_sip",
+          "fact_id": "fact_8d46b6ffc8be4540f4fff038",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-silver-etf-fof-direct-growth",
+          "field": "sip_allowed",
+          "fact_id": "fact_373bb6bde5724f5875ccb9b0",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-silver-etf-fof-direct-growth",
+          "field": "lumpsum_allowed",
+          "fact_id": "fact_36c7add86318f7d73963f7dd",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-silver-etf-fof-direct-growth",
+          "field": "exit_load",
+          "fact_id": "fact_da1e395683264d3eb97d0372",
+          "reason": [
+            "snapshot_terms_need_version_review"
+          ]
+        },
+        {
+          "scheme_id": "groww-silver-etf-fof-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_e74fa3d315fa94bbe9d706d3",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+          "field": "sip_allowed",
+          "fact_id": "fact_9adda5db021b5a352c3ec343",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+          "field": "lumpsum_allowed",
+          "fact_id": "fact_9ad74d91ce0f873e59abbaad",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+          "field": "exit_load",
+          "fact_id": "fact_98a9f545d2ba6f143cdb43ea",
+          "reason": [
+            "snapshot_terms_need_version_review"
+          ]
+        },
+        {
+          "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+          "field": "lock_in",
+          "fact_id": "fact_54c93ce8184b71d64c1955bb",
+          "reason": [
+            "missing_value"
+          ]
+        },
+        {
+          "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+          "field": "minimum_application",
+          "fact_id": "fact_003a575279b132a0070c1c19",
+          "reason": [
+            "catalog_plan_isin_mismatch"
+          ]
+        },
+        {
+          "scheme_id": "hdfc-innovation-fund-direct-growth",
+          "field": "minimum_application",
+          "fact_id": "fact_eaf83e399cc7a4691f62d028",
+          "reason": [
+            "catalog_plan_isin_mismatch"
+          ]
+        }
+      ],
+      "quarantine": [
+        {
+          "source_id": "snapshot_13bf66e6bbf4bc00a9449269",
+          "reason": "discovery_or_reference_only",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_1423af0f074894a9df0c1dcb",
+          "reason": "discovery_or_reference_only",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_663782eb7a7ca01a3544cf0a",
+          "reason": "discovery_or_reference_only",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_4dddac1f95b79777831a2ec9",
+          "reason": "discovery_or_reference_only",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_beb025e4d07bf0dbc84e851f",
+          "reason": "discovery_or_reference_only",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_f210efedb4dcf189d74b5083",
+          "reason": "discovery_or_reference_only",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_648146f4e8a0f7a387a1102e",
+          "reason": "discovery_or_reference_only",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_a6ad073780579e0f8105638e",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_a6ad073780579e0f8105638e",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_a6ad073780579e0f8105638e",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_a6ad073780579e0f8105638e",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_830ca1ce1a1e8a01543e2d9a",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_830ca1ce1a1e8a01543e2d9a",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_830ca1ce1a1e8a01543e2d9a",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_830ca1ce1a1e8a01543e2d9a",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_0495b5421386d32cbf0ec3e9",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_0495b5421386d32cbf0ec3e9",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_0495b5421386d32cbf0ec3e9",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_0495b5421386d32cbf0ec3e9",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_00f985c92b655d9a173bc41e",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_00f985c92b655d9a173bc41e",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_00f985c92b655d9a173bc41e",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_00f985c92b655d9a173bc41e",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_c05ccdad37809f843cbff6e1",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_c05ccdad37809f843cbff6e1",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_c05ccdad37809f843cbff6e1",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_c05ccdad37809f843cbff6e1",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_1a0bb751d0ed1f758326bc66",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_1a0bb751d0ed1f758326bc66",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_1a0bb751d0ed1f758326bc66",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_1a0bb751d0ed1f758326bc66",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_9220053eb5b0fc0b3e0b9acc",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_9220053eb5b0fc0b3e0b9acc",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_9220053eb5b0fc0b3e0b9acc",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_9220053eb5b0fc0b3e0b9acc",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_e260410bb3dce432e50b844b",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_e260410bb3dce432e50b844b",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_e260410bb3dce432e50b844b",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_e260410bb3dce432e50b844b",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_a63da64b6c0a8ce7f8965499",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_a63da64b6c0a8ce7f8965499",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_a63da64b6c0a8ce7f8965499",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_a63da64b6c0a8ce7f8965499",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_2cad21ad93ed2415ed74bc90",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_2cad21ad93ed2415ed74bc90",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_2cad21ad93ed2415ed74bc90",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_2cad21ad93ed2415ed74bc90",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_05e276e3efe6bc844755b6f7",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_05e276e3efe6bc844755b6f7",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_05e276e3efe6bc844755b6f7",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_05e276e3efe6bc844755b6f7",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_4e450719fe2bcf8c5f913d21",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_4e450719fe2bcf8c5f913d21",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_4e450719fe2bcf8c5f913d21",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_4e450719fe2bcf8c5f913d21",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_7a743f190aa3ff285d5459a7",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_7a743f190aa3ff285d5459a7",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_7a743f190aa3ff285d5459a7",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_7a743f190aa3ff285d5459a7",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_ed032d62503e0aad6ac4170e",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_ed032d62503e0aad6ac4170e",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_ed032d62503e0aad6ac4170e",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_ed032d62503e0aad6ac4170e",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_7e185205d74560b84ee1fb26",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_7e185205d74560b84ee1fb26",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_7e185205d74560b84ee1fb26",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_7e185205d74560b84ee1fb26",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_23fdf617431620cbf57f8ef8",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_23fdf617431620cbf57f8ef8",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_23fdf617431620cbf57f8ef8",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_23fdf617431620cbf57f8ef8",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_385193a3769d72ad838e5120",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_385193a3769d72ad838e5120",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_385193a3769d72ad838e5120",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_385193a3769d72ad838e5120",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_74111e5873ddb10777b06e57",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_74111e5873ddb10777b06e57",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_74111e5873ddb10777b06e57",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_74111e5873ddb10777b06e57",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_4e7f391c6ad799d1bfcd5148",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_4e7f391c6ad799d1bfcd5148",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_4e7f391c6ad799d1bfcd5148",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_4e7f391c6ad799d1bfcd5148",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_2229bcefe457a17653348f0f",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_2229bcefe457a17653348f0f",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_2229bcefe457a17653348f0f",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_2229bcefe457a17653348f0f",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_b6d2b57d146b689cb5e33fbc",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_b6d2b57d146b689cb5e33fbc",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_b6d2b57d146b689cb5e33fbc",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_b6d2b57d146b689cb5e33fbc",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_65364919e20be8bfcd02cae5",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_65364919e20be8bfcd02cae5",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_65364919e20be8bfcd02cae5",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_65364919e20be8bfcd02cae5",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_00abbc655b795539235d19f0",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_00abbc655b795539235d19f0",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_00abbc655b795539235d19f0",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_00abbc655b795539235d19f0",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_f576ace271c25d8a96d25821",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_f576ace271c25d8a96d25821",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_f576ace271c25d8a96d25821",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_f576ace271c25d8a96d25821",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_c1bb838784839d8b15e1e5a1",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_c1bb838784839d8b15e1e5a1",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_c1bb838784839d8b15e1e5a1",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_c1bb838784839d8b15e1e5a1",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_6e9b8dd790b54512903a8e38",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_6e9b8dd790b54512903a8e38",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_6e9b8dd790b54512903a8e38",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_6e9b8dd790b54512903a8e38",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_9df042d2f8eef05f54adb4dd",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_9df042d2f8eef05f54adb4dd",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_9df042d2f8eef05f54adb4dd",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_9df042d2f8eef05f54adb4dd",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_eab0a0dce79d35c1c6de8379",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_eab0a0dce79d35c1c6de8379",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_eab0a0dce79d35c1c6de8379",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_eab0a0dce79d35c1c6de8379",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_0dbd19b9c87d2c45fd12152b",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_0dbd19b9c87d2c45fd12152b",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_0dbd19b9c87d2c45fd12152b",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_0dbd19b9c87d2c45fd12152b",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_61212c475b25beddb9634f38",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_61212c475b25beddb9634f38",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_61212c475b25beddb9634f38",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_61212c475b25beddb9634f38",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_a74d05c975f702ea1f9037e6",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_a74d05c975f702ea1f9037e6",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_a74d05c975f702ea1f9037e6",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_a74d05c975f702ea1f9037e6",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_1b90029f3938be95a16e6464",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_1b90029f3938be95a16e6464",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_1b90029f3938be95a16e6464",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_1b90029f3938be95a16e6464",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_d550fea24278852541462934",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_d550fea24278852541462934",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_d550fea24278852541462934",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_d550fea24278852541462934",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_97554e96e5ec2b8549c8b395",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_97554e96e5ec2b8549c8b395",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_97554e96e5ec2b8549c8b395",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_97554e96e5ec2b8549c8b395",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_88af6d7d4f99eebfa5a56c43",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_88af6d7d4f99eebfa5a56c43",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_88af6d7d4f99eebfa5a56c43",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_88af6d7d4f99eebfa5a56c43",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_e7a855cd47e90aeafcd7966d",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_e7a855cd47e90aeafcd7966d",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_e7a855cd47e90aeafcd7966d",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_e7a855cd47e90aeafcd7966d",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_84003220582b75460b0e417b",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_84003220582b75460b0e417b",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_84003220582b75460b0e417b",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_84003220582b75460b0e417b",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_e182930b90dc3814999cbbd1",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_e182930b90dc3814999cbbd1",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_e182930b90dc3814999cbbd1",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_e182930b90dc3814999cbbd1",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_50e2f9c7740dceeba9ecd300",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_50e2f9c7740dceeba9ecd300",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_50e2f9c7740dceeba9ecd300",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_50e2f9c7740dceeba9ecd300",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_7437dbac8f3b3c8bc63217f8",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_7437dbac8f3b3c8bc63217f8",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_7437dbac8f3b3c8bc63217f8",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_7437dbac8f3b3c8bc63217f8",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_0fbfa6638ecac9b84267d5a3",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_0fbfa6638ecac9b84267d5a3",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_0fbfa6638ecac9b84267d5a3",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_0fbfa6638ecac9b84267d5a3",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_e5566e07073ce275412e93a4",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_e5566e07073ce275412e93a4",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_e5566e07073ce275412e93a4",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_e5566e07073ce275412e93a4",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_c1ec5fbc6a3dde76c47d7f13",
+          "metadata": "returns/rankings/peer comparisons",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_c1ec5fbc6a3dde76c47d7f13",
+          "metadata": "category_info/tax helper",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_c1ec5fbc6a3dde76c47d7f13",
+          "metadata": "historical nfo_risk",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_c1ec5fbc6a3dde76c47d7f13",
+          "metadata": "manager/contact metadata",
+          "reason": "excluded_research_metadata",
+          "eligible_evidence": false
+        },
+        {
+          "source_id": "snapshot_f79ebad2718041a3980ce19f",
+          "reason": "discovery_or_reference_only",
+          "eligible_evidence": false
+        },
+        {
+          "publisher_source_id": "src_84d814e0dbbc",
+          "url": "https://cms.mutualfundssahihai.com/sites/default/files/2025-08/KYC-Infographic.pdf",
+          "sha256": "dfdb277c6d638bd0a419ad14bb9e90bf3d39815aa1df820c3b47b979f93d9afc",
+          "reason": "ocr_required_unreviewed_infographic",
+          "eligible_evidence": false
+        },
+        {
+          "id": "passage_0bccb68411722c2a77ec30d9",
+          "source_id": "snapshot_c2471d2410eb968a07e9f5ba",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_71b23439012160696cca46dc",
+          "source_id": "snapshot_c2471d2410eb968a07e9f5ba",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_0e6fb246a861d7299b01a13d",
+          "source_id": "snapshot_c2471d2410eb968a07e9f5ba",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_3abc126282d0c436ce9d79b7",
+          "source_id": "snapshot_2c8121a515c1322cde43402b",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_0dd8fb7115b279fbfe069566",
+          "source_id": "snapshot_2c8121a515c1322cde43402b",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_f721c67e63ee9ba7703a6460",
+          "source_id": "snapshot_2c8121a515c1322cde43402b",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_89d4febc4e5e3278b30e0caa",
+          "source_id": "snapshot_2c8121a515c1322cde43402b",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_a593e6155854e534e4f4de62",
+          "source_id": "snapshot_2c8121a515c1322cde43402b",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_6544295166af471cba901db1",
+          "source_id": "snapshot_4a04a7621ea9cef94073c8ef",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_e8aa221255bcafb90c83a307",
+          "source_id": "snapshot_a9339b00c6201ec40c6cc916",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_3c410903e1fb3d362bf44ef6",
+          "source_id": "snapshot_a9339b00c6201ec40c6cc916",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_e7d0a2969546c4b373a69732",
+          "source_id": "snapshot_a9339b00c6201ec40c6cc916",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_3fef9f1318f7715781342963",
+          "source_id": "snapshot_a9339b00c6201ec40c6cc916",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_c54042f7a6667ff6b17beaab",
+          "source_id": "snapshot_4af1f7bbfaccc25f650d4d19",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_81ae72db61c4738c0e8b0aeb",
+          "source_id": "snapshot_4af1f7bbfaccc25f650d4d19",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_f6a73f163934ac2d9dae84d4",
+          "source_id": "snapshot_58b8699855934ec0f1261324",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_0b198169966d486d8c10265d",
+          "source_id": "snapshot_58b8699855934ec0f1261324",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_3f94553cfb17febbe9e8b65c",
+          "source_id": "snapshot_58b8699855934ec0f1261324",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_09c2dc07f42ea2526a5d3778",
+          "source_id": "snapshot_93c5a7909bc3ea05703a3f6a",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_d8f4254d6ec536c3d22e362e",
+          "source_id": "snapshot_93c5a7909bc3ea05703a3f6a",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_43fb674511bd291264f98eee",
+          "source_id": "snapshot_93c5a7909bc3ea05703a3f6a",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_24bdc262f056a655fad8bfa1",
+          "source_id": "snapshot_ceb905be5f47891f2cb0df1a",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_6c50108759e3cf4a32ba0580",
+          "source_id": "snapshot_ceb905be5f47891f2cb0df1a",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_af1bdb157d76d4fb124c0bc9",
+          "source_id": "snapshot_ceb905be5f47891f2cb0df1a",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_85bb4f9bd3ffece0c1aae111",
+          "source_id": "snapshot_ceb905be5f47891f2cb0df1a",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_0942161fde0e888ac41726d4",
+          "source_id": "snapshot_ceb905be5f47891f2cb0df1a",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_f31064763d85b28a21a1e38c",
+          "source_id": "snapshot_e65180c2aafcd66cbe4aafc0",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_f7eed962d81bde3feb590943",
+          "source_id": "snapshot_e65180c2aafcd66cbe4aafc0",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_cfba05a36c6b1b131452d0ae",
+          "source_id": "snapshot_e65180c2aafcd66cbe4aafc0",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_379f9964f07f662589286f67",
+          "source_id": "snapshot_cf5eabc975378b9f97cb8c2e",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_181d2db5f28f67ea7a7b85bd",
+          "source_id": "snapshot_cf5eabc975378b9f97cb8c2e",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_77d6b5a94f9ec8a730c1e620",
+          "source_id": "snapshot_cf5eabc975378b9f97cb8c2e",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_8c1b32bcd3f6fbbcf87abcb2",
+          "source_id": "snapshot_cf5eabc975378b9f97cb8c2e",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_6a38245e3397381374638d4a",
+          "source_id": "snapshot_cf5eabc975378b9f97cb8c2e",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_8bab0f94eb9168cff6e46cfa",
+          "source_id": "snapshot_cf5eabc975378b9f97cb8c2e",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_36d572a80b2d7de04fffffeb",
+          "source_id": "snapshot_8cea326f49f768b55849ae71",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_1fe243f987e683181b16e78f",
+          "source_id": "snapshot_8cea326f49f768b55849ae71",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_9d14e18e50a6a1329e1b832f",
+          "source_id": "snapshot_5b5fda2ef2b78c61005b013b",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_9621453f75d80b39cd9a56a5",
+          "source_id": "snapshot_5b5fda2ef2b78c61005b013b",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_a62babf258b6f5bdfd359177",
+          "source_id": "snapshot_5b5fda2ef2b78c61005b013b",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_cb0744bed12ecf62c23e5f9d",
+          "source_id": "snapshot_5b5fda2ef2b78c61005b013b",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_d566845d379144f944256aad",
+          "source_id": "snapshot_4feae6fd1a9d02fd7097b8ec",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_b3ef4a9a43fc6a7ab3986ce4",
+          "source_id": "snapshot_4feae6fd1a9d02fd7097b8ec",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_88e2e17df28d5542b7be2ef7",
+          "source_id": "snapshot_4feae6fd1a9d02fd7097b8ec",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_e751a051aa1a4b780f3a81cf",
+          "source_id": "snapshot_4feae6fd1a9d02fd7097b8ec",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_7ec5e26fb5606634a078e966",
+          "source_id": "snapshot_8baf7564982962a527348472",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_9d4d8e9da65a4df37d99cb2c",
+          "source_id": "snapshot_8baf7564982962a527348472",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_6bd045c08460dee7e77deaa5",
+          "source_id": "snapshot_9dc801f3b2d1877afc61a6c1",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_cd75e090b7a80c54987a5121",
+          "source_id": "snapshot_9dc801f3b2d1877afc61a6c1",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_381fef3416acf877562641b1",
+          "source_id": "snapshot_9dc801f3b2d1877afc61a6c1",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_0dcabb0b65128dd03e73f208",
+          "source_id": "snapshot_9dc801f3b2d1877afc61a6c1",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_31a621b4464d1e2c1cd2f2bb",
+          "source_id": "snapshot_9dc801f3b2d1877afc61a6c1",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_1e25c58fa6b71a6aa395ccc7",
+          "source_id": "snapshot_19a15076829785e32065e2eb",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_eca647ffb8752ae8eac6dbd6",
+          "source_id": "snapshot_19a15076829785e32065e2eb",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_ede288697cd44b66a91bcf49",
+          "source_id": "snapshot_9421a1325d90d54867ede5b6",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_933167059fc7b89eff58e2e5",
+          "source_id": "snapshot_9421a1325d90d54867ede5b6",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_9da1a34c3738bdc518aa99d0",
+          "source_id": "snapshot_9421a1325d90d54867ede5b6",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_f3ecfe85338ed199b6698eb9",
+          "source_id": "snapshot_9421a1325d90d54867ede5b6",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_91df135a81126e059b4d42a0",
+          "source_id": "snapshot_9421a1325d90d54867ede5b6",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_463f5c68101527b6d4e0b5d0",
+          "source_id": "snapshot_9421a1325d90d54867ede5b6",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_7a30e1b318a522711205afc4",
+          "source_id": "snapshot_9c7e0a623d29659d8c7401e6",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_8271e055831cffc72f25d2ec",
+          "source_id": "snapshot_9c7e0a623d29659d8c7401e6",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_8b969ddb2bbdc68f7d939bcc",
+          "source_id": "snapshot_9c7e0a623d29659d8c7401e6",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_f783430b62c8aeba74f20971",
+          "source_id": "snapshot_9c7e0a623d29659d8c7401e6",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_324bd3b442d2a20f84158b95",
+          "source_id": "snapshot_d2aa3d80c51744e1c36bdc09",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_812af34447e8405e3d4fb6b3",
+          "source_id": "snapshot_d2aa3d80c51744e1c36bdc09",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_8e8b29e6ba4a28ee4760cab9",
+          "source_id": "snapshot_d2aa3d80c51744e1c36bdc09",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_ec4c6ed792690a5ebb42eebc",
+          "source_id": "snapshot_d2aa3d80c51744e1c36bdc09",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_0111d93c24b73d96b72fbc0f",
+          "source_id": "snapshot_d2aa3d80c51744e1c36bdc09",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_9a9928e444c2453463ef5d8b",
+          "source_id": "snapshot_a7933ded6402aa04a7fe4c22",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_7d0e96567468e97def1b1957",
+          "source_id": "snapshot_a7933ded6402aa04a7fe4c22",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_912c31dbb19e08aad59933d0",
+          "source_id": "snapshot_a7933ded6402aa04a7fe4c22",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_f9830c1e2e980f22c59c8f6a",
+          "source_id": "snapshot_a7933ded6402aa04a7fe4c22",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_205290c2a774a0414d8c27f3",
+          "source_id": "snapshot_9477b776042bff27be1dd215",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_7a0123abcc8a5345431f5c15",
+          "source_id": "snapshot_9477b776042bff27be1dd215",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_c1bbc3560fc8d5ba2096a018",
+          "source_id": "snapshot_9477b776042bff27be1dd215",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_8eeccb454fd99d95418f601f",
+          "source_id": "snapshot_9477b776042bff27be1dd215",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_661d696d6a38e98d8dbb0440",
+          "source_id": "snapshot_9477b776042bff27be1dd215",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_ecd21ab71e01c579a7ef2b1b",
+          "source_id": "snapshot_9477b776042bff27be1dd215",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_3f7c10f8eadc873b7274f4bd",
+          "source_id": "snapshot_01e8c99bfb0f70be6ec2844e",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_73a7fabe26bc0536a178b3d2",
+          "source_id": "snapshot_8bb49081a6ef628cd10b89a3",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_c4756e0c4e647537991cc584",
+          "source_id": "snapshot_8bb49081a6ef628cd10b89a3",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_1da2c00287f511b071335875",
+          "source_id": "snapshot_8bb49081a6ef628cd10b89a3",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_1de2f643a3e3e4a4dec3bdf7",
+          "source_id": "snapshot_8bb49081a6ef628cd10b89a3",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_7743ba48c959cbc14be6ee21",
+          "source_id": "snapshot_8bb49081a6ef628cd10b89a3",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_59eb8728f32d3f345a778adb",
+          "source_id": "snapshot_8bb49081a6ef628cd10b89a3",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_9c5c3ca249ca10a8dc1ddea2",
+          "source_id": "snapshot_98bbdd1dcfd673c796cb8647",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_5eddb68d8c9bdf2bb3e7e392",
+          "source_id": "snapshot_98bbdd1dcfd673c796cb8647",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_17c72a8c4528d9cf39f7bb59",
+          "source_id": "snapshot_495be186096e549a3353712a",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_0bfa23c8c809e953af9162db",
+          "source_id": "snapshot_495be186096e549a3353712a",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_f571d0ede1000b337a70b057",
+          "source_id": "snapshot_97a0de45bec79abe2a962bd1",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_45804efdccca4b1086ca8d07",
+          "source_id": "snapshot_97a0de45bec79abe2a962bd1",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_2564d3c7f26cb1baa314e80c",
+          "source_id": "snapshot_97a0de45bec79abe2a962bd1",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_9b1efe2c57970e3362076c86",
+          "source_id": "snapshot_97a0de45bec79abe2a962bd1",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_80afe2ecaa441ed3fdf1a33b",
+          "source_id": "snapshot_3d800284f6f137e093b1bef4",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_86c8fb04235f1c6d51356ecd",
+          "source_id": "snapshot_3d800284f6f137e093b1bef4",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_1a4e40018190c65250f4f126",
+          "source_id": "snapshot_3d800284f6f137e093b1bef4",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_87661368e09500ef7ba4e06f",
+          "source_id": "snapshot_3d800284f6f137e093b1bef4",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_4582ff31a1ea3d030e3b3ca6",
+          "source_id": "snapshot_3d800284f6f137e093b1bef4",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_4c433f1e44702627bddcb27f",
+          "source_id": "snapshot_3d800284f6f137e093b1bef4",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_434d673386eb627142eaa4fb",
+          "source_id": "snapshot_3d800284f6f137e093b1bef4",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_65dd4b983eed86ce3929394b",
+          "source_id": "snapshot_05fed6ae0b5da19dea98fa97",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_81c0c2bf6abf022c3cffc8d8",
+          "source_id": "snapshot_05fed6ae0b5da19dea98fa97",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_c783a2952ba704ac0a29c6c1",
+          "source_id": "snapshot_1e8b0328f9417b97f87032f8",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_fede79a55bc42646e0e9ba5b",
+          "source_id": "snapshot_1e8b0328f9417b97f87032f8",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_f990185e025c385a4c2e37a2",
+          "source_id": "snapshot_1e8b0328f9417b97f87032f8",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_c277d48579c5937ee42a6934",
+          "source_id": "snapshot_1e8b0328f9417b97f87032f8",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_ce58c555b00e5da86f62c970",
+          "source_id": "snapshot_1e8b0328f9417b97f87032f8",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_905ee6aa446cded7ee2ae2b9",
+          "source_id": "snapshot_1e8b0328f9417b97f87032f8",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_8cc8cd37eb6ec04cd1b51ad9",
+          "source_id": "snapshot_1e8b0328f9417b97f87032f8",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_21158e5604d1c1bfa28444e1",
+          "source_id": "snapshot_1e8b0328f9417b97f87032f8",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_8678ec678936f9096f256f17",
+          "source_id": "snapshot_1e8b0328f9417b97f87032f8",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_28e66e68372f6e14cbcd813b",
+          "source_id": "snapshot_ae9532afd94ebd2f12e57931",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_a12425e065af6d26cd66d658",
+          "source_id": "snapshot_bdb4d4218968189982a65125",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_3fb862f13a5d56b53fa34711",
+          "source_id": "snapshot_f4d377cfe95b83e6fd14c02e",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_8fb759b3c6806ceb7327f7ec",
+          "source_id": "snapshot_90bd3db7348434c2ae6a14ea",
+          "reason": "privacy_filter"
+        },
+        {
+          "id": "passage_ffcd4c92a303ed0a8ac852b6",
+          "source_id": "snapshot_b376a9257384e10d524329bd",
+          "reason": "privacy_filter"
+        }
+      ],
+      "conflicts": [
+        {
+          "scheme_id": "groww-small-cap-fund-direct-growth",
+          "field": "exit_load",
+          "fact_ids": [
+            "fact_d804032acd6ad6c25fd76bca",
+            "fact_2d8dcd13db45e6d0d7489496"
+          ],
+          "reason": "snapshot_terms_need_version_review",
+          "resolution": "pending"
+        },
+        {
+          "scheme_id": "groww-multicap-fund-direct-growth",
+          "field": "exit_load",
+          "fact_ids": [
+            "fact_7d7f1410d1db3e9464f69914",
+            "fact_57b782b3ff6b14094cb170f6"
+          ],
+          "reason": "snapshot_terms_need_version_review",
+          "resolution": "pending"
+        },
+        {
+          "scheme_id": "groww-large-cap-fund-direct-growth",
+          "field": "exit_load",
+          "fact_ids": [
+            "fact_8352f4421569d2282b4da1fa",
+            "fact_5c6fb5730966cd53c090efd9"
+          ],
+          "reason": "snapshot_terms_need_version_review",
+          "resolution": "pending"
+        },
+        {
+          "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+          "field": "lock_in",
+          "fact_ids": [
+            "fact_0768c14710a14ddedf814d3d",
+            "fact_2942c36fbc9be69de918f05f"
+          ],
+          "reason": "snapshot_terms_need_version_review",
+          "resolution": "pending"
+        },
+        {
+          "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+          "field": "exit_load",
+          "fact_ids": [
+            "fact_de70f2b3594a15d8eaafe90f",
+            "fact_226b3bd5accd6c5657a516ae"
+          ],
+          "reason": "snapshot_terms_need_version_review",
+          "resolution": "pending"
+        },
+        {
+          "scheme_id": "groww-overnight-fund-direct-growth",
+          "field": "exit_load",
+          "fact_ids": [
+            "fact_3c8e57a9ac825d7f24e6fc6f",
+            "fact_283d48ed54766e8d8fc233e4"
+          ],
+          "reason": "snapshot_terms_need_version_review",
+          "resolution": "pending"
+        },
+        {
+          "scheme_id": "groww-short-term-fund-direct-growth",
+          "field": "exit_load",
+          "fact_ids": [
+            "fact_9fc66793b3cbf2e2647f1acf",
+            "fact_c4a3935f4ad0d436fc9e1639"
+          ],
+          "reason": "snapshot_terms_need_version_review",
+          "resolution": "pending"
+        },
+        {
+          "scheme_id": "groww-dynamic-term-fund-direct-growth",
+          "field": "exit_load",
+          "fact_ids": [
+            "fact_a2b2b04f032ee56447a91803",
+            "fact_74edeb77ddb79e3d6a32b6cf"
+          ],
+          "reason": "snapshot_terms_need_version_review",
+          "resolution": "pending"
+        },
+        {
+          "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+          "field": "exit_load",
+          "fact_ids": [
+            "fact_8739a1bd461a4fa145928262",
+            "fact_8f0cbc8fa8b84baca0a3994f"
+          ],
+          "reason": "snapshot_terms_need_version_review",
+          "resolution": "pending"
+        },
+        {
+          "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+          "field": "exit_load",
+          "fact_ids": [
+            "fact_68e107be039eceabcac61e63",
+            "fact_b024eab04bc72415e6b11292"
+          ],
+          "reason": "snapshot_terms_need_version_review",
+          "resolution": "pending"
+        },
+        {
+          "scheme_id": "groww-silver-etf-fof-direct-growth",
+          "field": "exit_load",
+          "fact_ids": [
+            "fact_290e2357181a47793c13c66c",
+            "fact_da1e395683264d3eb97d0372"
+          ],
+          "reason": "snapshot_terms_need_version_review",
+          "resolution": "pending"
+        },
+        {
+          "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+          "field": "exit_load",
+          "fact_ids": [
+            "fact_113a3131f35d739171857def",
+            "fact_98a9f545d2ba6f143cdb43ea"
+          ],
+          "reason": "snapshot_terms_need_version_review",
+          "resolution": "pending"
+        }
+      ],
+      "model_calls": 0
+    }
+  },
+  "activation": {
+    "active": "corpus-3cae080834abc4726051f8d480a59a91818468de59f91c74c6a5b2336327f75f",
+    "build_hash": "3cae080834abc4726051f8d480a59a91818468de59f91c74c6a5b2336327f75f"
+  },
+  "acceptance": {
+    "typed_checks": [
+      {
+        "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_c23bcd983d00634c57d38562"
+      },
+      {
+        "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_867f015522f6433fd4a2bc7e"
+      },
+      {
+        "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_f8f4c7968909082c48f74ddc"
+      },
+      {
+        "scheme_id": "groww-arbitrage-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_13214693d1b983277d9eaf05"
+      },
+      {
+        "scheme_id": "groww-arbitrage-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_368f1b1b411e6de6561e2517"
+      },
+      {
+        "scheme_id": "groww-arbitrage-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_903e80be3a4b71e0556966b7"
+      },
+      {
+        "scheme_id": "groww-dynamic-term-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_41fa63c36689434c8318e7d0"
+      },
+      {
+        "scheme_id": "groww-dynamic-term-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_b74fa573ffcb74bbd3c3733e"
+      },
+      {
+        "scheme_id": "groww-dynamic-term-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_4478f5e35a8f6daca4d37b9c"
+      },
+      {
+        "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_0f5ba996a0d8a559a08f00ef"
+      },
+      {
+        "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_5622fffab48334f022717783"
+      },
+      {
+        "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_a313c09714fbd541a4858df4"
+      },
+      {
+        "scheme_id": "groww-large-cap-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_a911130c2e7eed44af71eb2a"
+      },
+      {
+        "scheme_id": "groww-large-cap-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_fcb9e4c13793e0b2a15b7ce5"
+      },
+      {
+        "scheme_id": "groww-large-cap-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_008386cb407153df3f016db0"
+      },
+      {
+        "scheme_id": "groww-liquid-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_ace32f81079b56f06cadc1f8"
+      },
+      {
+        "scheme_id": "groww-liquid-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_1b4aee5e34de66f09b7e76ae"
+      },
+      {
+        "scheme_id": "groww-liquid-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_65c8012a3c6d6b346e85bb81"
+      },
+      {
+        "scheme_id": "groww-multicap-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_9d1c8e0f4564cff8762066b5"
+      },
+      {
+        "scheme_id": "groww-multicap-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_1bd990d607a8502c429ef5bf"
+      },
+      {
+        "scheme_id": "groww-multicap-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_d2acbbb396a2f75b7956093b"
+      },
+      {
+        "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_69efb8bc7f072d9b346cd9fe"
+      },
+      {
+        "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_843a26244db0082e948bf074"
+      },
+      {
+        "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_e70edea3a3a61e34e5bb586a"
+      },
+      {
+        "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_e09dd361e114a5915c6e5dbf"
+      },
+      {
+        "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_682bc13ac414245f49b96868"
+      },
+      {
+        "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_5a88409757e86544005b15e5"
+      },
+      {
+        "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_4e36038ade0d036a27a2603c"
+      },
+      {
+        "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_8754399bf3bea423a9d26e8e"
+      },
+      {
+        "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_e37ef3aeb83aa9629ea730a7"
+      },
+      {
+        "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_baa8cf53175366c7611a9562"
+      },
+      {
+        "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_847f7eb325554511ed3c03ba"
+      },
+      {
+        "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_4b3c88b2b7b9db819d353bc2"
+      },
+      {
+        "scheme_id": "groww-overnight-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_b123060c0a487f0487fc0cd6"
+      },
+      {
+        "scheme_id": "groww-overnight-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_8296c9636504dda23baa2aee"
+      },
+      {
+        "scheme_id": "groww-overnight-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_a85bdad3c103f35ba85ec740"
+      },
+      {
+        "scheme_id": "groww-short-term-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_d136d1bfa5b43ad00a578b31"
+      },
+      {
+        "scheme_id": "groww-short-term-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_e5ebd0c17928a850c7e8fad9"
+      },
+      {
+        "scheme_id": "groww-short-term-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_67234f100b04a04491a62522"
+      },
+      {
+        "scheme_id": "groww-silver-etf-fof-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_5df56cc7f15d60a1c9a2eb69"
+      },
+      {
+        "scheme_id": "groww-silver-etf-fof-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_c2f9494db976747ed09ae497"
+      },
+      {
+        "scheme_id": "groww-silver-etf-fof-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_949efbc43908456adae95f7e"
+      },
+      {
+        "scheme_id": "groww-small-cap-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_e81f79283afdfee96029268f"
+      },
+      {
+        "scheme_id": "groww-small-cap-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_dfee78ff1ef33327826c5401"
+      },
+      {
+        "scheme_id": "groww-small-cap-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_06ed0725a2edca4f06c07e9a"
+      },
+      {
+        "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_a62bd4abc7fdc78b37dc66db"
+      },
+      {
+        "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_17f9af449c57f9eeb1e94d91"
+      },
+      {
+        "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_932d4d2bcf4f06d045db142b"
+      },
+      {
+        "scheme_id": "hdfc-defence-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_a167a909c3e186eb1ddf63f3"
+      },
+      {
+        "scheme_id": "hdfc-defence-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_ab07a1b67556cf44d2380160"
+      },
+      {
+        "scheme_id": "hdfc-defence-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_4a1fc0580ddcaa7e9575a3d5"
+      },
+      {
+        "scheme_id": "hdfc-equity-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_6808bd5a97aac69faf1803fc"
+      },
+      {
+        "scheme_id": "hdfc-equity-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_8929130efdb44d3a1951ffa8"
+      },
+      {
+        "scheme_id": "hdfc-equity-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_6722c9d8aa924f747ff02fd6"
+      },
+      {
+        "scheme_id": "hdfc-focused-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_10e474dbb2ff4b843c4a6707"
+      },
+      {
+        "scheme_id": "hdfc-focused-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_bd9de2a6b15229dde3627f6a"
+      },
+      {
+        "scheme_id": "hdfc-focused-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_a2a35fa0d9b36fca1867cc24"
+      },
+      {
+        "scheme_id": "hdfc-innovation-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_36dcdbdedf65a4822453c387"
+      },
+      {
+        "scheme_id": "hdfc-innovation-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_b020e153c7f3d68e3dd0abae"
+      },
+      {
+        "scheme_id": "hdfc-innovation-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_01f5bde8a849e085c614d135"
+      },
+      {
+        "scheme_id": "hdfc-large-cap-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_8b43b926a511374e25295b82"
+      },
+      {
+        "scheme_id": "hdfc-large-cap-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_a02c35ec29f09d15673328f3"
+      },
+      {
+        "scheme_id": "hdfc-large-cap-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_f7a9f3a810792529d7f1edfa"
+      },
+      {
+        "scheme_id": "hdfc-liquid-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_7146522a956d836530222698"
+      },
+      {
+        "scheme_id": "hdfc-liquid-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_73554496111429a2360c83ff"
+      },
+      {
+        "scheme_id": "hdfc-liquid-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_aefe5e66500de8c818c3e2c7"
+      },
+      {
+        "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_814f8fe3bce3286d81af8070"
+      },
+      {
+        "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_7d6554d2d849b5d2857bcdba"
+      },
+      {
+        "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_f3135ff92427147c165ebf1a"
+      },
+      {
+        "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_f249393e0edfa221c11e73fc"
+      },
+      {
+        "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_4e52567728453dc9daf0faaf"
+      },
+      {
+        "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_0f93dcfbf9bb6e5f1bdcbb50"
+      },
+      {
+        "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_6e4d50d3ca6a848f65afdf23"
+      },
+      {
+        "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_281a9ca2c7f80539028801c2"
+      },
+      {
+        "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_c1a2900e02e0c524e36758b6"
+      },
+      {
+        "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_a450269c1eed7ae9114d77ae"
+      },
+      {
+        "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_3233de359bf313c469b295b8"
+      },
+      {
+        "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_6b70f8bc5690e65ba38a5a94"
+      },
+      {
+        "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_0ee24f0b67f8c19ec0968f51"
+      },
+      {
+        "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_e257d07f3afd96a9528c43d1"
+      },
+      {
+        "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_85e9a61336fe628897f52c4f"
+      },
+      {
+        "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_61e1023c6de2757cd62d5e45"
+      },
+      {
+        "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_53bac8464e1525e124287c00"
+      },
+      {
+        "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_5ce60dae2fda66650e2fbcca"
+      },
+      {
+        "scheme_id": "hdfc-small-cap-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_32c928b072af295867723839"
+      },
+      {
+        "scheme_id": "hdfc-small-cap-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_3b9514511e6060243cd8d918"
+      },
+      {
+        "scheme_id": "hdfc-small-cap-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_9af60a0d52d9f16bb9d9afc0"
+      },
+      {
+        "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+        "field": "nav",
+        "status": "answered",
+        "source_id": "fact_2617353dfe002bc7ae716ba1"
+      },
+      {
+        "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+        "field": "ber",
+        "status": "answered",
+        "source_id": "fact_a35356e8415564060fae80e7"
+      },
+      {
+        "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+        "field": "ter",
+        "status": "answered",
+        "source_id": "fact_87a28c93a7047182f80652a5"
+      }
+    ],
+    "procedure": {
+      "status": "answered",
+      "source_id": "passage_39d75f6d4ff10dbd597fbb83"
+    },
+    "excluded_term": {
+      "status": "needs_review",
+      "reply_withheld": true
+    },
+    "scope": "real official corpus, deterministic services, isolated labelled questions; no live model"
+  },
+  "code_hashes": {
+    "scripts/admit_p1_corpus.py": "a268d535f64dd48d0f9a5d6fcba465a9ac4ce3dce6e5afd29a220387770d56fc",
+    "backend/src/investorpulse/__init__.py": "79e5223f69dd74b9bc0d87d5d3e57f762109e123393864337636d4e064ac9c29",
+    "backend/src/investorpulse/api.py": "e5c42be71d0031548968e8513fe2e8ba3a26a64bb3cd3a04b22b0c0d12d92261",
+    "backend/src/investorpulse/config.py": "5a42960b311d12e565470af7d8d198f29a62648a3cc0c5442f80c60be52faa0b",
+    "backend/src/investorpulse/corpus.py": "2b803e61bb03c38952999bfd5c12e7b0e6721a493fb3527f04a1a6aad7e78478",
+    "backend/src/investorpulse/corpus_versions.py": "5572011d07098dc135312964e362bca700525fc53b1d1d14a0391d02ca3745e5",
+    "backend/src/investorpulse/domain.py": "a4496019c19e8623270fb146d668ea17aa9627d348d24a4a060cfb4de6618c79",
+    "backend/src/investorpulse/main.py": "8c94cf1525f9b66c7f0f4a7869505ed7c74156f1361d08478528f7cb5205e277",
+    "backend/src/investorpulse/privacy.py": "1d892bcf9e91c5ee9a5ba94d1b2645402c6429ceac2e8502d74be4abdd13bd4a",
+    "backend/src/investorpulse/questions.py": "cbd209de6d9b064f6df51e2f01a8b265100f780b164ae18d4d168c7fe11c4d15",
+    "backend/src/investorpulse/serve.py": "7cbd863da4f58e9ac253978c74730ec909e6379022246fc89e4ea08bc856b362",
+    "backend/src/investorpulse/store.py": "fd7ea7f558b37c2acc1fdcc257dd5c31f6dfe25039ebfb8389302b57da7887aa",
+    "backend/src/investorpulse/weekly.py": "238d90bbabf5cda9f55e87de5740b5e23a115fd9253e863572b74d237fef8fa8"
+  },
+  "model_calls": 0,
+  "feedback_imports": 0,
+  "external_writes": 0
+}

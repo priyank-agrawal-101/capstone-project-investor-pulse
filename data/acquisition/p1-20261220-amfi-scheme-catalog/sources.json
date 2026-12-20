@@ -1,0 +1,28 @@
+[
+  {
+    "source_id": "src_1bf772b25ad7",
+    "url": "https://portal.amfiindia.com/DownloadSchemeData_Po.aspx?mf=0",
+    "checked_at": "2026-12-20T15:59:57.498181+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://portal.amfiindia.com/DownloadSchemeData_Po.aspx?mf=0",
+    "content_type": "text/csv",
+    "last_modified": null,
+    "bytes": 4156943,
+    "sha256": "55f08c617def0cd7262776e6538d2736e3684b2dd2512943b7c137d362c8df3d",
+    "elapsed_ms": 4014,
+    "redirects": [],
+    "kind": "official_scheme_catalog",
+    "authority": "AMFI",
+    "role": "discovery",
+    "discovered_from": "https://www.amfiindia.com/distributor-quick-access/downloads",
+    "extractor_version": "p1.acquire.v1",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "p1-20261220-amfi-scheme-catalog:src_1bf772b25ad7",
+    "snapshot_path": "data/acquisition/p1-20261220-amfi-scheme-catalog/snapshots/55f08c617def0cd7262776e6538d2736e3684b2dd2512943b7c137d362c8df3d.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "title": "None",
+    "extraction_status": "catalog_captured"
+  }
+]

@@ -1,0 +1,1258 @@
+[
+  {
+    "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "reviewable": 1
+      },
+      "lock_in": {
+        "gap": 1
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 1
+      },
+      "minimum_sip": {
+        "reviewable": 1
+      },
+      "nav": {
+        "reviewable": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [],
+    "primary_corroboration_gap": "HDFC primary documents unavailable; prior access denial preserved",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "hdfc-equity-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "reviewable": 1
+      },
+      "lock_in": {
+        "gap": 1
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 1
+      },
+      "minimum_sip": {
+        "reviewable": 1
+      },
+      "nav": {
+        "reviewable": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [],
+    "primary_corroboration_gap": "HDFC primary documents unavailable; prior access denial preserved",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "hdfc-defence-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "reviewable": 1
+      },
+      "lock_in": {
+        "gap": 1
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "gap": 1
+      },
+      "minimum_sip": {
+        "reviewable": 1
+      },
+      "nav": {
+        "reviewable": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [],
+    "primary_corroboration_gap": "HDFC primary documents unavailable; prior access denial preserved",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "reviewable": 1
+      },
+      "lock_in": {
+        "gap": 1
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 1
+      },
+      "minimum_sip": {
+        "reviewable": 1
+      },
+      "nav": {
+        "reviewable": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [],
+    "primary_corroboration_gap": "HDFC primary documents unavailable; prior access denial preserved",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "reviewable": 1
+      },
+      "lock_in": {
+        "gap": 1
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 1
+      },
+      "minimum_sip": {
+        "reviewable": 1
+      },
+      "nav": {
+        "reviewable": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [],
+    "primary_corroboration_gap": "HDFC primary documents unavailable; prior access denial preserved",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "hdfc-small-cap-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "reviewable": 1
+      },
+      "lock_in": {
+        "gap": 1
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 1
+      },
+      "minimum_sip": {
+        "reviewable": 1
+      },
+      "nav": {
+        "reviewable": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [],
+    "primary_corroboration_gap": "HDFC primary documents unavailable; prior access denial preserved",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "reviewable": 1
+      },
+      "lock_in": {
+        "gap": 1
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1
+      },
+      "minimum_application": {
+        "quarantined": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 1
+      },
+      "minimum_sip": {
+        "reviewable": 1
+      },
+      "nav": {
+        "reviewable": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [],
+    "primary_corroboration_gap": "HDFC primary documents unavailable; prior access denial preserved",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "reviewable": 1
+      },
+      "lock_in": {
+        "gap": 1
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 1
+      },
+      "minimum_sip": {
+        "reviewable": 1
+      },
+      "nav": {
+        "reviewable": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [],
+    "primary_corroboration_gap": "HDFC primary documents unavailable; prior access denial preserved",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "reviewable": 1
+      },
+      "lock_in": {
+        "gap": 1
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 1
+      },
+      "minimum_sip": {
+        "reviewable": 1
+      },
+      "nav": {
+        "reviewable": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [],
+    "primary_corroboration_gap": "HDFC primary documents unavailable; prior access denial preserved",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "hdfc-innovation-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "reviewable": 1
+      },
+      "lock_in": {
+        "gap": 1
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1
+      },
+      "minimum_application": {
+        "quarantined": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 1
+      },
+      "minimum_sip": {
+        "reviewable": 1
+      },
+      "nav": {
+        "gap": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [],
+    "primary_corroboration_gap": "HDFC primary documents unavailable; prior access denial preserved",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "hdfc-focused-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "reviewable": 1
+      },
+      "lock_in": {
+        "gap": 1
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 1
+      },
+      "minimum_sip": {
+        "reviewable": 1
+      },
+      "nav": {
+        "reviewable": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [],
+    "primary_corroboration_gap": "HDFC primary documents unavailable; prior access denial preserved",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "reviewable": 1
+      },
+      "lock_in": {
+        "gap": 1
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 1
+      },
+      "minimum_sip": {
+        "reviewable": 1
+      },
+      "nav": {
+        "reviewable": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [],
+    "primary_corroboration_gap": "HDFC primary documents unavailable; prior access denial preserved",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "reviewable": 1
+      },
+      "lock_in": {
+        "gap": 1
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 1
+      },
+      "minimum_sip": {
+        "reviewable": 1
+      },
+      "nav": {
+        "reviewable": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [],
+    "primary_corroboration_gap": "HDFC primary documents unavailable; prior access denial preserved",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "hdfc-large-cap-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "reviewable": 1
+      },
+      "lock_in": {
+        "gap": 1
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 1
+      },
+      "minimum_sip": {
+        "reviewable": 1
+      },
+      "nav": {
+        "reviewable": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [],
+    "primary_corroboration_gap": "HDFC primary documents unavailable; prior access denial preserved",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "hdfc-liquid-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "quarantined": 1
+      },
+      "lock_in": {
+        "gap": 1
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 1
+      },
+      "minimum_sip": {
+        "reviewable": 1
+      },
+      "nav": {
+        "reviewable": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [],
+    "primary_corroboration_gap": "HDFC primary documents unavailable; prior access denial preserved",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-small-cap-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "quarantined": 2
+      },
+      "lock_in": {
+        "gap": 2
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 2
+      },
+      "minimum_sip": {
+        "reviewable": 2
+      },
+      "nav": {
+        "gap": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [
+      "snapshot_c2471d2410eb968a07e9f5ba",
+      "snapshot_2c8121a515c1322cde43402b",
+      "snapshot_ae9532afd94ebd2f12e57931",
+      "snapshot_bdb4d4218968189982a65125",
+      "snapshot_f4d377cfe95b83e6fd14c02e"
+    ],
+    "primary_corroboration_gap": null,
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-multicap-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "quarantined": 2
+      },
+      "lock_in": {
+        "gap": 2
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 2
+      },
+      "minimum_sip": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "nav": {
+        "gap": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [
+      "snapshot_4a04a7621ea9cef94073c8ef",
+      "snapshot_ae9532afd94ebd2f12e57931",
+      "snapshot_bdb4d4218968189982a65125",
+      "snapshot_f4d377cfe95b83e6fd14c02e"
+    ],
+    "primary_corroboration_gap": null,
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-large-cap-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "quarantined": 2
+      },
+      "lock_in": {
+        "gap": 2
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 2
+      },
+      "minimum_sip": {
+        "reviewable": 2
+      },
+      "nav": {
+        "gap": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [
+      "snapshot_4af1f7bbfaccc25f650d4d19",
+      "snapshot_58b8699855934ec0f1261324",
+      "snapshot_ae9532afd94ebd2f12e57931"
+    ],
+    "primary_corroboration_gap": null,
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "reviewable": 2
+      },
+      "lock_in": {
+        "quarantined": 2
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 2
+      },
+      "minimum_sip": {
+        "reviewable": 2
+      },
+      "nav": {
+        "gap": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [
+      "snapshot_93c5a7909bc3ea05703a3f6a",
+      "snapshot_ceb905be5f47891f2cb0df1a",
+      "snapshot_ae9532afd94ebd2f12e57931"
+    ],
+    "primary_corroboration_gap": null,
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "quarantined": 2
+      },
+      "lock_in": {
+        "gap": 2
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 2
+      },
+      "minimum_sip": {
+        "reviewable": 2
+      },
+      "nav": {
+        "gap": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [
+      "snapshot_e65180c2aafcd66cbe4aafc0",
+      "snapshot_cf5eabc975378b9f97cb8c2e",
+      "snapshot_ae9532afd94ebd2f12e57931"
+    ],
+    "primary_corroboration_gap": null,
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-arbitrage-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "reviewable": 1
+      },
+      "lock_in": {
+        "gap": 1
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 1
+      },
+      "minimum_sip": {
+        "reviewable": 1
+      },
+      "nav": {
+        "gap": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [
+      "snapshot_8cea326f49f768b55849ae71",
+      "snapshot_5b5fda2ef2b78c61005b013b",
+      "snapshot_2aac898198649c08e9afac02",
+      "snapshot_93babafceed420e660a6c15c",
+      "snapshot_ae9532afd94ebd2f12e57931"
+    ],
+    "primary_corroboration_gap": null,
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-liquid-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "quarantined": 3,
+        "reviewable": 1
+      },
+      "lock_in": {
+        "gap": 2
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 2
+      },
+      "minimum_sip": {
+        "reviewable": 2
+      },
+      "nav": {
+        "gap": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [
+      "snapshot_25ea23ca3d9c72991a8fe877",
+      "snapshot_4feae6fd1a9d02fd7097b8ec",
+      "snapshot_19eec9d62179675709d1a767"
+    ],
+    "primary_corroboration_gap": null,
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-overnight-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "quarantined": 2
+      },
+      "lock_in": {
+        "gap": 2
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 2
+      },
+      "minimum_sip": {
+        "reviewable": 2
+      },
+      "nav": {
+        "gap": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [
+      "snapshot_8baf7564982962a527348472",
+      "snapshot_9dc801f3b2d1877afc61a6c1"
+    ],
+    "primary_corroboration_gap": null,
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-short-term-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "quarantined": 2
+      },
+      "lock_in": {
+        "gap": 2
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 2
+      },
+      "minimum_sip": {
+        "reviewable": 2
+      },
+      "nav": {
+        "gap": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [
+      "snapshot_19a15076829785e32065e2eb",
+      "snapshot_9421a1325d90d54867ede5b6"
+    ],
+    "primary_corroboration_gap": null,
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-dynamic-term-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "quarantined": 2
+      },
+      "lock_in": {
+        "gap": 2
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 2
+      },
+      "minimum_sip": {
+        "reviewable": 2
+      },
+      "nav": {
+        "gap": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [
+      "snapshot_9c7e0a623d29659d8c7401e6",
+      "snapshot_d2aa3d80c51744e1c36bdc09"
+    ],
+    "primary_corroboration_gap": null,
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "quarantined": 2
+      },
+      "lock_in": {
+        "gap": 2
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 2
+      },
+      "minimum_sip": {
+        "reviewable": 2
+      },
+      "nav": {
+        "gap": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [
+      "snapshot_a7933ded6402aa04a7fe4c22",
+      "snapshot_9477b776042bff27be1dd215"
+    ],
+    "primary_corroboration_gap": null,
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "quarantined": 2
+      },
+      "lock_in": {
+        "gap": 2
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 2
+      },
+      "minimum_sip": {
+        "reviewable": 2
+      },
+      "nav": {
+        "gap": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [
+      "snapshot_01e8c99bfb0f70be6ec2844e",
+      "snapshot_8bb49081a6ef628cd10b89a3"
+    ],
+    "primary_corroboration_gap": null,
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "reviewable": 1
+      },
+      "lock_in": {
+        "gap": 1
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 1
+      },
+      "minimum_sip": {
+        "reviewable": 1
+      },
+      "nav": {
+        "gap": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [
+      "snapshot_98bbdd1dcfd673c796cb8647",
+      "snapshot_495be186096e549a3353712a"
+    ],
+    "primary_corroboration_gap": null,
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-silver-etf-fof-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "quarantined": 2
+      },
+      "lock_in": {
+        "gap": 2
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 2
+      },
+      "minimum_sip": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "nav": {
+        "gap": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [
+      "snapshot_97a0de45bec79abe2a962bd1",
+      "snapshot_3d800284f6f137e093b1bef4"
+    ],
+    "primary_corroboration_gap": null,
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+    "identity": "unique_code_isin_plan",
+    "fields": {
+      "ber": {
+        "reviewable": 1
+      },
+      "exit_load": {
+        "quarantined": 2
+      },
+      "lock_in": {
+        "gap": 2
+      },
+      "lumpsum_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "minimum_application": {
+        "reviewable": 1
+      },
+      "minimum_lumpsum": {
+        "reviewable": 2
+      },
+      "minimum_sip": {
+        "reviewable": 2
+      },
+      "nav": {
+        "gap": 1
+      },
+      "sip_allowed": {
+        "reviewable": 1,
+        "gap": 1
+      },
+      "ter": {
+        "reviewable": 1
+      }
+    },
+    "primary_document_sources": [
+      "snapshot_05fed6ae0b5da19dea98fa97",
+      "snapshot_1e8b0328f9417b97f87032f8"
+    ],
+    "primary_corroboration_gap": null,
+    "admission": "pending"
+  }
+]

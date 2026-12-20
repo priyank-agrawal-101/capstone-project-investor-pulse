@@ -1,0 +1,397 @@
+{
+  "checked_at": "2026-12-20T12:01:22.491022+00:00",
+  "sources": [
+    {
+      "source_id": "src_9054a8c8d81b",
+      "url": "https://www.amfiindia.com/api/populate-te-rdata-revised?MF_ID=9&Month=12-2026&strCat=-1&strType=-1&excel=true",
+      "checked_at": "2026-12-20T12:01:22.491022+00:00",
+      "status": "fetched",
+      "http_status": 200,
+      "resolved_url": "https://www.amfiindia.com/api/populate-te-rdata-revised?MF_ID=9&Month=12-2026&strCat=-1&strType=-1&excel=true",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "bytes": 143908,
+      "sha256": "e58342595d5bfb21088a9b0d96b6cbb9422d04fba2c34b9399899e3a508e5d5b",
+      "elapsed_ms": 1203,
+      "kind": "expense_disclosure",
+      "authority": "AMFI",
+      "role": "facts",
+      "citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "extraction_status": "expense_rows_extracted",
+      "row_count": 1916
+    },
+    {
+      "source_id": "src_30905c1f7a5e",
+      "url": "https://www.amfiindia.com/api/populate-te-rdata-revised?MF_ID=63&Month=12-2026&strCat=-1&strType=-1&excel=true",
+      "checked_at": "2026-12-20T12:01:22.491022+00:00",
+      "status": "fetched",
+      "http_status": 200,
+      "resolved_url": "https://www.amfiindia.com/api/populate-te-rdata-revised?MF_ID=63&Month=12-2026&strCat=-1&strType=-1&excel=true",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "bytes": 81397,
+      "sha256": "359a438fb26d76e52a71fde42e8caa1c72296a96028e676353a973979b613a2d",
+      "elapsed_ms": 2248,
+      "kind": "expense_disclosure",
+      "authority": "AMFI",
+      "role": "facts",
+      "citation_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "extraction_status": "expense_rows_extracted",
+      "row_count": 1066
+    },
+    {
+      "source_id": "src_e5dd30f37dc7",
+      "url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "checked_at": "2026-12-20T12:01:22.491022+00:00",
+      "status": "fetched",
+      "http_status": 200,
+      "resolved_url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 199793,
+      "sha256": "8b88d685ecf737498e3701e377e5bcd130f29181c42be94ce02e29f382777394",
+      "elapsed_ms": 663,
+      "kind": "official_expense_definition",
+      "authority": "AMFI",
+      "role": "facts",
+      "title": "Total Expense Ratio (TER) of Mutual Fund Schemes",
+      "extraction_status": "text_extracted",
+      "source_effective_date": null
+    },
+    {
+      "source_id": "src_b9bdced35979",
+      "url": "https://amfiindia.com/investor-corner/knowledge-center/Expense-Ratio.html",
+      "checked_at": "2026-12-20T12:01:22.491022+00:00",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "elapsed_ms": 486,
+      "kind": "legacy_definition_probe",
+      "authority": "AMFI",
+      "role": "discovery"
+    },
+    {
+      "source_id": "src_169dc480d914",
+      "url": "https://groww.in/updates/groww-now-shows-base-expense-ratio-instead-of-total-expense-ratio",
+      "checked_at": "2026-12-20T12:01:22.491022+00:00",
+      "status": "fetched",
+      "http_status": 200,
+      "resolved_url": "https://groww.in/updates/groww-now-shows-base-expense-ratio-instead-of-total-expense-ratio",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 140339,
+      "sha256": "f39943e6f1d9f274e4036feca988b80e23a8eb87269bba365ff7ff818a49f322",
+      "elapsed_ms": 304,
+      "kind": "official_ber_update",
+      "authority": "Groww",
+      "role": "facts",
+      "title": "Groww Now Shows Base Expense Ratio (BER) Instead of Total Expense Ratio (TER): Here's What Changed and Why",
+      "extraction_status": "text_extracted",
+      "source_effective_date": "2026-10-01T11:17:15.000Z"
+    },
+    {
+      "source_id": "src_0dcc9914520b",
+      "url": "https://groww.in/help/mutual-funds/order/what-is-exit-load--71",
+      "checked_at": "2026-12-20T12:01:22.491022+00:00",
+      "status": "fetched",
+      "http_status": 200,
+      "resolved_url": "https://groww.in/help/mutual-funds/order/what-is-exit-load--71",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 113785,
+      "sha256": "831d2a60b9387d89790597e596d8f3ca99e16ff75062f00154fa7fc9bbc4b79f",
+      "elapsed_ms": 345,
+      "kind": "help_article",
+      "authority": "Groww",
+      "role": "facts",
+      "title": "What is exit load?",
+      "extraction_status": "text_extracted",
+      "source_effective_date": null
+    },
+    {
+      "source_id": "src_9453af4a3aed",
+      "url": "https://groww.in/help/mutual-funds/order/what-are-the-charges-applicable-for-redeeming--53",
+      "checked_at": "2026-12-20T12:01:22.491022+00:00",
+      "status": "fetched",
+      "http_status": 200,
+      "resolved_url": "https://groww.in/help/mutual-funds/order/what-are-the-charges-applicable-for-redeeming--53",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 114427,
+      "sha256": "dbf9b6202fd2276521696bfcc8bb0a0f4be5a5d7036c33db4d98813fd23bae73",
+      "elapsed_ms": 322,
+      "kind": "help_article",
+      "authority": "Groww",
+      "role": "facts",
+      "title": "What are the charges applicable for redeeming?",
+      "extraction_status": "text_extracted",
+      "source_effective_date": null
+    },
+    {
+      "source_id": "src_f1562adcc107",
+      "url": "https://groww.in/help/mutual-funds/searchable/what-are-the-charges-for-mutual-fund-investments--93",
+      "checked_at": "2026-12-20T12:01:22.491022+00:00",
+      "status": "fetched",
+      "http_status": 200,
+      "resolved_url": "https://groww.in/help/mutual-funds/searchable/what-are-the-charges-for-mutual-fund-investments--93",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 115661,
+      "sha256": "47ad217eda4b9a5f1b42fba05f07826f394e4556e7a3de601cdb68a569bb095d",
+      "elapsed_ms": 278,
+      "kind": "help_article",
+      "authority": "Groww",
+      "role": "facts",
+      "title": "What are the charges for mutual fund investments?",
+      "extraction_status": "text_extracted",
+      "source_effective_date": null
+    },
+    {
+      "source_id": "src_05ed12a0eb4e",
+      "url": "https://investor.sebi.gov.in/sebi_scores.html",
+      "checked_at": "2026-12-20T12:01:22.491022+00:00",
+      "status": "fetched",
+      "http_status": 200,
+      "resolved_url": "https://investor.sebi.gov.in/sebi_scores.html",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 22022,
+      "sha256": "f17b624bac216f99723c26eedc47a6da4054fa199777ca96f370e9db07adb22b",
+      "elapsed_ms": 339,
+      "kind": "official_grievance_education",
+      "authority": "SEBI",
+      "role": "facts",
+      "title": "SEBI SCORES",
+      "extraction_status": "text_extracted",
+      "source_effective_date": null
+    },
+    {
+      "source_id": "src_a3597967bb97",
+      "url": "https://scores.sebi.gov.in/",
+      "checked_at": "2026-12-20T12:01:22.491022+00:00",
+      "status": "fetched",
+      "http_status": 200,
+      "resolved_url": "https://scores.sebi.gov.in/",
+      "content_type": "text/html;charset=UTF-8",
+      "bytes": 119155,
+      "sha256": "f6eee775a93d1b3a711fa5f9539ebe9383083c96c91bc54e9589512c77a2d62e",
+      "elapsed_ms": 535,
+      "kind": "grievance_portal",
+      "authority": "SEBI",
+      "role": "facts",
+      "title": "Scores Home",
+      "extraction_status": "text_extracted",
+      "source_effective_date": null
+    },
+    {
+      "source_id": "src_5a3003c0ebb8",
+      "url": "https://www.sebi.gov.in/legal/circulars/feb-2026/categorization-and-rationalization-of-mutual-fund-schemes_99983.html",
+      "checked_at": "2026-12-20T12:01:22.491022+00:00",
+      "status": "fetched",
+      "http_status": 200,
+      "resolved_url": "https://www.sebi.gov.in/legal/circulars/feb-2026/categorization-and-rationalization-of-mutual-fund-schemes_99983.html",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 8147,
+      "sha256": "4814d980ae0500e0663a850685b7fc06d4aa6672a6c61861c108d212ea8fe55f",
+      "elapsed_ms": 342,
+      "kind": "official_category_index",
+      "authority": "SEBI",
+      "role": "facts",
+      "title": "Categorization and Rationalization of Mutual Fund Schemes",
+      "extraction_status": "text_extracted",
+      "source_effective_date": null
+    },
+    {
+      "source_id": "src_1d23791d2045",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1772079826878.pdf",
+      "checked_at": "2026-12-20T12:01:22.491022+00:00",
+      "status": "fetched",
+      "http_status": 200,
+      "resolved_url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1772079826878.pdf",
+      "content_type": "application/pdf",
+      "bytes": 4292705,
+      "sha256": "fd065b178d50f9576cec54cafdffc9a320fe531da6f414e8f40a9301978875d3",
+      "elapsed_ms": 4340,
+      "kind": "official_category_definitions",
+      "authority": "SEBI",
+      "role": "facts",
+      "extraction_status": "pdf_text_extracted",
+      "page_count": 23,
+      "title": "SEBI scheme categorization circular"
+    },
+    {
+      "source_id": "src_8fb3e66c8e6e",
+      "url": "https://amfiindia.com/investor-corner/knowledge-center/SEBI-categorization-of-mutual-fund-schemes.html",
+      "checked_at": "2026-12-20T12:01:22.491022+00:00",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "elapsed_ms": 485,
+      "kind": "legacy_category_probe",
+      "authority": "AMFI",
+      "role": "discovery"
+    }
+  ],
+  "records": [
+    {
+      "source_id": "src_e5dd30f37dc7",
+      "url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "checked_at": "2026-12-20T12:01:22.491022+00:00",
+      "title": "Total Expense Ratio (TER) of Mutual Fund Schemes",
+      "text": "Home / TER of MF Schemes Total Expense Ratio (TER) of Mutual Fund Schemes Financial Year Financial Year Month Month Fund Type Fund Type Category Category Mutual Fund Mutual Fund Go Disclaimer : Base Expense Ratio (BER) as per Regulation 66(7) of SEBI (Mutual Funds) Regulations, 2026\nBrokerage Cost as per Regulation 66(9) of SEBI (Mutual Funds) Regulations, 2026 .This represents annualized, cumulative daily average brokerage cost incurred on trades executed during the reference period *\nThe same shall be reset monthly and is intended to provide an indicative measure of brokerage cost\nTransaction cost incurred for the purpose of execution of trade as referred under Regulation 66(10) of SEBI (Mutual Funds) Regulations, 2026\nThis represents annualized, cumulative daily average transaction cost incurred on trades executed during the reference period *\nThe same shall be reset monthly and is intended to provide an indicative measure of transaction cost\nThis has two parts: GST on the Base TER; and Statutory charges such as STT, GST on brokerage and stamp duty incurred for trade execution\nThis represents annualized, cumulative daily average statutory cost incurred during the reference period *\nThe same shall be reset monthly and is intended to provide an indicative measure of statutory cost\nPercentages mentioned above are annualized\nBase Expense Ratio of direct plan shall have a lower expense ratio excluding distribution expenses, commission, etc., and no commission shall be paid from such plans\nReference period: For April of a financial year (Other than April 2026)- the reference period is April 1 to March 31 of the immediately preceding financial year\nFor months May to March, the reference period is April 1 of the current financial year up to the end of the month immediately preceding the month of disclosure."
+    },
+    {
+      "source_id": "src_169dc480d914",
+      "url": "https://groww.in/updates/groww-now-shows-base-expense-ratio-instead-of-total-expense-ratio",
+      "checked_at": "2026-12-20T12:01:22.491022+00:00",
+      "title": "Groww Now Shows Base Expense Ratio (BER) Instead of Total Expense Ratio (TER): Here's What Changed and Why",
+      "text": "If you've checked a mutual fund's details page on Groww recently, you may have noticed a change: the expense ratio number shown up front is now the Base Expense Ratio (BER), not the Total Expense Ratio (TER) you may be used to seeing.\nAn expense ratio is the cost a mutual fund scheme incurs to manage and operate the fund, shown as a percentage of its assets. It isn't deducted separately from your bank account - it's factored into the scheme's NAV, so the returns you see are already after accounting for it.\nTER = Base Expense Ratio (BER) + Brokerage cost + Transaction cost + Statutory levies (including GST)\nYou don't pay BER separately. As an investor, you bear the Total Expense Ratio (TER), which includes BER along with other applicable expenses, and this is already reflected in the mutual fund's NAV.\nNo separate deduction comes from your bank account; these expenses are accounted for when calculating the scheme's NAV. Broadly, a scheme's overall expense includes:",
+      "publisher_date": "2026-10-01T11:17:15.000Z"
+    },
+    {
+      "source_id": "src_0dcc9914520b",
+      "url": "https://groww.in/help/mutual-funds/order/what-is-exit-load--71",
+      "checked_at": "2026-12-20T12:01:22.491022+00:00",
+      "title": "What is exit load?",
+      "text": "Exit load is a fee payable to a mutual fund house for exiting a fund (fully or partially) before the completion of a specified period from the date of investment. An approximate value of your exit load amount (if applicable) is shown while placing the redeem order.",
+      "publisher_date": null,
+      "language": "EN",
+      "active": true,
+      "topic": "mutual-fund-charges"
+    },
+    {
+      "source_id": "src_9453af4a3aed",
+      "url": "https://groww.in/help/mutual-funds/order/what-are-the-charges-applicable-for-redeeming--53",
+      "checked_at": "2026-12-20T12:01:22.491022+00:00",
+      "title": "What are the charges applicable for redeeming?",
+      "text": "Groww charges ZERO fees for redeeming. However, the fund house may charge the following fees for redeeming: STT: Tax paid on the sale of equity-oriented mutual fund. STT is not charged when redeeming from a debt-oriented fund. Exit load: A fee payable to a mutual fund house for exiting a fund (fully or partially) before the completion of a specified period from the date of investment. An approximate value of your exit load amount will be shown if applicable when placing a redeem request.",
+      "publisher_date": null,
+      "language": "EN",
+      "active": true,
+      "topic": "mutual-fund-charges"
+    },
+    {
+      "source_id": "src_f1562adcc107",
+      "url": "https://groww.in/help/mutual-funds/searchable/what-are-the-charges-for-mutual-fund-investments--93",
+      "checked_at": "2026-12-20T12:01:22.491022+00:00",
+      "title": "What are the charges for mutual fund investments?",
+      "text": "Investing in mutual funds on Groww is free of charge . However, the Asset Management Company (AMC) may impose the following fees, which vary by fund type: Expense Ratio Exit Load Fees Stamp Duty Taxes Click the 'READ MORE' button below to learn about the fees and charges associated with mutual fund investing.\"",
+      "publisher_date": null,
+      "language": "EN",
+      "active": true,
+      "topic": "mutual-fund-charges"
+    },
+    {
+      "source_id": "src_05ed12a0eb4e",
+      "url": "https://investor.sebi.gov.in/sebi_scores.html",
+      "checked_at": "2026-12-20T12:01:22.491022+00:00",
+      "title": "SEBI SCORES",
+      "text": "Home Personal Finance and Investment Securities Market Investment Content SEBI SCORES SEBI SCORES: Empowering Investors with Swift Grievance Redressal Let us delve into Securities and Exchange Board of India’s (SEBI's) Complaints Redress System, known as SCORES. This platform has been instrumental in empowering investors by providing a streamlined process to address their grievances. What is SCORES? SCORES stands for SEBI Complaints Redress System. This is an online platform, launched by the SEBI to facilitate investors in lodging and tracking their complaints against listed companies, registered intermediaries, and other market participants. The primary objective of SCORES is ensuring transparency, speed and effective resolution of investor grievances Key Features of SCORES: User-Friendly Interface: Investors can easily register their complaints through the web portal or the mobile app. The platform is designed to be intuitive, so as to ensure even people with minimal technical expertise can navigate the portal effortlessly. Efficient Redressal Mechanism: SCORES ensures that complaints are forwarded to the concerned entity, which is mandated to resolve the issue within a stipulated timeframe. This mechanism promotes accountability and prompt resolution. Real-Time Tracking: Once a complaint is lodged, investors receive a unique registration number, allowing them to monitor the status and progress of their grievance on a real-time basis. Feedback System: After the resolution of a complaint, investors can provide their feedback on the redressal process, thereby helping SEBI enhance the platform's efficiency and user satisfaction. Introduction of SCORES 2.0: In April 2024, SEBI introduced an upgraded version of the platform, termed SCORES 2.0. This enhancement is aimed to bolster the efficiency and user-friendliness of investor grievance redressal in the securities market. The new version boasts several improvements: Reduced Resolution Time: The timeline for redressal of investor complaints has been reduced to 21 calendar days from 30 calendar days, expediting the overall grievance handling process. Auto-Routing of Complaints: Complaints are automatically directed to the relevant regulated entity, minimizing manual intervention and expediting the initial processing phase. Auto-Escalation Mechanism: If a complaint remains unresolved within the stipulated timeframe, the system automatically escalates the complaint to next higher authorities, promoting accountability and prompt action. Two-Level Review System: Investors can seek a first-level review from the designated bodies within 15 days from the date of receipt of the Action Taken Report (ATR) from the entity. If the investor is still unsatisfied with the reply of designated bodies, a second-level review can be sought by the investor from SEBI within 15 days from the date of receipt of the Action Taken Report (ATR) from the designated bodies. Integration with KYC Registration Agency Database: For seamless registration of investors on the SCORES platform, the platform has been integrated with database of KYC registration agency. This will ensure that investor details are fetched instantly post validation of PAN and mobile OTP. The new platform now offers a more user-friendly experience, making it easier for investors to lodge and track their complaints. How to Lodge a Complaint on SCORES: Registration: Visit the SCORES website and register as a new user by providing essential details like name, address, email, mobile number, and PAN. Lodging the Complaint: After registration, log in to your account and fill out the complaint form, specifying the nature of the grievance and the entity against which the complaint is being lodged. Supporting documents can be uploaded in PDF format (up to 2MB). Acknowledgment: Upon successful submission, a unique registration number is generated, which can be used to track the complaint's status Tracking and Resolution: Use the registration number to monitor the progress of your complaint. Once resolved, you can provide feedback on the process. Information Required for Registering on SCORES: For lodging a complaint on SCORES, the following Know Your Customer (KYC) information has to be mandatorily provided by complainants/complainants. Matters not treated as complaint in SCORES: Complaint not pertaining to investment in securities market Anonymous Complaints Incomplete or un-specific complaints Allegations without supporting documents Suggestions or seeking guidance/explanation Not satisfied with trading price of the shares of the companies, may be taken up on MI Portal Non-listing of shares of private offer, if there is any violation of securities lawsmay be taken up on MI Portal Complaints against a sick company where a moratorium order is passed in winding up / insolvency proceedings / companies under liquidation. Complaints against the companies where the name of company is struck off from Registrar of Companies (RoC) or a Vanishing Company as per list published by Ministry of Corporate Affairs (MCA). Complaints against companies, falling under the purview of other regulatory bodies viz. RBI, IRDAI, PFRDA, CCI, etc., or under the purview of other ministries viz., MCA, etc. Complaints relating to cases pending in a court or subject matter of quasi-judicial proceedings, disputes pending with Online Dispute Resolution mechanism under the aegis of Market Infrastructure Institutions etc. Disputes pending with Online Dispute Mechanism under the aegis of Market Infrastructure Institutions [as per SEBI master Circular SEBI/HO/OIAE/OIAE_IAD-A/P/CIR/2023/145 dated July 31, 2023] Complaints which are in the nature of market intelligence i.e., information given to SEBI regarding violation of any of the provisions of the securities laws. Such complaints can be lodged on https://miportal.sebi.gov.in. Timeline to lodge complaint on SCORES 2.0 The complainant has to lodge the complaint against the concerned entity on SCORES within a period of one year from the date of occurrence of the cause of action. If any complaint is filed on SCORES beyond the limitation period specified above, SEBI may reject such complaint Mobile Accessibility To enhance accessibility, SEBI has introduced the SEBISCORES mobile app, available on the Google Play Store. This app allows investors to lodge and track complaints on the go, ensuring that assistance is just a tap away. Conclusion: The SCORES platform exemplifies the organization's commitment to protecting the interest of the investor and maintaining market integrity. By leveraging technology, SEBI provided a transparent, efficient, and user-friendly grievance redressal system, ensuring that the investor concerns are addressed promptly and thereby fostering greater confidence in the securities market To know more about SCORES, you may call SEBI Toll-Free helpline numbers - [redacted] / [redacted] and to lodge a complaint, visit the SCORES website www.scores.sebi.gov.in Video - https://scores.sebi.gov.in/tutorial-video"
+    },
+    {
+      "source_id": "src_a3597967bb97",
+      "url": "https://scores.sebi.gov.in/",
+      "checked_at": "2026-12-20T12:01:22.491022+00:00",
+      "title": "Scores Home",
+      "text": "Scores Home Any Grievance sent through email to any of the SEBI e-mail addresses will not be attended to / entertained. Please lodge your grievance through this portal only. स्कोर्स सेबी की शिकायत निवारण प्रणाली आपकी शिकायतों के निवारण हेतु कारगर ऑनलाइन व्यवस्था हर निवेशक की ताक़त Scores SEBI Complaint Redressal System An Online System to facilate redressal of your grevances in effective way. HAR INVESTOR KI TAAQAT Announcements Welcome to the new version of SEBI Complaint Redress System. The old version of SCORES i.e. <a href=\"https://www.scores.gov.in/\" title=\"www.scores.gov.in\">www.scores.gov.in</a> has been closed with effect from March 28, 2024. Therefore, no complaint can be lodged on old SCORES. Kindly note that investors can check the status of their complaints lodged in old SCORES and pending as on March 28, 2024 in the old SCORES only. Listed Companies/ registered intermediaries/ Market Infrastructure Institutions who have investor complaints pending against them as on March 28, 2024 in the old SCORES may submit the Action Taken Report through old SCORES. For any technical assistance please send us an email on <b style=\"color: #455782;\">\"scoreshelp[at]sebi[dot]gov[dot]in\"</b> or call us at <b style=\"color: #455782;\">[redacted]/[redacted]/[redacted]</b> or you may contact SEBI tollfree number at <b style=\"color: #455782;\">[redacted] / [redacted]</b> <br>(Between 9:00 AM to 6:00 PM) Go to old website Continue How SCORES Works 1 Register on Scores Fetch details from KYC Registration Agency or fill the Registration Form 2 Lodge Complaint Select appropriate category of complaint, Nature of Complaint and Name of the SEBI regulated Entity (i.e. Listed Company/ Registered Intermediaries/ Market Infrastructure Institutions) 3 Track Status Track the status of complaint. Please note that automatic reminders are sent to entities for timely resolution of complaint. 4 Seek Review Two level review system- Seek Review of your complaint within 15 days from date of receipt of ATR from the Entity for First Level Review and 15 days of receipt from Designated Body for Second Level Review 5 Provide Feedback Provide Feedback on the redressal process and quality of disposal of complaint within 15 days of closure of complaint in order to improve the SCORES system About SCORES SCORES Overview “SCORES is an online grievance redressal facilitation platform provided by SEBI. Complainants can lodge grievances pertaining to securities market against SEBI regulated entities like listed companies, Registered Intermediaries and Market Infrastructure Institutions. Investors shall first take up their grievances for redressal with the entity concerned, through their designated persons/officials who handle issues relating to compliance and redressal of investor grievances. To know more about SCORES you may refer to FAQs or circular SEBI/HO/OIAE/IGRD/CIR/P/2023/156 dated September 20, 2023 on Redressal of investor grievances through the SEBI Complaint Redressal (SCORES) Platform and linking it to Online Dispute Resolution platform at <u> <a href = \"https://www.sebi.gov.in/legal/circulars/sep-2023/redressal-of-investor-grievances-through-the-sebi-complaint-redressal-scores-platform-and-linking-it-to-online-dispute-resolution-platform_77159.html\" target=\"_blank\" aria-label='Redressal of investor grievances through the SEBI complaint Redressal(SCORES)'>Redressal of investor grievances</a> </u> or any other circular issued in this regard from time to time.” Details of Total Complaints 20809 Total Complaints Registered In Current Financial Year 14829 Total Complaints Disposed In Current Financial Year 387922 Total Registered Investors on SCORES 5295 Total Complaints Registered In Current Month Important Website Links SEBI Investor Website PACL Refund Website SEBI Website Saarthi App Toll Free Number [redacted] , [redacted] Get the SEBI SCORES mobile app. You can also lodge your complaint through mobile app Download our app from Hidden"
+    },
+    {
+      "source_id": "src_5a3003c0ebb8",
+      "url": "https://www.sebi.gov.in/legal/circulars/feb-2026/categorization-and-rationalization-of-mutual-fund-schemes_99983.html",
+      "checked_at": "2026-12-20T12:01:22.491022+00:00",
+      "title": "Categorization and Rationalization of Mutual Fund Schemes",
+      "text": "Categorization and Rationalization of Mutual Fund Schemes Feb 26, 2026 | Circular No.: HO/24/13/[redacted]-IMD-RAC4/I/5764/2026 Categorization and Rationalization of Mutual Fund Schemes"
+    },
+    {
+      "source_id": "src_1d23791d2045",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1772079826878.pdf",
+      "checked_at": "2026-12-20T12:01:22.491022+00:00",
+      "pages": [
+        {
+          "pdf_page": 1,
+          "text": "Page 1 of 12 CIRCULAR HO/24/13/[redacted]-IMD-RAC4/I/5764/2026 February 26, 2026 To, All Mutual Funds All Asset Management Companies (AMCs) All Trustee Companies/ Board of Trustees of Mutual Funds Association of Mutual Funds in India (AMFI) Madam/ Sir, Subject: Categorization and Rationalization of Mutual Fund Schemes 1. SEBI vide circular no. SEBI/HO/IMD/DF3/CIR/P/2017/114 dated October 06, 2017, read with circular no. SEBI/HO/IMD/DF3/CIR/P/2020/228 dated November 06, 2020 issued directions regarding categorization and rationalization of Mutual Fund Schemes. The said circ ulars were consolidated as clause 2.6 of the chapter 2 of Master Circular for Mutual Funds dated June 27, 2024 (hereinafter referred as “Master Circular”). 2. To accommodate the continuously evolving landscape of mutual fund investments and the emergence of opportunities across various asset classes, Clause 2.6 of Chapter 2 of the Master Circular stands superseded as under: 2.6 Categories of Schemes, Scheme Characteristics and Type of Scheme (Uniform Description of Schemes): 2.6.1 The Schemes are broadly classified as under: A. Equity Scheme: Mutual Fund scheme predominantly investing in equity and equity related instruments; B. Debt Scheme: Mutual Fund scheme predominantly investing in debt and debt related instruments; C. Hybrid Scheme : Mutual Fund scheme investing in a mix of asset cl ass i.e. equity, debt, InvITs and commodities related instruments as permitted by SEBI."
+        },
+        {
+          "pdf_page": 2,
+          "text": "Page 2 of 12 D. Life Cycle Funds E. Other Schemes: i. Fund of Fund Schemes ii. Passive Schemes for e.g. Index Funds / ETFs 2.6.2 ‘Residual portion’ mentioned in the circular refers to the part of a scheme’s corpus not invested in its main, core asset classes as provided in the scheme characteristics. 2.6.3 The details of the scheme categories under each of the aforesaid groups along with their characteristics and uniform description are as under: A. Equity Schemes: Sr. No. Category of Schemes Scheme Characteristics Type of scheme (uniform description of scheme) 1 Multi Cap Fund Minimum investment in equity & equity related instruments - 75% of total assets in the following manner: a) Minimum investment in equity & equity related instruments of large cap companies - 25% of total assets; b) Minimum investment in equity & equity related instruments of mid cap companies - 25% of total assets; c) Minimum investment in equity & equity related instruments of small cap companies - 25% of total assets An open ended equity scheme investing across large cap, mid cap, small cap stocks 2 Large Cap Fund Minimum investment in equity & equity related instruments of large cap companies - 80% of total assets An open ended equity scheme predominantly investing in large cap stocks 3 Large & Mid Cap Fund Minimum investment in equity & equity related instruments of large cap companies - 35% of total assets Minimum investment in equity & equity related instruments of mid cap stocks- 35% of total assets An open ended equity scheme investing in both large cap and mid cap stocks."
+        },
+        {
+          "pdf_page": 3,
+          "text": "Page 3 of 12 4 Mid Cap Fund Minimum investment in equity & equity related instruments of mid cap companies - 65% of total assets An open ended equity scheme predominantly investing in mid cap stocks 5 Small cap Fund Minimum investment in equity & equity related instruments of small cap companies - 65% of total assets An open ended equity scheme predominantly investing in small cap stocks 6 Flexi Cap Fund Minimum Investment in equity & equity related instruments – 65% of total assets An open ended dynamic equity scheme investing across large cap, mid cap, small cap stocks 7 Dividend Yield Fund Scheme should predominantly invest in dividend yielding stocks. Minimum investment in equity & equity related instruments - 80% of total assets An open ended equity scheme predominantly investing in dividend yielding stocks 8 Value Fund Scheme should follow a value investment strategy. Minimum investment in equity & equity related instruments - 80% of total assets An open ended equity scheme following a value investment strategy 9 Contra Fund Scheme should follow a contrarian investment strategy. Minimum investment in equity & equity related instruments - 80% of total assets An open ended equity scheme following contrarian investment strategy 10 Focused Fund (No. of Stocks) A scheme focused on the number of stocks (maximum 30) Minimum investment in equity & equity related instruments - 80% of total assets An open ended equity scheme investing in maximum 30 stocks (mention where the scheme intends to focus, viz., multi cap, large cap, mid cap, small cap) 11 Sectoral Fund Minimum investment in equity & equity related instruments of a particular sector - 80% of total assets. An open ended equity scheme investing in __ sector (mention the specific sector) 12 Thematic Fund Minimum investment in equity & equity related instruments of a particular theme - 80% of total assets. An open ended equity scheme investing in __ theme (mention the specific theme)"
+        },
+        {
+          "pdf_page": 4,
+          "text": "Page 4 of 12 2.6.3.1 For definition of large cap, mid cap and small cap, clause 2.7 of Master Circular shall be referred. 2.6.3.2 For ESG Funds, para 3.11 of Master Circular shall be referred. 2.6.3.3 In the equity category schemes, Mutual Funds may invest residual portion in equity, money market instruments and other liquid instruments, gold and silver instruments as permitted by SEBI and in InvITs, subject to the ceilings laid out in MF regulations w ith respect to the respective asset class. 2.6.3.4 Mutual Funds shall be permitted to offer both Value and Contra funds subject to the condition that scheme portfolio overlap between the two schemes shall not be more than 50%. 2.6.3.5 For any scheme offering in sectoral/thematic equity category, Mutual Funds shall ensure that no more than 50% of the schemes portfolios would overlap with other equity schemes in sectoral/thematic category and other equity schemes categories except for large cap scheme. 2.6.3.6 The overlap condition shall be computed on a quarterly basis using the daily portfolio overlap values i.e. the average of daily portfolio overlap values over a quarter. Detailed methodology for computing portfolio overlap is provided at Annexure A to this circular. 2.6.3.7 Existing sectoral/thematic schemes shall ensure compliance w ith regard to portfolio overlap limits within 3 years from the date of this circular. Schemes unable to meet the portfolio overlap criteria after 3 years shall be mandatorily merged with other schemes as per applicable provisions. A theme may be a combination of two or more sectors. 13 ELSS – Tax Saver Fund Minimum investment in equity & equity related instruments - 80% of total assets An open ended scheme with attributes in accordance with Equity Linked Saving Scheme, 2005 notified by Ministry of Finance"
+        },
+        {
+          "pdf_page": 5,
+          "text": "Page 5 of 12 2.6.3.8 In order to realign the portfolio in terms of the limit as mentioned at 2.6.3.5 above, the following glide path may be adopted by mutual funds: Period Realignment expected Year 1 35% of the excess overlap Year 2 Additional 35% Year 3 Remaining 30% 2.6.3.9 Mutual Funds shall launch sectoral/thematic funds as per the list of sectors/themes as published and updated by AMFI in consultation with SEBI on half yearly basis. B. Debt Schemes Sr. No. Category of Schemes Scheme Characteristics Type of scheme (uniform description of scheme) 1 Overnight Fund** Investment in overnight securities having maturity of 1 day Overnight funds can deploy, not exceeding, 5% of the net assets of the scheme in G -secs and/or T -bills with a residual maturity of upto 30 days for the purpose of placing the same as margin and collateral for certain transactions. An open ended debt scheme investing in overnight securities 2 Liquid Fund $ ** Investment in only Debt and money market securities with maturity of upto 91 days An open ended liquid scheme 3 Ultra Short Term Fund Investment in Debt & Money Market instruments such that the Macaulay duration of the portfolio is between 3 months to 6 months An open ended ultra -short term debt scheme investing in instruments such that the Macaulay duration of the portfolio is between 3 months to 6 months 4 Ultra Short to Short Term Fund Investment in Debt & Money Market instruments such that the Macaulay duration of the portfolio is between 6 months to 12 months An open ended debt scheme investing in instruments such that the Macaulay duration of the portfolio is between 6 months to 12 months"
+        },
+        {
+          "pdf_page": 6,
+          "text": "Page 6 of 12 5 Money Market Fund Investment in Money Market instruments having maturity up to 1 year An open ended debt scheme investing in money market instruments 6 Short Term Fund Investment in Debt & Money Market instruments such that the Macaulay duration of the portfolio is between 1 year to 3 years An open ended short term debt scheme investing in instruments such that the Macaulay duration of the portfolio is between 1 year to 3 years 7 Medium Term Fund Investment in Debt & Money Market instruments such that the Macaulay duration of the portfolio is between 3 years to 4 years. Portfolio Macaulay duration under anticipated adverse situation is 1 year to 4 years An open ended medium term debt scheme investing in instruments such that the Macaulay duration of the portfolio is between 3 years to 4 years 8 Medium to Long Term Fund Investment in Debt & Money Market instruments such that the Macaulay duration of the portfolio is between 4 to 7 years. Portfolio Macaulay duration under anticipated adverse situation is 1 year to 7 years An open ended medium term debt scheme investing in instruments such that the Macaulay duration of the portfolio is between 4 years to 7 years 9 Long Term Fund Investment in Debt & Money Market Instruments such that the Macaulay duration of the portfolio is greater than 7 years An open ended debt scheme investing in instruments such that the Macaulay duration of the portfolio is greater than 7 years 10 Dynamic Term Fund Investment across duration An open ended dynamic debt scheme investing across duration. 11 Corporate Bond Fund Minimum investment in corporate bonds - 80% of total assets (only in AA+ and above rated corporate bonds) @ An open ended debt scheme predominantly investing in AA+ and above rated corporate bonds"
+        },
+        {
+          "pdf_page": 7,
+          "text": "Page 7 of 12 12 Credit Risk Fund Minimum investment in corporate bonds - 65% of total assets (only in AA and below rated corporate bonds) @ An open ended debt scheme predominantly investing in AA and below rated corporate bonds (excluding AA+ rated corporate bonds) 13 Banking and PSU Debt Fund Minimum investment in Debt instruments of banks, Public Sector Undertakings, Public Financial Institutions and Municipal Bonds - 80% of total assets @ An open ended debt scheme predominantly investing in Debt instruments of banks, Public Sector Undertakings, Public Financial Institutions and Municipal Bonds 14 Gilt Fund Minimum investment in G -secs- 80% of total assets (across maturity) An open ended debt scheme investing in government securities across maturity 15 10-year Constant Maturity Gilt Fund Minimum investment in G -secs- 80% of total assets such that the Macaulay duration of the portfolio is equal to 10 years An open ended debt scheme investing in government securities having a constant maturity of 10 years 16 Floating Interest Rate s Fund Minimum investment in floating rate instruments (including fixed rate instruments converted to floating rate exposures using swaps/derivatives)- 65% of total assets @ An open ended debt scheme predominantly investing in floating rate instruments (including fixed rate instruments converted to floating rate exposures using swaps/derivatives) 17 Sectoral Fund Minimum investment in debt & debt related instruments of a particular sector across duration (only in AA+ and above rated corporate bonds) - 80% of total assets. Sectoral Debt Funds may be launched in following sectors: Financial Services, Energy, Infrastructure, Housing, Real Estate. An open ended debt scheme investing in __ sector (mention the sector)"
+        },
+        {
+          "pdf_page": 8,
+          "text": "Page 8 of 12 **Provision as mentioned at Paragraph 8.4.5 of Master Circular shall be followed for Uniform cut-off timings for applicability of Net Asset Value in respect of Liquid Fund and Overnight Fund. $ All provisions mentioned at Paragraph 1.13, 8.4.2.1.c, 12.6 of Master Circular in respect of liquid schemes shall be applicable. Concept of Macaulay's Duration shall be explained in the scheme information document. It is clarified that Macaulay duration shall be mentioned at portfolio level. @ For asset allocation limits considering minimum liquid assets requirement, refer Paragraph 4.6 of Master Circular. For exclusion of investment in units of CDMDF from asset allocation limits, please refer Paragraph 2.10 of Master Circular. 2.6.3.10 With respect to the Medium Term Fund and Medium to Long Term Fund, the characteristics of the scheme shall remain the same under normal circumstances. However, the fund manager, in the interest of investors, may reduce the portfolio duration of the aforementioned schemes up to one year, in case he has a view on interest rate movements in light of anticipated adverse situation. The AMC shall be required to mention its asset allocation under such adverse situation in its scheme information documents. 2.6.3.11 Whenever the portfolio duration is reduced below the specified floors of 3 years and 4 years in respect of Medium Term Fund and Medium to Long Term Fund respectively, the AMC shall be required to record the reasons for the same with adequate justification and maintain the same for inspection. The written justifications sh all be placed before the Trustees in the subsequent Trustee meeting. Further, the Trustees shall also review the portfolio and report the same in their Half Yearly Trustee Report to SEBI. 2.6.3.12 Sectoral debt scheme shall be offered after ensuring that there is sufficient availability of investment grade paper in market for the sectors in which sectoral debt fund is offered by the respective AMC."
+        },
+        {
+          "pdf_page": 9,
+          "text": "Page 9 of 12 2.6.3.13 Sectoral exposure limits as outlined in clause 12.9.1 of the Master Circular shall not be applicable to the sectoral debt funds. 2.6.3.14 Mutual Funds may invest the residual portion of debt category schemes in InvITs except for Overnight Fund, Liquid Fund, Ultra -Short Duration Fund, Low Duration Fund and Money Market Fund, subject to the ceilings laid out in MF regulations. C. Hybrid Schemes Sr. No. Category of Schemes Scheme Characteristics Type of scheme (uniform description of scheme) 1 Conservative Hybrid Fund Investment in equity & equity related instruments - between 10% and 25% of total assets; Investment in Debt instruments - between 75% and 90% of total assets An open ended hybrid scheme investing predominantly in debt instruments 2 Balanced Hybrid Fund Equity & Equity related instruments - between 40% and 60% of total assets; Debt instruments - between 40% and 60% of total assets No Arbitrage would be permitted in this scheme An open ended balanced scheme investing only in equity and debt instruments . No Arbitrage is permitted in this scheme. 3 Aggressive Hybrid Fund Equity & Equity related instruments- between 65% and 80% of total assets; Debt instruments - between 20% 35% of total assets An open ended hybrid scheme investing predominantly in equity and equity related instruments 4 Dynamic Asset Allocation Fund Investment in equity/ debt that is managed dynamically An open ended dynamic asset allocation fund investing in debt and equity instruments only 5 Multi Asset Allocation Invests in at least three asset classes with a minimum allocation An open ended scheme"
+        },
+        {
+          "pdf_page": 10,
+          "text": "Page 10 of 12 of at least 10% each in all three asset classes investing in __ _ ,__ ,__ (mention the three different asset classes) 6 Arbitrage Fund Scheme following arbitrage strategy. Minimum investment in equity & equity related instruments - 65% of total assets. Asset allocation in case of defensive consideration shall be stated in the SID. Exposure in debt instruments shall be limited to government securities with maturity less than 1 year as well as repo of government bonds only. An open ended scheme investing in arbitrage opportunities. No investment in InvITs permitted. 7 Equity Savings Minimum investment in equity & equity related instruments - 65% of total assets. Net equity exposure- 15%-40% of total assets Minimum Investment in debt - 10% of total assets. Maximum Arbitrage exposure has to be stated in the SID. Minimum hedged & unhedged exposure to be stated in the SID. Asset Allocation under defensive considerations may also be stated in the Offer Document An open ended scheme investing in equity, arbitrage and debt 2.6.3.15 In the hybrid category schemes, Mutual Funds may invest residual portion in InvITs (except for arbitrage funds), ETCDs, Gold ETFs and S ilver ETFs, subject to the ceilings laid out in MF regulations w.r.t the respective asset class."
+        },
+        {
+          "pdf_page": 11,
+          "text": "Page 11 of 12 2.6.3.16 Solution Oriented Schemes: Solutions oriented scheme category is being discontinued w.e.f the date of the circular. Existing schemes in this category shall stop all subscriptions with immediate effect. Such schemes shall be merged with any other scheme having similar asset allocation and risk profile with prior approval from SEBI. 2.6.3.17 Foreign securities will not be treated as a separate asset class. D. Life Cycle Funds E. Other Schemes: Sr. No Category of Schemes Scheme Characteristics Type of scheme (uniform description of scheme) 1 Index Funds/ ETFs Minimum investment in securities of a particular index (which is being replicated/ tracked)- 95% of total assets An open ended scheme replicating/ tracking __ index 2 FoFs (Overseas/ Domestic) Minimum investment in the underlying fund - 95% of total assets An open ended fund of fund scheme investing in fund (mention the underlying funds) 2.6.4 For FoFs with multiple underlying, framework issued vide communication dated June 30, 2025 (Annexure C) to AMFI shall be referred. 2.6.5 For easy identification by investors, in order to bring uniformity in names of schemes for a particular category across Mutual Funds and to ensure that schemes remain “true- to-label”, the scheme name shall be the same as the scheme category. Words/ phrases that highlight/ emphasize only the return aspect of the scheme shall not be used in the name of the scheme. Sr. No Category of Schemes Scheme Characteristics Type of scheme (uniform description of scheme) 1 Life Cycle Funds Scheme following glide path strategy based investing acr oss various asset classes i.e. Equity, Debt, InvITs, ETCDs, Gold & Silver ETF. Detailed structure placed at Annexure B An open ended fund with attributes of pre - determined maturity and glide path for goal based investing."
+        },
+        {
+          "pdf_page": 12,
+          "text": "Page 12 of 12 Further, the ‘type of scheme’ (mentioned below the scheme name in the offer documents/ advertisements/ marketing material/etc.) should adhere to the description given in the third column of the tables, as applicable. 2.6.6 Clause 1.4.1 of the Master Circular stands deleted. 2.6.7 Pursuant to the issuance of this circular, t he nomenclature, investment objective, investment strategy, benchmark and other parameters of each scheme shall be suitably modified (wherever applicable) to bring it in line with the categories of schemes listed above. Such changes shall not be considered as fundamental attribute change. Existing schemes shall comply with the provisions of this circular within 6 months from its date of issuance. 2.6.8 Mutual Funds shall disclose category wise portfolio overlap levels i.e. equity scheme vs other equity schemes, debt scheme vs other debt schemes and hybrid vs other hybrid schemes. Such disclosure shall be published on AMC website for investor communication on a monthly basis. Detailed Methodology for computing portfolio overlap is provided at Annexure A to this circular. 3. This circular shall come into force with effect from the date of this circular. 4. This Circular is issued in exercise of the powers conferred by Section 11(1) of the Securities and Exchange Board of India Act, 1992 read with Chapter VI -C of the SEBI (Mutual Funds) Regulations 1996 to protect the interest of investors in securities and to promote the development of, and to regulate the securities market. 5. This Circular is available at www.sebi.gov.in under the link “Legal ->Circulars”. Yours sincerely, Anupma Chadha General Manager Investment Management Department [redacted] [redacted]"
+        },
+        {
+          "pdf_page": 13,
+          "text": "Annexure A Methodology for portfolio overlapping 1. Weightage of each scrip in a scheme shall be calculated as: Investment made in a particular scrip (ISIN) wise as percentage of AUM of the scheme. 2. Portfolio overlap shall be computed at the level of individual ISINs. Only common scrips held by both schemes shall be considered for overlap calculation, scrips not common to both schemes shall be assigned a weightage of zero. 3. For each common scrip, the minimum weightage between the two schemes shall be considered. 4. The overall portfolio overlap between the two schemes shall be the sum of such minimum weightages of all common scrips as indicated in the illustrative table below: Scrips Weightage of Scrip in Scheme A Weightage of Scrip in Scheme B Overlap Scrip P 10% 25% 10% Scrip Q 15% 30% 15% Scrip R 20% 10% 10% Scrip S 10% - 0 Scrip X - 25% 0 Scrip Y 25% 10% 10% Scrip Z 20% - 0 Total 100% 100% 45% 5. Accordingly, portfolio overlap shall be calculated using the following formula: Portfolio Overlap (%) =∑ min(𝑤𝑖𝐴, 𝑤𝑖𝐵) 𝑋 100𝑛𝑖=1 wiA - represents the weightage of the ith common security (ISIN) in Scheme A wiB - represents the weightage of the ith common security (ISIN) in Scheme B wi - Market value of security i Total AUM of the scheme"
+        },
+        {
+          "pdf_page": 14,
+          "text": "Annexure B Life Cycle Funds An open ended fund with a target date maturity following a glide path investing in a mix of asset classes i.e. Equity, Debt, InvITs, ETCDs, Gold & Silver ETF. 1. Mutual Fund may launch Life Cycle Funds with a minimum tenure of 5 years and a maximum tenure of 30 years. Such fund may be launched for tenures in multiple of 5 years and a maximum of 6 funds by a Mutual Fund can be active for subscription at any given point in time. Additionally, as each fund reaches less than 1 year to maturity, such fund may be merged with nearest maturity Life Cycle Fund with positive consent from the unitholders. 2. Asset Allocation for Life Cycle Funds to be followed in following manner: For Life Cycle Funds with maturity of 30 years Years to Maturity Investment in Equity (%) Investment in Debt (%) Investment in Gold/Silver ETFs/ETCDs/InvITs (%) 15-30 Years [redacted] 10-15 Years [redacted] 5-10 Years [redacted] 3-5 Years [redacted] 1-3 Years [redacted]** 0-10 < 1 Years [redacted]** 0-10 For Life Cycle Funds with maturity of 25 years Years to Maturity Investment in Equity (%) Investment in Debt (%) Investment in Gold/Silver ETFs/ ETCDs /InvITs (%) 15-25 Years [redacted] 10-15 Years [redacted] 5-10 Years [redacted] 3-5 Years [redacted] 1-3 Years [redacted]** 0-10 < 1 Years [redacted]** 0-10 For Life Cycle Funds with maturity of 20 years Years to Maturity Investment in Equity (%) Investment in Debt (%) Investment in Gold/Silver ETFs/ ETCDs /InvITs (%) 15-20 Years [redacted] 10-15 Years [redacted] 5-10 Years [redacted] 3-5 Years [redacted] 1-3 Years [redacted]** 0-10 < 1 Years [redacted]** 0-10"
+        },
+        {
+          "pdf_page": 15,
+          "text": "For Life Cycle Funds with maturity of 15 years Years to Maturity Investment in Equity (%) Investment in Debt (%) Investment in Gold/Silver ETFs/ ETCDs /InvITs (%) 10-15 Years [redacted] 5-10 Years [redacted] 3-5 Years [redacted] 1-3 Years [redacted]** 0-10 < 1 Years [redacted]** 0-10 For Life Cycle Funds with maturity of 10 years Years to Maturity Investment in Equity (%) Investment in Debt (%) Investment in Gold/Silver ETFs/ ETCDs /InvITs (%) 5-10 Years [redacted] 3-5 Years [redacted] 1-3 Years [redacted]** 0-10 < 1 Years [redacted]** 0-10 For Life Cycle Funds with maturity of 5 years Years to Maturity Investment in Equity (%) Investment in Debt (%) Investment in Gold/Silver ETFs/ ETCDs /InvITs (%) 3-5 Years [redacted] 1-3 Years [redacted]** 0-10 < 1 Years [redacted]** 0-10 ** Exposure in debt instruments shall be limited to AA & above rated instruments with residual maturity less than the target maturity of scheme. ETCDs shall be based only on Gold/Silver. For years to maturity less than 5 years, all Life Cycle Funds may take equity arbitrage exposure upto 50% in addition to the investment range specified for equity while ensuring that total investment in equity and equity related instruments remains within 65%- 75% in such schemes (as defined above). 3. In order to inculcate financial discipline, in life cycle funds, an exit load of 3% would be chargeable on any exit by an investor within one year of investment; an exit load of 2% within first two years of investment and 1% in the first three years of investment. 4. Life Cycle Funds shall follow benchmark framework as prescribed for Multi Asset Allocation Fund. 5. Life Cycle Funds shall include the maturity date in the nomenclature of the scheme, for e.g. Life Cycle Fund 2055, Life Cycle Fund 2045 etc."
+        },
+        {
+          "pdf_page": 16,
+          "text": "Annexure C Standardized Framework for Fund of Fund (FoF) Schemes Applicability- The captioned framework is applicable for all Fund of Fund Schemes having more than one underlying funds. CATEGORISATION OF FUND OF FUND SCHEMES (with multiple underlying Funds) AMCs may launch FOFs with multiple underlying funds under the following broad categories: S.no. Category of FOF Sub-Category Description 1. Equity oriented FOF (Domestic) Diversified FOF FOFs that invests in schemes which are based on varied market caps e.g. large-cap, mid-cap, Nifty 100, Nifty 50 etc are allowed under this sub-category and these underlying schemes should not be based on factors like momentum, volatility, etc. Sectoral /Thematic FOF FoF based on  a single sector; or  a single theme; or  Multi-sector. 2. Debt oriented FOF (Domestic) These FoFs shall invest in domestic debt oriented MF schemes based on  different categories of debt schemes as per paragraph 2.6 of Master Circular on Mutual Fund dated June 27, 2024; or  a single category of debt schemes as per paragraph 2.6 of Master Circular on Mutual Fund dated June 27, 2024. 3. Hybrid FoF(Domestic) Aggressive Hybrid FoF Investment in underlying Equity oriented schemes- 65% to 80%; Investment in underlying Debt oriented schemes - 20% to 35%. Conservative Hybrid FoF Investment in underlying Equity oriented schemes- 10% to 25%; Investment in underlying Debt oriented schemes - 75% to 90%. Income plus Arbitrage FOF Investment in underlying Debt oriented schemes – up to 65%. Balance investment in only arbitrage based underlying schemes. Dynamic Asset Allocation FoF Investment in equity / debt oriented schemes that are managed dynamically Multi Asset Allocation FoF Investment in Equity oriented schemes, Debt oriented schemes + Commodity based schemes* (and any other asset class based"
+        },
+        {
+          "pdf_page": 17,
+          "text": "scheme as permissible by SEBI from time to time), subject to minimum investment of 10% in each of the three categories of schemes. *currently only gold and silver based passive schemes are allowed to be launched under commodity based schemes. 4. Commodity based FoF(Domestic) Investment in commodity funds which invest in Gold and/or Silver or any other commodity that may be permitted by SEBI from time to time. 5. Overseas FoF1 Equity oriented FOF (Overseas) Country specific Equity FoF FOFs investing in overseas equity oriented schemes that provides exposure to the equity markets of a particular country Thematic/Sector based Equity FoF FOFs investing in overseas equity oriented schemes that are based on a single theme/sector Region specific Equity FoF2 FOFs investing in overseas equity oriented schemes that provides exposure to the equity markets of a particular region Debt oriented FOF (Overseas) Country specific Debt FoF FOFs investing in overseas debt oriented schemes that provides exposure to the debt markets of a particular country Region specific Debt FoF2 FOFs investing in overseas debt oriented schemes that provides exposure to the debt markets of a particular region 6. Domestic and Overseas FOF1 Diversified Equity FOF FOFs investing in domestic and overseas equity oriented schemes which should not be based on the factors like momentum, quality, etc. Minimum investment in underlying domestic and o verseas schemes should be at least 35% each. Sectoral /Thematic based Equity FOF FoF investing in domestic and overseas equity schemes based on  a single sector; or  a single theme; or  Multi-sector. Minimum investment in underlying domestic and overseas schemes should be at least 35% each. Debt oriented FOF FOFs investing in domestic and overseas debt oriented schemes. Minimum investment in underlying domestic and overseas schemes should be at least 35% each. Note:"
+        },
+        {
+          "pdf_page": 18,
+          "text": "1. W.r.t Overseas FoFs, the AMC to take into account certain parameters such as liquidity in such overseas funds, a certain threshold of collective AUM following the overseas indices of such overseas funds, compliance of such indices with portfolio concentration norms for passive indices etc. 2. List of regions for launch of Region specific FOFs is placed at Annexure I. Further, AMFI in consultation with SEBI may define additional list of “regions” for Region specific FOFs. 3. Minimum investment in FOF schemes -95% of total assets (in line with the categorisation circular). AMC has to ensure that t he remaining portion of the investment shall not be in contrast to the strategy of the scheme. 4. AMCs shall ensure that only those underlying overseas schemes are selected which have exposure in securities a s defined under Securities Contract (Regulation) Act, 1956 and other applicable regulations/guidelines. The AMC may launch schemes in each of the above mentioned categories of FoFs with multiple underlying under the following three options: a) Active option- FOFs investing in multiple active funds. b) Passive option- FOFs investing in multiple passive funds. c) Active and passive option - FOFs investing in multiple active and passive funds. Benchmark List of appropriate benchmarks that could be used by Mutual funds for the respective category of FOF schemes is placed at Annexure II. Nomenclature of FOF Schemes The nomenclature of FOF schemes for each category of FOF schemes is placed at Annexure III. Number of FoFs permitted to be launched by an AMC Number of FoF schemes permitted to the Mutual funds under above-mentioned categories of FOF schemes is placed at Annexure IV. If the number of existing FoF schemes of a Mutual fund under any particular category is more than the number of FoFs permitted under the particular sub-category of FoF as mentioned at Annexure IV, such FoFs will be grandfathered. However, Mutual fund will not be allowed to launch more FoFs under that particular sub-category. Re-categorisation of Existing FOF Schemes Mutual funds are required to align/re-categorize their existing FoFs in one of the aforesaid sub- category of FOF schemes by making necessary changes in the scheme attributes by August 31, 2025. In this regard, it is to be noted that such changes will not be considered as Fundamental Attribute Changes (FAC). Further, in case the number of existing FoFs of an AMC under any particular category/sub - category is greater than or equal to the number of FoFs permitted under that catego ry/sub- category as mentioned in Annexure III:"
+        },
+        {
+          "pdf_page": 19,
+          "text": "a) The AMC may merge the existing FoF schemes falling under a category/sub -category to reduce the number of FoFs under that category/sub -category in compliance with relevant SEBI MF Regulations/ Circulars issued thereunder; b) If the AMC is somehow not able to merge existing FoFs falling under a category/sub - category due to scheme features, investment objective, etc., then such existing FoF schemes may be grandfathered from the requirement of restricted number of FOFs in particular category/sub -category based on reque st and rationale received from the concerned AMC. Further AMCs while making the request for grandfathering for overseas FOF category of schemes may also include distinct terminology in the scheme name for the purpose of providing more clarity to the unitholders, such distinct term may include US Treasury 1-3 year, NASDAQ, etc."
+        },
+        {
+          "pdf_page": 20,
+          "text": "Annexure- I Sr.No. Name of Regions 1 ASEAN 2 Europe 3 Asia 4 Asia Pacific 5 Africa 6 Middle East 7 North America 8 South America 9 Oceania/Australia"
+        },
+        {
+          "pdf_page": 21,
+          "text": "Annexure- II S.No. Type of FoF Benchmark to be used 1 Equity oriented FOF (Domestic) 2 Debt oriented FOF (Domestic) Aggressive Hybrid FoF Conservative Hybrid FoF Dynamic Asset Allocation FoF Income Plus Arbitrage FOF Policy framework for Composition of Benchmark of Income Plus Arbitrage FoF 1) The benchmark should represent both debt and arbitrage schemes , in line with the weights under asset allocation of the schemes. 2) Additionally, the weightages of these benchmarks should be at least the minimum of the asset allocation range of that particular asset class. 3) AMCs are advised to use an appropriate combination of the broad indices that represent each asset class as mentioned below: Broad Fixed Income Indices NIFTY Short Duration Debt Index NIFTY Composite Debt Index CRISIL Short Term Bond Fund Index CRISIL 10 year Gilt Index CRISIL Composite Bond Fund Index Arbitrage Fund Indices NIFTY 50 Arbitrage CRISIL Arbitrage Index 4) Additionally, AMCs need to ensure the following requirements: a. While constructing the benchmark for a Income plus arbitrage FOF scheme, once a benchmark index is selected for underluing debt and arbitrage schemes the same should not be changed. For example – if for debt schemes, NIFTY Short Duration Debt Index is chosen, it should not be changed on an ad-hoc basis by the AMC and may be changed only after following a due process including prior intimation/ approval of SEBI. b. Likewise, once weights for underlying debt and arbitrage schemes for constructing the benchmark is decided by an AMC, the AMC may not change the weights without following due process including prior intimation/ approval of SEBI. c. The weights of underluing debt and arbitrage schemes in the benchmark may be allotted suitably based on Scheme Information Document/ Investment Pattern of Scheme. For example, it should not happen that while the actual investment in debt by the scheme is generally 10%, the benchmark weight for the debt index is 50%. d. Further, the respective benchmark to be used for underluing debt and arbitrage schemes should be only from the aforesaid limited set of Indices mentioned hereinabove. Multi Asset Allocation FoF Multi Asset- As per the policy framework for composition of benchmark of multi asset allocation fund category 4 Commodity based FoF(Domestic) 5 Overseas FOF 6 Domestic and Overseas FOF NIFTY 500 TRI or S&P BSE 500 TRI or Tier 1 Benchmark for closely related to the Theme/factor NIFTY Composite Debt Index A-III or, CRISIL Dynamic Bond A-III Index or benchmark close to the duration/credit profile Tier 1 Benchmark – Hybrid category Benchmark of the underlying overseas MF schemes or broad market benchmark or weightages of these benchmarks should be at least the minimum of the investment range/duration/credit profile of that particular overseas underlying fund as per the SID. Benchmark of the underlying overseas MF schemes or broad market benchmark or weightages of these benchmarks should be at least the minimum of the investment range/duration/credit profile of that particular overseas underlying fund as per the SID. Gold + Silver (or any other allowed Commodities) Weightages of these benchmarks should be at least the minimum of the investment range of that particular underlying fund. 3 Hybrid FOF(Domestic)"
+        },
+        {
+          "pdf_page": 22,
+          "text": "Annexure- III Equity oriented FOF(Domestic) · Diversified FOF < > Diversified Equity < > Active FOF If the investment in the underlying schemes is across upto 2 caps i.e. large +midcap or flexicap+multicap, then name of the underlying caps i.e. large +midcap or flexicap+multicap will be used. However, if the investment in the underlying schemes is across more than 2 caps than the word \"all cap\" will be used. < >Diversified Equity < > Passive FOF < > Diversified Equity < > Omni FOF If the investment in the underlying schemes is across upto 2 caps i.e. large +midcap or flexicap+multicap, then name of the underlying caps i.e. large +midcap or flexicap+multicap will be used. However, if the investment in the underlying schemes is across more than 2 caps than the word \"all cap\" will be used. < > < > Active FOF < > < > Passive FOF < > < > Omni FOF 2 Debt oriented FOF(Domestic) Based on single debt category - < > < > Active FOF or Based on diversified debt category - < > diversified debt < >Active FOF For Example : Distinct Keyword could be ' Short Duration + Credit Risk', 'Overnight+Liquid', etc. Based on single debt category - < > < >Passive FOF or Based on diversified debt category - < > diversified debt < > Passive FOF Based on single debt category - < > < > Omni FOF or Based on diversified debt category - < > diversified debt < >Omni FOF For Example : Distinct Keyword could be ' Short Duration + Credit Risk', 'Overnight+Liquid', etc. Hybrid FoF(Domestic) · Aggressive Hybrid < > < > Active FOF < > < > Passive FOF < > < > Omni FOF · Conservative Hybrid < >< > Active FOF < >< > Passive FOF < >< >Omni FOF · Dynamic Asset Allocation < > < > Active FOF < > < > Passive FOF < > < > Omni FOF · Income plus Arbitrage < > < > Active FOF < > < > Passive FOF < > < >Omni FOF · Multi – Asset < > < > Active FOF < > < > Pssive FOF < > < > Omni FOF 4 Commodity based FoF(Domestic) - < > < > Passive FOF - Overseas FoF · Country specific Equity FoF < > < > specific Equity Active FOF < > < > specific equity Passive FOF < > < > specific Equity Omni FOF · Region specific Equity FoF < > < >specific Equity Active FOF < > < >specific Equity Passive FOF < > < >specific Equity Omni FOF · Country specific Debt FoF < > < > specific Debt Active FOF < > < > specific Debt Passive FOF < > < > specific Debt Omni FOF · Region specific Debt FoF < > < > specific Debt Active FOF < > < > specific Debt Passive FOF < > < > specific Debt Omni FOF Domestic and overseas FOF · Diversified Equity FOF < > domestic and overseas diversified equity< >Active FOF If the investment in the underlying schemes is across upto 2 caps i.e. large +midcap or flexicap+multicap, then name of the underlying caps i.e. large +midcap or flexicap+multicap will be used. However, if the investment in the underlying schemes is across more than 2 caps than the word \"all cap\" will be used. < > domestic and overseas diversified equity < >Passive FOF < > domestic and overseas diversified equity < >Omni FOF If the investment in the underlying schemes is across upto 2 caps i.e. large +midcap or flexicap+multicap, then name of the underlying caps i.e. large +midcap or flexicap+multicap will be used. However, if the investment in the underlying schemes is across more than 2 caps than the word \"all cap\" will be used. · Sectoral /Thematic based Equity FOF < > domestic and overseas < > Active FOF < > domestic and overseas < > Passive FOF < > domestic and overseas < > Omni FOF Debt oriented FOF Based on single debt category - < > < > Active FOF or Based on diversified debt category - < > diversified debt < >Active FOF For Example : Distinct Keyword could be ' Short Duration + Credit Risk', 'Overnight+Liquid', etc. Based on single debt category - < > < >Passive FOF or Based on diversified debt category - < > diversified debt < > Passive FOF Based on single debt category - < > domestic and overseas< > Omni FOF or Based on diversified debt category - < > domestic and overseas diversified < >Omni FOF For Example : Distinct Keyword could be ' Short Duration + Credit Risk', 'Overnight+Liquid', etc. 1 Active and Passive option < > < > overseas Equity Omni FOF < > < > overseas Equity Active FOF 6 Active option Passive option S. No. Type of FoF · Sectoral /Thematic FOF · Thematic/Sector based Equity FoF 3 5 < > < >overseas Equity Passive FOF Available Proposed Name"
+        },
+        {
+          "pdf_page": 23,
+          "text": "Annexure- IV Active option Passive option Active and Passive option Equity oriented FOF(Domestic) · Diversified FOF 2 2 2 Sector / themes- 1 scheme per sector/ theme Sector / themes- 1 scheme per sector/ theme Sector / themes- 1 scheme per sector/ theme Multi Sector - 1 scheme Multi Sector- 1 scheme Multi Sector- 1 scheme 2 Debt orientedFOF(Domestic) 2 2 2 Hybrid FoF(Domestic) · Aggressive Hybrid 1 1 1 · Conservative Hybrid 1 1 1 · Dynamic Asset Allocation 1 1 1 · Income plus Arbitrage 1 1 1 · Multi – Asset 1 1 1 4 Commodity based FoF(Domestic) N.A 1 N.A Overseas FoF · Country specific Equity FoF 1 scheme per country 1 scheme per country 1 scheme per country Sector / themes- 1 scheme per sector/ theme Sector / themes- 1 scheme per sector/ theme Sector / themes- 1 scheme per sector/ theme Multi-Sector- 1 scheme Multi-Sector- 1 scheme Multi-Sector- 1 scheme · Region specific Equity FoF 1 scheme per region 1 scheme per region 1 scheme per region · Country specific Debt FoF 1 scheme per country 1 scheme per country 1 scheme per country · Region specific Debt FoF 1 scheme per region 1 scheme per region 1 scheme per region Domestic and overseas FOF · Diversified Equity FOF 2 2 2 · Sectoral /Thematic based Equity FOF Sector / themes/multi-sector- 1 scheme per sector/ theme/multi-sector Sector / themes/multi-sector- 1 scheme per sector/ theme/multi- sector Sector / themes/multi-sector- 1 scheme per sector/ theme/multi-sector · Debt oriented FOF 2 2 2 Number of FoFs permitted to be launched by an AMC 6 · Thematic/Sector based Equity FoF S. No. Type of FoF · Sectoral /Thematic FOF 1 3 5"
+        }
+      ]
+    }
+  ]
+}

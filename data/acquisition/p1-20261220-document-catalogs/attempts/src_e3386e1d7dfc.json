@@ -1,0 +1,115 @@
+{
+  "source": {
+    "source_id": "src_e3386e1d7dfc",
+    "url": "https://www.growwmf.in/new-kyc-regulations",
+    "checked_at": "2026-12-20T15:57:51.320989+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://www.growwmf.in/new-kyc-regulations",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 29987,
+    "sha256": "b0b904cd4cb2a9710e6f3d83f194578799551da67ef2df088e737cc8a400c2a3",
+    "elapsed_ms": 2665,
+    "redirects": [],
+    "kind": "official_support",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "extractor_version": "p1.acquire.v1",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "p1-20261220-document-catalogs:src_e3386e1d7dfc",
+    "snapshot_path": "data/acquisition/p1-20261220-document-catalogs/snapshots/b0b904cd4cb2a9710e6f3d83f194578799551da67ef2df088e737cc8a400c2a3.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "title": "KYC guidelines & FAQs - Growwmf",
+    "extraction_status": "catalog_captured"
+  },
+  "record": {
+    "source_id": "src_e3386e1d7dfc",
+    "url": "https://www.growwmf.in/new-kyc-regulations",
+    "title": "KYC guidelines & FAQs - Growwmf",
+    "links": [
+      {
+        "url": "https://www.growwmf.in/new-kyc-regulations#main-content",
+        "label": "Skip to main content"
+      },
+      {
+        "url": "https://www.growwmf.in/",
+        "label": ""
+      },
+      {
+        "url": "https://www.growwmf.in/downloads/kfin-branches",
+        "label": "here."
+      },
+      {
+        "url": "https://www.growwmf.in/downloads/business-centres",
+        "label": "here."
+      },
+      {
+        "url": "https://www.growwmf.in/cdn-cgi/l/email-protection",
+        "label": "[email protected]"
+      },
+      {
+        "url": "https://www.growwmf.in/about-us",
+        "label": "About Us"
+      },
+      {
+        "url": "https://www.growwmf.in/nav",
+        "label": "Historical NAV"
+      },
+      {
+        "url": "https://www.growwmf.in/creation-of-unit-and-inav",
+        "label": "Creation Unit"
+      },
+      {
+        "url": "https://www.growwmf.in/blog",
+        "label": "Blog"
+      },
+      {
+        "url": "https://www.growwmf.in/downloads",
+        "label": "Downloads"
+      },
+      {
+        "url": "https://www.growwmf.in/investor/grievance-redressal",
+        "label": "Grievance Redressal"
+      },
+      {
+        "url": "https://www.growwmf.in/investor/investor-education",
+        "label": "Investor Education"
+      },
+      {
+        "url": "https://www.growwmf.in/social-media-platforms",
+        "label": "Social Media Platforms"
+      },
+      {
+        "url": "https://www.growwmf.in/new-kyc-regulations",
+        "label": "KYC guidelines & FAQs"
+      },
+      {
+        "url": "https://www.growwmf.in/important-links",
+        "label": "Important Links"
+      },
+      {
+        "url": "https://www.growwmf.in/contact-us",
+        "label": "Contact Us"
+      },
+      {
+        "url": "https://www.growwmf.in/disclaimer",
+        "label": "DISCLAIMER"
+      },
+      {
+        "url": "https://www.growwmf.in/terms-and-conditions",
+        "label": "TERMS AND CONDITIONS"
+      },
+      {
+        "url": "https://www.amfiindia.com/",
+        "label": "AMFI"
+      },
+      {
+        "url": "https://www.sebi.gov.in/",
+        "label": "SEBI"
+      }
+    ],
+    "props": {}
+  }
+}

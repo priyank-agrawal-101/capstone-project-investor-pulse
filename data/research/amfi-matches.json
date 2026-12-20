@@ -1,0 +1,585 @@
+{
+  "header": [
+    "Scheme Code",
+    "ISIN Div Payout/ ISIN Growth",
+    "ISIN Div Reinvestment",
+    "Scheme Name",
+    "Plan",
+    "Option",
+    "Net Asset Value",
+    "Date"
+  ],
+  "total_feed_rows": 14540,
+  "matches": [
+    {
+      "scheme_name": "HDFC Pharma And Healthcare Fund Direct Growth",
+      "isin": "INF179KC1HO1",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "152082",
+        "ISIN Div Payout/ ISIN Growth": "INF179KC1HO1",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "HDFC Pharma and Healthcare Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth Option",
+        "Net Asset Value": "25.953",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 25.953,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "HDFC Flexi Cap Direct Plan Growth",
+      "isin": "INF179K01UT0",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "118955",
+        "ISIN Div Payout/ ISIN Growth": "INF179K01UT0",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "HDFC Flexi Cap Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth Option",
+        "Net Asset Value": "2471.649",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 2471.649,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "HDFC Defence Fund Direct Growth",
+      "isin": "INF179KC1GI5",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "151750",
+        "ISIN Div Payout/ ISIN Growth": "INF179KC1GI5",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "HDFC Defence Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth Option",
+        "Net Asset Value": "33.131",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 33.131,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "HDFC Mid Cap Fund Direct Growth",
+      "isin": "INF179K01XQ0",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "118989",
+        "ISIN Div Payout/ ISIN Growth": "INF179K01XQ0",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "HDFC Mid Cap Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth Option",
+        "Net Asset Value": "235.822",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 235.822,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "HDFC Silver ETF FoF Direct Growth",
+      "isin": "INF179KC1DU7",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "150737",
+        "ISIN Div Payout/ ISIN Growth": "INF179KC1DU7",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "HDFC Silver ETF Fund of Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth Option",
+        "Net Asset Value": "24.2236",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 24.2236,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "HDFC Small Cap Fund Direct Growth",
+      "isin": "INF179KA1RW5",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "130503",
+        "ISIN Div Payout/ ISIN Growth": "INF179KA1RW5",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "HDFC Small Cap Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth Option",
+        "Net Asset Value": "157.078",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 157.078,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "HDFC NIFTY 50 Index Fund Direct Growth",
+      "isin": "INF179K01WM1",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "119063",
+        "ISIN Div Payout/ ISIN Growth": "INF179K01WM1",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "HDFC Nifty 50 Index Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth Option",
+        "Net Asset Value": "251.8462",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 251.8462,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "HDFC Balanced Advantage Fund Direct Growth",
+      "isin": "INF179K01WA6",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "118968",
+        "ISIN Div Payout/ ISIN Growth": "INF179K01WA6",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "HDFC Balanced Advantage Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth Option",
+        "Net Asset Value": "591.764",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 591.764,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "HDFC Multi Cap Fund Direct Growth",
+      "isin": "INF179KC1BS5",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "149368",
+        "ISIN Div Payout/ ISIN Growth": "INF179KC1BS5",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "HDFC Multi Cap Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth Option",
+        "Net Asset Value": "20.556",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 20.556,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "HDFC Innovation Fund Direct Growth",
+      "isin": "INF179KC1JO7",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "153620",
+        "ISIN Div Payout/ ISIN Growth": "INF179KC1JO7",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "HDFC INNOVATION FUND",
+        "Plan": "Direct Plan",
+        "Option": "GROWTH OPTION",
+        "Net Asset Value": "13.103",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 13.103,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "HDFC Focused Fund Direct Growth",
+      "isin": "INF179K01VK7",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "118950",
+        "ISIN Div Payout/ ISIN Growth": "INF179K01VK7",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "HDFC Focused Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth Option",
+        "Net Asset Value": "293.767",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 293.767,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "HDFC Manufacturing Fund Direct Growth",
+      "isin": "INF179KC1II1",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "152600",
+        "ISIN Div Payout/ ISIN Growth": "INF179KC1II1",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "HDFC Manufacturing Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth Option",
+        "Net Asset Value": "12.742",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 12.742,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "HDFC Transportation and Logistics Fund Direct Growth",
+      "isin": "INF179KC1GU0",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "151901",
+        "ISIN Div Payout/ ISIN Growth": "INF179KC1GU0",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "HDFC Transportation and Logistics Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth Option",
+        "Net Asset Value": "21.592",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 21.592,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "HDFC Large Cap Fund Direct Growth",
+      "isin": "INF179K01YV8",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "119018",
+        "ISIN Div Payout/ ISIN Growth": "INF179K01YV8",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "HDFC Large Cap Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth Option",
+        "Net Asset Value": "1298.817",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 1298.817,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "HDFC Liquid Direct Plan Growth",
+      "isin": "INF179KB1HP9",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "119091",
+        "ISIN Div Payout/ ISIN Growth": "INF179KB1HP9",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "HDFC Liquid Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth Option",
+        "Net Asset Value": "5672.7814",
+        "Date": "20-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 5672.7814,
+      "groww_nav_date": "20-Dec-2026"
+    },
+    {
+      "scheme_name": "Groww Small Cap Fund Direct Growth",
+      "isin": "INF666M01NJ8",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "154063",
+        "ISIN Div Payout/ ISIN Growth": "INF666M01NJ8",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "Groww Small Cap Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth",
+        "Net Asset Value": "13.0377",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 13.0377,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "Groww Multicap Fund Direct Growth",
+      "isin": "INF666M01JD9",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "153034",
+        "ISIN Div Payout/ ISIN Growth": "INF666M01JD9",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "Groww Multicap Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth",
+        "Net Asset Value": "12.9749",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 12.9749,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "Groww Large Cap Fund Direct Growth",
+      "isin": "INF666M01600",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "119133",
+        "ISIN Div Payout/ ISIN Growth": "INF666M01600",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "Groww Large Cap Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth",
+        "Net Asset Value": "56",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 56,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "Groww ELSS Tax Saver Fund Direct Growth",
+      "isin": "INF666M01DK7",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "141808",
+        "ISIN Div Payout/ ISIN Growth": "INF666M01DK7",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "Groww ELSS Tax Saver Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth",
+        "Net Asset Value": "23.25",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 23.25,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "Groww Aggressive Hybrid Fund Direct Growth",
+      "isin": "INF666M01FA3",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "145599",
+        "ISIN Div Payout/ ISIN Growth": "INF666M01FA3",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "Groww Aggressive Hybrid Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth",
+        "Net Asset Value": "24.4316",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 24.4316,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "Groww Arbitrage Fund Direct Growth",
+      "isin": "INF666M01ON8",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "154320",
+        "ISIN Div Payout/ ISIN Growth": "INF666M01ON8",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "Groww Arbitrage Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth",
+        "Net Asset Value": "10.3811",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 10.3811,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "Groww Liquid Fund Direct Growth",
+      "isin": "INF666M01451",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "119135",
+        "ISIN Div Payout/ ISIN Growth": "INF666M01451",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "Groww Liquid Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth",
+        "Net Asset Value": "2802.1371",
+        "Date": "20-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 2802.1371,
+      "groww_nav_date": "20-Dec-2026"
+    },
+    {
+      "scheme_name": "Groww Overnight Fund Direct Growth",
+      "isin": "INF666M01GL8",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "147450",
+        "ISIN Div Payout/ ISIN Growth": "INF666M01GL8",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "Groww Overnight Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth",
+        "Net Asset Value": "1439.9448",
+        "Date": "20-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 1439.9448,
+      "groww_nav_date": "20-Dec-2026"
+    },
+    {
+      "scheme_name": "Groww Short Term Fund Direct Growth",
+      "isin": "INF666M01AC0",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "123704",
+        "ISIN Div Payout/ ISIN Growth": "INF666M01AC0",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "Groww Short Term Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth",
+        "Net Asset Value": "2594.1108",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 2594.1108,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "Groww Dynamic Term Fund Direct Growth",
+      "isin": "INF666M01EK5",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "145589",
+        "ISIN Div Payout/ ISIN Growth": "INF666M01EK5",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "Groww Dynamic Term Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth",
+        "Net Asset Value": "1602.1712",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 1602.1712,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "Groww Nifty Total Market Index Fund Direct Growth",
+      "isin": "INF666M01HM4",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "152092",
+        "ISIN Div Payout/ ISIN Growth": "INF666M01HM4",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "Groww Nifty Total Market Index Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth",
+        "Net Asset Value": "14.5017",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 14.5017,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "Groww Nifty Smallcap 250 Index Fund Direct Growth",
+      "isin": "INF666M01HY9",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "152431",
+        "ISIN Div Payout/ ISIN Growth": "INF666M01HY9",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "Groww Nifty Smallcap 250 Index Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth",
+        "Net Asset Value": "12.132",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 12.132,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "Groww Nifty 50 Index Fund Direct Growth",
+      "isin": "INF666M01KT3",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "153704",
+        "ISIN Div Payout/ ISIN Growth": "INF666M01KT3",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "Groww Nifty 50 Index Fund",
+        "Plan": "Direct Plan",
+        "Option": "Growth",
+        "Net Asset Value": "10.3241",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 10.3241,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "Groww Silver ETF FoF Direct Growth",
+      "isin": "INF666M01KQ9",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "153525",
+        "ISIN Div Payout/ ISIN Growth": "INF666M01KQ9",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "Groww Silver ETF FOF",
+        "Plan": "Direct Plan",
+        "Option": "Growth",
+        "Net Asset Value": "14.4548",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 14.4548,
+      "groww_nav_date": "18-Dec-2026"
+    },
+    {
+      "scheme_name": "Groww Nifty EV & New Age Automotive ETF FoF Direct Growth",
+      "isin": "INF666M01IL4",
+      "source_id": "src_57b989fdfee7",
+      "matched_by_code": true,
+      "amfi_record": {
+        "Scheme Code": "152770",
+        "ISIN Div Payout/ ISIN Growth": "INF666M01IL4",
+        "ISIN Div Reinvestment": "-",
+        "Scheme Name": "Groww Nifty EV & New Age Automotive ETF FOF",
+        "Plan": "Direct Plan",
+        "Option": "Growth",
+        "Net Asset Value": "9.9838",
+        "Date": "18-Dec-2026"
+      },
+      "isin_in_record": true,
+      "groww_nav": 9.9838,
+      "groww_nav_date": "18-Dec-2026"
+    }
+  ]
+}

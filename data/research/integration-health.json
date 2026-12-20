@@ -1,0 +1,14 @@
+{
+  "mode": "unauthenticated_read_only",
+  "probes": [
+    {
+      "url": "https://google-workspace-mcp-production-2af8bdc2.up.railway.app/readyz",
+      "status": 200
+    },
+    {
+      "url": "https://google-workspace-mcp-production-2af8bdc2.up.railway.app/mcp",
+      "status": 401
+    }
+  ],
+  "authenticated_tools_and_google_access": "not_checked"
+}

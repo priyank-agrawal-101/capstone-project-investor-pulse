@@ -1,0 +1,14 @@
+{
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "evals/tests",
+    "-q"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 3.793,
+  "mode": "offline fixtures, captured Help retention and selected saved official documents"
+}

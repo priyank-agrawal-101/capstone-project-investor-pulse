@@ -1,0 +1,5 @@
+{
+  "status": "blocked",
+  "reason": "Run provider_preflight with configured key/model/account allowances first.",
+  "model_calls": 0
+}

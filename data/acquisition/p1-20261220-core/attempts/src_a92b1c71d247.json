@@ -1,0 +1,73 @@
+{
+  "source": {
+    "source_id": "src_a92b1c71d247",
+    "url": "https://www.growwmf.in/mutual-funds/groww-overnight-fund-direct-growth",
+    "checked_at": "2026-12-20T16:00:01.193320+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://www.growwmf.in/mutual-funds/groww-overnight-fund-direct-growth",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 91353,
+    "sha256": "8f355a177db70b3f8dfba7773ece294a9bbb11258a50635fc129edbcfe43cf8f",
+    "elapsed_ms": 1141,
+    "redirects": [],
+    "kind": "amc_fund_snapshot",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "scheme_ids": [
+      "groww-overnight-fund-direct-growth"
+    ],
+    "discovered_from": "data/acquisition/p1-20261220-catalogs/records.json",
+    "extractor_version": "p1.acquire.v1",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "p1-20261220-core:src_a92b1c71d247",
+    "snapshot_path": "data/acquisition/p1-20261220-core/snapshots/8f355a177db70b3f8dfba7773ece294a9bbb11258a50635fc129edbcfe43cf8f.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "canonical_url": "https://growwmf.in/mutual-funds/groww-overnight-fund-direct-growth",
+    "title": "Groww Overnight Fund Direct Growth",
+    "source_effective_date": "2026-12-20",
+    "extraction_status": "identity_matched_fields"
+  },
+  "record": {
+    "source_id": "src_a92b1c71d247",
+    "url": "https://www.growwmf.in/mutual-funds/groww-overnight-fund-direct-growth",
+    "kind": "amc_fund_snapshot",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "snapshot_path": "data/acquisition/p1-20261220-core/snapshots/8f355a177db70b3f8dfba7773ece294a9bbb11258a50635fc129edbcfe43cf8f.bin",
+    "checked_at": "2026-12-20T16:00:01.193320+00:00",
+    "scheme_ids": [
+      "groww-overnight-fund-direct-growth"
+    ],
+    "discovered_from": "data/acquisition/p1-20261220-catalogs/records.json",
+    "canonical_url": "https://growwmf.in/mutual-funds/groww-overnight-fund-direct-growth",
+    "title": "Groww Overnight Fund Direct Growth",
+    "identity_match": true,
+    "expected_isin": "INF666M01GL8",
+    "expected_scheme_code": "147450",
+    "plan_identity": "AMFI-linked code/ISIN; AMC plan label retained",
+    "fields": {
+      "isin": "INF666M01GL8",
+      "schemeCode": "147450",
+      "fundName": "Groww Overnight Fund Direct Growth",
+      "plan": "G1",
+      "nav": 1439.9448,
+      "navDate": "2026-12-20",
+      "minSipAmount": 500,
+      "minLumpsumAmount": 500,
+      "exitLoadDesc": "NIL",
+      "expenseRatio": 0.0018,
+      "lockInPeriod": null
+    },
+    "source_effective_date": "2026-12-20",
+    "expense_history": [],
+    "exclusions": [
+      "returns/rankings/peer comparisons",
+      "category_info/tax helper",
+      "historical nfo_risk",
+      "manager/contact metadata"
+    ]
+  }
+}

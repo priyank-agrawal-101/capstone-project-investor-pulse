@@ -1,0 +1,14 @@
+{
+  "schema_version": "p1.acquisition.v1",
+  "name": "p1-20261220-validated-data",
+  "created_at": "2026-12-20T16:01:10.752234+00:00",
+  "extractor_version": "p1.acquire.v1",
+  "sources": 3,
+  "captured": 3,
+  "network_requests": 0,
+  "records": 3,
+  "model_calls": 0,
+  "external_writes": 0,
+  "admitted": 0,
+  "snapshot_scope": "Official responses are private/backend preparation assets, never active financial evidence or public frontend assets"
+}

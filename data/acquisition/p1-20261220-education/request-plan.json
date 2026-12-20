@@ -1,0 +1,56 @@
+[
+  {
+    "url": "https://investor.sebi.gov.in/secure_ur_inv_account.html",
+    "kind": "official_education",
+    "authority": "SEBI",
+    "role": "facts",
+    "title": ":: Topic of Interest | Secure Your Investment Account | SEBI Investor ::",
+    "discovered_from": "data/source-manifest.json"
+  },
+  {
+    "url": "https://www.amfiindia.com/ter-of-mf-schemes",
+    "kind": "official_education",
+    "authority": "AMFI",
+    "role": "facts",
+    "title": "Total Expense Ratio (TER) of Mutual Fund Schemes",
+    "discovered_from": "data/source-manifest.json"
+  },
+  {
+    "url": "https://groww.in/updates/groww-now-shows-base-expense-ratio-instead-of-total-expense-ratio",
+    "kind": "official_education",
+    "authority": "Groww",
+    "role": "facts",
+    "title": "Groww Now Shows Base Expense Ratio (BER) Instead of Total Expense Ratio (TER): Here's What Changed and Why",
+    "discovered_from": "data/source-manifest.json"
+  },
+  {
+    "url": "https://investor.sebi.gov.in/sebi_scores.html",
+    "kind": "official_education",
+    "authority": "SEBI",
+    "role": "facts",
+    "title": "SEBI SCORES",
+    "discovered_from": "data/source-manifest.json"
+  },
+  {
+    "url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1772079826878.pdf",
+    "kind": "official_pdf",
+    "authority": "SEBI",
+    "role": "facts",
+    "title": "SEBI scheme categorization circular",
+    "discovered_from": "data/source-manifest.json"
+  },
+  {
+    "url": "https://investor.sebi.gov.in/consolidated_account_statement.html",
+    "kind": "official_education",
+    "authority": "SEBI",
+    "role": "facts",
+    "discovered_from": "data/research/official-education.json"
+  },
+  {
+    "url": "https://cms.mutualfundssahihai.com/sites/default/files/2025-08/SEBI-FAQsonKYCnorms.pdf",
+    "kind": "official_pdf",
+    "authority": "AMFI-hosted SEBI FAQ",
+    "role": "facts",
+    "discovered_from": "data/research/kyc-pdf-evidence.json"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "week": {
+    "start": "2026-12-07",
+    "end_exclusive": "2026-12-14",
+    "timezone": "Asia/Kolkata"
+  },
+  "reviews": 830,
+  "under_four_words": 598,
+  "at_least_four_words": 232,
+  "at_least_ten_words": 116,
+  "low_rating_detailed": 66,
+  "explicit_ber_or_ter_mentions": 0,
+  "charge_keyword_mentions": 24,
+  "counts_are_keyword_diagnostics_not_theme_labels": true,
+  "four_week_context": {
+    "start": "2026-11-16",
+    "end_exclusive": "2026-12-14",
+    "includes_headline_week": true,
+    "reviews": 3209
+  }
+}

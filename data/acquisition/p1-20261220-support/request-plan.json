@@ -1,0 +1,164 @@
+[
+  {
+    "url": "https://groww.in/help/my-account/ma-kyc/i-dont-have-a-pan-card-can-i-invest-1",
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "facts",
+    "title": "I don't have a PAN card. Can I invest?",
+    "topic": "ma-kyc",
+    "discovered_from": "data/research/help-candidates.json"
+  },
+  {
+    "url": "https://groww.in/help/my-account/ma-bank-accounts/which-account-will-my-money-be-redeemed-to-2",
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "facts",
+    "title": "Which account will my money be redeemed to?",
+    "topic": "ma-bank-accounts",
+    "discovered_from": "data/research/help-candidates.json"
+  },
+  {
+    "url": "https://groww.in/help/my-account/ma-bank-accounts/what-does-autopay-mandate-limit-mean--49",
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "facts",
+    "title": "What does AutoPay/Mandate limit mean?",
+    "topic": "ma-bank-accounts",
+    "discovered_from": "data/research/help-candidates.json"
+  },
+  {
+    "url": "https://groww.in/help/mutual-funds/mf-sip/how-to-start-a-sip-on-groww",
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "facts",
+    "title": "How can I start a SIP on Groww?",
+    "topic": "mf-sip",
+    "discovered_from": "data/research/help-candidates.json"
+  },
+  {
+    "url": "https://groww.in/help/mutual-funds/mf-sip/can-i-use-groww-balance-to-pay-for-my-sips-or-mutual-funds-orders--38",
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "facts",
+    "title": "Can I use Groww balance to pay for my SIPs or Mutual funds orders?",
+    "topic": "mf-sip",
+    "discovered_from": "data/research/help-candidates.json"
+  },
+  {
+    "url": "https://groww.in/help/mutual-funds/mf-sip/what-happens-if-i-pay-after-date-shown-on-pending-sip--42",
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "facts",
+    "title": "What happens if I pay after date shown on pending SIP?",
+    "topic": "mf-sip",
+    "discovered_from": "data/research/help-candidates.json"
+  },
+  {
+    "url": "https://groww.in/help/mutual-funds/mf-sip/what-happens-if-sip-systematic-investment-plan--falls-on-a-holiday--88",
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "facts",
+    "title": "What happens if my SIP falls on a holiday?",
+    "topic": "mf-sip",
+    "discovered_from": "data/research/help-candidates.json"
+  },
+  {
+    "url": "https://groww.in/help/mutual-funds/mf-sip/how-can-i-check-the-duration-of-my-sip--82",
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "facts",
+    "title": "How can I check the duration of my SIP?",
+    "topic": "mf-sip",
+    "discovered_from": "data/research/help-candidates.json"
+  },
+  {
+    "url": "https://groww.in/help/mutual-funds/mf-dashboard/i-got-less-money-than-i-withdrew-redeemed--73",
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "facts",
+    "title": "I got less money than I withdrew/redeemed.",
+    "topic": "mf-dashboard",
+    "discovered_from": "data/research/help-candidates.json"
+  },
+  {
+    "url": "https://groww.in/help/mutual-funds/mf-dashboard/how-long-will-it-take-for-my-redeem-amount-to-reflect-in-my-bank-account-groww-balance--16",
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "facts",
+    "title": "How long will it take for my redeem amount to reflect in my bank account?",
+    "topic": "mf-dashboard",
+    "discovered_from": "data/research/help-candidates.json"
+  },
+  {
+    "url": "https://groww.in/help/mutual-funds/mf-dashboard/why-is-money-not-getting-deducted-automatically-from-groww-balance-for-upcoming-sip---40",
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "facts",
+    "title": "Why is money not getting deducted automatically from Groww Balance for upcoming SIP ?",
+    "topic": "mf-dashboard",
+    "discovered_from": "data/research/help-candidates.json"
+  },
+  {
+    "url": "https://groww.in/help/mutual-funds/mf-dashboard/how-to-change-bank-account-in-mutual-fund-folios--64",
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "facts",
+    "title": "How can I update my bank account in Mutual Fund folios?",
+    "topic": "mf-dashboard",
+    "discovered_from": "data/research/help-candidates.json"
+  },
+  {
+    "url": "https://groww.in/help/mutual-funds/mf-autopay/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "facts",
+    "title": "What is UPI AutoPay, and how does it work for Mutual Fund SIP payments on Groww?",
+    "topic": "mf-autopay",
+    "discovered_from": "data/research/help-candidates.json"
+  },
+  {
+    "url": "https://groww.in/help/mutual-funds/mf-autopay/my-re-1-was-debited-during-upi-autopay-setup-and-it-has-not-been-refunded-even-after-5-days--33",
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "facts",
+    "title": "Why has my ₹1, which was debited during UPI AutoPay setup, not been refunded even after 5 days?",
+    "topic": "mf-autopay",
+    "discovered_from": "data/research/help-candidates.json"
+  },
+  {
+    "url": "https://groww.in/help/mutual-funds/mf-autopay/are-there-any-charges-for-setting-up-a-upi-autopay-mandate--25",
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "facts",
+    "title": "Are there any charges for setting up a UPI AutoPay mandate?",
+    "topic": "mf-autopay",
+    "discovered_from": "data/research/help-candidates.json"
+  },
+  {
+    "url": "https://groww.in/help/mutual-funds/mf-autopay/why-is-the-upi-autopay-mandate-being-set-up-for-rs-15-000--89",
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "facts",
+    "title": "Why is the UPI AutoPay mandate set up for ₹15,000?",
+    "topic": "mf-autopay",
+    "discovered_from": "data/research/help-candidates.json"
+  },
+  {
+    "url": "https://groww.in/help/mutual-funds/mf-autopay/why-did-my-upi-autopay-setup-go-into-pending--67",
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "facts",
+    "title": "Why is my UPI AutoPay setup pending?",
+    "topic": "mf-autopay",
+    "discovered_from": "data/research/help-candidates.json"
+  },
+  {
+    "url": "https://groww.in/help/mutual-funds/mf-others/how-can-i-cancel-my-sip-and-switch-to-a-one-time-investment--89",
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "facts",
+    "title": "How can I cancel my SIP and switch to a one-time investment?",
+    "topic": "mf-others",
+    "discovered_from": "data/research/help-candidates.json"
+  }
+]

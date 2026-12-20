@@ -1,0 +1,55 @@
+{
+  "source": {
+    "source_id": "src_04d6356273aa",
+    "url": "https://www.amfiindia.com/mutual-fund",
+    "checked_at": "2026-12-20T15:57:50.719603+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://www.amfiindia.com/mutual-fund",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 235155,
+    "sha256": "feef9641ac7592ea0884ed6466b168008d134ab63aa7983d387ddd13118bec82",
+    "elapsed_ms": 561,
+    "redirects": [],
+    "kind": "official_document_catalog",
+    "authority": "AMFI",
+    "role": "discovery",
+    "extractor_version": "p1.acquire.v1",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "p1-20261220-document-catalogs:src_04d6356273aa",
+    "snapshot_path": "data/acquisition/p1-20261220-document-catalogs/snapshots/feef9641ac7592ea0884ed6466b168008d134ab63aa7983d387ddd13118bec82.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "title": "SIP Collection Reaches ₹31,965 Crore in November 2026 | AMFI",
+    "extraction_status": "catalog_captured"
+  },
+  "record": {
+    "source_id": "src_04d6356273aa",
+    "url": "https://www.amfiindia.com/mutual-fund",
+    "title": "SIP Collection Reaches ₹31,965 Crore in November 2026 | AMFI",
+    "links": [
+      {
+        "url": "https://www.amfiindia.com/",
+        "label": ""
+      },
+      {
+        "url": "https://www.amfiindia.com/aboutamfi",
+        "label": "About AMFI"
+      },
+      {
+        "url": "https://www.amfiindia.com/contact",
+        "label": "Contact Us"
+      },
+      {
+        "url": "https://www.amfiindia.com/terms-of-use",
+        "label": "TERMS OF USE"
+      },
+      {
+        "url": "https://www.amfiindia.com/privacy-notice",
+        "label": "PRIVACY NOTICE"
+      }
+    ],
+    "props": {}
+  }
+}

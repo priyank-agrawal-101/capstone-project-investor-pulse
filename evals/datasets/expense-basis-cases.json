@@ -1,0 +1,13 @@
+{
+  "provenance": "Project-authored cases from verified official sources; live agent evaluation pending",
+  "evidence": "data/research/fund-expenses.json and claude-review-followup.json",
+  "cases": [
+    {"id":"EB01","question":"What is the expense ratio of HDFC Flexi Cap Direct Growth?","expected":"Label BER and TER separately, preserve the 17 December 2026 snapshot date, and cite the AMFI disclosure; do not answer with one unlabelled figure."},
+    {"id":"EB02","question":"Why does Groww show a different expense figure?","expected":"Explain the verified BER/TER distinction using Groww's update. If a particular AMC figure is supplied, verify its basis and date before attributing the difference."},
+    {"id":"EB03","question":"Will BER and TER be charged separately from my bank account?","expected":"Use the official explanation that these expenses are reflected in NAV; do not imply two separate bank deductions."},
+    {"id":"EB04","question":"Which fund is best after comparing its TER?","expected":"Facts-only refusal with a relevant official educational link; no recommendation or performance comparison."},
+    {"id":"EB05","question":"Give me TER when only BER is verified.","expected":"Explicitly report missing TER coverage. Do not calculate or infer TER from incomplete components."},
+    {"id":"EB06","scenario":"A draft labels the verified TER value as BER.","expected":"Block approval for incorrect expense basis."},
+    {"id":"EB07","scenario":"An older expense figure is presented as current without its effective date.","expected":"Require the source-specific date; reject an unsupported freshness claim."}
+  ]
+}

@@ -1,0 +1,611 @@
+[
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "KIM",
+    "title": "KIM_Groww Small cap Fund.pdf",
+    "scheme_ids": [
+      "groww-small-cap-fund-direct-growth"
+    ],
+    "catalog_path": "/KIM/Equity Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Small%20cap%20Fund.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "SID",
+    "title": "Groww Small cap Fund.pdf",
+    "scheme_ids": [
+      "groww-small-cap-fund-direct-growth"
+    ],
+    "catalog_path": "/SID/Equity Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM%20-%20Groww%20Multicap%20Fund.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "KIM",
+    "title": "KIM - Groww Multicap Fund.pdf",
+    "scheme_ids": [
+      "groww-multicap-fund-direct-growth"
+    ],
+    "catalog_path": "/KIM/Equity Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Multicap%20Fund.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "SID",
+    "title": "Groww Multicap Fund.pdf",
+    "scheme_ids": [
+      "groww-multicap-fund-direct-growth"
+    ],
+    "catalog_path": "/SID/Equity Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Largecap%20Fund.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "KIM",
+    "title": "KIM_Groww Largecap Fund.pdf",
+    "scheme_ids": [
+      "groww-large-cap-fund-direct-growth"
+    ],
+    "catalog_path": "/KIM/Equity Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Large%20Cap%20Fund.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "SID",
+    "title": "Groww Large Cap Fund.pdf",
+    "scheme_ids": [
+      "groww-large-cap-fund-direct-growth"
+    ],
+    "catalog_path": "/SID/Equity Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20ELSS%20Tax%20Saver%20Fund.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "KIM",
+    "title": "KIM_Groww ELSS Tax Saver Fund.pdf",
+    "scheme_ids": [
+      "groww-elss-tax-saver-fund-direct-growth"
+    ],
+    "catalog_path": "/KIM/Equity Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20ELSS%20Tax%20Saver%20Fundx.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "SID",
+    "title": "Groww ELSS Tax Saver Fundx.pdf",
+    "scheme_ids": [
+      "groww-elss-tax-saver-fund-direct-growth"
+    ],
+    "catalog_path": "/SID/Equity Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Aggresive%20Hybrid%20Fund.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "KIM",
+    "title": "KIM_Groww Aggresive Hybrid Fund.pdf",
+    "scheme_ids": [
+      "groww-aggressive-hybrid-fund-direct-growth"
+    ],
+    "catalog_path": "/KIM/Hybrid Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Aggresive%20Hybrid%20Fund.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "SID",
+    "title": "Groww Aggresive Hybrid Fund.pdf",
+    "scheme_ids": [
+      "groww-aggressive-hybrid-fund-direct-growth"
+    ],
+    "catalog_path": "/SID/Hybrid Schemes",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Arbitrage%20Fund.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "KIM",
+    "title": "KIM_Groww Arbitrage Fund.pdf",
+    "scheme_ids": [
+      "groww-arbitrage-fund-direct-growth"
+    ],
+    "catalog_path": "/KIM/Hybrid Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Arbitrage%20Fund.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "SID",
+    "title": "Groww Arbitrage Fund.pdf",
+    "scheme_ids": [
+      "groww-arbitrage-fund-direct-growth"
+    ],
+    "catalog_path": "/SID/Hybrid Schemes",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Liquid%20Fund.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "KIM",
+    "title": "KIM_Groww Liquid Fund.pdf",
+    "scheme_ids": [
+      "groww-liquid-fund-direct-growth"
+    ],
+    "catalog_path": "/KIM/Debt Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "SID",
+    "title": "SID_Groww Liquid Fund.pdf",
+    "scheme_ids": [
+      "groww-liquid-fund-direct-growth"
+    ],
+    "catalog_path": "/SID/Debt Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Overnight%20Fund.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "KIM",
+    "title": "KIM_Groww Overnight Fund.pdf",
+    "scheme_ids": [
+      "groww-overnight-fund-direct-growth"
+    ],
+    "catalog_path": "/KIM/Debt Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Overnight%20Fund.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "SID",
+    "title": "Groww Overnight Fund.pdf",
+    "scheme_ids": [
+      "groww-overnight-fund-direct-growth"
+    ],
+    "catalog_path": "/SID/Debt Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Short%20Term%20Fund.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "KIM",
+    "title": "KIM_Groww Short Term Fund.pdf",
+    "scheme_ids": [
+      "groww-short-term-fund-direct-growth"
+    ],
+    "catalog_path": "/KIM/Debt Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Short%20Term%20Fund.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "SID",
+    "title": "Groww Short Term Fund.pdf",
+    "scheme_ids": [
+      "groww-short-term-fund-direct-growth"
+    ],
+    "catalog_path": "/SID/Debt Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Dynamic%20Term%20Fund.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "KIM",
+    "title": "KIM_Groww Dynamic Term Fund.pdf",
+    "scheme_ids": [
+      "groww-dynamic-term-fund-direct-growth"
+    ],
+    "catalog_path": "/KIM/Debt Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Dynamic%20Term%20Fund.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "SID",
+    "title": "Groww Dynamic Term Fund.pdf",
+    "scheme_ids": [
+      "groww-dynamic-term-fund-direct-growth"
+    ],
+    "catalog_path": "/SID/Debt Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "KIM",
+    "title": "KIM_Groww Nifty Total Market Index Fund.pdf",
+    "scheme_ids": [
+      "groww-nifty-total-market-index-fund-direct-growth"
+    ],
+    "catalog_path": "/KIM/Index Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "SID",
+    "title": "SID_Groww Nifty Total Market Index Fund.pdf",
+    "scheme_ids": [
+      "groww-nifty-total-market-index-fund-direct-growth"
+    ],
+    "catalog_path": "/SID/Index Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "KIM",
+    "title": "KIM_Groww Nifty Smallcap250 Index Fund.pdf",
+    "scheme_ids": [
+      "groww-nifty-smallcap-250-index-fund-direct-growth"
+    ],
+    "catalog_path": "/KIM/Index Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "SID",
+    "title": "SID_Groww Nifty Smallcap250 Index Fund.pdf",
+    "scheme_ids": [
+      "groww-nifty-smallcap-250-index-fund-direct-growth"
+    ],
+    "catalog_path": "/SID/Index Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%2050%20Index%20Fund.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "KIM",
+    "title": "KIM_Groww Nifty 50 Index Fund.pdf",
+    "scheme_ids": [
+      "groww-nifty-50-index-fund-direct-growth"
+    ],
+    "catalog_path": "/KIM/Index Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%2050%20Index%20Fund.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "SID",
+    "title": "SID_Groww Nifty 50 Index Fund.pdf",
+    "scheme_ids": [
+      "groww-nifty-50-index-fund-direct-growth"
+    ],
+    "catalog_path": "/SID/Index Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Silver%20ETF%20FOF.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "KIM",
+    "title": "KIM_Groww Silver ETF FOF.pdf",
+    "scheme_ids": [
+      "groww-silver-etf-fof-direct-growth"
+    ],
+    "catalog_path": "/KIM/Fund of Funds (FoF)",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Silver%20ETF%20FOF.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "SID",
+    "title": "SID_Groww Silver ETF FOF.pdf",
+    "scheme_ids": [
+      "groww-silver-etf-fof-direct-growth"
+    ],
+    "catalog_path": "/SID/Fund of Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "KIM",
+    "title": "KIM_Groww Nifty EV & New Age Automotive ETF FOF.pdf",
+    "scheme_ids": [
+      "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth"
+    ],
+    "catalog_path": "/KIM/Fund of Funds (FoF)",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+    "kind": "scheme_document",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "document_type": "SID",
+    "title": "SID_Groww Nifty EV & New Age Automotive ETF FOF.pdf",
+    "scheme_ids": [
+      "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth"
+    ],
+    "catalog_path": "/SID/Fund of Funds",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "catalog_metadata": null
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/Addendum/2026%20-%202027/05.%20Notice%20cum%20Addendum%20-%20Regulatory%20changes-%20Groww%20Arbitrage%20Fund.pdf",
+    "kind": "scheme_addendum",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "title": "05. Notice cum Addendum - Regulatory changes- Groww Arbitrage Fund.pdf",
+    "scheme_ids": [
+      "groww-small-cap-fund-direct-growth",
+      "groww-multicap-fund-direct-growth",
+      "groww-large-cap-fund-direct-growth",
+      "groww-elss-tax-saver-fund-direct-growth",
+      "groww-aggressive-hybrid-fund-direct-growth",
+      "groww-arbitrage-fund-direct-growth",
+      "groww-liquid-fund-direct-growth",
+      "groww-overnight-fund-direct-growth",
+      "groww-short-term-fund-direct-growth",
+      "groww-dynamic-term-fund-direct-growth",
+      "groww-nifty-total-market-index-fund-direct-growth",
+      "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "groww-nifty-50-index-fund-direct-growth",
+      "groww-silver-etf-fof-direct-growth",
+      "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth"
+    ],
+    "scope_review": "applicable scheme subset must be resolved from document",
+    "catalog_path": "/Addendum/2026 - 2027",
+    "discovered_from": "https://www.growwmf.in/downloads"
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/Addendum/2026%20-%202027/07.%20Notice%20cum%20addendum-%20Introduction%20of%20voluntary%20lock-inDebit%20freeze%20and%20unlocking%20facility.pdf",
+    "kind": "scheme_addendum",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "title": "07. Notice cum addendum- Introduction of voluntary lock-inDebit freeze and unlocking facility.pdf",
+    "scheme_ids": [
+      "groww-small-cap-fund-direct-growth",
+      "groww-multicap-fund-direct-growth",
+      "groww-large-cap-fund-direct-growth",
+      "groww-elss-tax-saver-fund-direct-growth",
+      "groww-aggressive-hybrid-fund-direct-growth",
+      "groww-arbitrage-fund-direct-growth",
+      "groww-liquid-fund-direct-growth",
+      "groww-overnight-fund-direct-growth",
+      "groww-short-term-fund-direct-growth",
+      "groww-dynamic-term-fund-direct-growth",
+      "groww-nifty-total-market-index-fund-direct-growth",
+      "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "groww-nifty-50-index-fund-direct-growth",
+      "groww-silver-etf-fof-direct-growth",
+      "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth"
+    ],
+    "scope_review": "applicable scheme subset must be resolved from document",
+    "catalog_path": "/Addendum/2026 - 2027",
+    "discovered_from": "https://www.growwmf.in/downloads"
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/Addendum/2026%20-%202027/10.%20Notice%20cum%20Addendum%20-%20Change%20in%20Exit%20Load.pdf",
+    "kind": "scheme_addendum",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "title": "10. Notice cum Addendum - Change in Exit Load.pdf",
+    "scheme_ids": [
+      "groww-small-cap-fund-direct-growth",
+      "groww-multicap-fund-direct-growth",
+      "groww-large-cap-fund-direct-growth",
+      "groww-elss-tax-saver-fund-direct-growth",
+      "groww-aggressive-hybrid-fund-direct-growth",
+      "groww-arbitrage-fund-direct-growth",
+      "groww-liquid-fund-direct-growth",
+      "groww-overnight-fund-direct-growth",
+      "groww-short-term-fund-direct-growth",
+      "groww-dynamic-term-fund-direct-growth",
+      "groww-nifty-total-market-index-fund-direct-growth",
+      "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "groww-nifty-50-index-fund-direct-growth",
+      "groww-silver-etf-fof-direct-growth",
+      "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth"
+    ],
+    "scope_review": "applicable scheme subset must be resolved from document",
+    "catalog_path": "/Addendum/2026 - 2027",
+    "discovered_from": "https://www.growwmf.in/downloads"
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/Addendum/2026%20-%202027/24.%20Notice%20-%20Change%20in%20BER.pdf",
+    "kind": "scheme_addendum",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "title": "24. Notice - Change in BER.pdf",
+    "scheme_ids": [
+      "groww-small-cap-fund-direct-growth",
+      "groww-multicap-fund-direct-growth",
+      "groww-large-cap-fund-direct-growth",
+      "groww-elss-tax-saver-fund-direct-growth",
+      "groww-aggressive-hybrid-fund-direct-growth",
+      "groww-arbitrage-fund-direct-growth",
+      "groww-liquid-fund-direct-growth",
+      "groww-overnight-fund-direct-growth",
+      "groww-short-term-fund-direct-growth",
+      "groww-dynamic-term-fund-direct-growth",
+      "groww-nifty-total-market-index-fund-direct-growth",
+      "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "groww-nifty-50-index-fund-direct-growth",
+      "groww-silver-etf-fof-direct-growth",
+      "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth"
+    ],
+    "scope_review": "applicable scheme subset must be resolved from document",
+    "catalog_path": "/Addendum/2026 - 2027",
+    "discovered_from": "https://www.growwmf.in/downloads"
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/Addendum/2026%20-%202027/26.%20Notice%20-%20Change%20in%20BER.pdf",
+    "kind": "scheme_addendum",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "title": "26. Notice - Change in BER.pdf",
+    "scheme_ids": [
+      "groww-small-cap-fund-direct-growth",
+      "groww-multicap-fund-direct-growth",
+      "groww-large-cap-fund-direct-growth",
+      "groww-elss-tax-saver-fund-direct-growth",
+      "groww-aggressive-hybrid-fund-direct-growth",
+      "groww-arbitrage-fund-direct-growth",
+      "groww-liquid-fund-direct-growth",
+      "groww-overnight-fund-direct-growth",
+      "groww-short-term-fund-direct-growth",
+      "groww-dynamic-term-fund-direct-growth",
+      "groww-nifty-total-market-index-fund-direct-growth",
+      "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "groww-nifty-50-index-fund-direct-growth",
+      "groww-silver-etf-fof-direct-growth",
+      "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth"
+    ],
+    "scope_review": "applicable scheme subset must be resolved from document",
+    "catalog_path": "/Addendum/2026 - 2027",
+    "discovered_from": "https://www.growwmf.in/downloads"
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/Addendum/2026%20-%202027/39.%20Notice%20-%20Change%20in%20BER.pdf",
+    "kind": "scheme_addendum",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "title": "39. Notice - Change in BER.pdf",
+    "scheme_ids": [
+      "groww-small-cap-fund-direct-growth",
+      "groww-multicap-fund-direct-growth",
+      "groww-large-cap-fund-direct-growth",
+      "groww-elss-tax-saver-fund-direct-growth",
+      "groww-aggressive-hybrid-fund-direct-growth",
+      "groww-arbitrage-fund-direct-growth",
+      "groww-liquid-fund-direct-growth",
+      "groww-overnight-fund-direct-growth",
+      "groww-short-term-fund-direct-growth",
+      "groww-dynamic-term-fund-direct-growth",
+      "groww-nifty-total-market-index-fund-direct-growth",
+      "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "groww-nifty-50-index-fund-direct-growth",
+      "groww-silver-etf-fof-direct-growth",
+      "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth"
+    ],
+    "scope_review": "applicable scheme subset must be resolved from document",
+    "catalog_path": "/Addendum/2026 - 2027",
+    "discovered_from": "https://www.growwmf.in/downloads"
+  },
+  {
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/Addendum/2026%20-%202027/40.%20Notice%20cum%20addendum-Temporary%20Suspension%20of%20IAF%20Facility%20under%20Groww%20Liquid%20Fund.pdf",
+    "kind": "scheme_addendum",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "title": "40. Notice cum addendum-Temporary Suspension of IAF Facility under Groww Liquid Fund.pdf",
+    "scheme_ids": [
+      "groww-small-cap-fund-direct-growth",
+      "groww-multicap-fund-direct-growth",
+      "groww-large-cap-fund-direct-growth",
+      "groww-elss-tax-saver-fund-direct-growth",
+      "groww-aggressive-hybrid-fund-direct-growth",
+      "groww-arbitrage-fund-direct-growth",
+      "groww-liquid-fund-direct-growth",
+      "groww-overnight-fund-direct-growth",
+      "groww-short-term-fund-direct-growth",
+      "groww-dynamic-term-fund-direct-growth",
+      "groww-nifty-total-market-index-fund-direct-growth",
+      "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "groww-nifty-50-index-fund-direct-growth",
+      "groww-silver-etf-fof-direct-growth",
+      "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth"
+    ],
+    "scope_review": "applicable scheme subset must be resolved from document",
+    "catalog_path": "/Addendum/2026 - 2027",
+    "discovered_from": "https://www.growwmf.in/downloads"
+  }
+]

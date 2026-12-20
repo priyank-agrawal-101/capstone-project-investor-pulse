@@ -1,0 +1,13 @@
+{
+  "schema_version": "p1.acquisition.v1",
+  "name": "p1-20261220-amfi-scheme-catalog",
+  "created_at": "2026-12-20T16:00:01.563858+00:00",
+  "extractor_version": "p1.acquire.v1",
+  "sources": 1,
+  "captured": 1,
+  "records": 1,
+  "model_calls": 0,
+  "external_writes": 0,
+  "admitted": 0,
+  "snapshot_scope": "Official responses are private/backend preparation assets, never active financial evidence or public frontend assets"
+}

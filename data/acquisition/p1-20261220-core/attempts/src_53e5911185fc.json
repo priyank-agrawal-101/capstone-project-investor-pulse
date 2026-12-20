@@ -1,0 +1,25 @@
+{
+  "source": {
+    "source_id": "src_53e5911185fc",
+    "url": "https://www.growwmf.in/mutual-funds/roww-nifty-50-index-fund-direct-growth",
+    "checked_at": "2026-12-20T16:00:03.858110+00:00",
+    "status": "failed",
+    "error_type": "HTTPError",
+    "http_status": 308,
+    "elapsed_ms": 324,
+    "redirects": [],
+    "kind": "amc_fund_snapshot",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "scheme_ids": [
+      "groww-nifty-50-index-fund-direct-growth"
+    ],
+    "discovered_from": "data/acquisition/p1-20261220-catalogs/records.json",
+    "extractor_version": "p1.acquire.v1",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "p1-20261220-core:src_53e5911185fc",
+    "extraction_status": "unavailable"
+  },
+  "record": null
+}

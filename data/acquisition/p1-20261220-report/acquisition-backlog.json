@@ -1,0 +1,2271 @@
+{
+  "items": [
+    {
+      "priority": 1,
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "status": "missing_primary_documents",
+      "next_source": "HDFC AMC catalog/SID/KIM or eligible AMFI-hosted exact document when ordinarily available",
+      "reason": "Do not retry the denied HDFC host with alternate access mechanisms",
+      "source_records": [
+        "data/source-manifest.json (HDFC AMC directory denial)"
+      ]
+    },
+    {
+      "priority": 1,
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "status": "missing_primary_documents",
+      "next_source": "HDFC AMC catalog/SID/KIM or eligible AMFI-hosted exact document when ordinarily available",
+      "reason": "Do not retry the denied HDFC host with alternate access mechanisms",
+      "source_records": [
+        "data/source-manifest.json (HDFC AMC directory denial)"
+      ]
+    },
+    {
+      "priority": 1,
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "status": "missing_primary_documents",
+      "next_source": "HDFC AMC catalog/SID/KIM or eligible AMFI-hosted exact document when ordinarily available",
+      "reason": "Do not retry the denied HDFC host with alternate access mechanisms",
+      "source_records": [
+        "data/source-manifest.json (HDFC AMC directory denial)"
+      ]
+    },
+    {
+      "priority": 1,
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "status": "missing_primary_documents",
+      "next_source": "HDFC AMC catalog/SID/KIM or eligible AMFI-hosted exact document when ordinarily available",
+      "reason": "Do not retry the denied HDFC host with alternate access mechanisms",
+      "source_records": [
+        "data/source-manifest.json (HDFC AMC directory denial)"
+      ]
+    },
+    {
+      "priority": 1,
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "status": "missing_primary_documents",
+      "next_source": "HDFC AMC catalog/SID/KIM or eligible AMFI-hosted exact document when ordinarily available",
+      "reason": "Do not retry the denied HDFC host with alternate access mechanisms",
+      "source_records": [
+        "data/source-manifest.json (HDFC AMC directory denial)"
+      ]
+    },
+    {
+      "priority": 1,
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "status": "missing_primary_documents",
+      "next_source": "HDFC AMC catalog/SID/KIM or eligible AMFI-hosted exact document when ordinarily available",
+      "reason": "Do not retry the denied HDFC host with alternate access mechanisms",
+      "source_records": [
+        "data/source-manifest.json (HDFC AMC directory denial)"
+      ]
+    },
+    {
+      "priority": 1,
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "status": "missing_primary_documents",
+      "next_source": "HDFC AMC catalog/SID/KIM or eligible AMFI-hosted exact document when ordinarily available",
+      "reason": "Do not retry the denied HDFC host with alternate access mechanisms",
+      "source_records": [
+        "data/source-manifest.json (HDFC AMC directory denial)"
+      ]
+    },
+    {
+      "priority": 1,
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "status": "missing_primary_documents",
+      "next_source": "HDFC AMC catalog/SID/KIM or eligible AMFI-hosted exact document when ordinarily available",
+      "reason": "Do not retry the denied HDFC host with alternate access mechanisms",
+      "source_records": [
+        "data/source-manifest.json (HDFC AMC directory denial)"
+      ]
+    },
+    {
+      "priority": 1,
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "status": "missing_primary_documents",
+      "next_source": "HDFC AMC catalog/SID/KIM or eligible AMFI-hosted exact document when ordinarily available",
+      "reason": "Do not retry the denied HDFC host with alternate access mechanisms",
+      "source_records": [
+        "data/source-manifest.json (HDFC AMC directory denial)"
+      ]
+    },
+    {
+      "priority": 1,
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "status": "missing_primary_documents",
+      "next_source": "HDFC AMC catalog/SID/KIM or eligible AMFI-hosted exact document when ordinarily available",
+      "reason": "Do not retry the denied HDFC host with alternate access mechanisms",
+      "source_records": [
+        "data/source-manifest.json (HDFC AMC directory denial)"
+      ]
+    },
+    {
+      "priority": 1,
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "status": "missing_primary_documents",
+      "next_source": "HDFC AMC catalog/SID/KIM or eligible AMFI-hosted exact document when ordinarily available",
+      "reason": "Do not retry the denied HDFC host with alternate access mechanisms",
+      "source_records": [
+        "data/source-manifest.json (HDFC AMC directory denial)"
+      ]
+    },
+    {
+      "priority": 1,
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "status": "missing_primary_documents",
+      "next_source": "HDFC AMC catalog/SID/KIM or eligible AMFI-hosted exact document when ordinarily available",
+      "reason": "Do not retry the denied HDFC host with alternate access mechanisms",
+      "source_records": [
+        "data/source-manifest.json (HDFC AMC directory denial)"
+      ]
+    },
+    {
+      "priority": 1,
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "status": "missing_primary_documents",
+      "next_source": "HDFC AMC catalog/SID/KIM or eligible AMFI-hosted exact document when ordinarily available",
+      "reason": "Do not retry the denied HDFC host with alternate access mechanisms",
+      "source_records": [
+        "data/source-manifest.json (HDFC AMC directory denial)"
+      ]
+    },
+    {
+      "priority": 1,
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "status": "missing_primary_documents",
+      "next_source": "HDFC AMC catalog/SID/KIM or eligible AMFI-hosted exact document when ordinarily available",
+      "reason": "Do not retry the denied HDFC host with alternate access mechanisms",
+      "source_records": [
+        "data/source-manifest.json (HDFC AMC directory denial)"
+      ]
+    },
+    {
+      "priority": 1,
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "status": "missing_primary_documents",
+      "next_source": "HDFC AMC catalog/SID/KIM or eligible AMFI-hosted exact document when ordinarily available",
+      "reason": "Do not retry the denied HDFC host with alternate access mechanisms",
+      "source_records": [
+        "data/source-manifest.json (HDFC AMC directory denial)"
+      ]
+    },
+    {
+      "priority": 2,
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "status": "acquired_pending_extraction_review",
+      "next_source": "Acquired SID/KIM and applicable addenda",
+      "candidate_locations": {
+        "exit_load": [
+          {
+            "source_id": "src_4a49914d5e86",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+            "pdf_page": 7,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4130cdab032576f34fd35d03467cba45f329b5c2e70f6d9c53a724917e5c959d.pdf"
+          },
+          {
+            "source_id": "src_4a49914d5e86",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+            "pdf_page": 10,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4130cdab032576f34fd35d03467cba45f329b5c2e70f6d9c53a724917e5c959d.pdf"
+          },
+          {
+            "source_id": "src_4a49914d5e86",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+            "pdf_page": 20,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4130cdab032576f34fd35d03467cba45f329b5c2e70f6d9c53a724917e5c959d.pdf"
+          },
+          {
+            "source_id": "src_46031c3c3710",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Small%20cap%20Fund.pdf",
+            "pdf_page": 6,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0c518f0978d86c5e3399df7252ff236cce71318b55f49fb36aea70f2b6b5d633.pdf"
+          },
+          {
+            "source_id": "src_46031c3c3710",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Small%20cap%20Fund.pdf",
+            "pdf_page": 28,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0c518f0978d86c5e3399df7252ff236cce71318b55f49fb36aea70f2b6b5d633.pdf"
+          },
+          {
+            "source_id": "src_46031c3c3710",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Small%20cap%20Fund.pdf",
+            "pdf_page": 31,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0c518f0978d86c5e3399df7252ff236cce71318b55f49fb36aea70f2b6b5d633.pdf"
+          },
+          {
+            "source_id": "src_46031c3c3710",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Small%20cap%20Fund.pdf",
+            "pdf_page": 43,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0c518f0978d86c5e3399df7252ff236cce71318b55f49fb36aea70f2b6b5d633.pdf"
+          },
+          {
+            "source_id": "src_46031c3c3710",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Small%20cap%20Fund.pdf",
+            "pdf_page": 55,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0c518f0978d86c5e3399df7252ff236cce71318b55f49fb36aea70f2b6b5d633.pdf"
+          }
+        ],
+        "lock_in": [
+          {
+            "source_id": "src_4a49914d5e86",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+            "pdf_page": 29,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4130cdab032576f34fd35d03467cba45f329b5c2e70f6d9c53a724917e5c959d.pdf"
+          },
+          {
+            "source_id": "src_46031c3c3710",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Small%20cap%20Fund.pdf",
+            "pdf_page": 8,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0c518f0978d86c5e3399df7252ff236cce71318b55f49fb36aea70f2b6b5d633.pdf"
+          },
+          {
+            "source_id": "src_46031c3c3710",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Small%20cap%20Fund.pdf",
+            "pdf_page": 50,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0c518f0978d86c5e3399df7252ff236cce71318b55f49fb36aea70f2b6b5d633.pdf"
+          }
+        ],
+        "minimums": [
+          {
+            "source_id": "src_4a49914d5e86",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+            "pdf_page": 8,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4130cdab032576f34fd35d03467cba45f329b5c2e70f6d9c53a724917e5c959d.pdf"
+          },
+          {
+            "source_id": "src_4a49914d5e86",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+            "pdf_page": 26,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4130cdab032576f34fd35d03467cba45f329b5c2e70f6d9c53a724917e5c959d.pdf"
+          },
+          {
+            "source_id": "src_4a49914d5e86",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+            "pdf_page": 27,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4130cdab032576f34fd35d03467cba45f329b5c2e70f6d9c53a724917e5c959d.pdf"
+          },
+          {
+            "source_id": "src_4a49914d5e86",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+            "pdf_page": 29,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4130cdab032576f34fd35d03467cba45f329b5c2e70f6d9c53a724917e5c959d.pdf"
+          },
+          {
+            "source_id": "src_46031c3c3710",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Small%20cap%20Fund.pdf",
+            "pdf_page": 7,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0c518f0978d86c5e3399df7252ff236cce71318b55f49fb36aea70f2b6b5d633.pdf"
+          },
+          {
+            "source_id": "src_46031c3c3710",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Small%20cap%20Fund.pdf",
+            "pdf_page": 10,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0c518f0978d86c5e3399df7252ff236cce71318b55f49fb36aea70f2b6b5d633.pdf"
+          },
+          {
+            "source_id": "src_46031c3c3710",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Small%20cap%20Fund.pdf",
+            "pdf_page": 11,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0c518f0978d86c5e3399df7252ff236cce71318b55f49fb36aea70f2b6b5d633.pdf"
+          },
+          {
+            "source_id": "src_46031c3c3710",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Small%20cap%20Fund.pdf",
+            "pdf_page": 12,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0c518f0978d86c5e3399df7252ff236cce71318b55f49fb36aea70f2b6b5d633.pdf"
+          },
+          {
+            "source_id": "src_46031c3c3710",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Small%20cap%20Fund.pdf",
+            "pdf_page": 45,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0c518f0978d86c5e3399df7252ff236cce71318b55f49fb36aea70f2b6b5d633.pdf"
+          },
+          {
+            "source_id": "src_46031c3c3710",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Small%20cap%20Fund.pdf",
+            "pdf_page": 53,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0c518f0978d86c5e3399df7252ff236cce71318b55f49fb36aea70f2b6b5d633.pdf"
+          }
+        ]
+      },
+      "package": "P1.2"
+    },
+    {
+      "priority": 2,
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "status": "acquired_pending_extraction_review",
+      "next_source": "Acquired SID/KIM and applicable addenda",
+      "candidate_locations": {
+        "exit_load": [
+          {
+            "source_id": "src_6e79fc8999dc",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM%20-%20Groww%20Multicap%20Fund.pdf",
+            "pdf_page": 6,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/58be6146a08ff584df7aa8a1ef29758b2eb1ad549140f073793495aafbfe54ab.pdf"
+          },
+          {
+            "source_id": "src_6e79fc8999dc",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM%20-%20Groww%20Multicap%20Fund.pdf",
+            "pdf_page": 18,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/58be6146a08ff584df7aa8a1ef29758b2eb1ad549140f073793495aafbfe54ab.pdf"
+          },
+          {
+            "source_id": "src_bf22db60e1b6",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Multicap%20Fund.pdf",
+            "pdf_page": 6,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/256b76346b9a59e6eb761903b8cd8b249e201a5c4a3a2fef812dbbfad0657229.pdf"
+          },
+          {
+            "source_id": "src_bf22db60e1b6",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Multicap%20Fund.pdf",
+            "pdf_page": 7,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/256b76346b9a59e6eb761903b8cd8b249e201a5c4a3a2fef812dbbfad0657229.pdf"
+          },
+          {
+            "source_id": "src_bf22db60e1b6",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Multicap%20Fund.pdf",
+            "pdf_page": 27,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/256b76346b9a59e6eb761903b8cd8b249e201a5c4a3a2fef812dbbfad0657229.pdf"
+          },
+          {
+            "source_id": "src_bf22db60e1b6",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Multicap%20Fund.pdf",
+            "pdf_page": 30,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/256b76346b9a59e6eb761903b8cd8b249e201a5c4a3a2fef812dbbfad0657229.pdf"
+          },
+          {
+            "source_id": "src_bf22db60e1b6",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Multicap%20Fund.pdf",
+            "pdf_page": 31,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/256b76346b9a59e6eb761903b8cd8b249e201a5c4a3a2fef812dbbfad0657229.pdf"
+          },
+          {
+            "source_id": "src_bf22db60e1b6",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Multicap%20Fund.pdf",
+            "pdf_page": 47,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/256b76346b9a59e6eb761903b8cd8b249e201a5c4a3a2fef812dbbfad0657229.pdf"
+          },
+          {
+            "source_id": "src_bf22db60e1b6",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Multicap%20Fund.pdf",
+            "pdf_page": 57,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/256b76346b9a59e6eb761903b8cd8b249e201a5c4a3a2fef812dbbfad0657229.pdf"
+          }
+        ],
+        "lock_in": [
+          {
+            "source_id": "src_6e79fc8999dc",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM%20-%20Groww%20Multicap%20Fund.pdf",
+            "pdf_page": 27,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/58be6146a08ff584df7aa8a1ef29758b2eb1ad549140f073793495aafbfe54ab.pdf"
+          },
+          {
+            "source_id": "src_bf22db60e1b6",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Multicap%20Fund.pdf",
+            "pdf_page": 9,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/256b76346b9a59e6eb761903b8cd8b249e201a5c4a3a2fef812dbbfad0657229.pdf"
+          }
+        ],
+        "minimums": [
+          {
+            "source_id": "src_6e79fc8999dc",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM%20-%20Groww%20Multicap%20Fund.pdf",
+            "pdf_page": 24,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/58be6146a08ff584df7aa8a1ef29758b2eb1ad549140f073793495aafbfe54ab.pdf"
+          },
+          {
+            "source_id": "src_6e79fc8999dc",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM%20-%20Groww%20Multicap%20Fund.pdf",
+            "pdf_page": 25,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/58be6146a08ff584df7aa8a1ef29758b2eb1ad549140f073793495aafbfe54ab.pdf"
+          },
+          {
+            "source_id": "src_6e79fc8999dc",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM%20-%20Groww%20Multicap%20Fund.pdf",
+            "pdf_page": 27,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/58be6146a08ff584df7aa8a1ef29758b2eb1ad549140f073793495aafbfe54ab.pdf"
+          },
+          {
+            "source_id": "src_bf22db60e1b6",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Multicap%20Fund.pdf",
+            "pdf_page": 7,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/256b76346b9a59e6eb761903b8cd8b249e201a5c4a3a2fef812dbbfad0657229.pdf"
+          },
+          {
+            "source_id": "src_bf22db60e1b6",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Multicap%20Fund.pdf",
+            "pdf_page": 10,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/256b76346b9a59e6eb761903b8cd8b249e201a5c4a3a2fef812dbbfad0657229.pdf"
+          },
+          {
+            "source_id": "src_bf22db60e1b6",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Multicap%20Fund.pdf",
+            "pdf_page": 11,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/256b76346b9a59e6eb761903b8cd8b249e201a5c4a3a2fef812dbbfad0657229.pdf"
+          },
+          {
+            "source_id": "src_bf22db60e1b6",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Multicap%20Fund.pdf",
+            "pdf_page": 12,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/256b76346b9a59e6eb761903b8cd8b249e201a5c4a3a2fef812dbbfad0657229.pdf"
+          },
+          {
+            "source_id": "src_bf22db60e1b6",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Multicap%20Fund.pdf",
+            "pdf_page": 49,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/256b76346b9a59e6eb761903b8cd8b249e201a5c4a3a2fef812dbbfad0657229.pdf"
+          },
+          {
+            "source_id": "src_bf22db60e1b6",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Multicap%20Fund.pdf",
+            "pdf_page": 55,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/256b76346b9a59e6eb761903b8cd8b249e201a5c4a3a2fef812dbbfad0657229.pdf"
+          }
+        ]
+      },
+      "package": "P1.2"
+    },
+    {
+      "priority": 2,
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "status": "acquired_pending_extraction_review",
+      "next_source": "Acquired SID/KIM and applicable addenda",
+      "candidate_locations": {
+        "exit_load": [
+          {
+            "source_id": "src_d2a5fa686ba8",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Largecap%20Fund.pdf",
+            "pdf_page": 9,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/12dc42b0380c19ffb84558bf3b3976e1ed4b3198276820acb435ad8803432ca7.pdf"
+          },
+          {
+            "source_id": "src_d2a5fa686ba8",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Largecap%20Fund.pdf",
+            "pdf_page": 21,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/12dc42b0380c19ffb84558bf3b3976e1ed4b3198276820acb435ad8803432ca7.pdf"
+          },
+          {
+            "source_id": "src_d038310bba88",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Large%20Cap%20Fund.pdf",
+            "pdf_page": 6,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/26d929374bf77375e99bcb5eeb914edccd42989095fc334a72fc360519f5aaf6.pdf"
+          },
+          {
+            "source_id": "src_d038310bba88",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Large%20Cap%20Fund.pdf",
+            "pdf_page": 33,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/26d929374bf77375e99bcb5eeb914edccd42989095fc334a72fc360519f5aaf6.pdf"
+          },
+          {
+            "source_id": "src_d038310bba88",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Large%20Cap%20Fund.pdf",
+            "pdf_page": 36,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/26d929374bf77375e99bcb5eeb914edccd42989095fc334a72fc360519f5aaf6.pdf"
+          },
+          {
+            "source_id": "src_d038310bba88",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Large%20Cap%20Fund.pdf",
+            "pdf_page": 48,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/26d929374bf77375e99bcb5eeb914edccd42989095fc334a72fc360519f5aaf6.pdf"
+          },
+          {
+            "source_id": "src_d038310bba88",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Large%20Cap%20Fund.pdf",
+            "pdf_page": 57,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/26d929374bf77375e99bcb5eeb914edccd42989095fc334a72fc360519f5aaf6.pdf"
+          }
+        ],
+        "lock_in": [
+          {
+            "source_id": "src_d2a5fa686ba8",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Largecap%20Fund.pdf",
+            "pdf_page": 30,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/12dc42b0380c19ffb84558bf3b3976e1ed4b3198276820acb435ad8803432ca7.pdf"
+          },
+          {
+            "source_id": "src_d038310bba88",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Large%20Cap%20Fund.pdf",
+            "pdf_page": 9,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/26d929374bf77375e99bcb5eeb914edccd42989095fc334a72fc360519f5aaf6.pdf"
+          },
+          {
+            "source_id": "src_d038310bba88",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Large%20Cap%20Fund.pdf",
+            "pdf_page": 53,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/26d929374bf77375e99bcb5eeb914edccd42989095fc334a72fc360519f5aaf6.pdf"
+          }
+        ],
+        "minimums": [
+          {
+            "source_id": "src_d2a5fa686ba8",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Largecap%20Fund.pdf",
+            "pdf_page": 10,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/12dc42b0380c19ffb84558bf3b3976e1ed4b3198276820acb435ad8803432ca7.pdf"
+          },
+          {
+            "source_id": "src_d2a5fa686ba8",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Largecap%20Fund.pdf",
+            "pdf_page": 27,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/12dc42b0380c19ffb84558bf3b3976e1ed4b3198276820acb435ad8803432ca7.pdf"
+          },
+          {
+            "source_id": "src_d2a5fa686ba8",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Largecap%20Fund.pdf",
+            "pdf_page": 28,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/12dc42b0380c19ffb84558bf3b3976e1ed4b3198276820acb435ad8803432ca7.pdf"
+          },
+          {
+            "source_id": "src_d2a5fa686ba8",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Largecap%20Fund.pdf",
+            "pdf_page": 30,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/12dc42b0380c19ffb84558bf3b3976e1ed4b3198276820acb435ad8803432ca7.pdf"
+          },
+          {
+            "source_id": "src_d038310bba88",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Large%20Cap%20Fund.pdf",
+            "pdf_page": 6,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/26d929374bf77375e99bcb5eeb914edccd42989095fc334a72fc360519f5aaf6.pdf"
+          },
+          {
+            "source_id": "src_d038310bba88",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Large%20Cap%20Fund.pdf",
+            "pdf_page": 10,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/26d929374bf77375e99bcb5eeb914edccd42989095fc334a72fc360519f5aaf6.pdf"
+          },
+          {
+            "source_id": "src_d038310bba88",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Large%20Cap%20Fund.pdf",
+            "pdf_page": 11,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/26d929374bf77375e99bcb5eeb914edccd42989095fc334a72fc360519f5aaf6.pdf"
+          },
+          {
+            "source_id": "src_d038310bba88",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Large%20Cap%20Fund.pdf",
+            "pdf_page": 12,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/26d929374bf77375e99bcb5eeb914edccd42989095fc334a72fc360519f5aaf6.pdf"
+          },
+          {
+            "source_id": "src_d038310bba88",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Large%20Cap%20Fund.pdf",
+            "pdf_page": 49,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/26d929374bf77375e99bcb5eeb914edccd42989095fc334a72fc360519f5aaf6.pdf"
+          },
+          {
+            "source_id": "src_d038310bba88",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Large%20Cap%20Fund.pdf",
+            "pdf_page": 55,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/26d929374bf77375e99bcb5eeb914edccd42989095fc334a72fc360519f5aaf6.pdf"
+          },
+          {
+            "source_id": "src_d038310bba88",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Large%20Cap%20Fund.pdf",
+            "pdf_page": 56,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/26d929374bf77375e99bcb5eeb914edccd42989095fc334a72fc360519f5aaf6.pdf"
+          }
+        ]
+      },
+      "package": "P1.2"
+    },
+    {
+      "priority": 2,
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "status": "acquired_pending_extraction_review",
+      "next_source": "Acquired SID/KIM and applicable addenda",
+      "candidate_locations": {
+        "exit_load": [
+          {
+            "source_id": "src_1e1e480fa6dc",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20ELSS%20Tax%20Saver%20Fund.pdf",
+            "pdf_page": 10,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4a6f0779fc1e7a62b9e0492dfaf9af311c0ff159f272eb82e3d83bbb400559bf.pdf"
+          },
+          {
+            "source_id": "src_1e1e480fa6dc",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20ELSS%20Tax%20Saver%20Fund.pdf",
+            "pdf_page": 20,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4a6f0779fc1e7a62b9e0492dfaf9af311c0ff159f272eb82e3d83bbb400559bf.pdf"
+          },
+          {
+            "source_id": "src_859325050e76",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20ELSS%20Tax%20Saver%20Fundx.pdf",
+            "pdf_page": 7,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c5b9403f66ada84d66518269824626768423cabb2ad3bd7fd82ef0391d3e57d.pdf"
+          },
+          {
+            "source_id": "src_859325050e76",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20ELSS%20Tax%20Saver%20Fundx.pdf",
+            "pdf_page": 26,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c5b9403f66ada84d66518269824626768423cabb2ad3bd7fd82ef0391d3e57d.pdf"
+          },
+          {
+            "source_id": "src_859325050e76",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20ELSS%20Tax%20Saver%20Fundx.pdf",
+            "pdf_page": 30,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c5b9403f66ada84d66518269824626768423cabb2ad3bd7fd82ef0391d3e57d.pdf"
+          },
+          {
+            "source_id": "src_859325050e76",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20ELSS%20Tax%20Saver%20Fundx.pdf",
+            "pdf_page": 31,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c5b9403f66ada84d66518269824626768423cabb2ad3bd7fd82ef0391d3e57d.pdf"
+          },
+          {
+            "source_id": "src_859325050e76",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20ELSS%20Tax%20Saver%20Fundx.pdf",
+            "pdf_page": 42,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c5b9403f66ada84d66518269824626768423cabb2ad3bd7fd82ef0391d3e57d.pdf"
+          },
+          {
+            "source_id": "src_859325050e76",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20ELSS%20Tax%20Saver%20Fundx.pdf",
+            "pdf_page": 52,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c5b9403f66ada84d66518269824626768423cabb2ad3bd7fd82ef0391d3e57d.pdf"
+          }
+        ],
+        "lock_in": [
+          {
+            "source_id": "src_1e1e480fa6dc",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20ELSS%20Tax%20Saver%20Fund.pdf",
+            "pdf_page": 8,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4a6f0779fc1e7a62b9e0492dfaf9af311c0ff159f272eb82e3d83bbb400559bf.pdf"
+          },
+          {
+            "source_id": "src_1e1e480fa6dc",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20ELSS%20Tax%20Saver%20Fund.pdf",
+            "pdf_page": 29,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4a6f0779fc1e7a62b9e0492dfaf9af311c0ff159f272eb82e3d83bbb400559bf.pdf"
+          },
+          {
+            "source_id": "src_859325050e76",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20ELSS%20Tax%20Saver%20Fundx.pdf",
+            "pdf_page": 50,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c5b9403f66ada84d66518269824626768423cabb2ad3bd7fd82ef0391d3e57d.pdf"
+          }
+        ],
+        "minimums": [
+          {
+            "source_id": "src_1e1e480fa6dc",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20ELSS%20Tax%20Saver%20Fund.pdf",
+            "pdf_page": 8,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4a6f0779fc1e7a62b9e0492dfaf9af311c0ff159f272eb82e3d83bbb400559bf.pdf"
+          },
+          {
+            "source_id": "src_1e1e480fa6dc",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20ELSS%20Tax%20Saver%20Fund.pdf",
+            "pdf_page": 26,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4a6f0779fc1e7a62b9e0492dfaf9af311c0ff159f272eb82e3d83bbb400559bf.pdf"
+          },
+          {
+            "source_id": "src_1e1e480fa6dc",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20ELSS%20Tax%20Saver%20Fund.pdf",
+            "pdf_page": 27,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4a6f0779fc1e7a62b9e0492dfaf9af311c0ff159f272eb82e3d83bbb400559bf.pdf"
+          },
+          {
+            "source_id": "src_1e1e480fa6dc",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20ELSS%20Tax%20Saver%20Fund.pdf",
+            "pdf_page": 29,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4a6f0779fc1e7a62b9e0492dfaf9af311c0ff159f272eb82e3d83bbb400559bf.pdf"
+          },
+          {
+            "source_id": "src_859325050e76",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20ELSS%20Tax%20Saver%20Fundx.pdf",
+            "pdf_page": 7,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c5b9403f66ada84d66518269824626768423cabb2ad3bd7fd82ef0391d3e57d.pdf"
+          },
+          {
+            "source_id": "src_859325050e76",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20ELSS%20Tax%20Saver%20Fundx.pdf",
+            "pdf_page": 10,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c5b9403f66ada84d66518269824626768423cabb2ad3bd7fd82ef0391d3e57d.pdf"
+          },
+          {
+            "source_id": "src_859325050e76",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20ELSS%20Tax%20Saver%20Fundx.pdf",
+            "pdf_page": 11,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c5b9403f66ada84d66518269824626768423cabb2ad3bd7fd82ef0391d3e57d.pdf"
+          },
+          {
+            "source_id": "src_859325050e76",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20ELSS%20Tax%20Saver%20Fundx.pdf",
+            "pdf_page": 44,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c5b9403f66ada84d66518269824626768423cabb2ad3bd7fd82ef0391d3e57d.pdf"
+          },
+          {
+            "source_id": "src_859325050e76",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20ELSS%20Tax%20Saver%20Fundx.pdf",
+            "pdf_page": 50,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c5b9403f66ada84d66518269824626768423cabb2ad3bd7fd82ef0391d3e57d.pdf"
+          }
+        ]
+      },
+      "package": "P1.2"
+    },
+    {
+      "priority": 2,
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "status": "acquired_pending_extraction_review",
+      "next_source": "Acquired SID/KIM and applicable addenda",
+      "candidate_locations": {
+        "exit_load": [
+          {
+            "source_id": "src_f39b3f60e77f",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Aggresive%20Hybrid%20Fund.pdf",
+            "pdf_page": 13,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/bd58abf2dc8464f6771ab5be62909562c67fe4f81cb9756507cd0f9381882157.pdf"
+          },
+          {
+            "source_id": "src_f39b3f60e77f",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Aggresive%20Hybrid%20Fund.pdf",
+            "pdf_page": 22,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/bd58abf2dc8464f6771ab5be62909562c67fe4f81cb9756507cd0f9381882157.pdf"
+          },
+          {
+            "source_id": "src_d6a83b365108",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Aggresive%20Hybrid%20Fund.pdf",
+            "pdf_page": 7,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4a33c2210d2630e5c8fc9cc583e4b63b0c4825103df47c8796f5c01deab9417a.pdf"
+          },
+          {
+            "source_id": "src_d6a83b365108",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Aggresive%20Hybrid%20Fund.pdf",
+            "pdf_page": 32,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4a33c2210d2630e5c8fc9cc583e4b63b0c4825103df47c8796f5c01deab9417a.pdf"
+          },
+          {
+            "source_id": "src_d6a83b365108",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Aggresive%20Hybrid%20Fund.pdf",
+            "pdf_page": 35,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4a33c2210d2630e5c8fc9cc583e4b63b0c4825103df47c8796f5c01deab9417a.pdf"
+          },
+          {
+            "source_id": "src_d6a83b365108",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Aggresive%20Hybrid%20Fund.pdf",
+            "pdf_page": 36,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4a33c2210d2630e5c8fc9cc583e4b63b0c4825103df47c8796f5c01deab9417a.pdf"
+          },
+          {
+            "source_id": "src_d6a83b365108",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Aggresive%20Hybrid%20Fund.pdf",
+            "pdf_page": 48,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4a33c2210d2630e5c8fc9cc583e4b63b0c4825103df47c8796f5c01deab9417a.pdf"
+          },
+          {
+            "source_id": "src_d6a83b365108",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Aggresive%20Hybrid%20Fund.pdf",
+            "pdf_page": 57,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4a33c2210d2630e5c8fc9cc583e4b63b0c4825103df47c8796f5c01deab9417a.pdf"
+          }
+        ],
+        "lock_in": [
+          {
+            "source_id": "src_f39b3f60e77f",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Aggresive%20Hybrid%20Fund.pdf",
+            "pdf_page": 31,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/bd58abf2dc8464f6771ab5be62909562c67fe4f81cb9756507cd0f9381882157.pdf"
+          },
+          {
+            "source_id": "src_d6a83b365108",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Aggresive%20Hybrid%20Fund.pdf",
+            "pdf_page": 9,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4a33c2210d2630e5c8fc9cc583e4b63b0c4825103df47c8796f5c01deab9417a.pdf"
+          },
+          {
+            "source_id": "src_d6a83b365108",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Aggresive%20Hybrid%20Fund.pdf",
+            "pdf_page": 53,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4a33c2210d2630e5c8fc9cc583e4b63b0c4825103df47c8796f5c01deab9417a.pdf"
+          }
+        ],
+        "minimums": [
+          {
+            "source_id": "src_f39b3f60e77f",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Aggresive%20Hybrid%20Fund.pdf",
+            "pdf_page": 11,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/bd58abf2dc8464f6771ab5be62909562c67fe4f81cb9756507cd0f9381882157.pdf"
+          },
+          {
+            "source_id": "src_f39b3f60e77f",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Aggresive%20Hybrid%20Fund.pdf",
+            "pdf_page": 28,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/bd58abf2dc8464f6771ab5be62909562c67fe4f81cb9756507cd0f9381882157.pdf"
+          },
+          {
+            "source_id": "src_f39b3f60e77f",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Aggresive%20Hybrid%20Fund.pdf",
+            "pdf_page": 29,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/bd58abf2dc8464f6771ab5be62909562c67fe4f81cb9756507cd0f9381882157.pdf"
+          },
+          {
+            "source_id": "src_f39b3f60e77f",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Aggresive%20Hybrid%20Fund.pdf",
+            "pdf_page": 31,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/bd58abf2dc8464f6771ab5be62909562c67fe4f81cb9756507cd0f9381882157.pdf"
+          },
+          {
+            "source_id": "src_d6a83b365108",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Aggresive%20Hybrid%20Fund.pdf",
+            "pdf_page": 7,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4a33c2210d2630e5c8fc9cc583e4b63b0c4825103df47c8796f5c01deab9417a.pdf"
+          },
+          {
+            "source_id": "src_d6a83b365108",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Aggresive%20Hybrid%20Fund.pdf",
+            "pdf_page": 11,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4a33c2210d2630e5c8fc9cc583e4b63b0c4825103df47c8796f5c01deab9417a.pdf"
+          },
+          {
+            "source_id": "src_d6a83b365108",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Aggresive%20Hybrid%20Fund.pdf",
+            "pdf_page": 12,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4a33c2210d2630e5c8fc9cc583e4b63b0c4825103df47c8796f5c01deab9417a.pdf"
+          },
+          {
+            "source_id": "src_d6a83b365108",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Aggresive%20Hybrid%20Fund.pdf",
+            "pdf_page": 13,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4a33c2210d2630e5c8fc9cc583e4b63b0c4825103df47c8796f5c01deab9417a.pdf"
+          },
+          {
+            "source_id": "src_d6a83b365108",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Aggresive%20Hybrid%20Fund.pdf",
+            "pdf_page": 49,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4a33c2210d2630e5c8fc9cc583e4b63b0c4825103df47c8796f5c01deab9417a.pdf"
+          },
+          {
+            "source_id": "src_d6a83b365108",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Aggresive%20Hybrid%20Fund.pdf",
+            "pdf_page": 55,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4a33c2210d2630e5c8fc9cc583e4b63b0c4825103df47c8796f5c01deab9417a.pdf"
+          }
+        ]
+      },
+      "package": "P1.2"
+    },
+    {
+      "priority": 2,
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "status": "acquired_pending_extraction_review",
+      "next_source": "Acquired SID/KIM and applicable addenda",
+      "candidate_locations": {
+        "exit_load": [
+          {
+            "source_id": "src_3701073e50b8",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Arbitrage%20Fund.pdf",
+            "pdf_page": 9,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/585336f8ee1f6c8ad1c4449dfca4b64d79bd4df70b8a2dbc97b91781cac23b0c.pdf"
+          },
+          {
+            "source_id": "src_3701073e50b8",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Arbitrage%20Fund.pdf",
+            "pdf_page": 13,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/585336f8ee1f6c8ad1c4449dfca4b64d79bd4df70b8a2dbc97b91781cac23b0c.pdf"
+          },
+          {
+            "source_id": "src_3701073e50b8",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Arbitrage%20Fund.pdf",
+            "pdf_page": 23,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/585336f8ee1f6c8ad1c4449dfca4b64d79bd4df70b8a2dbc97b91781cac23b0c.pdf"
+          },
+          {
+            "source_id": "src_63fa662e62e2",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Arbitrage%20Fund.pdf",
+            "pdf_page": 6,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a431ba6f550c7356f8718dca8cb1be03b59ddbccebd849572af00d0f0d00a460.pdf"
+          },
+          {
+            "source_id": "src_63fa662e62e2",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Arbitrage%20Fund.pdf",
+            "pdf_page": 29,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a431ba6f550c7356f8718dca8cb1be03b59ddbccebd849572af00d0f0d00a460.pdf"
+          },
+          {
+            "source_id": "src_63fa662e62e2",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Arbitrage%20Fund.pdf",
+            "pdf_page": 32,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a431ba6f550c7356f8718dca8cb1be03b59ddbccebd849572af00d0f0d00a460.pdf"
+          },
+          {
+            "source_id": "src_63fa662e62e2",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Arbitrage%20Fund.pdf",
+            "pdf_page": 33,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a431ba6f550c7356f8718dca8cb1be03b59ddbccebd849572af00d0f0d00a460.pdf"
+          },
+          {
+            "source_id": "src_63fa662e62e2",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Arbitrage%20Fund.pdf",
+            "pdf_page": 44,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a431ba6f550c7356f8718dca8cb1be03b59ddbccebd849572af00d0f0d00a460.pdf"
+          },
+          {
+            "source_id": "src_63fa662e62e2",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Arbitrage%20Fund.pdf",
+            "pdf_page": 52,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a431ba6f550c7356f8718dca8cb1be03b59ddbccebd849572af00d0f0d00a460.pdf"
+          }
+        ],
+        "lock_in": [
+          {
+            "source_id": "src_3701073e50b8",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Arbitrage%20Fund.pdf",
+            "pdf_page": 32,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/585336f8ee1f6c8ad1c4449dfca4b64d79bd4df70b8a2dbc97b91781cac23b0c.pdf"
+          },
+          {
+            "source_id": "src_63fa662e62e2",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Arbitrage%20Fund.pdf",
+            "pdf_page": 8,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a431ba6f550c7356f8718dca8cb1be03b59ddbccebd849572af00d0f0d00a460.pdf"
+          },
+          {
+            "source_id": "src_63fa662e62e2",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Arbitrage%20Fund.pdf",
+            "pdf_page": 48,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a431ba6f550c7356f8718dca8cb1be03b59ddbccebd849572af00d0f0d00a460.pdf"
+          }
+        ],
+        "minimums": [
+          {
+            "source_id": "src_3701073e50b8",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Arbitrage%20Fund.pdf",
+            "pdf_page": 11,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/585336f8ee1f6c8ad1c4449dfca4b64d79bd4df70b8a2dbc97b91781cac23b0c.pdf"
+          },
+          {
+            "source_id": "src_3701073e50b8",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Arbitrage%20Fund.pdf",
+            "pdf_page": 29,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/585336f8ee1f6c8ad1c4449dfca4b64d79bd4df70b8a2dbc97b91781cac23b0c.pdf"
+          },
+          {
+            "source_id": "src_3701073e50b8",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Arbitrage%20Fund.pdf",
+            "pdf_page": 30,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/585336f8ee1f6c8ad1c4449dfca4b64d79bd4df70b8a2dbc97b91781cac23b0c.pdf"
+          },
+          {
+            "source_id": "src_3701073e50b8",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Arbitrage%20Fund.pdf",
+            "pdf_page": 32,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/585336f8ee1f6c8ad1c4449dfca4b64d79bd4df70b8a2dbc97b91781cac23b0c.pdf"
+          },
+          {
+            "source_id": "src_63fa662e62e2",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Arbitrage%20Fund.pdf",
+            "pdf_page": 6,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a431ba6f550c7356f8718dca8cb1be03b59ddbccebd849572af00d0f0d00a460.pdf"
+          },
+          {
+            "source_id": "src_63fa662e62e2",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Arbitrage%20Fund.pdf",
+            "pdf_page": 9,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a431ba6f550c7356f8718dca8cb1be03b59ddbccebd849572af00d0f0d00a460.pdf"
+          },
+          {
+            "source_id": "src_63fa662e62e2",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Arbitrage%20Fund.pdf",
+            "pdf_page": 10,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a431ba6f550c7356f8718dca8cb1be03b59ddbccebd849572af00d0f0d00a460.pdf"
+          },
+          {
+            "source_id": "src_63fa662e62e2",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Arbitrage%20Fund.pdf",
+            "pdf_page": 11,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a431ba6f550c7356f8718dca8cb1be03b59ddbccebd849572af00d0f0d00a460.pdf"
+          },
+          {
+            "source_id": "src_63fa662e62e2",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Arbitrage%20Fund.pdf",
+            "pdf_page": 45,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a431ba6f550c7356f8718dca8cb1be03b59ddbccebd849572af00d0f0d00a460.pdf"
+          },
+          {
+            "source_id": "src_63fa662e62e2",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Hybrid%20Schemes/Groww%20Arbitrage%20Fund.pdf",
+            "pdf_page": 50,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a431ba6f550c7356f8718dca8cb1be03b59ddbccebd849572af00d0f0d00a460.pdf"
+          }
+        ]
+      },
+      "package": "P1.2"
+    },
+    {
+      "priority": 2,
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "status": "acquired_pending_extraction_review",
+      "next_source": "Acquired SID/KIM and applicable addenda",
+      "candidate_locations": {
+        "exit_load": [
+          {
+            "source_id": "src_fe5770182512",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Liquid%20Fund.pdf",
+            "pdf_page": 15,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/cfe210b62a78b4387cc8314298739bd5b9d748d2a1f79f52bd9d33e6433015ee.pdf"
+          },
+          {
+            "source_id": "src_fe5770182512",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Liquid%20Fund.pdf",
+            "pdf_page": 23,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/cfe210b62a78b4387cc8314298739bd5b9d748d2a1f79f52bd9d33e6433015ee.pdf"
+          },
+          {
+            "source_id": "src_60412ce58d83",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+            "pdf_page": 6,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f.pdf"
+          },
+          {
+            "source_id": "src_60412ce58d83",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+            "pdf_page": 31,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f.pdf"
+          },
+          {
+            "source_id": "src_60412ce58d83",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+            "pdf_page": 33,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f.pdf"
+          },
+          {
+            "source_id": "src_60412ce58d83",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+            "pdf_page": 34,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f.pdf"
+          },
+          {
+            "source_id": "src_60412ce58d83",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+            "pdf_page": 35,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f.pdf"
+          },
+          {
+            "source_id": "src_60412ce58d83",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+            "pdf_page": 53,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f.pdf"
+          },
+          {
+            "source_id": "src_60412ce58d83",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+            "pdf_page": 63,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f.pdf"
+          }
+        ],
+        "lock_in": [
+          {
+            "source_id": "src_fe5770182512",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Liquid%20Fund.pdf",
+            "pdf_page": 7,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/cfe210b62a78b4387cc8314298739bd5b9d748d2a1f79f52bd9d33e6433015ee.pdf"
+          },
+          {
+            "source_id": "src_fe5770182512",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Liquid%20Fund.pdf",
+            "pdf_page": 32,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/cfe210b62a78b4387cc8314298739bd5b9d748d2a1f79f52bd9d33e6433015ee.pdf"
+          },
+          {
+            "source_id": "src_60412ce58d83",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+            "pdf_page": 9,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f.pdf"
+          },
+          {
+            "source_id": "src_60412ce58d83",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+            "pdf_page": 16,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f.pdf"
+          },
+          {
+            "source_id": "src_60412ce58d83",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+            "pdf_page": 58,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f.pdf"
+          }
+        ],
+        "minimums": [
+          {
+            "source_id": "src_fe5770182512",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Liquid%20Fund.pdf",
+            "pdf_page": 29,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/cfe210b62a78b4387cc8314298739bd5b9d748d2a1f79f52bd9d33e6433015ee.pdf"
+          },
+          {
+            "source_id": "src_fe5770182512",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Liquid%20Fund.pdf",
+            "pdf_page": 30,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/cfe210b62a78b4387cc8314298739bd5b9d748d2a1f79f52bd9d33e6433015ee.pdf"
+          },
+          {
+            "source_id": "src_fe5770182512",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Liquid%20Fund.pdf",
+            "pdf_page": 32,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/cfe210b62a78b4387cc8314298739bd5b9d748d2a1f79f52bd9d33e6433015ee.pdf"
+          },
+          {
+            "source_id": "src_60412ce58d83",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+            "pdf_page": 7,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f.pdf"
+          },
+          {
+            "source_id": "src_60412ce58d83",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+            "pdf_page": 11,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f.pdf"
+          },
+          {
+            "source_id": "src_60412ce58d83",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+            "pdf_page": 12,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f.pdf"
+          },
+          {
+            "source_id": "src_60412ce58d83",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+            "pdf_page": 54,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f.pdf"
+          },
+          {
+            "source_id": "src_60412ce58d83",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+            "pdf_page": 60,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f.pdf"
+          },
+          {
+            "source_id": "src_60412ce58d83",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+            "pdf_page": 61,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f.pdf"
+          }
+        ]
+      },
+      "package": "P1.2"
+    },
+    {
+      "priority": 2,
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "status": "acquired_pending_extraction_review",
+      "next_source": "Acquired SID/KIM and applicable addenda",
+      "candidate_locations": {
+        "exit_load": [
+          {
+            "source_id": "src_b7b44239105e",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Overnight%20Fund.pdf",
+            "pdf_page": 10,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/57a8d1bf9b51276831119072e65865f40289d239970beb13781feed1d547b1d1.pdf"
+          },
+          {
+            "source_id": "src_b7b44239105e",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Overnight%20Fund.pdf",
+            "pdf_page": 19,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/57a8d1bf9b51276831119072e65865f40289d239970beb13781feed1d547b1d1.pdf"
+          },
+          {
+            "source_id": "src_077c94cf0157",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Overnight%20Fund.pdf",
+            "pdf_page": 6,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/ee8f557829f8a80618db623240cb37aefa953d59e8edd62647b2bbc9a19e6f5d.pdf"
+          },
+          {
+            "source_id": "src_077c94cf0157",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Overnight%20Fund.pdf",
+            "pdf_page": 20,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/ee8f557829f8a80618db623240cb37aefa953d59e8edd62647b2bbc9a19e6f5d.pdf"
+          },
+          {
+            "source_id": "src_077c94cf0157",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Overnight%20Fund.pdf",
+            "pdf_page": 23,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/ee8f557829f8a80618db623240cb37aefa953d59e8edd62647b2bbc9a19e6f5d.pdf"
+          },
+          {
+            "source_id": "src_077c94cf0157",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Overnight%20Fund.pdf",
+            "pdf_page": 24,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/ee8f557829f8a80618db623240cb37aefa953d59e8edd62647b2bbc9a19e6f5d.pdf"
+          },
+          {
+            "source_id": "src_077c94cf0157",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Overnight%20Fund.pdf",
+            "pdf_page": 36,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/ee8f557829f8a80618db623240cb37aefa953d59e8edd62647b2bbc9a19e6f5d.pdf"
+          },
+          {
+            "source_id": "src_077c94cf0157",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Overnight%20Fund.pdf",
+            "pdf_page": 44,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/ee8f557829f8a80618db623240cb37aefa953d59e8edd62647b2bbc9a19e6f5d.pdf"
+          }
+        ],
+        "lock_in": [
+          {
+            "source_id": "src_b7b44239105e",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Overnight%20Fund.pdf",
+            "pdf_page": 28,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/57a8d1bf9b51276831119072e65865f40289d239970beb13781feed1d547b1d1.pdf"
+          },
+          {
+            "source_id": "src_077c94cf0157",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Overnight%20Fund.pdf",
+            "pdf_page": 8,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/ee8f557829f8a80618db623240cb37aefa953d59e8edd62647b2bbc9a19e6f5d.pdf"
+          }
+        ],
+        "minimums": [
+          {
+            "source_id": "src_b7b44239105e",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Overnight%20Fund.pdf",
+            "pdf_page": 8,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/57a8d1bf9b51276831119072e65865f40289d239970beb13781feed1d547b1d1.pdf"
+          },
+          {
+            "source_id": "src_b7b44239105e",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Overnight%20Fund.pdf",
+            "pdf_page": 25,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/57a8d1bf9b51276831119072e65865f40289d239970beb13781feed1d547b1d1.pdf"
+          },
+          {
+            "source_id": "src_b7b44239105e",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Overnight%20Fund.pdf",
+            "pdf_page": 26,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/57a8d1bf9b51276831119072e65865f40289d239970beb13781feed1d547b1d1.pdf"
+          },
+          {
+            "source_id": "src_b7b44239105e",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Overnight%20Fund.pdf",
+            "pdf_page": 28,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/57a8d1bf9b51276831119072e65865f40289d239970beb13781feed1d547b1d1.pdf"
+          },
+          {
+            "source_id": "src_077c94cf0157",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Overnight%20Fund.pdf",
+            "pdf_page": 6,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/ee8f557829f8a80618db623240cb37aefa953d59e8edd62647b2bbc9a19e6f5d.pdf"
+          },
+          {
+            "source_id": "src_077c94cf0157",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Overnight%20Fund.pdf",
+            "pdf_page": 9,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/ee8f557829f8a80618db623240cb37aefa953d59e8edd62647b2bbc9a19e6f5d.pdf"
+          },
+          {
+            "source_id": "src_077c94cf0157",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Overnight%20Fund.pdf",
+            "pdf_page": 10,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/ee8f557829f8a80618db623240cb37aefa953d59e8edd62647b2bbc9a19e6f5d.pdf"
+          },
+          {
+            "source_id": "src_077c94cf0157",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Overnight%20Fund.pdf",
+            "pdf_page": 11,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/ee8f557829f8a80618db623240cb37aefa953d59e8edd62647b2bbc9a19e6f5d.pdf"
+          },
+          {
+            "source_id": "src_077c94cf0157",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Overnight%20Fund.pdf",
+            "pdf_page": 37,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/ee8f557829f8a80618db623240cb37aefa953d59e8edd62647b2bbc9a19e6f5d.pdf"
+          },
+          {
+            "source_id": "src_077c94cf0157",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Overnight%20Fund.pdf",
+            "pdf_page": 42,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/ee8f557829f8a80618db623240cb37aefa953d59e8edd62647b2bbc9a19e6f5d.pdf"
+          }
+        ]
+      },
+      "package": "P1.2"
+    },
+    {
+      "priority": 2,
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "status": "acquired_pending_extraction_review",
+      "next_source": "Acquired SID/KIM and applicable addenda",
+      "candidate_locations": {
+        "exit_load": [
+          {
+            "source_id": "src_810e5a0301af",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Short%20Term%20Fund.pdf",
+            "pdf_page": 17,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/69619e0905d8d0daeb6b6de8b678226b0a419011f65efd0b7d630fd3fba82bb8.pdf"
+          },
+          {
+            "source_id": "src_810e5a0301af",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Short%20Term%20Fund.pdf",
+            "pdf_page": 27,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/69619e0905d8d0daeb6b6de8b678226b0a419011f65efd0b7d630fd3fba82bb8.pdf"
+          },
+          {
+            "source_id": "src_d33605f4ff7b",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Short%20Term%20Fund.pdf",
+            "pdf_page": 6,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/ae44d85e7845f07aa1d50bacfe19240c7144970b6bce08780e53a4ee7ebae4b1.pdf"
+          },
+          {
+            "source_id": "src_d33605f4ff7b",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Short%20Term%20Fund.pdf",
+            "pdf_page": 32,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/ae44d85e7845f07aa1d50bacfe19240c7144970b6bce08780e53a4ee7ebae4b1.pdf"
+          },
+          {
+            "source_id": "src_d33605f4ff7b",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Short%20Term%20Fund.pdf",
+            "pdf_page": 35,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/ae44d85e7845f07aa1d50bacfe19240c7144970b6bce08780e53a4ee7ebae4b1.pdf"
+          },
+          {
+            "source_id": "src_d33605f4ff7b",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Short%20Term%20Fund.pdf",
+            "pdf_page": 52,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/ae44d85e7845f07aa1d50bacfe19240c7144970b6bce08780e53a4ee7ebae4b1.pdf"
+          },
+          {
+            "source_id": "src_d33605f4ff7b",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Short%20Term%20Fund.pdf",
+            "pdf_page": 61,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/ae44d85e7845f07aa1d50bacfe19240c7144970b6bce08780e53a4ee7ebae4b1.pdf"
+          }
+        ],
+        "lock_in": [
+          {
+            "source_id": "src_810e5a0301af",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Short%20Term%20Fund.pdf",
+            "pdf_page": 36,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/69619e0905d8d0daeb6b6de8b678226b0a419011f65efd0b7d630fd3fba82bb8.pdf"
+          }
+        ],
+        "minimums": [
+          {
+            "source_id": "src_810e5a0301af",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Short%20Term%20Fund.pdf",
+            "pdf_page": 33,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/69619e0905d8d0daeb6b6de8b678226b0a419011f65efd0b7d630fd3fba82bb8.pdf"
+          },
+          {
+            "source_id": "src_810e5a0301af",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Short%20Term%20Fund.pdf",
+            "pdf_page": 34,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/69619e0905d8d0daeb6b6de8b678226b0a419011f65efd0b7d630fd3fba82bb8.pdf"
+          },
+          {
+            "source_id": "src_810e5a0301af",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Short%20Term%20Fund.pdf",
+            "pdf_page": 36,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/69619e0905d8d0daeb6b6de8b678226b0a419011f65efd0b7d630fd3fba82bb8.pdf"
+          },
+          {
+            "source_id": "src_d33605f4ff7b",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Short%20Term%20Fund.pdf",
+            "pdf_page": 6,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/ae44d85e7845f07aa1d50bacfe19240c7144970b6bce08780e53a4ee7ebae4b1.pdf"
+          },
+          {
+            "source_id": "src_d33605f4ff7b",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Short%20Term%20Fund.pdf",
+            "pdf_page": 7,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/ae44d85e7845f07aa1d50bacfe19240c7144970b6bce08780e53a4ee7ebae4b1.pdf"
+          },
+          {
+            "source_id": "src_d33605f4ff7b",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Short%20Term%20Fund.pdf",
+            "pdf_page": 10,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/ae44d85e7845f07aa1d50bacfe19240c7144970b6bce08780e53a4ee7ebae4b1.pdf"
+          },
+          {
+            "source_id": "src_d33605f4ff7b",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Short%20Term%20Fund.pdf",
+            "pdf_page": 11,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/ae44d85e7845f07aa1d50bacfe19240c7144970b6bce08780e53a4ee7ebae4b1.pdf"
+          },
+          {
+            "source_id": "src_d33605f4ff7b",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Short%20Term%20Fund.pdf",
+            "pdf_page": 12,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/ae44d85e7845f07aa1d50bacfe19240c7144970b6bce08780e53a4ee7ebae4b1.pdf"
+          },
+          {
+            "source_id": "src_d33605f4ff7b",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Short%20Term%20Fund.pdf",
+            "pdf_page": 53,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/ae44d85e7845f07aa1d50bacfe19240c7144970b6bce08780e53a4ee7ebae4b1.pdf"
+          },
+          {
+            "source_id": "src_d33605f4ff7b",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Short%20Term%20Fund.pdf",
+            "pdf_page": 59,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/ae44d85e7845f07aa1d50bacfe19240c7144970b6bce08780e53a4ee7ebae4b1.pdf"
+          }
+        ]
+      },
+      "package": "P1.2"
+    },
+    {
+      "priority": 2,
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "status": "acquired_pending_extraction_review",
+      "next_source": "Acquired SID/KIM and applicable addenda",
+      "candidate_locations": {
+        "exit_load": [
+          {
+            "source_id": "src_219e445eb229",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Dynamic%20Term%20Fund.pdf",
+            "pdf_page": 12,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/90cb04c8603d5ae20d2ebce5caf113f2522f32114aec728d0eaf5ac8c4ee28a4.pdf"
+          },
+          {
+            "source_id": "src_219e445eb229",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Dynamic%20Term%20Fund.pdf",
+            "pdf_page": 14,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/90cb04c8603d5ae20d2ebce5caf113f2522f32114aec728d0eaf5ac8c4ee28a4.pdf"
+          },
+          {
+            "source_id": "src_219e445eb229",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Dynamic%20Term%20Fund.pdf",
+            "pdf_page": 21,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/90cb04c8603d5ae20d2ebce5caf113f2522f32114aec728d0eaf5ac8c4ee28a4.pdf"
+          },
+          {
+            "source_id": "src_1d0b7040d2d4",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Dynamic%20Term%20Fund.pdf",
+            "pdf_page": 7,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/f678d1f9e9cb0237121ca7a2625d69323352df30ffe67e51e9d9b97d846c5aff.pdf"
+          },
+          {
+            "source_id": "src_1d0b7040d2d4",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Dynamic%20Term%20Fund.pdf",
+            "pdf_page": 25,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/f678d1f9e9cb0237121ca7a2625d69323352df30ffe67e51e9d9b97d846c5aff.pdf"
+          },
+          {
+            "source_id": "src_1d0b7040d2d4",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Dynamic%20Term%20Fund.pdf",
+            "pdf_page": 28,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/f678d1f9e9cb0237121ca7a2625d69323352df30ffe67e51e9d9b97d846c5aff.pdf"
+          },
+          {
+            "source_id": "src_1d0b7040d2d4",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Dynamic%20Term%20Fund.pdf",
+            "pdf_page": 42,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/f678d1f9e9cb0237121ca7a2625d69323352df30ffe67e51e9d9b97d846c5aff.pdf"
+          },
+          {
+            "source_id": "src_1d0b7040d2d4",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Dynamic%20Term%20Fund.pdf",
+            "pdf_page": 51,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/f678d1f9e9cb0237121ca7a2625d69323352df30ffe67e51e9d9b97d846c5aff.pdf"
+          }
+        ],
+        "lock_in": [
+          {
+            "source_id": "src_219e445eb229",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Dynamic%20Term%20Fund.pdf",
+            "pdf_page": 30,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/90cb04c8603d5ae20d2ebce5caf113f2522f32114aec728d0eaf5ac8c4ee28a4.pdf"
+          },
+          {
+            "source_id": "src_1d0b7040d2d4",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Dynamic%20Term%20Fund.pdf",
+            "pdf_page": 9,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/f678d1f9e9cb0237121ca7a2625d69323352df30ffe67e51e9d9b97d846c5aff.pdf"
+          },
+          {
+            "source_id": "src_1d0b7040d2d4",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Dynamic%20Term%20Fund.pdf",
+            "pdf_page": 20,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/f678d1f9e9cb0237121ca7a2625d69323352df30ffe67e51e9d9b97d846c5aff.pdf"
+          },
+          {
+            "source_id": "src_1d0b7040d2d4",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Dynamic%20Term%20Fund.pdf",
+            "pdf_page": 46,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/f678d1f9e9cb0237121ca7a2625d69323352df30ffe67e51e9d9b97d846c5aff.pdf"
+          }
+        ],
+        "minimums": [
+          {
+            "source_id": "src_219e445eb229",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Dynamic%20Term%20Fund.pdf",
+            "pdf_page": 11,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/90cb04c8603d5ae20d2ebce5caf113f2522f32114aec728d0eaf5ac8c4ee28a4.pdf"
+          },
+          {
+            "source_id": "src_219e445eb229",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Dynamic%20Term%20Fund.pdf",
+            "pdf_page": 27,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/90cb04c8603d5ae20d2ebce5caf113f2522f32114aec728d0eaf5ac8c4ee28a4.pdf"
+          },
+          {
+            "source_id": "src_219e445eb229",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Dynamic%20Term%20Fund.pdf",
+            "pdf_page": 28,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/90cb04c8603d5ae20d2ebce5caf113f2522f32114aec728d0eaf5ac8c4ee28a4.pdf"
+          },
+          {
+            "source_id": "src_219e445eb229",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Dynamic%20Term%20Fund.pdf",
+            "pdf_page": 30,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/90cb04c8603d5ae20d2ebce5caf113f2522f32114aec728d0eaf5ac8c4ee28a4.pdf"
+          },
+          {
+            "source_id": "src_1d0b7040d2d4",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Dynamic%20Term%20Fund.pdf",
+            "pdf_page": 7,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/f678d1f9e9cb0237121ca7a2625d69323352df30ffe67e51e9d9b97d846c5aff.pdf"
+          },
+          {
+            "source_id": "src_1d0b7040d2d4",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Dynamic%20Term%20Fund.pdf",
+            "pdf_page": 10,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/f678d1f9e9cb0237121ca7a2625d69323352df30ffe67e51e9d9b97d846c5aff.pdf"
+          },
+          {
+            "source_id": "src_1d0b7040d2d4",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Dynamic%20Term%20Fund.pdf",
+            "pdf_page": 11,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/f678d1f9e9cb0237121ca7a2625d69323352df30ffe67e51e9d9b97d846c5aff.pdf"
+          },
+          {
+            "source_id": "src_1d0b7040d2d4",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Dynamic%20Term%20Fund.pdf",
+            "pdf_page": 12,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/f678d1f9e9cb0237121ca7a2625d69323352df30ffe67e51e9d9b97d846c5aff.pdf"
+          },
+          {
+            "source_id": "src_1d0b7040d2d4",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Dynamic%20Term%20Fund.pdf",
+            "pdf_page": 43,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/f678d1f9e9cb0237121ca7a2625d69323352df30ffe67e51e9d9b97d846c5aff.pdf"
+          },
+          {
+            "source_id": "src_1d0b7040d2d4",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/Groww%20Dynamic%20Term%20Fund.pdf",
+            "pdf_page": 49,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/f678d1f9e9cb0237121ca7a2625d69323352df30ffe67e51e9d9b97d846c5aff.pdf"
+          }
+        ]
+      },
+      "package": "P1.2"
+    },
+    {
+      "priority": 2,
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "status": "acquired_pending_extraction_review",
+      "next_source": "Acquired SID/KIM and applicable addenda",
+      "candidate_locations": {
+        "exit_load": [
+          {
+            "source_id": "src_8f2524f395ec",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+            "pdf_page": 8,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/88d8474ad437e2583bdb853e7b0813e0c6999330e674e8a4668ff118b717988b.pdf"
+          },
+          {
+            "source_id": "src_8f2524f395ec",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+            "pdf_page": 17,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/88d8474ad437e2583bdb853e7b0813e0c6999330e674e8a4668ff118b717988b.pdf"
+          },
+          {
+            "source_id": "src_e33ddbf0da9f",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+            "pdf_page": 6,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/9af923e2fd07759b49b81678a15ff55d276201f28ef2829f40276bfe8b576dad.pdf"
+          },
+          {
+            "source_id": "src_e33ddbf0da9f",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+            "pdf_page": 30,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/9af923e2fd07759b49b81678a15ff55d276201f28ef2829f40276bfe8b576dad.pdf"
+          },
+          {
+            "source_id": "src_e33ddbf0da9f",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+            "pdf_page": 34,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/9af923e2fd07759b49b81678a15ff55d276201f28ef2829f40276bfe8b576dad.pdf"
+          },
+          {
+            "source_id": "src_e33ddbf0da9f",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+            "pdf_page": 45,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/9af923e2fd07759b49b81678a15ff55d276201f28ef2829f40276bfe8b576dad.pdf"
+          },
+          {
+            "source_id": "src_e33ddbf0da9f",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+            "pdf_page": 55,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/9af923e2fd07759b49b81678a15ff55d276201f28ef2829f40276bfe8b576dad.pdf"
+          }
+        ],
+        "lock_in": [
+          {
+            "source_id": "src_8f2524f395ec",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+            "pdf_page": 26,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/88d8474ad437e2583bdb853e7b0813e0c6999330e674e8a4668ff118b717988b.pdf"
+          },
+          {
+            "source_id": "src_e33ddbf0da9f",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+            "pdf_page": 52,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/9af923e2fd07759b49b81678a15ff55d276201f28ef2829f40276bfe8b576dad.pdf"
+          }
+        ],
+        "minimums": [
+          {
+            "source_id": "src_8f2524f395ec",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+            "pdf_page": 6,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/88d8474ad437e2583bdb853e7b0813e0c6999330e674e8a4668ff118b717988b.pdf"
+          },
+          {
+            "source_id": "src_8f2524f395ec",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+            "pdf_page": 23,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/88d8474ad437e2583bdb853e7b0813e0c6999330e674e8a4668ff118b717988b.pdf"
+          },
+          {
+            "source_id": "src_8f2524f395ec",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+            "pdf_page": 24,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/88d8474ad437e2583bdb853e7b0813e0c6999330e674e8a4668ff118b717988b.pdf"
+          },
+          {
+            "source_id": "src_8f2524f395ec",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+            "pdf_page": 26,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/88d8474ad437e2583bdb853e7b0813e0c6999330e674e8a4668ff118b717988b.pdf"
+          },
+          {
+            "source_id": "src_e33ddbf0da9f",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+            "pdf_page": 6,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/9af923e2fd07759b49b81678a15ff55d276201f28ef2829f40276bfe8b576dad.pdf"
+          },
+          {
+            "source_id": "src_e33ddbf0da9f",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+            "pdf_page": 10,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/9af923e2fd07759b49b81678a15ff55d276201f28ef2829f40276bfe8b576dad.pdf"
+          },
+          {
+            "source_id": "src_e33ddbf0da9f",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+            "pdf_page": 11,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/9af923e2fd07759b49b81678a15ff55d276201f28ef2829f40276bfe8b576dad.pdf"
+          },
+          {
+            "source_id": "src_e33ddbf0da9f",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+            "pdf_page": 12,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/9af923e2fd07759b49b81678a15ff55d276201f28ef2829f40276bfe8b576dad.pdf"
+          },
+          {
+            "source_id": "src_e33ddbf0da9f",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+            "pdf_page": 48,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/9af923e2fd07759b49b81678a15ff55d276201f28ef2829f40276bfe8b576dad.pdf"
+          },
+          {
+            "source_id": "src_e33ddbf0da9f",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+            "pdf_page": 53,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/9af923e2fd07759b49b81678a15ff55d276201f28ef2829f40276bfe8b576dad.pdf"
+          },
+          {
+            "source_id": "src_e33ddbf0da9f",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+            "pdf_page": 54,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/9af923e2fd07759b49b81678a15ff55d276201f28ef2829f40276bfe8b576dad.pdf"
+          }
+        ]
+      },
+      "package": "P1.2"
+    },
+    {
+      "priority": 2,
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "status": "acquired_pending_extraction_review",
+      "next_source": "Acquired SID/KIM and applicable addenda",
+      "candidate_locations": {
+        "exit_load": [
+          {
+            "source_id": "src_ce6e701c590d",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+            "pdf_page": 10,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/593d8662a525c8bd2e6af1776755924c151af043225df55456be00b3bdd49299.pdf"
+          },
+          {
+            "source_id": "src_ce6e701c590d",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+            "pdf_page": 18,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/593d8662a525c8bd2e6af1776755924c151af043225df55456be00b3bdd49299.pdf"
+          },
+          {
+            "source_id": "src_6b7f527e2fc5",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+            "pdf_page": 6,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/b62faebab2f13b3662704eb7990a8a7724fc05bb75415c7c9f3ba24026b313ec.pdf"
+          },
+          {
+            "source_id": "src_6b7f527e2fc5",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+            "pdf_page": 29,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/b62faebab2f13b3662704eb7990a8a7724fc05bb75415c7c9f3ba24026b313ec.pdf"
+          },
+          {
+            "source_id": "src_6b7f527e2fc5",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+            "pdf_page": 32,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/b62faebab2f13b3662704eb7990a8a7724fc05bb75415c7c9f3ba24026b313ec.pdf"
+          },
+          {
+            "source_id": "src_6b7f527e2fc5",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+            "pdf_page": 33,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/b62faebab2f13b3662704eb7990a8a7724fc05bb75415c7c9f3ba24026b313ec.pdf"
+          },
+          {
+            "source_id": "src_6b7f527e2fc5",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+            "pdf_page": 47,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/b62faebab2f13b3662704eb7990a8a7724fc05bb75415c7c9f3ba24026b313ec.pdf"
+          },
+          {
+            "source_id": "src_6b7f527e2fc5",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+            "pdf_page": 58,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/b62faebab2f13b3662704eb7990a8a7724fc05bb75415c7c9f3ba24026b313ec.pdf"
+          }
+        ],
+        "lock_in": [
+          {
+            "source_id": "src_ce6e701c590d",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+            "pdf_page": 27,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/593d8662a525c8bd2e6af1776755924c151af043225df55456be00b3bdd49299.pdf"
+          },
+          {
+            "source_id": "src_6b7f527e2fc5",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+            "pdf_page": 8,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/b62faebab2f13b3662704eb7990a8a7724fc05bb75415c7c9f3ba24026b313ec.pdf"
+          },
+          {
+            "source_id": "src_6b7f527e2fc5",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+            "pdf_page": 54,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/b62faebab2f13b3662704eb7990a8a7724fc05bb75415c7c9f3ba24026b313ec.pdf"
+          }
+        ],
+        "minimums": [
+          {
+            "source_id": "src_ce6e701c590d",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+            "pdf_page": 7,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/593d8662a525c8bd2e6af1776755924c151af043225df55456be00b3bdd49299.pdf"
+          },
+          {
+            "source_id": "src_ce6e701c590d",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+            "pdf_page": 24,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/593d8662a525c8bd2e6af1776755924c151af043225df55456be00b3bdd49299.pdf"
+          },
+          {
+            "source_id": "src_ce6e701c590d",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+            "pdf_page": 25,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/593d8662a525c8bd2e6af1776755924c151af043225df55456be00b3bdd49299.pdf"
+          },
+          {
+            "source_id": "src_ce6e701c590d",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+            "pdf_page": 27,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/593d8662a525c8bd2e6af1776755924c151af043225df55456be00b3bdd49299.pdf"
+          },
+          {
+            "source_id": "src_6b7f527e2fc5",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+            "pdf_page": 6,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/b62faebab2f13b3662704eb7990a8a7724fc05bb75415c7c9f3ba24026b313ec.pdf"
+          },
+          {
+            "source_id": "src_6b7f527e2fc5",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+            "pdf_page": 10,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/b62faebab2f13b3662704eb7990a8a7724fc05bb75415c7c9f3ba24026b313ec.pdf"
+          },
+          {
+            "source_id": "src_6b7f527e2fc5",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+            "pdf_page": 11,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/b62faebab2f13b3662704eb7990a8a7724fc05bb75415c7c9f3ba24026b313ec.pdf"
+          },
+          {
+            "source_id": "src_6b7f527e2fc5",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+            "pdf_page": 49,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/b62faebab2f13b3662704eb7990a8a7724fc05bb75415c7c9f3ba24026b313ec.pdf"
+          },
+          {
+            "source_id": "src_6b7f527e2fc5",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+            "pdf_page": 55,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/b62faebab2f13b3662704eb7990a8a7724fc05bb75415c7c9f3ba24026b313ec.pdf"
+          },
+          {
+            "source_id": "src_6b7f527e2fc5",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+            "pdf_page": 56,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/b62faebab2f13b3662704eb7990a8a7724fc05bb75415c7c9f3ba24026b313ec.pdf"
+          }
+        ]
+      },
+      "package": "P1.2"
+    },
+    {
+      "priority": 2,
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "status": "acquired_pending_extraction_review",
+      "next_source": "Acquired SID/KIM and applicable addenda",
+      "candidate_locations": {
+        "exit_load": [
+          {
+            "source_id": "src_51d9bde69f1e",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%2050%20Index%20Fund.pdf",
+            "pdf_page": 6,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/69621d990a610879dc0ca404af80412f90064e62c63a4bbd89f632c6fa873f33.pdf"
+          },
+          {
+            "source_id": "src_51d9bde69f1e",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%2050%20Index%20Fund.pdf",
+            "pdf_page": 9,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/69621d990a610879dc0ca404af80412f90064e62c63a4bbd89f632c6fa873f33.pdf"
+          },
+          {
+            "source_id": "src_51d9bde69f1e",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%2050%20Index%20Fund.pdf",
+            "pdf_page": 19,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/69621d990a610879dc0ca404af80412f90064e62c63a4bbd89f632c6fa873f33.pdf"
+          },
+          {
+            "source_id": "src_023cf385b335",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%2050%20Index%20Fund.pdf",
+            "pdf_page": 4,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/b6a178f31086655145c80751733e1728e72c88f683ae83156205f1653fc02f84.pdf"
+          },
+          {
+            "source_id": "src_023cf385b335",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%2050%20Index%20Fund.pdf",
+            "pdf_page": 5,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/b6a178f31086655145c80751733e1728e72c88f683ae83156205f1653fc02f84.pdf"
+          }
+        ],
+        "lock_in": [
+          {
+            "source_id": "src_51d9bde69f1e",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%2050%20Index%20Fund.pdf",
+            "pdf_page": 28,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/69621d990a610879dc0ca404af80412f90064e62c63a4bbd89f632c6fa873f33.pdf"
+          },
+          {
+            "source_id": "src_023cf385b335",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%2050%20Index%20Fund.pdf",
+            "pdf_page": 13,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/b6a178f31086655145c80751733e1728e72c88f683ae83156205f1653fc02f84.pdf"
+          }
+        ],
+        "minimums": [
+          {
+            "source_id": "src_51d9bde69f1e",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%2050%20Index%20Fund.pdf",
+            "pdf_page": 25,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/69621d990a610879dc0ca404af80412f90064e62c63a4bbd89f632c6fa873f33.pdf"
+          },
+          {
+            "source_id": "src_51d9bde69f1e",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%2050%20Index%20Fund.pdf",
+            "pdf_page": 26,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/69621d990a610879dc0ca404af80412f90064e62c63a4bbd89f632c6fa873f33.pdf"
+          },
+          {
+            "source_id": "src_51d9bde69f1e",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%2050%20Index%20Fund.pdf",
+            "pdf_page": 28,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/69621d990a610879dc0ca404af80412f90064e62c63a4bbd89f632c6fa873f33.pdf"
+          },
+          {
+            "source_id": "src_023cf385b335",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%2050%20Index%20Fund.pdf",
+            "pdf_page": 5,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/b6a178f31086655145c80751733e1728e72c88f683ae83156205f1653fc02f84.pdf"
+          },
+          {
+            "source_id": "src_023cf385b335",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%2050%20Index%20Fund.pdf",
+            "pdf_page": 6,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/b6a178f31086655145c80751733e1728e72c88f683ae83156205f1653fc02f84.pdf"
+          },
+          {
+            "source_id": "src_023cf385b335",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%2050%20Index%20Fund.pdf",
+            "pdf_page": 14,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/b6a178f31086655145c80751733e1728e72c88f683ae83156205f1653fc02f84.pdf"
+          },
+          {
+            "source_id": "src_023cf385b335",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%2050%20Index%20Fund.pdf",
+            "pdf_page": 15,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/b6a178f31086655145c80751733e1728e72c88f683ae83156205f1653fc02f84.pdf"
+          },
+          {
+            "source_id": "src_023cf385b335",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%2050%20Index%20Fund.pdf",
+            "pdf_page": 16,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/b6a178f31086655145c80751733e1728e72c88f683ae83156205f1653fc02f84.pdf"
+          }
+        ]
+      },
+      "package": "P1.2"
+    },
+    {
+      "priority": 2,
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "status": "acquired_pending_extraction_review",
+      "next_source": "Acquired SID/KIM and applicable addenda",
+      "candidate_locations": {
+        "exit_load": [
+          {
+            "source_id": "src_d3c433df60d1",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Silver%20ETF%20FOF.pdf",
+            "pdf_page": 5,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/e8becc770b384974aa121dee106a6180261ea10beb55dc1a00188328d39aaa09.pdf"
+          },
+          {
+            "source_id": "src_d3c433df60d1",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Silver%20ETF%20FOF.pdf",
+            "pdf_page": 9,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/e8becc770b384974aa121dee106a6180261ea10beb55dc1a00188328d39aaa09.pdf"
+          },
+          {
+            "source_id": "src_d3c433df60d1",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Silver%20ETF%20FOF.pdf",
+            "pdf_page": 19,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/e8becc770b384974aa121dee106a6180261ea10beb55dc1a00188328d39aaa09.pdf"
+          },
+          {
+            "source_id": "src_f8d7244219f1",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Silver%20ETF%20FOF.pdf",
+            "pdf_page": 6,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a5ecfc072b200df5823053a26ebb9e2a8c954b5c5a7b298ad6614cf511d4d010.pdf"
+          },
+          {
+            "source_id": "src_f8d7244219f1",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Silver%20ETF%20FOF.pdf",
+            "pdf_page": 7,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a5ecfc072b200df5823053a26ebb9e2a8c954b5c5a7b298ad6614cf511d4d010.pdf"
+          },
+          {
+            "source_id": "src_f8d7244219f1",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Silver%20ETF%20FOF.pdf",
+            "pdf_page": 25,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a5ecfc072b200df5823053a26ebb9e2a8c954b5c5a7b298ad6614cf511d4d010.pdf"
+          },
+          {
+            "source_id": "src_f8d7244219f1",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Silver%20ETF%20FOF.pdf",
+            "pdf_page": 29,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a5ecfc072b200df5823053a26ebb9e2a8c954b5c5a7b298ad6614cf511d4d010.pdf"
+          },
+          {
+            "source_id": "src_f8d7244219f1",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Silver%20ETF%20FOF.pdf",
+            "pdf_page": 37,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a5ecfc072b200df5823053a26ebb9e2a8c954b5c5a7b298ad6614cf511d4d010.pdf"
+          },
+          {
+            "source_id": "src_f8d7244219f1",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Silver%20ETF%20FOF.pdf",
+            "pdf_page": 46,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a5ecfc072b200df5823053a26ebb9e2a8c954b5c5a7b298ad6614cf511d4d010.pdf"
+          }
+        ],
+        "lock_in": [
+          {
+            "source_id": "src_d3c433df60d1",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Silver%20ETF%20FOF.pdf",
+            "pdf_page": 28,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/e8becc770b384974aa121dee106a6180261ea10beb55dc1a00188328d39aaa09.pdf"
+          },
+          {
+            "source_id": "src_f8d7244219f1",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Silver%20ETF%20FOF.pdf",
+            "pdf_page": 9,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a5ecfc072b200df5823053a26ebb9e2a8c954b5c5a7b298ad6614cf511d4d010.pdf"
+          }
+        ],
+        "minimums": [
+          {
+            "source_id": "src_d3c433df60d1",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Silver%20ETF%20FOF.pdf",
+            "pdf_page": 7,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/e8becc770b384974aa121dee106a6180261ea10beb55dc1a00188328d39aaa09.pdf"
+          },
+          {
+            "source_id": "src_d3c433df60d1",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Silver%20ETF%20FOF.pdf",
+            "pdf_page": 25,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/e8becc770b384974aa121dee106a6180261ea10beb55dc1a00188328d39aaa09.pdf"
+          },
+          {
+            "source_id": "src_d3c433df60d1",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Silver%20ETF%20FOF.pdf",
+            "pdf_page": 26,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/e8becc770b384974aa121dee106a6180261ea10beb55dc1a00188328d39aaa09.pdf"
+          },
+          {
+            "source_id": "src_d3c433df60d1",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Silver%20ETF%20FOF.pdf",
+            "pdf_page": 28,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/e8becc770b384974aa121dee106a6180261ea10beb55dc1a00188328d39aaa09.pdf"
+          },
+          {
+            "source_id": "src_f8d7244219f1",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Silver%20ETF%20FOF.pdf",
+            "pdf_page": 7,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a5ecfc072b200df5823053a26ebb9e2a8c954b5c5a7b298ad6614cf511d4d010.pdf"
+          },
+          {
+            "source_id": "src_f8d7244219f1",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Silver%20ETF%20FOF.pdf",
+            "pdf_page": 11,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a5ecfc072b200df5823053a26ebb9e2a8c954b5c5a7b298ad6614cf511d4d010.pdf"
+          },
+          {
+            "source_id": "src_f8d7244219f1",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Silver%20ETF%20FOF.pdf",
+            "pdf_page": 12,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a5ecfc072b200df5823053a26ebb9e2a8c954b5c5a7b298ad6614cf511d4d010.pdf"
+          },
+          {
+            "source_id": "src_f8d7244219f1",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Silver%20ETF%20FOF.pdf",
+            "pdf_page": 38,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a5ecfc072b200df5823053a26ebb9e2a8c954b5c5a7b298ad6614cf511d4d010.pdf"
+          },
+          {
+            "source_id": "src_f8d7244219f1",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Silver%20ETF%20FOF.pdf",
+            "pdf_page": 44,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/a5ecfc072b200df5823053a26ebb9e2a8c954b5c5a7b298ad6614cf511d4d010.pdf"
+          }
+        ]
+      },
+      "package": "P1.2"
+    },
+    {
+      "priority": 2,
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "status": "acquired_pending_extraction_review",
+      "next_source": "Acquired SID/KIM and applicable addenda",
+      "candidate_locations": {
+        "exit_load": [
+          {
+            "source_id": "src_71eebadca61e",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+            "pdf_page": 6,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/f8d4d39fbe43a82481bf0e8b6480f41a0d0135d9aed3cbcba1691f3d2da937ed.pdf"
+          },
+          {
+            "source_id": "src_71eebadca61e",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+            "pdf_page": 9,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/f8d4d39fbe43a82481bf0e8b6480f41a0d0135d9aed3cbcba1691f3d2da937ed.pdf"
+          },
+          {
+            "source_id": "src_71eebadca61e",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+            "pdf_page": 18,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/f8d4d39fbe43a82481bf0e8b6480f41a0d0135d9aed3cbcba1691f3d2da937ed.pdf"
+          },
+          {
+            "source_id": "src_6d4f6a21e32c",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+            "pdf_page": 6,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0a8b129c66f872231ad848380f713c74498df84cb278eec69537b7143ddc27f6.pdf"
+          },
+          {
+            "source_id": "src_6d4f6a21e32c",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+            "pdf_page": 29,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0a8b129c66f872231ad848380f713c74498df84cb278eec69537b7143ddc27f6.pdf"
+          },
+          {
+            "source_id": "src_6d4f6a21e32c",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+            "pdf_page": 32,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0a8b129c66f872231ad848380f713c74498df84cb278eec69537b7143ddc27f6.pdf"
+          },
+          {
+            "source_id": "src_6d4f6a21e32c",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+            "pdf_page": 33,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0a8b129c66f872231ad848380f713c74498df84cb278eec69537b7143ddc27f6.pdf"
+          },
+          {
+            "source_id": "src_6d4f6a21e32c",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+            "pdf_page": 43,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0a8b129c66f872231ad848380f713c74498df84cb278eec69537b7143ddc27f6.pdf"
+          },
+          {
+            "source_id": "src_6d4f6a21e32c",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+            "pdf_page": 54,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0a8b129c66f872231ad848380f713c74498df84cb278eec69537b7143ddc27f6.pdf"
+          }
+        ],
+        "lock_in": [
+          {
+            "source_id": "src_71eebadca61e",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+            "pdf_page": 27,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/f8d4d39fbe43a82481bf0e8b6480f41a0d0135d9aed3cbcba1691f3d2da937ed.pdf"
+          },
+          {
+            "source_id": "src_6d4f6a21e32c",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+            "pdf_page": 8,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0a8b129c66f872231ad848380f713c74498df84cb278eec69537b7143ddc27f6.pdf"
+          }
+        ],
+        "minimums": [
+          {
+            "source_id": "src_71eebadca61e",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+            "pdf_page": 7,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/f8d4d39fbe43a82481bf0e8b6480f41a0d0135d9aed3cbcba1691f3d2da937ed.pdf"
+          },
+          {
+            "source_id": "src_71eebadca61e",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+            "pdf_page": 24,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/f8d4d39fbe43a82481bf0e8b6480f41a0d0135d9aed3cbcba1691f3d2da937ed.pdf"
+          },
+          {
+            "source_id": "src_71eebadca61e",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+            "pdf_page": 25,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/f8d4d39fbe43a82481bf0e8b6480f41a0d0135d9aed3cbcba1691f3d2da937ed.pdf"
+          },
+          {
+            "source_id": "src_71eebadca61e",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+            "pdf_page": 27,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/f8d4d39fbe43a82481bf0e8b6480f41a0d0135d9aed3cbcba1691f3d2da937ed.pdf"
+          },
+          {
+            "source_id": "src_6d4f6a21e32c",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+            "pdf_page": 6,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0a8b129c66f872231ad848380f713c74498df84cb278eec69537b7143ddc27f6.pdf"
+          },
+          {
+            "source_id": "src_6d4f6a21e32c",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+            "pdf_page": 7,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0a8b129c66f872231ad848380f713c74498df84cb278eec69537b7143ddc27f6.pdf"
+          },
+          {
+            "source_id": "src_6d4f6a21e32c",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+            "pdf_page": 10,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0a8b129c66f872231ad848380f713c74498df84cb278eec69537b7143ddc27f6.pdf"
+          },
+          {
+            "source_id": "src_6d4f6a21e32c",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+            "pdf_page": 11,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0a8b129c66f872231ad848380f713c74498df84cb278eec69537b7143ddc27f6.pdf"
+          },
+          {
+            "source_id": "src_6d4f6a21e32c",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+            "pdf_page": 12,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0a8b129c66f872231ad848380f713c74498df84cb278eec69537b7143ddc27f6.pdf"
+          },
+          {
+            "source_id": "src_6d4f6a21e32c",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+            "pdf_page": 45,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0a8b129c66f872231ad848380f713c74498df84cb278eec69537b7143ddc27f6.pdf"
+          },
+          {
+            "source_id": "src_6d4f6a21e32c",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Fund%20of%20Funds/SID_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+            "pdf_page": 52,
+            "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/0a8b129c66f872231ad848380f713c74498df84cb278eec69537b7143ddc27f6.pdf"
+          }
+        ]
+      },
+      "package": "P1.2"
+    },
+    {
+      "priority": 1,
+      "source_id": "src_f287edbe8802",
+      "status": "unavailable",
+      "url": "https://www.growwmf.in/mutual-funds/groww-arbitrage-fund-direct-growth",
+      "next_source": "Ordinary published catalog/document alternative; preserve failed attempt"
+    },
+    {
+      "priority": 1,
+      "source_id": "src_53e5911185fc",
+      "status": "unavailable",
+      "url": "https://www.growwmf.in/mutual-funds/roww-nifty-50-index-fund-direct-growth",
+      "next_source": "Ordinary published catalog/document alternative; preserve failed attempt"
+    },
+    {
+      "priority": 2,
+      "family": "KYC",
+      "status": "candidate_procedure_review_pending",
+      "next_source": "Captured Help/official education; validate complete procedure and any missing prerequisite",
+      "package": "P1.2"
+    },
+    {
+      "priority": 2,
+      "family": "SIP/AutoPay",
+      "status": "candidate_procedure_review_pending",
+      "next_source": "Captured Help/official education; validate complete procedure and any missing prerequisite",
+      "package": "P1.2"
+    },
+    {
+      "priority": 2,
+      "family": "MF payments",
+      "status": "candidate_procedure_review_pending",
+      "next_source": "Captured Help/official education; validate complete procedure and any missing prerequisite",
+      "package": "P1.2"
+    },
+    {
+      "priority": 2,
+      "family": "MF redemption",
+      "status": "candidate_procedure_review_pending",
+      "next_source": "Captured Help/official education; validate complete procedure and any missing prerequisite",
+      "package": "P1.2"
+    },
+    {
+      "priority": 2,
+      "family": "login",
+      "status": "candidate_procedure_review_pending",
+      "next_source": "Captured Help/official education; validate complete procedure and any missing prerequisite",
+      "package": "P1.2"
+    },
+    {
+      "priority": 2,
+      "family": "statements/CAS",
+      "status": "candidate_procedure_review_pending",
+      "next_source": "Captured Help/official education; validate complete procedure and any missing prerequisite",
+      "package": "P1.2"
+    }
+  ]
+}

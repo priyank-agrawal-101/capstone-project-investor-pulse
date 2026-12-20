@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "code": "renamed_scheme_lookup",
+  "reason": "Initial evaluator assumed a new Flexi Cap URL ID instead of resolving the verified name. HDFC Flexi Cap retains the original hdfc-equity-fund-direct-growth identity; corrected evaluator resolves verified title."
+}

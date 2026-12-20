@@ -1,0 +1,219 @@
+"""Bounded orchestration, evidence sufficiency, production and independent review."""
+import json
+import re
+import uuid
+from .corpus import normal
+from .domain import DomainError
+from .evidence import EvidenceTools
+from .execution import Budget
+from .privacy import OUT_OF_SCOPE, procedure_excerpt, safe_input, sensitive, validate_evidence_reply
+from .provider import ModelGateway
+from .rag_models import (Candidate, Claim, EvidencePlan, ExplainerRequest, FactRequest, PassageRequest,
+                         RagRequest, RagResult, ReviewFindings, RouteDecision, Selection)
+from .store import digest
+
+POLICY='reply-gate-v2'
+PROMPT='evidence-roles-v1'
+
+
+def canonical_key(text,scheme=None,fields=None):
+    return scheme+':'+','.join(sorted(fields)) if scheme and fields else 'support:'+normal(text)[:190]
+
+
+class Orchestrator:
+    def __init__(self,tools: EvidenceTools,gateway: ModelGateway):self.tools,self.gateway=tools,gateway
+
+    def route(self,text,selected,version,budget: Budget) -> RouteDecision:
+        safe_input(text)
+        if OUT_OF_SCOPE.search(text):return RouteDecision(intent='policy_limited',reason='unsupported_decision_or_account_scope')
+        query=normal(text)
+        if re.search(r'\b(regular|idcw|dividend)\b',query):return RouteDecision(intent='policy_limited',reason='unsupported_plan')
+        evidence,identities,_,titles=self.tools.view(version)
+        fields=[]
+        patterns={'nav':r'\b(nav|net asset value)\b','ber':r'\b(ber|base expense)\b','ter':r'\b(ter|total expense)\b',
+                  'exit_load':r'\bexit load\b','lock_in':r'\block in\b','minimum_sip':r'minimum sip','minimum_lumpsum':r'minimum (?:lump sum|lumpsum)',
+                  'sip_allowed':r'(?:is|are) sips? (?:allowed|available)','lumpsum_allowed':r'(?:is|are) lump ?sum (?:allowed|available)'}
+        for field,pattern in patterns.items():
+            if re.search(pattern,query):fields.append(field)
+        if re.search(r'expense (?:ratio|figure)',query) and not set(fields)&{'ber','ter'}:fields.extend(['ber','ter'])
+        matches=[]
+        for id,identity in identities.items():
+            aliases=[identity['name'],*identity.get('aliases',[])]
+            for alias in aliases:
+                alias=normal(re.sub(r'\b(Direct|Plan|Growth|Fund)\b','',alias,flags=re.I))
+                if alias and re.search(r'(?<!\w)'+re.escape(alias)+r'(?!\w)',query):matches.append(id);break
+        if selected and selected not in identities:return RouteDecision(intent='clarification',reason='unverified_selected_scheme')
+        if len(matches)>1:return RouteDecision(intent='clarification',reason='multiple_schemes')
+        if selected and matches and selected!=matches[0]:return RouteDecision(intent='clarification',reason='selected_scheme_differs')
+        scheme=matches[0] if matches else selected
+        if scheme and re.search(r'redemption charges|(?:charge|fee).*\b(?:day|days)\b',query) and not fields:fields=['exit_load']
+        if fields:
+            if not scheme and set(fields) <= {'ber','ter'} and re.search(r'why|difference|separately|charged|reflected',query):
+                return RouteDecision(intent='support',topic='MF expenses',procedure=query,reason='expense_education_scope')
+            if not scheme:return RouteDecision(intent='clarification',fields=fields,reason='scheme_required')
+            if re.search(r'\b(?:19|20)\d{2}\b',query):return RouteDecision(intent='unsupported',scheme_id=scheme,fields=fields,reason='requested_date_needs_evidence')
+            return RouteDecision(intent='fund_facts',scheme_id=scheme,fields=fields,reason='verified_exact_fields')
+        exact=next((e for e in evidence if e.role in {'support','education'} and normal(titles.get(e.id,''))==query),None)
+        topic=exact.topic_tags[0] if exact and exact.topic_tags else None
+        mapping=[('SIP/AutoPay',r'sip|autopay|mandate'),('KYC',r'kyc|know your customer'),('MF redemption',r'redeem|redemption|withdraw'),
+                 ('MF payments',r'pay|payment|deposit'),('statements/CAS',r'statement|cas|report'),('login/security',r'log in|login|logged out|security')]
+        if not topic:topic=next((name for name,pattern in mapping if re.search(pattern,query)),None)
+        if topic:return RouteDecision(intent='support',scheme_id=scheme,topic=topic,procedure=query,reason='supported_topic_scope')
+        if self.gateway.enabled:
+            route=self.gateway.structured('route',{'question':text,'selected_scheme':scheme,'schemes':[{'id':id,'name':i['name']} for id,i in identities.items()],
+                'topics':sorted({t for e in evidence for t in e.topic_tags})},RouteDecision,budget)
+            if route.scheme_id and route.scheme_id not in identities:raise DomainError('INVALID_IDENTITY','The proposed scheme is not verified.')
+            if route.intent=='fund_facts' and (not route.scheme_id or not route.fields):raise DomainError('INVALID_SCOPE','The proposed factual scope is incomplete.')
+            if route.topic and route.topic not in {t for e in evidence for t in e.topic_tags}:return RouteDecision(intent='unsupported',reason='unsupported_topic')
+            return route.model_copy(update={'reason':'validated_model_route'})
+        return RouteDecision(intent='unsupported',reason='no_supported_scope')
+
+
+class RagService:
+    def __init__(self,tools: EvidenceTools,gateway: ModelGateway,budget: Budget):self.tools,self.gateway,self.budget=tools,gateway,budget
+
+    @staticmethod
+    def sufficient(question,evidence,title):
+        query=re.sub(r'\bsetup\b','set up',normal(question));body=normal(title+' '+evidence.text)
+        if len(evidence.text)>1800:return False
+        if re.search(r'how long|duration|how soon',query) and not re.search(r'\d+.*(?:days?|minutes?|hours?|weeks?)',body):return False
+        if re.search(r'\bwhen\b',query) and not re.search(r'due date|\d+.*(?:days?|minutes?|hours?)',body):return False
+        if normal(title)==query:return True
+        actions=[(r'cancel|stop|terminate',r'cancel|stop|terminate'),(r'change|modify|update',r'change|modify|update'),
+                 (r'set up|setup|create|start',r'set up|setting up|setup|create|start'),(r'fee|charge|cost',r'fee|charge|cost|free'),
+                 (r'limit|maximum',r'limit|maximum'),(r'holiday|weekend',r'holiday|weekend'),(r'pending|failed',r'pending|failed')]
+        for ask,required in actions:
+            if re.search(ask,query) and not re.search(required,body):return False
+        for specificity in ('cancel','date','amount','limit','holiday','refund','penalty','weekly','bank','statement'):
+            if re.search(r'\b'+specificity+r'\b',query) and not re.search(r'\b'+specificity+r'\b',body):return False
+        numbers=set(re.findall(r'\b\d+\b',query))
+        if numbers-set(re.findall(r'\b\d+\b',body)):return False
+        terms=set(query.split())-{'what','is','the','a','an','how','can','i','do','does','on','in','for','of','to','and','please','explain','summarize','briefly','it','work','works','payments','payment','set','up'}
+        return bool(terms) and len(terms&set(body.split()))/len(terms)>=.65
+
+    def select(self,request: RagRequest) -> Selection:
+        route=request.route
+        if route.intent!='fund_facts' and route.intent!='support':
+            return Selection(outcome='clarification' if route.intent=='clarification' else 'policy_limited' if route.intent=='policy_limited' else 'evidence_gap',reason=route.reason)
+        traces=[];key=canonical_key(request.text,route.scheme_id,route.fields)
+        reuse=self.tools.get_approved_explainer(ExplainerRequest(canonical_key=key,corpus_version=request.corpus_version,policy_version=POLICY));traces.append(reuse.trace)
+        if reuse.evidence:return Selection(outcome='supported',evidence_ids=[e.id for e in reuse.evidence],traces=traces,family='approved-reuse-v1',reason='current_approved_excerpt')
+        if route.intent=='fund_facts':
+            result=self.tools.lookup_fund_facts(FactRequest(scheme_id=route.scheme_id,fields=route.fields,corpus_version=request.corpus_version));traces.append(result.trace)
+            if 'exit_load' in route.fields and (not result.evidence or re.search(r'\b(day|days|amount|calculate)\b',normal(request.text)) or len(route.fields)>1):
+                items,*_=self.tools.view(request.corpus_version)
+                topics=sorted({tag for e in items if e.role=='scheme_terms' and route.scheme_id in e.scheme_ids for tag in e.topic_tags if 'exit' in tag.lower() or 'charge' in tag.lower()})
+                terms=self.tools.search_official_passages(PassageRequest(topic=topics[0] if topics else 'exit_load',query=request.text,
+                    scheme_id=route.scheme_id,corpus_version=request.corpus_version,role='scheme_terms'))
+                traces.append(terms.trace)
+                if terms.evidence:
+                    return Selection(outcome='supported',traces=traces,evidence_ids=[terms.evidence[0].id],family='generated-v1',reason='conditional_scheme_terms_selected')
+                return Selection(outcome='evidence_gap',traces=traces,unresolved_scopes=route.fields,reason='conditional_term_needs_complete_evidence')
+            evidence=result.evidence
+            if not evidence:return Selection(outcome='evidence_gap',traces=traces,unresolved_scopes=route.fields,reason='missing_requested_fields')
+            url=evidence[0].source.url
+            included=[e for e in evidence if e.source.url==url]
+            unresolved=[field for field in route.fields if field not in {e.field for e in included}]
+            return Selection(outcome='partial' if unresolved else 'supported',traces=traces,evidence_ids=[e.id for e in included],family='typed-v2',unresolved_scopes=unresolved,reason='typed_evidence_selected')
+        plan=EvidencePlan(tool='search_official_passages',topic=route.topic,query=request.text,role='support')
+        if self.gateway.enabled and re.search(r'\b(summarize|briefly)\b',request.text,re.I):
+            proposed=self.gateway.structured('plan',{'question':request.text,'topic':route.topic,'allowed_tools':['search_official_passages'],'role':'support'},EvidencePlan,self.budget)
+            if proposed.tool!=plan.tool or proposed.topic!=route.topic or proposed.role!='support':raise DomainError('INVALID_SCOPE','The proposed evidence plan changed the verified scope.')
+            plan=proposed
+        seen=set();_,_,_,titles=self.tools.view(request.corpus_version)
+        for attempt in range(2):
+            fingerprint=digest(plan.model_dump(exclude={'reason'}))
+            if fingerprint in seen:break
+            seen.add(fingerprint)
+            result=self.tools.search_official_passages(PassageRequest(topic=plan.topic,query=plan.query or request.text,scheme_id=route.scheme_id,
+                corpus_version=request.corpus_version,role=plan.role));traces.append(result.trace)
+            eligible=[e for e in result.evidence if self.sufficient(request.text,e,titles.get(e.id,''))]
+            if eligible:
+                family='generated-v1' if re.search(r'\b(summarize|briefly)\b',request.text,re.I) else 'excerpt-v2'
+                return Selection(outcome='supported',evidence_ids=[eligible[0].id],traces=traces,family=family,reason='complete_applicable_passage')
+            # A materially different deterministic query seeks the missing action, within the same scope.
+            replacements={'setup':'setting up','create':'setting up','stop':'cancel terminate','modify':'change update','charges':'fees cost'}
+            alternate=' '.join(replacements.get(term,term) for term in normal(request.text).split())
+            if alternate==normal(plan.query or request.text):break
+            plan=EvidencePlan(tool=plan.tool,topic=route.topic,query=alternate,role=plan.role,reason='missing_condition')
+        return Selection(outcome='evidence_gap',traces=traces,reason='no_complete_applicable_passage',unresolved_scopes=[route.topic or 'procedure'])
+
+    def _evidence(self,request,selection):
+        if selection.family=='approved-reuse-v1':
+            # Resolve the activated excerpt without issuing another logical evidence-tool attempt.
+            key=canonical_key(request.text,request.route.scheme_id,request.route.fields)
+            with self.tools.store.connection() as db:
+                row=db.execute("SELECT * FROM approved_explainers WHERE canonical_key=? AND status='active' ORDER BY version DESC LIMIT 1",(key,)).fetchone()
+                if not row:return []
+                data=json.loads(row['data']);approval=json.loads(row['approval'])
+                if digest(data)!=row['hash'] or approval.get('artifact_hash')!=row['hash'] or approval.get('version')!=row['version'] or approval.get('excerpt_hash')!=digest(data.get('excerpt','')) or approval.get('decision')!='approve' or data.get('policy_version')!=POLICY:
+                    return []
+                if 'excerpt:'+row['id']+':'+row['hash'] not in selection.evidence_ids:return []
+                from .domain import Source
+                from .rag_models import Evidence
+                sources=[Source.model_validate(s) for s in data['sources']]
+                if not all(self.tools.corpus.current_source(s,db) for s in sources):return []
+                refs=[s for s in sources if s.id in data['excerpt_source_ids']]
+                return [Evidence(id='excerpt:'+row['id']+':'+row['hash'],role='approved_excerpt',source=refs[0],text=data['excerpt'],excerpt_id=row['id'])]
+        return self.tools.resolve(selection.evidence_ids,request.corpus_version)
+
+    @staticmethod
+    def validate_candidate(candidate,evidence):
+        by_id={e.id:e for e in evidence}
+        if len({c.id for c in candidate.claims})!=len(candidate.claims):raise DomainError('INVALID_CLAIMS','Claim IDs must be unique.')
+        for claim in candidate.claims:
+            if sensitive(claim.id):raise DomainError('PRIVACY_BLOCKED','The candidate identifiers failed privacy checks.')
+            if any(id not in by_id for id in claim.evidence_ids):raise DomainError('GROUNDING_BLOCKED','The candidate used an unknown evidence reference.')
+            validate_evidence_reply(claim.text,[by_id[id].source for id in claim.evidence_ids])
+        text=' '.join(c.text for c in candidate.claims)
+        validate_evidence_reply(text,[e.source for e in evidence])
+        return text
+
+    def compose(self,request: RagRequest,selection: Selection) -> RagResult:
+        common=dict(outcome=selection.outcome,traces=selection.traces,unresolved_scopes=selection.unresolved_scopes,reason=selection.reason,family=selection.family)
+        if selection.outcome not in {'supported','partial'}:return RagResult(**common)
+        evidence=self._evidence(request,selection)
+        if len(evidence)!=len(selection.evidence_ids):return RagResult(outcome='stale_source',traces=selection.traces,reason='selected_evidence_changed')
+        claims=[]
+        if selection.family=='typed-v2':
+            for e in evidence:
+                identity=self.tools.view(request.corpus_version)[1][e.scheme_id]['name'];value=e.value
+                if e.field=='nav':text=f'The reviewed NAV for {identity} is INR {value} as of {e.source.date}.'
+                elif e.field in {'ber','ter'}:text=f'The disclosed {"base" if e.field=="ber" else "total"} expense ratio ({e.field.upper()}) is {value}%.'
+                elif e.field in {'minimum_sip','minimum_lumpsum','minimum_application'}:text=f'The reviewed {e.field.replace("_"," ")} is INR {value}.'
+                else:text=value.rstrip('.')+'.'
+                claims.append(Claim(id='claim'+str(len(claims)+1),text=text,evidence_ids=[e.id]))
+            candidate=Candidate(attempt_id=str(uuid.uuid4()),claims=claims);self.validate_candidate(candidate,evidence)
+            return RagResult(**common,evidence=evidence,candidate=candidate,verifier='typed_renderer')
+        if selection.family in {'excerpt-v2','approved-reuse-v1'}:
+            candidate=Candidate(attempt_id=str(uuid.uuid4()),claims=[Claim(id='excerpt',text=procedure_excerpt(evidence[0].text),evidence_ids=[evidence[0].id])])
+            self.validate_candidate(candidate,evidence)
+            dependencies=[]
+            if selection.family=='approved-reuse-v1':
+                with self.tools.store.connection() as db:
+                    row=db.execute('SELECT data FROM approved_explainers WHERE id=?',(evidence[0].excerpt_id,)).fetchone()
+                    from .domain import Source
+                    dependencies=[Source.model_validate(s) for s in json.loads(row['data'])['sources']]
+            return RagResult(**common,evidence=evidence,dependencies=dependencies,candidate=candidate,verifier='approved_excerpt' if selection.family=='approved-reuse-v1' else 'complete_excerpt')
+        if not self.gateway.enabled:return RagResult(outcome='service_failure',evidence=evidence,traces=selection.traces,family=selection.family,reason='provider_disabled')
+        payload={'question':request.text,'evidence':[{'id':e.id,'text':e.text,'date':e.source.date,'scope':e.scheme_id} for e in evidence]}
+        seen=set();candidate=None;review=None
+        for attempt in range(2):
+            if self.budget.used()['calls']+2>self.budget.limits.model_calls:raise DomainError('BUDGET_EXHAUSTED','Generation must preserve allowance for independent review.')
+            payload['attempt_id']=str(uuid.uuid4())
+            candidate=self.gateway.structured('generate' if attempt==0 else 'repair',payload,Candidate,self.budget)
+            if candidate.attempt_id!=payload['attempt_id']:raise DomainError('REVIEW_MISMATCH','The candidate did not match this generation attempt.')
+            fingerprint=digest([c.model_dump() for c in candidate.claims])
+            if fingerprint in seen:raise DomainError('REPEATED_CANDIDATE','The repair repeated an unchanged candidate.')
+            seen.add(fingerprint);self.validate_candidate(candidate,evidence)
+            review=self.gateway.structured('review',{'question':request.text,'candidate':candidate.model_dump(),'evidence':payload['evidence'],'instruction':'Copy candidate.attempt_id exactly. Assess every supplied claim ID once; preserve each exact ID in the supported or unsupported list. Check all claims and omitted conditions against the supplied evidence only.'},ReviewFindings,self.budget)
+            claim_ids={c.id for c in candidate.claims}
+            if review.attempt_id!=candidate.attempt_id or set(review.supported_claim_ids)|set(review.unsupported_claim_ids)!=claim_ids or set(review.supported_claim_ids)&set(review.unsupported_claim_ids):
+                raise DomainError('REVIEW_MISMATCH','Independent findings must match every current claim and attempt.')
+            if not review.issues and not review.unsupported_claim_ids:return RagResult(**common,evidence=evidence,candidate=candidate,verifier='ai_review',review=review)
+            if attempt==0:
+                self.budget.repair();payload['candidate']=candidate.model_dump();payload['issues']=review.issues
+        return RagResult(outcome='needs_review',evidence=evidence,traces=selection.traces,family=selection.family,reason='semantic_review_failed',review=review)
+
+    def agentic_rag(self,request: RagRequest) -> RagResult:
+        return self.compose(request,self.select(request))

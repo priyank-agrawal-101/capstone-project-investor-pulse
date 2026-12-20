@@ -1,0 +1,27 @@
+[
+  {
+    "source_id": "src_931e80319bb4",
+    "url": "https://www.amfiindia.com/distributor-quick-access/downloads",
+    "checked_at": "2026-12-20T15:58:24.790707+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://www.amfiindia.com/distributor-quick-access/downloads",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 187128,
+    "sha256": "2319d04b6b5886dbe29be79389752559b9c2b971f03f4c4f25a9b1e5cdc7004a",
+    "elapsed_ms": 481,
+    "redirects": [],
+    "kind": "official_document_catalog",
+    "authority": "AMFI",
+    "role": "discovery",
+    "extractor_version": "p1.acquire.v1",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "p1-20261220-amfi-downloads:src_931e80319bb4",
+    "snapshot_path": "data/acquisition/p1-20261220-amfi-downloads/snapshots/2319d04b6b5886dbe29be79389752559b9c2b971f03f4c4f25a9b1e5cdc7004a.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "title": "AMFI | Association of Mutual Funds in India",
+    "extraction_status": "catalog_captured"
+  }
+]

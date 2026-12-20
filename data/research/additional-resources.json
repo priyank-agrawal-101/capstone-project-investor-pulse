@@ -1,0 +1,386 @@
+{
+  "checked_at": "2026-12-20T12:31:31.903175+00:00",
+  "sources": [
+    {
+      "source_id": "src_d838f8c8c4cf",
+      "url": "https://portal.amfiindia.com/spages/14353.pdf",
+      "checked_at": "2026-12-20T12:31:31.903175+00:00",
+      "status": "fetched",
+      "http_status": 200,
+      "resolved_url": "https://portal.amfiindia.com/spages/14353.pdf",
+      "content_type": "application/pdf",
+      "bytes": 844016,
+      "sha256": "eaad66eb25f39371779a316047ec7502467c10bdafdf14564459ccd6b36f7247",
+      "elapsed_ms": 858,
+      "kind": "scheme_document",
+      "authority": "Groww AMC via AMFI",
+      "role": "reference",
+      "title": "Groww Money Market Fund — Scheme Information Document",
+      "extraction_status": "selected_pdf_passages",
+      "page_count": 62
+    },
+    {
+      "source_id": "src_f6c9f778ee88",
+      "url": "https://resources.groww.in/wp-assets/forms/groww-client-guidance.pdf",
+      "checked_at": "2026-12-20T12:31:31.903175+00:00",
+      "status": "fetched",
+      "http_status": 200,
+      "resolved_url": "https://resources.groww.in/wp-assets/forms/groww-client-guidance.pdf",
+      "content_type": "application/pdf",
+      "bytes": 192732,
+      "sha256": "58d01d4762c6843c87e04f2be2caa096f8950eee130c08b1ca75a9942d160902",
+      "elapsed_ms": 283,
+      "kind": "security_guidance",
+      "authority": "Groww",
+      "role": "reference",
+      "title": "Groww Equity Client Guidance",
+      "extraction_status": "selected_pdf_passages",
+      "page_count": 17
+    },
+    {
+      "source_id": "src_4475545decd2",
+      "url": "https://www.youtube.com/@Gettoknowgroww/videos",
+      "checked_at": "2026-12-20T12:31:31.903175+00:00",
+      "status": "fetched",
+      "http_status": 200,
+      "resolved_url": "https://www.youtube.com/@Gettoknowgroww/videos",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 1366641,
+      "sha256": "cb37880c91fa4863fe692e7e8f8dea11867336c271c00d7200983119c9ea5175",
+      "elapsed_ms": 1222,
+      "kind": "learning_channel",
+      "authority": "Groww",
+      "role": "learning_only",
+      "title": "Get to Know Groww",
+      "extraction_status": "channel_metadata",
+      "listed_videos": 30
+    },
+    {
+      "source_id": "src_1361f0652dc0",
+      "url": "https://groww.in/help/my-account/searchable/how-to-call-groww-customer-care",
+      "checked_at": "2026-12-20T12:31:31.903175+00:00",
+      "status": "fetched",
+      "http_status": 200,
+      "resolved_url": "https://groww.in/help/my-account/searchable/how-to-call-groww-customer-care",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 135692,
+      "sha256": "625662550116e98eb137d94124b933fce85324c59ee943c9604a48359ce500bc",
+      "elapsed_ms": 562,
+      "kind": "institutional_contacts",
+      "authority": "Groww",
+      "role": "reference",
+      "title": "Groww official support contacts",
+      "extraction_status": "selected_institutional_contacts"
+    }
+  ],
+  "records": [
+    {
+      "source_id": "src_d838f8c8c4cf",
+      "url": "https://portal.amfiindia.com/spages/14353.pdf",
+      "checked_at": "2026-12-20T12:31:31.903175+00:00",
+      "kind": "scheme_document",
+      "title": "Groww Money Market Fund — Scheme Information Document",
+      "scheme": "Groww Money Market Fund",
+      "publisher_date": "2026-10-30",
+      "scope": "this scheme only; outside the active researched roster",
+      "admission": "reference_only_pending_scheme_identity_and_fact_admission",
+      "page_count": 62,
+      "passages": [
+        {
+          "pdf_page": 1,
+          "text": "1 SCHEME INFORMATION DOCUMENT Groww Money Market Fund Section I (An open ended debt scheme investing in money market instruments. A relatively low interest rate risk and moderate credit risk.) This product is suitable for investors who are seeking*: Scheme Riskometer Benchmark Riskometer • Regular income over short term • Investment in money market instruments with maturity up to one year As per AMFI Tier I Benchmark CRISIL Money Market Index A-I *Investors should consult their financial advisers if in doubt about whether the product is suitable for them. Potential Risk Matrix: Continuous offer for Units at NAV based prices Name of Mutual Fund Groww Mutual Fund Name of Asset Management Company Groww Asset Management Limited (CIN: U65991KA2008PLC180894) Registered Office: Vaishnavi Tech Park, South Tower, 3rd Floor, Survey No.16/1 and 17/2, Ambalipura Village, Varthur Hobli, Bellandur, Bangalore South, Bangalore- 560103, Karnataka, India. Name of Trustee Company Groww Trustee Limited (CIN: U65991KA2008PLC183561) Registered Office: Vaishnavi Tech Park, South Tower, 3rd Floor, Survey No.16/1 and 17/2, Ambalipura Village, Varthur Hobli, Bellandur, Bangalore South, Bangalore- 560103, Karnataka, India."
+        },
+        {
+          "pdf_page": 2,
+          "text": "2 Corporate Office 505 – 5th Floor, Tower 2B, One World Centre, Near Prabhadevi Railway Station, Lower Parel, Mumbai – 400013, Maharashtra, Tele-[redacted] Website www.growwmf.in The particulars of the Scheme have been prepared in accordance with Securities and Exchange Board of India (Mutual Funds) Regulations 2026, (hereinafter referred to as SEBI (MF) Regulations) as amended till date and circulars issued thereunder filed with SEBI, along with a Due Diligence Certificate from the AMC. The units being offered for public subscription have not been approved or recommended by SEBI nor has SEBI certified the accuracy or adequacy of the Scheme Information Document. The Scheme Information Document sets forth concisely the information about the scheme that a prospective investor ought to know before investing. Before investing, investors should also ascertain about any further changes to this Scheme Information Document after the date of this Document from the Mutual Fund / Investor Service Centres / Website / Distributors or Brokers. The investors are advised to refer to the Statement of Additional Information (SAI) for details of Groww Mutual Fund, Standard Risk Factors, Special Considerations, Tax and Legal issues and general information on https://www.growwmf.in/downloads/sai This Scheme Information Document is dated October 30 , 2026 . SAI is incorporated by reference (is legally a part of the Scheme Information Document). For a free copy of the current SAI, please contact your nearest Investor Service Centre or log on to our website. The Scheme Information Document (Section I and II) should be read in conjunction with the SAI and not in isolation."
+        },
+        {
+          "pdf_page": 6,
+          "text": "6 2. Not mentioned Direct Direct Plan 3. Not mentioned Regular Plan Direct Plan 4. Mentioned Direct Direct Plan 5. Direct Not mentioned Direct Plan 6. Direct Regular Plan Direct Plan 7. Mentioned Regular Plan Regular Plan 8. Mentioned Not mentioned Regular Plan In cases of wrong/ invalid/ incomplete ARN codes mentioned on the application form, the application shall be processed under Regular Plan. The AMC shall contact and obtain the correct ARN code within 30 calendar days of the receipt of the application form from the investor/ distributor. In case, the correct code is not received within 30 calendar days, the AMC shall reprocess the transaction under Direct Plan from the date of application without any exit load. **DIRECT PLAN: Direct Plan is only for investors who purchase /subscribe Units in a Scheme directly with the Mutual Fund or through the stock exchange and is not available for investors who route their investments through a Distributor XI. Load Structure Exit Load: Nil For more details on Load Structure, refer to the paragraph ‘Load Structure’ in Part III of Section I. XII. Minimum Application Amount/switch in During NFO: The Scheme has already been launched On a continuous basis: Rs. 500 and in multiples of Re. 1 thereafter Rs. 500 and in multiples of Re. 1 thereafter (For Systematic Investment Plan (SIP)) Minimum amount for Daily SIP facility shall be Rs 100/ - and in multiples of Re 1/ - thereof XIII. Minimum Additional Purchase Amount Rs. 500/- and in multiples of Re.1 XIV. Minimum Redemption/switch out amount The minimum redemption amount shall be Rs. 500 and in multiples of Re. 1 thereafter. XV. New Fund Offer Period The Scheme has already been launched XVI. New Fund Offer Price: The Scheme has already been launched XVII. Segregated portfolio/side pocketing disclosure AMC may create segregated portfolio in the scheme. For details, kindly refer SAI XVIII Swing pricing disclosure Not applicable since it is a Money Market Fund XIX. Stock lending/short selling Subject to SEBI (MF) Regulations, 2026 and in accordance with Clause 13.6 in Master Circular of Mutual Fund on Securities Lending Scheme, and framework for short selling and borrowing and lending of securities, the Scheme will not engage in Stock Lending. For Details, kindly refer SAI."
+        },
+        {
+          "pdf_page": 9,
+          "text": "9 • SIP auto debit period: The SIP auto debit will continue till 5 years. • SIP date: 15th of the month (commencing 30 days after the first SIP instalment date); and • SIP frequency: Monthly The load structure prevailing at the time of submission of the SIP application [whether fresh or extension] will apply for all the instalments indicated in such application; All the cheques/ payment instructions [including the first cheque/payment instruction] shall be of equal amounts in case of SIP applications; Investors may also choose to invest any lump sum amount along with the first SIP instalment by way of a single cheque/ payment instruction. Investors will have the right to discontinue the SIP facility at any time by sending a written request to any of the Official Point(s) of Acceptance. Notice of such discontinuance should be received at least 30 days prior to the due date of the next debit. On receipt of such request, the SIP facility will be terminated. It is clarified that if the Fund fails to get the proceeds for three consecutive Instalments out of a continuous series of Instalments submitted at the time of initiating a SIP), the AMC reserves the right to discontinue the SIP. ii.Systematic Transfer Plan (STP) This facility enables unitholders to transfer a fixed specified amount from one open - ended scheme of the Fund (source scheme) to another open-ended scheme of the Fund (target scheme), in existence at the time of availing the facility of STP, at applicable NAV, subject to the minimum investment criteria of the target scheme. Investors can opt for the Systematic Transfer Plan by investing a lump sum amount in one scheme of the fund and providing a standing instruction to transfer sums at regular intervals. Investors could also opt for STP from an existing account by quoting their account / folio number. However, units marked under lien or pledged in the source scheme shall not be eligible for STP. The conditions for investing in STP will be as follows: STP Frequency : Daily, Weekly, Monthly and Quarterly; Minimum STP instalment amount: Rs. 500/- per instalment and in multiples of Re.1/- thereafter for Daily/ Weekly/ Monthly/ Quarterly; Minimum No. of STP instalments Daily - 06 instalments Weekly - 06 instalments Monthly - 06 instalments Quarterly - 06 instalments STP Dates: Daily – Every business day Weekly option - Any day from Monday to Friday Monthly/ Quarterly option – 2nd, 8th, 15th or 23rd of the month/ of any month in the quarter Registration period: A minimum period of 7 calendar days shall be required for registration under STP. • If no day is selected, the default day will be Friday. • If the STP date falls on a holiday, the transaction will be processed on the next working day. The default options (where the period, frequency and STP date are not indicated) will be as follows: • STP period: 12 instalments. • STP date: 15th of every month; and"
+        },
+        {
+          "pdf_page": 11,
+          "text": "11 IDCW Sweep facility shall be in addition to the existing IDCW Payout and IDCW Reinvestment Option. Default IDCW Option shall be IDCW Payout. Under IDCW Sweep Facility, Unit holders can opt for switching the IDCW earned under any Schemes (Source Scheme) of Groww Mutual Fund into any other Schemes (Target Scheme) of Groww Mutual Fund. The IDCW (net of applicable DDT, if any) shall be swept subject to minimum investment eligibility requirements of the Target Scheme at applicable NAV based prices. The minimum amount for sweep out to be Rs. 500/-. In case the sweep amount is less than Rs. 500/ -, the IDCW amount shall be reinvested in the Source scheme. This facility shall be processed on the record date of the IDCW declared under the Source Scheme. Further, this facility shall not allow for switch of partial IDCW or switch of IDCW to multiple schemes. In case the investor fails to specify his preference of Option for the Target scheme into which the IDCW has to be swept, Sweep -in amount shall be invested in default plan / option as mentioned in Scheme Information Document (SID) of Target scheme. The Load Structure prevailing at the time of submission of the STP/SWP application will apply for all the installments indicated in such application. The AMC reserves the right to introduce STP/SWP/ IDCW Sweep Facility at any other frequencies or on any other dates as the AMC may feel appropriate from time to time. v.Transactions by Email: In order to facilitate quick processing of transaction and / or instruction of investment of investor the Mutual Fund / AMC / Trustee may (at its sole discretion and without being obliged in any manner to do so and without being responsible and /or liable in any manner whatsoever), accept and process any application, supporting documents and /or instructions submitted by an investor/ Unit holder by email at [redacted] and the investor/Unit holder voluntarily and with full knowledge takes and assumes any and all risk associated therewith. The Mutual Fund / AMC/ Trustee shall have no obligation to check or verify the authenticity or accuracy of email purporting to have been sent by the investor and may act thereon as if the same has been duly given by the investor. In all cases the investor will have to immediately submit the original documents / instruction to AMC/ Mutual Fund/ Official Points of Acceptance unless indemnified by the investor. vi.Transactions through Electronic Mode: The Mutual Fund may (at its sole discretion and without being obliged in any manner to do so and without being responsible and /or liable in any manner whatsoever), allow transactions in Units by electronic mode (web/ electronic transactions) including transactions through the various web sites with which the AMC would have an arrangement from time to time. Subject to the investor fulfilling certain terms and conditions as stipulated by AMC from time to time, the AMC, Mutual Fund, Registrar or any other age nt or representative of the AMC, Mutual Fund, the Registrar may accept transactions through any electronic mode including web transactions and as permitted by SEBI or other regulatory authorities from time to time."
+        },
+        {
+          "pdf_page": 23,
+          "text": "23 Illustration on Computation of NAV: If the net assets of the Scheme are INR 10,55,55,550.00 and units outstanding are 1,00,000 then the NAV per unit will be computed as follows. 10,55,55,550.00 / 1,00,000 = INR. 1055.5555 per unit (up to four decimals). Methodology of calculating the sale price: The price or NAV an investor is charged while investing in an open -ended scheme is called sale / subscription price. Pursuant to clause 11.7.1of the SEBI Master Circular for Mutual Funds dated March 20, 2026, no entry load will be charged by the Scheme to the investors. Therefore, Sale / Subscription price = Applicable NA Methodology of calculating the repurchase price Repurchase or redemption price is the price or NAV at which an open -ended scheme purchases or redeems its units from the investors. It may include exit load, if applicable. The exit load, if any, shall be charged as a percentage of Net Assets Value (NAV) i.e. applicable load as a percentage of NAV will be deducted from the “Applicable NAV” to calculate the repurchase price. Therefore, Repurchase / Redemption Price = Applicable NAV *(1 –Exit Load, if any) For example, If the Applicable NAV of the Scheme isRs.10andtheExitLoadapplicable at the time of investment is 1%ifredeemed beforecompletionof1yearfromthedateofallotmentofunitsandthe investor redeems units before completion of 1 year, then the repurchase/redemption price will be:= Rs. 10*(1- 0.01) = Rs. 9.90. The Repurchase Price will not be lower than 97% of the NAV B. NEW FUND OFFER (NFO) EXPENSES These expenses are incurred for the purpose of various activities related to the NFO like sales and distribution fees paid marketing and advertising, registrar expenses, printing and stationary, bank charges etc. NFO expenses was borne by the AMC. C. ANNUAL SCHEME RECURRING EXPENSES These are the fees and expenses for operating the Scheme. These expenses include investment management and advisory fee charged by the AMC, Registrar and Transfer Agents’ fee, marketing and selling costs etc. Total Expense Ratio = Base Expense Ratio (BER) + Brokerage Cost + Transaction Cost incurred for the purpose of execution of trade + Statutory levies (including GST). The AMC has estimated that upto 1.85% of the daily net assets of the Scheme will be charged to the Scheme as expenses. For the actual current expenses being charged, the investor should refer to the website of Mutual Fund at https://growwmf.in/downloads/expense-ratio."
+        },
+        {
+          "pdf_page": 25,
+          "text": "25 500 Crores 250 Crores 1,250 Crores 3,000 Crores 5,000 Crores of the assets 1.85% 1.65% 1.40% 1.25% 1.15% Expense ratio reduction of 0.05% for every increase of Rs. 5,000 crores or part thereof 0.70% 1Investor Education, Awareness and financial inclusion initiatives: As per clause 11.9 of SEBI Master Circular for Mutual Funds dated March 20, 2026, the AMC shall annually set apart 2 basis points p.a. (i.e. 0.02% p.a.) on daily net assets of the Plan(s) under the Scheme within the maximum base expense ratio limits prescribed under Regulation 66(7)of SEBI (MF) Regulations, 2026for investor education,awareness and financial inclusion initiatives undertaken. 2Additional Expenses under Regulation 66: The scheme may charge expense incurred towards brokerage, for the purpose of execution of trade, over and above the base expense ratio subject to a maximum of 0.06 percent of trade value in case of cash ma rket transactions and 0.02 per cent of trade value incase of derivatives transactions. Expense charged towards brokerage, over and above the specified limit, shall be part of the base expense ratio limit specified under sub -regulation(7)of regulation 66 of SEBI (MF) Regulations, 2026. Pursuant to Regulation 66(10), Transaction cost incurred for the purpose of execution of a trade shall mean regulatory levies and any other expenses charged by the stock exchanges, clearing corporation, and clearinghouse, as applicable. Such transaction costs shall not form part of the base expense ratio. 3Trusteeship fees:Trustee Fees will be ascertained and payable in the manner at the rate as may be decided by the Trustee Board from time to time, within the overall limits of the regulatory BER. 4Statutory levy (clause yy of sub regulation 1 of Regulation 2) means levy imposed by state government and central government. The total expenses (excluding brokerage & transaction cost and statutory levies) charged to the Scheme shall not exceed the limits stated in Regulation 66of the SEBI (MF) Regulations,2026 and as permitted under SEBI Circulars issued from time to time. All scheme related expenses by whatever name it may be called and in whatever manner it may be paid, shall necessarily be paid from the scheme only within the regulatory limits and not from the books of the AMC, its associate, sponsor, trustee or any other entity through any route. Provided that the expenses that are very small in value but high in volume may be paid out of AMC’s books. Such expenses can be paid out of AMC’s books at actuals or not exceeding 2 bps of respective scheme AUM, whichever is lower. The Mutual Fund would update the notice of change in base expense ratio (BER) on the website – https://growwmf.in/downloads/expense-ratio, at least three working days prior to the effective date of the change and update the TER under the Section titled “Statutory Disclosures” under sub-section titled “Total Expense Ratio of Mutual Fund Schemes”."
+        },
+        {
+          "pdf_page": 26,
+          "text": "26 The purpose of the above table is to assist the Investor in understanding the various costs and expenses that an Investor in the Plan(s) under the Scheme will bear directly or indirectly. The figures in the table above are estimates. The actual expenses th at can be charged to the Scheme will be subject to limits prescribed from time to time under the SEBI (MF) Regulations. Illustration: Impact of Expense Ratio on Scheme's return: To further illustrate the above in rupees terms, for the Scheme under reference, suppose an Investor invested INR10,000/ -(after deduction of stamp duty and transaction charges, if any) the impact of expenses charged will be as under: Particulars Regular Plan Direct Plan Amount invested at the beginning of the year (Rs,) 10,000 10,000 Returns before Expenses (Rs.) 1,500 1,500 Expenses other than Distribution Expenses (Rs.) 150 150 Distribution Expenses (Rs.) 50 - Returns after Expenses at the end of the year (Rs.) 1,300 1,350 Returns (%) 13.00% 13.50% Note(s): •The purpose of the above illustration is purely to explain the impact of expense ratio charged under the Scheme and should not be construed as providing any kind of investment advice or guarantee of returns on investments. •It is assumed that the expenses charged are evenly distributed throughout the year. The expenses of the Direct Plan under the Scheme will be lower to the extent of the distribution expenses/commission. •Any tax impact has not been considered in the above example, in view of the individual nature of the tax implications. Each investor is advised to seek appropriate advice. D. LOAD STRUCTURE Exit Load is an amount which is paid by the investor to redeem the units from the scheme. Load amounts are variable and are subject to change from time to time. For the current applicable structure, please refer to the website of the AMC (https://www.growwmf.in/downloads/fact-sheet) or may call at (toll free no. [redacted].) or your distributor. Type of Load Load Chargeable (as % of NAV) Exit Load Nil As per Reg44(4) of SEBI Mutual Funds Regulations,2026, the exit load of the scheme shall not exceed three per cent of theNet Asset Value of the scheme. Switches of following kind within the Schemewill also not attract any exit load: (i)switch from Direct Plan to Regular Plan or vice versa; (ii)withindifferentOptions(IncomeDistributioncumCapitalWithdrawal/growth), if any of the same Plan (Direct/Regular) of the Scheme."
+        },
+        {
+          "pdf_page": 27,
+          "text": "27 Subject to the Regulations, the Trustee reserves the right to modify/alter the load structure on the Units subscribed/redeemed on any business day. At the time of changing the load structure, the AMC / Mutual Fund may adopt the following procedure: i.The addendum detailing the changes will be attached to Scheme Information Documents and Key Information Memorandum. ii.The addendum will be circulated to all the distributors so that the same can be attached to all Scheme Information Documents and Key Information Memorandam already in stock. iii.Arrangements will be made to display the addendum in the Scheme Information Document in the form of a notice in all the investor service centres. iv.The introduction of the exit load along with the details will be stamped in the acknowledgement slip issued to the investors on submission of the application form and will also be disclosed in the statement of accounts issued after the introduction of such load. v.A public notice shall be provided on the website of the AMC in respect of such changes. vi.Any other measures which the mutual fund may feel necessary. The AMC reserves the right to modify the Exit Load/Fee mentioned above at any time in future on a prospective basis, subject to the limits prescribed under the SEBI Regulations."
+        },
+        {
+          "pdf_page": 37,
+          "text": "37 • Any safety net or guarantee provided - None In accordance with Regulation 22(9)(c) of the SEBI (MF) Regulations and Clause 1.14 of the SEBI Master Circular, the AMC shall ensure that no change in the fundamental attributes of the Scheme and the Plan(s)/Option(s) thereunder or the trust or the fees and expenses payable or any other change which would modify the Scheme and the Plan(s)/Option(s) thereunder and affect the interest of the unit holders is carried out, unless: a .written communication (including digital modes such as email/sms etc. about the proposed change is sent to each unit holder; b. details, as specified by the Board, are appropriately displayed on the website of asset management company; and c. unit holders are given an option to exit at the prevailing Net Asset Value without any exit load. D. Index methodology (for index funds, ETFs and FOFs having one underlying domestic ETF) - Not applicable E. Principles of incentive structure for market makers (for ETFs) Not applicable. F. Floors and ceiling within a range of 5% of the intended allocation against each sub class of asset, as per clause 14.5 of SEBI master circular for mutual funds (only for close ended debt schemes) - Not applicable G. Other Scheme Specific Disclosures: Listing and transfer of units Since units of the Scheme will be offered for subscription and redemption at NAV based prices on all Business Days on an ongoing basis providing the required liquidity to investors, units of the Scheme are not proposed to be listed on any stock exchange. H owever, the Trustee reserves the right to list the units of the Scheme on any stock exchange(s) at its sole discretion at a later date. Dematerialization of units The Unit holders are given an Option to hold the units in Physical form (by way of an Account Statement) or Dematerialized ('Demat') form. The Applicants intending to hold the Units in dematerialised mode will be required to have a beneficiary account with a DP of the NSDL/CDSL and will be required to mention the DP's Name, DP ID No. and Beneficiary Account No. with the DP in the application form at the time of subscription/ additional purchase of the Units of the scheme. Further, investors also have an option to convert their physical holdings into the dematerialised mode at a later date. Each Option held in the dematerialised form shall be identified on the basis of an International Securities Identification Number (ISIN) allotted by National Securities Depositories Limited (NSDL) and Central Depository Services Limited (CDSL). The ISIN No. details of the respective option can be obtained from your Depository Participant (DP) or you can access the website link"
+        },
+        {
+          "pdf_page": 46,
+          "text": "46 treated as the valid bank mandate for the purpose of payout at the time of redemption. In view of the above, Multiple Bank Mandate registration facilities with the AMC will not be applicable to Demat account holders Delay in payment of redemption / repurchase proceeds/dividend The Asset Management Company shall be liable to pay interest to the unitholders at rate as specified vide clause 15.3 of SEBI Master Circular for Mutual Funds by SEBI for the period of such delay Unclaimed Redemption and Income Distribution cum Capital Withdrawal Amount As per the Clause 1 5.5 of SEBI Master Circular , the unclaimed Redemption and dividend amounts shall be deployed by the Fund in call money market or money market instruments and in a separate plan of Liquid scheme / Money Market Mutual Fund scheme floated by Mutual Funds specifically for deployment of the unclaimed amounts. The investment management fee charged by the AMC for managing such unclaimed amounts shall not exceed 50 basis points. The AMCs shall not be permitted to charge any exit load in this plan. Provided that such schemes where the unclaimed redemption and IDCW amounts are deployed shall be only those Overnight scheme/ Liquid scheme / Money Market Mutual Fund schemes which are p laced in A -1 cell (Relatively Low Interest Rate Risk and Relatively Low Credit Risk) of Potential Risk Class matrix. The investors who claim these amounts during a period of three years from the due date shall be paid at the prevailing NAV. After a period of three years, this amount can be transferred to a pool account and the investors can claim the said amounts at the NAV prevailing at the end of the third year. In terms of the circular, the onus is on the AMC to make a continuous effort to remind investors through letters to take their unclaimed amounts. The website of Groww Mutual Fund also provides information on the process of claiming the unclaimed amount and the necessary forms / documents required for the same. The details of such unclaimed amounts are also disclosed in the a nnual report sent to the Unit Holders. Important Note: All applicants must provide a bank name, bank account number, branch address, and account type in the Application Form. Disclosure w.r.t investment by minors As per Para 1 5.13 of SEBI Master read with SEBI Circular dated May 12, 2023, the following Process for Investments in the name of a Minor through a Guardian will be applicable: a. Payment for investment by any mode shall be accepted from the bank account of the minor, parent or legal guardian of the minor, or from a joint account of the minor with parent or legal guardian. For existing folios, the AMCs shall insist"
+        }
+      ]
+    },
+    {
+      "source_id": "src_f6c9f778ee88",
+      "url": "https://resources.groww.in/wp-assets/forms/groww-client-guidance.pdf",
+      "checked_at": "2026-12-20T12:31:31.903175+00:00",
+      "kind": "security_guidance",
+      "title": "Groww Equity Client Guidance",
+      "scope": "selected investor-security / grievance background",
+      "admission": "security_reference_only; not mutual-fund fee authority",
+      "page_count": 17,
+      "passages": [
+        {
+          "pdf_page": 1,
+          "text": "(1) RIGHTS AND OBLIGATIONS OF STOCK BROKERS, SUB-BROKERS AND CLIENTS as prescribed by SEBI and Stock Exchanges 1. The client shall invest/trade in those securities/ contracts/other instruments admitted to dealings on the Exchanges as defined in the Rules, Byelaws and Regulations of Exchanges/ Securities and Exchange Board of India (SEBI) and circulars/ notices issued there under from time to time. 2. The stock broker, sub-broker and the client shall be bound by all the Rules, Byelaws and Regulations of the Exchange and circulars/ notices issued there under and Rules and Regulations of SEBI and relevant notifications of Government authorities as may be in force from time to time. 3. The client shall satisfy itself of the capacity of the stock broker to deal in securities and/or deal in derivatives contracts and wishes to execute its orders through the stock broker and the client shall from time to time continue to satisfy itself of such capability of the stock broker before executing orders through the stock broker. 4. The stock broker shall continuously satisfy itself about the genuineness and financial soundness of the client and investment objectives relevant to the services to be provided. 5. The stock broker shall take steps to make the client aware of the precise nature of the Stock broker's liability for business to be conducted, including any limitations, the liability and the capacity in which the stock broker acts. 6. The sub-broker shall provide necessary assistance and co-operate with the stock broker in all its dealings with the client(s). CLIENT INFORMATION 7. The client shall furnish all such details in full as are required by the stock broker in \"Account Opening Form\" with supporting details, made mandatory by stock exchanges/SEBI from time to time. 8. The client shall familiarize himself with all the mandatory provisions in the Account Opening documents. Any additional clauses or documents specified by the stock broker shall be non-mandatory, as per terms & conditions accepted by the client. 9. The client shall immediately notify the stock broker in writing if there is any change in the information in the 'account opening form' as provided at the time of account opening and thereafter; including the information on winding up petition/insolvency petition or any litigation which may have material bearing on his capacity. The client shall provide/update the financial information to the stock broker on a periodic basis. 10. The stock broker and sub-broker shall maintain all the details of the client as mentioned in the account opening form or any other information pertaining to the client, confidentially and that they shall not disclose the same to any person/authority except as required under any law/regulatory requirements. Provided however that the stock broker may so disclose information about his client to any person or authority with the express permission of the client. MARGINS 11. The client shall pay applicable initial margins, withholding margins, special margins or such other margins as are considered necessary by the stock broker or the Exchange or as may be directed by SEBI from time to time as applicable to the segment(s) in which the client trades. The stock broker is permitted in its sole and absolute discretion to collect additional margins (even though not required by the Exchange, Clearing House/Clearing Corporation or SEBI) and the client shall be obliged to pay such margins within the stipulated time. 12. The client understands that payment of margins by the client does not necessarily imply complete satisfaction of all dues. In spite of consistently having paid margins, the client may, on the settlement of its trade, be obliged to pay (or entitled to receive) such further sums as the contract may dictate/require. TRANSACTIONS AND SETTLEMENTS 13. The client shall give any order for buy or sell of a security/derivatives contract in writing or in such form or manner, as may be mutually agreed between the client and the stock broker. The stock broker shall ensure to place orders and execute the trades of the client, only in the Unique Client Code assigned to that client. 14. The stock broker shall inform the client and keep him apprised about trading/settlement cycles, delivery/ payment schedules, any changes therein from time to time, and it shall be the responsibility in turn of the client to comply with such schedules/procedures of the relevant stock exchange where the trade is executed. 15. The stock broker shall ensure that the money/securities deposited by the client shall be kept in a separate account, distinct from his/its own account or account of any other client and shall not be used by the stock broker for himself/itself or for any other client or for any purpose other than the MANDATORYANNEXURE - 4"
+        },
+        {
+          "pdf_page": 3,
+          "text": "(3) subsist and vest in/be binding on the respective parties or his/its respective heirs, executors, administrators, legal representatives or successors, as the case may be. 29. In the event of demise/insolvency of the sub-broker or the cancellation of his/its registration with the Board or/withdrawal of recognition of the sub-broker by the stock exchange and/or termination of the agreement with the sub broker by the stock broker, for any reason whatsoever, the client shall be informed of such termination and the client shall be deemed to be the direct client of the stock broker and all clauses in the 'Rights and Obligations' document(s) governing the stock broker, sub-broker and client shall continue to be in force as it is, unless the client intimates to the stock broker his/its intention to terminate their relationship by giving a notice in writing of not less than one month. ADDITIONAL RIGHTS AND OBLIGATIONS 30. The stock broker shall ensure due protection to the client regarding client's rights to dividends, rights or bonus shares, etc. in respect of transactions routed through it and it shall not do anything which is likely to harm the interest of the client with whom and for whom they may have had transactions in securities. 31. The stock broker and client shall reconcile and settle their accounts from time to time as per the Rules, Regulations, Bye Laws, Circulars, Notices and Guidelines issued by SEBI and the relevant Exchanges where the trade is executed. 32. The stock broker shall issue a contract note to his constituents for trades executed in such format as may be prescribed by the Exchange from time to time containing records of all transactions including details of order number, trade number, trade time, trade price, trade quantity, details of the derivatives contract, client code, brokerage, all charges levied etc. and with all other relevant details as required therein to be filled in and issued in such manner and within such time as prescribed by the Exchange. The stock broker shall send contract notes to the investors within one working day of the execution of the trades in hard copy and/or in electronic form using digital signature. 33. The stock broker shall make pay out of funds or delivery of securities, as the case may be, to the Client within one working day of receipt of the payout from the relevant Exchange where the trade is executed unless otherwise specified by the client and subject to such terms and conditions as may be prescribed by the relevant Exchange from time to time where the trade is executed. 34. The stock broker shall send a complete 'Statement of Accounts' for both funds and securities in respect of each of its clients in such periodicity and format within such time, as may be prescribed by the relevant Exchange, from time to time, where the trade is executed. The Statement shall also state that the client shall report errors, if any, in the Statement within such time as may be prescribed by the relevant Exchange from time to time where the trade was executed, from the receipt thereof to the Stock broker. 35. The stock broker shall send daily margin statements to the clients. Daily Margin statement should include, inter- alia, details of collateral deposited, collateral utilized and collateral status (available balance/due from client) with break up in terms of cash, Fixed Deposit Receipts (FDRs), Bank Guarantee and securities. 36. The Client shall ensure that it has the required legal capacity to, and is authorized to, enter into the relationship with stock broker and is capable of performing his obligations and undertakings hereunder. All actions required to be taken to ensure compliance of all the transactions, which the Client may enter into shall be completed by the Client prior to such transaction being entered into. ELECTRONIC CONTRACT NOTES (ECN) 37. In case, client opts to receive the contract note in electronic form, he shall provide an appropriate e-mail id to the stock broker. The client shall communicate to the stock broker any change in the email-id through a physical letter. If the client has opted for internet trading, the request for change of email id may be made through the secured access by way of client specific user id and password. 38. The stock broker shall ensure that all ECNs sent through the e-mail shall be digitally signed, encrypted, non- tamper able and in compliance with the provisions of the IT Act, 2000. In case, ECN is sent through e-mail as an attachment, the attached file shall also be secured with the digital signature, encrypted and non-tamperable. 39. The client shall note that non-receipt of bounced mail notification by the stock broker shall amount to delivery of the contract note at the e-mail ID of the client. 40. The stock broker shall retain ECN and acknow- ledgement of the e-mail in a soft and non-tamperable form in the manner prescribed by the exchange in compliance with the provisions of the IT Act, 2000"
+        },
+        {
+          "pdf_page": 4,
+          "text": "(4) and as per the extant rules/regulations/ circulars/ guidelines issued by SEBI/Stock Exchanges from time to time. The proof of delivery i.e., log report generated by the system at the time of sending the contract notes shall be maintained by the stock broker for the specified period under the extant regulations of SEBI/stock exchanges. The log report shall provide the details of the contract notes that are not delivered to the client/e- mails rejected or bounced back. The stock broker shall take all possible steps to ensure receipt of notification of bounced mails by him at all times within the stipulated time period under the extant regulations of SEBI/stock exchanges. 41. The stock broker shall continue to send contract notes in the physical mode to such clients who do not opt to receive the contract notes in the electronic form. Wherever the ECNs have not been delivered to the client or has been rejected (bouncing of mails) by the e- mail ID of the client, the stock broker shall send a physical contract note to the client within the stipulated time under the extant regulations of SEBI/stock exchanges and maintain the proof of delivery of such physical contract notes. 42. In addition to the e-mail communication of the ECNs to the client, the stock broker shall simultaneously publish the ECN on his designated web-site, if any, in a secured way and enable relevant access to the clients and for this purpose, shall allot a unique user name and password to the client, with an option to the client to save the contract note electronically and/or take a print out of the same. LAW AND JURISDICTION 43. In addition to the specific rights set out in this document, the stock broker, sub-broker and the client shall be entitled to exercise any other rights which the stock broker or the client may have under the Rules, Bye-laws and Regulations of the Exchanges in which the client chooses to trade and circulars/notices issued thereunder or Rules and Regulations of SEBI. 44. The provisions of this document shall always be subject to Government notifications, any rules, regulations, guidelines and circulars/notices issued by SEBI and Rules, Regulations and Bye laws of the relevant stock exchanges, where the trade is executed, that may be in force from time to time. 45. The stock broker and the client shall abide by any award passed by the Arbitrator(s) under the Arbitration and Conciliation Act, 1996. However, there is also a provision of appeal within the stock exchanges, if either party is not satisfied with the arbitration award. 46. Words and expressions which are used in this document but which are not defined herein shall, unless the context otherwise requires, have the same meaning as assigned thereto in the Rules, Byelaws and Regulations and circulars/notices issued thereunder of the Exchanges/SEBI. 47. All additional voluntary clauses/document added by the stock broker should not be in contravention with rules/regulations/notices/ circulars of Exchanges/SEBI. Any changes in such voluntary clauses/document(s) need to be preceded by a notice of 15 days. Any changes in the rights and obligations which are specified by Exchanges/SEBI shall also be brought to the notice of the clients. 48. If the rights and obligations of the parties hereto are altered by virtue of change in Rules and regulations of SEBI or Bye-laws, Rules and Regulations of the relevant stock Exchanges where the trade is executed, such changes shall be deemed to have been incorporated herein in modification of the rights and obligations of the parties mentioned in this document."
+        },
+        {
+          "pdf_page": 5,
+          "text": "(5) 1. Stock broker is eligible for providing Internet based trading (IBT) and securities trading through the use of wireless technology that shall include the use of devices such as mobile phone, laptop with data card, etc. which use Internet Protocol (IP). The stock broker shall comply with all requirements applicable to internet based trading/securities trading using wireless technology as may be specified by SEBI & the Exchanges from time to time. 2. The client is desirous of investing/trading in securities and for this purpose, the client is desirous of using either the internet based trading facility or the facility for securities trading through use of wireless technology. The Stock broker shall provide the Stock broker's IBT Service to the Client, and the Client shall avail of the Stock broker's IBT Service, on and subject to SEBI/Exchanges Provisions and the terms and conditions specified on the Stock broker's IBT Web Site provided that they are in line with the norms prescribed by Exchanges/SEBI. 3. The stock broker shall bring to the notice of client the features, risks, responsibilities, obligations and liabilities associated with securities trading through wireless technology/internet/smart order routing or any other technology should be brought to the notice of the client by the stock broker. 4. The stock broker shall make the client aware that the Stock Broker's IBT system itself generates the initial password and its password policy as stipulated in line with norms prescribed by Exchanges/SEBI. 5. The Client shall be responsible for keeping the Username and Password confidential and secure and shall be solely responsible for all orders entered and transactions done by any person whosoever through the Stock broker's IBT System using the Client's Username and/or Password whether or not such person was authorized to do so. Also the client is aware that authentication technologies and strict security measures are required for the internet trading/ securities trading through wireless technology through order routed system and undertakes to ensure that the password of the client and/or his authorized representative are not revealed to any third party including employees and dealers of the stock broker. 6. The Client shall immediately notify the Stock broker in writing if he forgets his password, discovers security flaw in Stock Broker's IBT System, discovers/suspects discrepancies/ unauthorized access through his username /password/account with full details of such unauthorized use, the date, the manner and the transactions effected pursuant to such unauthorized use, etc. 7. The Client is fully aware of and understands the risks associated with availing of a service for routing orders over the internet/securities trading through wireless technology and Client shall be fully liable and responsible for any and all acts done in the Client's Username/ password in any manner whatsoever. 8. The stock broker shall send the order/trade confirmation through email to the client at his request. The client is aware that the order/ trade confirmation is also provided on the web portal. In case client is trading using wireless technology, the stock broker shall send the order/trade confirmation on the device of the client. 9. The client is aware that trading over the internet involves many uncertain factors and complex hardware, software, systems, communication lines, peripherals, etc. are susceptible to interruptions and dislocations. The Stock broker and the Exchange do not make any representation or warranty that the Stock broker's IBT Service will be available to the Client at all times without any interruption. 10. The Client shall not have any claim against the Exchange or the Stock broker on account of any suspension, interruption, non-availability or malfunctioning of the Stock broker's IBT System or Service or the Exchange's service or systems or non-execution of his orders due to any link/system failure at the Client/Stock brokers/ Exchange end for any reason beyond the control of the stock broker/Exchanges. INTERNET & WIRELESS TECHNOLOGY BASED TRADING FACILITY PROVIDED BY STOCK BROKERS TO CLIENT (All the clauses mentioned in the 'Rights and Obligations' document(s) shall be applicable. Additionally, the clauses mentioned herein shall also be applicable.) MANDATORY"
+        },
+        {
+          "pdf_page": 10,
+          "text": "BEFORE YOU BEGIN TO TRADE 1. Ensure that you deal with and through only SEBI registered intermediaries. You may check their SEBI registration certificate number from the list available on the Stock exchanges websites (www.nseindia.com, www.bseindia.com, www.msei.in) and SEBI website www.sebi.gov.in. 2. Ensure that you fill the KYC form completely and strike off the blank fields in the KYC form. 3. Ensure that you have read all the mandatory documents viz. Rights and Obligations, Risk Disclosure Document, Policy and Procedure document of the stock broker. 4. Ensure to read, understand and then sign the voluntary clauses, if any, agreed between you and the stock broker. Note that the clauses as agreed between you and the stock broker cannot be changed without your consent. 5. Get a clear idea about all brokerage, commissions, fees and other charges levied by the broker on you for trading and the relevant provisions/ guidelines specified by SEBI/Stock exchanges. 6. Obtain a copy of all the documents executed by you from the stock broker free of charge. 7. In case you wish to execute Power of Attorney (POA) in favour of the Stock broker, authorizing it to operate your bank and demat account, please refer to the guidelines issued by SEBI/Exchanges in this regard. TRANSACTIONS AND SETTLEMENTS 8. The stock broker may issue electronic contract notes (ECN) if specifically authorized by you in writing. You should provide your email id to the stock broker for the same. Don’t opt for ECN if you are not familiar with computers. 9. Don’t share your internet trading account’s password with anyone. 10. Don’t make any payment in cash to the stock broker. 11. Make the payments by account payee cheque in favour of the stock broker. Don’t issue cheques in the name of sub-broker. Ensure that you have a documentary proof of your payment/deposit of securities with the stock broker, stating date, scrip, quantity, towards which bank/ demat account such money or securities deposited and from which bank/ demat account. 12. Note that facility of Trade Verification is available on stock exchanges’ websites, where details of trade as mentioned in the contract note may be verified. Where trade details on the website do not tally with the details mentioned in the contract note, immediately get in touch with the Investors Grievance Cell of the relevant Stock exchange. 13. In case you have given specific authorization for maintaining running account, payout of funds or delivery of securities (as the case may be), may not be made to you within one working day from the receipt of payout from the Exchange. Thus, the stock broker shall maintain running account for you subject to the following conditions: a) Such authorization from you shall be dated, signed by you only and contains the clause that you may revoke the same at any time. b) The actual settlement of funds and securities shall be done by the stock broker, at least once in a calendar quarter or month, depending on your preference. While settling the account, the stock broker shall send to you a ‘statement of accounts’ containing an extract from the client ledger for funds and an extract from the register of securities displaying all the receipts/deliveries of funds and securities. The statement shall also explain the retention of funds and securities and the details of the pledged shares, if any. c) On the date of settlement, the stock broker may retain the requisite securities/funds towards outstanding obligations and may also retain the funds expected to be required to meet derivatives margin obligations for next 5 trading days, calculated in the manner specified by the exchanges. In respect of cash market transactions, the stock broker may retain entire pay-in obligation of funds and securities due from clients as on date of settlement and for next day’s business, he may retain funds/securities/margin to the extent of value of transactions executed on the day of such settlement in the cash market. d) You need to bring any dispute arising from the statement of account or settlement so made to the notice of the stock broker in writing preferably within 7 (seven) working days from the date of (10) GUIDANCE NOTE - DO'S AND DON'Ts FOR TRADING ON THE EXCHANGE(S) FOR INVESTORS MANDATORYANNEXURE - 6"
+        },
+        {
+          "pdf_page": 11,
+          "text": "(11) receipt of funds/securities or statement, as the case may be. In case of dispute, refer the matter in writing to the Investors Grievance Cell of the relevant Stock exchanges without delay. 14. In case you have not opted for maintaining running account and pay-out of funds/securities is not received on the next working day of the receipt of payout from the exchanges, please refer the matter to the stock broker. In case there is dispute, ensure that you lodge a complaint in writing immediately with the Investors Grievance Cell of the relevant Stock exchange. 15. Please register your mobile number and email id with the stock broker, to receive trade confirmation alerts/ details of the transactions through SMS or email, by the end of the trading day, from the stock exchanges. IN CASE OF TERMINATION OF TRADING MEMBERSHIP 16. In case, a stock broker surrenders his membership, is expelled from membership or declared a defaulter; Stock exchanges gives a public notice inviting claims relating to only the \"transactions executed on the trading system\" of Stock exchange, from the investors. Ensure that you lodge a claim with the relevant Stock exchanges within the stipulated period and with the supporting documents. 17. Familiarize yourself with the protection accorded to the money and/or securities you may deposit with your stock broker, particularly in the event of a default or the stock broker’s insolvency or bankruptcy and the extent to which you may recover such money and/or securities may be governed by the Bye-laws and Regulations of the relevant Stock exchange where the trade was executed and the scheme of the Investors’ Protection Fund in force from time to time. DISPUTES/ COMPLAINTS 18. Please note that the details of the arbitration proceedings, penal action against the brokers and investor complaints against the stock brokers are displayed on the website of the relevant Stock exchange. 19. In case your issue/problem/grievance is not being sorted out by concerned stock broker/sub-broker then you may take up the matter with the concerned Stock exchange. If you are not satisfied with the resolution of your complaint then you can escalate the matter to SEBI. 20. Note that all the stock broker/sub-brokers have been mandated by SEBI to designate an e-mail ID of the grievance redressal division/ compliance officer exclusively for the purpose of registering complaints."
+        },
+        {
+          "pdf_page": 16,
+          "text": "(16) DEPOSITORY ACCOUNT DOCUMENT MANDATORY RIGHTS AND OBLIGATIONS OF BENEFICIAL OWNER AND DEPOSITORY PARTICIPANT AS PRESCRIBED BY SEBI & DEPOSITORIES General Clause 1. The Beneficial Owner and the Depository participant (DP) shall be bound by the provisions of the Depositories Act, 1996, SEBI (Depositories and Participants) Regulations, 1996, Rules and Regulations of Securities and Exchange Board of India (SEBI), Circulars/Notifications/Guidelines issued there under, Bye Laws and Business Rules/Operating Instructions issued by the Depositories and relevant notifications of Government Authorities as may be in force from time to time. 2. The DP shall open/activate demat account of a beneficial owner in the depository system only after receipt of complete Account opening form, KYC and supporting documents as specified by SEBI from time to time. Beneficial Owner information 3. The DP shall maintain all the details of the beneficial owner(s) as mentioned in the account opening form, supporting documents submitted by them and/or any other information pertaining to the beneficial owner confidentially and shall not disclose the same to any person except as required by any statutory, legal or regulatory authority in this regard. 4. The Beneficial Owner shall immediately notify the DP in writing, if there is any change in details provided in the account opening form as submitted to the DP at the time of opening the demat account or furnished to the DP from time to time. Fees/Charges/Tariff 5. The Beneficial Owner shall pay such charges to the DP for the purpose of holding and transfer of securities in dematerialized form and for availing depository services as may be agreed to from time to time between the DP and the Beneficial Owner as set out in the Tariff Sheet provided by the DP. It may be informed to the Beneficial Owner that \"no charges are payable for opening of demat accounts” 6. In case of Basic Services Demat Accounts, the DP shall adhere to the charge structure as laid down under the relevant SEBI and/or Depository circulars/directions/ notifications issued from time to time. 7. The DP shall not increase any charges/tariff agreed upon unless it has given a notice in writing of not less than thirty days to the Beneficial Owner regarding the same. Dematerialization 8. The Beneficial Owner shall have the right to get the securities, which have been admitted on the Depositories, dematerialized in the form and manner laid down under the Bye Laws, Business Rules and Operating Instructions of the depositories. Separate Accounts 9. The DP shall open separate accounts in the name of each of the beneficial owners and securities of each beneficial owner shall be segregated and shall not be mixed up with the securities of other beneficial owners and/or DP's own securities held in dematerialized form. 10. The DP shall not facilitate the Beneficial Owner to create or permit any pledge and /or hypothecation or any other interest or encumbrance over all or any of such securities submitted for dematerialization and/or held in demat account except in the form and manner prescribed in the Depositories Act, 1996, SEBI (Depositories and Participants) Regulations, 1996 and Bye-Laws/Operating Instructions/ Business Rules of the Depositories. Transfer of Securities 11. The DP shall effect transfer to and from the demat accounts of the Beneficial Owner only on the basis of an order, instruction, direction or mandate duly authorized by the Beneficial Owner and the DP shall maintain the original documents and the audit trail of such authorizations. 12. The Beneficial Owner reserves the right to give standing instructions with regard to the crediting of securities in his demat account and the DP shall act according to such instructions. Statement of account 13. The DP shall provide statements of accounts to the beneficial owner in such form and manner and at such time as agreed with the Beneficial Owner and as specified by SEBI/depository in this regard. 14. However, if there is no transaction in the demat account, or if the balance has become Nil during the year, the DP shall send one physical statement of holding annually to such BOs and shall resume sending the transaction statement as and when there is a transaction in the account. 15. The DP may provide the services of issuing the statement of demat accounts in an electronic mode if the Beneficial Owner so desires. The DP will furnish to the Beneficial Owner the statement of demat accounts under its digital signature, as governed under the Information Technology Act, 2000. However if the DP does not have the facility of providing the statement of demat account in the electronic mode, then the Participant shall be obliged to forward the statement of demat accounts in physical form. 16. In case of Basic Services Demat Accounts, the DP shall send the transaction statements as mandated by SEBI and/or Depository from time to time."
+        },
+        {
+          "pdf_page": 17,
+          "text": "(17) Manner of Closure of Demat account 17. The DP shall have the right to close the demat account of the Beneficial Owner, for any reasons whatsoever, provided the DP has given a notice in writing of not less than thirty days to the Beneficial Owner as well as to the Depository. Similarly, the Beneficial Owner shall have the right to close his/her demat account held with the DP provided no charges are payable by him/her to the DP. In such an event, the Beneficial Owner shall specify whether the balances in their demat account should be transferred to another demat account of the Beneficial Owner held with another DP or to rematerialize the security balances held. 18. Based on the instructions of the Beneficial Owner, the DP shall initiate the procedure for transferring such security balances or rematerialize such security balances within a period of thirty days as per procedure specified from time to time by the depository. Provided further, closure of demat account shall not affect the rights, liabilities and obligations of either the Beneficial Owner or the DP and shall continue to bind the parties to their satisfactory completion. Default in payment of charges 19. In event of Beneficial Owner committing a default in the payment of any amount provided in Clause 5 & 6 within a period of thirty days from the date of demand, without prejudice to the right of the DP to close the demat account of the Beneficial Owner, the DP may charge interest at a rate as specified by the Depository from time to time for the period of such default. 20. In case the Beneficial Owner has failed to make the payment of any of the amounts as provided in Clause 5&6 specified above, the DP after giving two days notice to the Beneficial Owner shall have the right to stop processing of instructions of the Beneficial Owner till such time he makes the payment along with interest, if any. Liability of the Depository 21. As per Section 16 of Depositories Act, 1996, 1. Without prejudice to the provisions of any other law for the time being in force, any loss caused to the beneficial owner due to the negligence of the depository or the participant, the depository shall indemnify such beneficial owner. 2. Where the loss due to the negligence of the participant under Clause (1) above, is indemnified by the depository, the depository shall have the right to recover the same from such participant. Freezing/ Defreezing of accounts 22. The Beneficial Owner may exercise the right to freeze/defreeze his/her demat account maintained with the DP in accordance with the procedure and subject to the restrictions laid down under the Bye Laws and Business Rules/Operating Instructions. 23. The DP or the Depository shall have the right to freeze/defreeze the accounts of the Beneficial Owners on receipt of instructions received from any regulator or court or any statutory authority. Redressal of Investor grievance 24. The DP shall redress all grievances of the Beneficial Owner against the DP within a period of thirty days from the date of receipt of the complaint. Authorized representative 25. If the Beneficial Owner is a body corporate or a legal entity, it shall, along with the account opening form, furnish to the DP, a list of officials authorized by it, who shall represent and interact on its behalf with the Participant. Any change in such list including additions, deletions or alterations thereto shall be forthwith communicated to the Participant. Law and Jurisdiction 26. In addition to the specific rights set out in this document, the DP and the Beneficial owner shall be entitled to exercise any other rights which the DP or the Beneficial Owner may have under the Rules, Bye Laws and Regulations of the respective Depository in which the demat account is opened and circulars/notices issued there under or Rules and Regulations of SEBI. 27. The provisions of this document shall always be subject to Government notification, any rules, regulations, guidelines and circulars/ notices issued by SEBI and Rules, Regulations and Bye-laws of the relevant Depository, where the Beneficial Owner maintains his/ her account, that may be in force from time to time. 28. The Beneficial Owner and the DP shall abide by the arbitration and conciliation procedure prescribed under the Bye-laws of the depository and that such procedure shall be applicable to any disputes between the DP and the Beneficial Owner. 29. Words and expressions which are used in this document but which are not defined herein shall unless the context otherwise requires, have the same meanings as assigned thereto in the Rules, Bye-laws and Regulations and circulars/notices issued there under by the depository and/or SEBI 30. Any changes in the rights and obligations which are specified by SEBI/Depositories shall also be brought to the notice of the clients at once. 31. If the rights and obligations of the parties hereto are altered by virtue of change in Rules and regulations of SEBI or Bye-laws, Rules a"
+        }
+      ]
+    },
+    {
+      "source_id": "src_4475545decd2",
+      "url": "https://www.youtube.com/@Gettoknowgroww/videos",
+      "checked_at": "2026-12-20T12:31:31.903175+00:00",
+      "kind": "learning_channel",
+      "title": "Get to Know Groww",
+      "channel_id": "UC6zxjJaq_uhSN-cIqHV_DvA",
+      "channel_url": "https://www.youtube.com/channel/UC6zxjJaq_uhSN-cIqHV_DvA",
+      "description": "Welcome to Get to Know Groww!✨ Your go-to guide for everything on the Groww app. New to Groww or stuck on a step? From opening your account and completing KYC to linking or delinking your bank account and updating your demat account details, our videos walk you through it all, one simple step at a time. Facing an error during sign-up? Need to change your mobile number, email, address or nominee? Can't find a feature in the app? We've got quick, easy answers. Our mission is to help you use Groww with confidence, so you spend less time figuring things out and more time investing. Got a question? Drop it in the comments. Subscribe now and get to know Groww better! It's time to get, set, Groww! 🚀 Caution : Never share your OTP, PIN or password with anyone. Need help? Call: [redacted] Email: [redacted] Help Centre: https://groww.in/help Investments in securities market are subject to market risks. Read all related documents carefully before investing.",
+      "videos": [
+        {
+          "title": "How to Add Money to US Stocks on Groww via ICICI Bank",
+          "url": "https://www.youtube.com/watch?v=b4iOg0Tstoo",
+          "learning_candidate": false,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "Introducing Payoff chart & Probability of Profit",
+          "url": "https://www.youtube.com/watch?v=GJRs6wMQwvg",
+          "learning_candidate": false,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "How to Add Money to US Stocks on Groww via HDFC Bank",
+          "url": "https://www.youtube.com/watch?v=tcSTm0Co9Ao",
+          "learning_candidate": false,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "How to Add Money to US Stocks on Groww via Axis Bank",
+          "url": "https://www.youtube.com/watch?v=aFUx3Q3wCBo",
+          "learning_candidate": false,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "Introducing Groww P&L Dashboard",
+          "url": "https://www.youtube.com/watch?v=qZaoA469h0E",
+          "learning_candidate": false,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "Trade Directly From Groww Charts",
+          "url": "https://www.youtube.com/watch?v=TzKueYC-6Yo",
+          "learning_candidate": false,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "How to set Trailing Stop-Loss on Groww",
+          "url": "https://www.youtube.com/watch?v=yxufDlHWk0Y",
+          "learning_candidate": false,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "Trade Faster using Groww Scalper Zone",
+          "url": "https://www.youtube.com/watch?v=Lf9rCrkksY4",
+          "learning_candidate": false,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "Groww से लिंक किए गए bank account को कैसे बदलें? | How to change my bank account linked with Groww?",
+          "url": "https://www.youtube.com/watch?v=pHSystcasP4",
+          "learning_candidate": true,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "How to change my bank account linked with Groww? | Get to know Groww",
+          "url": "https://www.youtube.com/watch?v=oFNBvWqaCfA",
+          "learning_candidate": true,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "Groww पर अपना Mobile number कैसे बदलें? | How to change mobile number on Groww? | Get to know Groww",
+          "url": "https://www.youtube.com/watch?v=4Rm9ceSO5I8",
+          "learning_candidate": false,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "How to change your mobile number on Groww? | Get to know Groww",
+          "url": "https://www.youtube.com/watch?v=XDBLJ9al6fo",
+          "learning_candidate": false,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "Groww पर अपनी email ID कैसे बदलें? | How to change your email ID on Groww? | Get to know Groww",
+          "url": "https://www.youtube.com/watch?v=DyjbMF5ao5I",
+          "learning_candidate": false,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "How to change your email ID on Groww? | Get to know Groww",
+          "url": "https://www.youtube.com/watch?v=8392wHAoDxY",
+          "learning_candidate": false,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "Groww पर Bank Account कैसे जोड़ें? | How to add a bank account to Groww? | Get to know Groww",
+          "url": "https://www.youtube.com/watch?v=AKQeNVE59D4",
+          "learning_candidate": true,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "How to add a bank account to Groww? | Get to know Groww",
+          "url": "https://www.youtube.com/watch?v=2inyZvSWtpU",
+          "learning_candidate": true,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "Groww पर म्यूचुअल फंड को कैसे रिडीम करें? | How to redeem a mutual fund on Groww | Get to know Groww",
+          "url": "https://www.youtube.com/watch?v=mFaHaL3Tr6s",
+          "learning_candidate": true,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "How to redeem a mutual fund on Groww? | Get to know Groww",
+          "url": "https://www.youtube.com/watch?v=Kj5z3kH-V78",
+          "learning_candidate": true,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "Groww पर बाहरी फंड्स को कैसे ट्रैक करें? | How to track external funds on Groww? | Get to know Groww",
+          "url": "https://www.youtube.com/watch?v=rf_s-QhDB9c",
+          "learning_candidate": false,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "How do I track my external funds on Groww? | Get to know Groww",
+          "url": "https://www.youtube.com/watch?v=d1ZBDchGtIE",
+          "learning_candidate": false,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "Groww पर SIP कैसे शुरू करें? | How to start a SIP on Groww? | Get to know Groww",
+          "url": "https://www.youtube.com/watch?v=Pad7PBe1HUI",
+          "learning_candidate": true,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "How to start an SIP on Groww? | Get to know Groww",
+          "url": "https://www.youtube.com/watch?v=ftsTHUMEUFM",
+          "learning_candidate": true,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "Groww पर चल रहे SIP को कैसे रद्द करें? | How to cancel an ongoing SIP on Groww? | Get to know Groww",
+          "url": "https://www.youtube.com/watch?v=5KFOTcfb3w8",
+          "learning_candidate": true,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "How to cancel an ongoing SIP on Groww? | Get to know Groww",
+          "url": "https://www.youtube.com/watch?v=kswwdOk5Zos",
+          "learning_candidate": true,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "Groww पर SIP की तारीख या राशि कैसे बदलें? | How to change SIP date or amount on Groww?",
+          "url": "https://www.youtube.com/watch?v=DKaD48I6MHI",
+          "learning_candidate": true,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "How to change SIP date or amount on Groww? | Get to know Groww",
+          "url": "https://www.youtube.com/watch?v=d551uKuMVZg",
+          "learning_candidate": true,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "अपने AutoPay को कैसे डिलीट करें? | How to delete autopay on Groww?  | Get to Know Groww",
+          "url": "https://www.youtube.com/watch?v=j70pML1IeIg",
+          "learning_candidate": true,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "How to delete autopay on Groww? | Get to Know Groww",
+          "url": "https://www.youtube.com/watch?v=3Xt8hR_ncsA",
+          "learning_candidate": true,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "Groww पर एक ही म्यूचुअल फंड में अधिक निवेश कैसे करें? | How to invest more in same mutual fund?",
+          "url": "https://www.youtube.com/watch?v=TmTx9HgfsgM",
+          "learning_candidate": true,
+          "content_review": "pending; metadata is not factual grounding"
+        },
+        {
+          "title": "How to invest more in the same mutual fund on Groww? | Get to Know Groww",
+          "url": "https://www.youtube.com/watch?v=JfWndJ5GJEg",
+          "learning_candidate": true,
+          "content_review": "pending; metadata is not factual grounding"
+        }
+      ],
+      "admission": "learning_only"
+    },
+    {
+      "source_id": "src_1361f0652dc0",
+      "url": "https://groww.in/help/my-account/searchable/how-to-call-groww-customer-care",
+      "checked_at": "2026-12-20T12:31:31.903175+00:00",
+      "kind": "institutional_contacts",
+      "title": "Groww official support contacts",
+      "email": "support@groww.in",
+      "widget_phone": "+91 9108800604",
+      "article_phone": "+91 9108800000",
+      "phone_consistency": "conflicting source presentations",
+      "default_call_destination": "official contact page; no direct phone choice until rechecked",
+      "admission": "public institutional contact reference; not investor personal data"
+    }
+  ]
+}

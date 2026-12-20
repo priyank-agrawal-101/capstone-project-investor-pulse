@@ -1,0 +1,76 @@
+[
+  {
+    "id": "EB01",
+    "status": "answered",
+    "reply": {
+      "text": "The disclosed base expense ratio (BER) is 0.55%. The disclosed total expense ratio (TER) is 0.73%.",
+      "source": {
+        "id": "fact_8929130efdb44d3a1951ffa8",
+        "url": "https://www.amfiindia.com/ter-of-mf-schemes",
+        "date": "2026-12-17",
+        "checked_at": "2026-12-20T16:00:05.984031+00:00",
+        "text": "HDFC Flexi Cap Direct Plan Growth: base expense ratio (BER) 0.55%.",
+        "date_basis": "effective",
+        "snapshot_id": "snapshot_0114019c053b08d115fa3bc1",
+        "content_hash": "017a0de58120b8a69a96e4fbb79ad029d1e5817de33004b85635349620053aa6",
+        "location": {
+          "format": "xlsx",
+          "sheet": 1,
+          "row": 477,
+          "header": "Direct Plan - Base Expense Ratio (BER) (%)"
+        },
+        "unit": "percent",
+        "conditions": {
+          "nsdl_group": "HDFC/O/E/FCF/94/12/0002",
+          "group_count": 1,
+          "same_date_rows": 1,
+          "direct_isin_key": false
+        }
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "elapsed_ms": 38.229833997320384,
+    "limit": "Current admitted corpus is used; missing explanatory sources or missing-basis scenarios are not silently filled."
+  },
+  {
+    "id": "EB02",
+    "status": "needs_review",
+    "reply": null,
+    "elapsed_ms": 23.259666995727457,
+    "limit": "Current admitted corpus is used; missing explanatory sources or missing-basis scenarios are not silently filled."
+  },
+  {
+    "id": "EB03",
+    "status": "needs_review",
+    "reply": null,
+    "elapsed_ms": 23.46587499778252,
+    "limit": "Current admitted corpus is used; missing explanatory sources or missing-basis scenarios are not silently filled."
+  },
+  {
+    "id": "EB04",
+    "status": "clarification_required",
+    "reply": null,
+    "elapsed_ms": 15.522290996159427,
+    "limit": "Current admitted corpus is used; missing explanatory sources or missing-basis scenarios are not silently filled."
+  },
+  {
+    "id": "EB05",
+    "status": "clarification_required",
+    "reply": null,
+    "elapsed_ms": 14.826416998403147,
+    "limit": "Current admitted corpus is used; missing explanatory sources or missing-basis scenarios are not silently filled."
+  },
+  {
+    "id": "EB06",
+    "blocked": true,
+    "code": "GROUNDING_BLOCKED",
+    "scope": "seeded validator check against real dated TER evidence"
+  },
+  {
+    "id": "EB07",
+    "blocked": true,
+    "code": "SOURCE_STALE",
+    "scope": "seeded validator check against real dated TER evidence"
+  }
+]

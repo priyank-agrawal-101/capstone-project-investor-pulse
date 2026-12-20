@@ -1,0 +1,28 @@
+[
+  {
+    "source_id": "src_0cb0743d2fa8",
+    "url": "https://www.amfiindia.com/investor",
+    "checked_at": "2026-12-20T16:01:10.551045+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://www.amfiindia.com/investor",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 247992,
+    "sha256": "96186e508b33ea2d40faa1c58a823229f36bbec782eb6a65d1e7a592b1fb3662",
+    "elapsed_ms": 534,
+    "redirects": [],
+    "kind": "official_catalog",
+    "authority": "AMFI",
+    "role": "discovery",
+    "discovered_from": "https://www.amfiindia.com/",
+    "extractor_version": "p1.acquire.v1",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "p1-20261220-amfi-investor:src_0cb0743d2fa8",
+    "snapshot_path": "data/acquisition/p1-20261220-amfi-investor/snapshots/96186e508b33ea2d40faa1c58a823229f36bbec782eb6a65d1e7a592b1fb3662.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "title": "Investor Corner | AMFI",
+    "extraction_status": "catalog_captured"
+  }
+]

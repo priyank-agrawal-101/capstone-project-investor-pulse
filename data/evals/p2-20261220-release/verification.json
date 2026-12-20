@@ -1,0 +1,74 @@
+{
+  "status": "partial",
+  "scope": "P2 backend/model verification; live browser answer display deferred by user",
+  "checks": [
+    {
+      "command": "backend/.venv/bin/python -m pytest -c backend/pyproject.toml backend/tests -q",
+      "status": "passed",
+      "tests": 80
+    },
+    {
+      "command": ".venv/bin/python -m unittest discover -s evals/tests -q",
+      "status": "passed",
+      "tests": 38
+    },
+    {
+      "command": "npm --prefix frontend run contracts",
+      "status": "passed"
+    },
+    {
+      "command": "npm --prefix frontend run typecheck",
+      "status": "passed"
+    },
+    {
+      "command": "npm --prefix frontend run build",
+      "status": "passed"
+    },
+    {
+      "command": "backend/.venv/bin/python -m pip check",
+      "status": "passed"
+    },
+    {
+      "check": "Real admitted corpus typed questions",
+      "status": "passed",
+      "passed": 90,
+      "total": 90
+    },
+    {
+      "check": "Live Azure generated family",
+      "status": "passed",
+      "cases": 8,
+      "audited_claims": 16,
+      "failed_claims": 0,
+      "automatic_releases": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "check": "Actual frontend/backend saved-chat answer display",
+      "status": "unresolved",
+      "detail": "Submission reaches saved chat, but browser test did not observe the answer. User instructed to skip debugging for now. Backend/API/model results do not establish this UI journey."
+    }
+  ],
+  "known_limits": [
+    "Frozen retrieval has only 2/18 expected evidence matches on the narrowed admitted corpus; other families remain excluded/gaps",
+    "Live family workload is project-authored and repeated-topic, not independently labelled or held out",
+    "Approved explainer end-to-end reuse and real feedback/weekly AI workflow await P3",
+    "Broad corpus/education/PDF/conditions and hosted/MCP acceptance remain separate",
+    "Live browser G05 acceptance unresolved"
+  ],
+  "model_prices": "Unavailable; token usage is recorded, no dollar-cost claim",
+  "prior_failures": [
+    "Initial evaluator assumed a renamed scheme URL ID",
+    "Initial Groq review mismatch and bounded JSON-output failure preserved in private capability receipts",
+    "Initial browser harness regex failure and subsequent saved-chat answer timeout preserved"
+  ],
+  "daily_allowance": "User explicitly requested unlimited Azure/Groq daily ceilings; per-response call/tool/deadline/repair limits remain enforced"
+}

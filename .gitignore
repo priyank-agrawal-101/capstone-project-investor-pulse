@@ -1,0 +1,32 @@
+.env
+.env.*
+!.env.example
+**/.venv/
+**/node_modules/
+**/.next/
+**/__pycache__/
+**/.pytest_cache/
+**/*.tsbuildinfo
+.local/
+data/private/
+data/research/google_play-reviews.*
+data/research/app_store-reviews.*
+playwright-report/
+test-results/
+
+.DS_Store
+
+# Local planning notes and project history; not pushed
+planning/
+
+# Deployment/local tooling and private execution artifacts
+**/.next*/
+**/.vercel/
+**/test-results/
+**/playwright-report/
+**/*.log
+**/*.sqlite
+**/*.sqlite-*
+**/*.sqlite3
+**/*.db
+data/evals/*browser*/

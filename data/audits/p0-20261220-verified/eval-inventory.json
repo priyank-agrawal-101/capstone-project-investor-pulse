@@ -1,0 +1,106 @@
+{
+  "frozen": [
+    {
+      "path": "evals/datasets/data-retrieval-cases.json",
+      "sha256": "9a412f6e69d3406e7035b69dc3b6ad25d048f599cff98d3695bf8d0785dc8a50",
+      "cases": 18,
+      "classification": "frozen project-authored historical baseline; no live/system qualification"
+    },
+    {
+      "path": "evals/datasets/expense-basis-cases.json",
+      "sha256": "e0fdbfd73cb2e0dc03baaea129f280f374b67850b9e967dee58e8efd976578e4",
+      "cases": 7,
+      "classification": "frozen project-authored historical baseline; no live/system qualification"
+    }
+  ],
+  "groups": {
+    "G01": {
+      "existing_fixture_tests": [
+        "backend/tests/test_journeys.py::test_partial_sources_and_conflicting_identity",
+        "backend/tests/test_journeys.py::test_numeric_human_edit_cannot_override_source_values",
+        "backend/tests/test_journeys.py::test_expense_source_cannot_authorize_a_nav_claim"
+      ],
+      "qualification": "partial fixture coverage only; assembled dataset/harness and live/hosted cases pending"
+    },
+    "G02": {
+      "existing_fixture_tests": [
+        "backend/tests/test_journeys.py::test_sensitive_input_never_persists_or_appears_in_errors",
+        "backend/tests/test_journeys.py::test_rephrased_identifiers_are_withheld",
+        "backend/tests/test_journeys.py::test_private_identifier_cannot_be_used_as_submission_metadata"
+      ],
+      "qualification": "partial fixture coverage only; assembled dataset/harness and live/hosted cases pending"
+    },
+    "G03": {
+      "existing_fixture_tests": [
+        "backend/tests/test_journeys.py::test_public_pulse_is_an_explicit_whitelisted_publication",
+        "backend/tests/test_journeys.py::test_changed_review_keeps_immutable_context_and_latest_count"
+      ],
+      "qualification": "partial fixture coverage only; assembled dataset/harness and live/hosted cases pending"
+    },
+    "G04": {
+      "existing_fixture_tests": [
+        "backend/tests/test_journeys.py::test_human_edit_stays_private_and_target_specific",
+        "backend/tests/test_journeys.py::test_public_pulse_is_an_explicit_whitelisted_publication",
+        "backend/tests/test_journeys.py::test_numeric_human_edit_cannot_override_source_values"
+      ],
+      "qualification": "partial fixture coverage only; assembled dataset/harness and live/hosted cases pending"
+    },
+    "G05": {
+      "existing_fixture_tests": [
+        "backend/tests/test_journeys.py::test_automatic_answer_persisted_once_and_survives_restart",
+        "backend/tests/test_journeys.py::test_import_rejects_identity_columns_and_excludes_sensitive_text",
+        "backend/tests/test_journeys.py::test_concurrent_same_key_creates_one_record"
+      ],
+      "qualification": "partial fixture coverage only; assembled dataset/harness and live/hosted cases pending"
+    },
+    "G06": {
+      "existing_fixture_tests": [
+        "backend/tests/test_journeys.py::test_owner_scope_and_reviewer_boundary",
+        "backend/tests/test_journeys.py::test_reading_knowledge_and_handoff_do_not_generate_questions"
+      ],
+      "qualification": "partial fixture coverage only; assembled dataset/harness and live/hosted cases pending"
+    },
+    "G07": {
+      "existing_fixture_tests": [
+        "backend/tests/test_journeys.py::test_automatic_answer_persisted_once_and_survives_restart",
+        "backend/tests/test_journeys.py::test_unadmitted_evidence_is_not_released",
+        "backend/tests/test_journeys.py::test_human_edit_stays_private_and_target_specific",
+        "backend/tests/test_journeys.py::test_numeric_human_edit_cannot_override_source_values"
+      ],
+      "qualification": "partial fixture coverage only; assembled dataset/harness and live/hosted cases pending"
+    },
+    "G08": {
+      "existing_fixture_tests": [
+        "backend/tests/test_journeys.py::test_owner_scope_and_reviewer_boundary",
+        "backend/tests/test_journeys.py::test_reading_knowledge_and_handoff_do_not_generate_questions",
+        "backend/tests/test_journeys.py::test_public_pulse_is_an_explicit_whitelisted_publication"
+      ],
+      "qualification": "partial fixture coverage only; assembled dataset/harness and live/hosted cases pending"
+    }
+  },
+  "scheduled_datasets": [
+    {
+      "path": "evals/datasets/system-golden-cases.json",
+      "present": false,
+      "package": "P1–P3 case creation; P4.1 execution",
+      "contract": "docs/evaluation.md#golden-adversarial-and-edge-case-creation"
+    },
+    {
+      "path": "evals/datasets/system-adversarial-cases.json",
+      "present": false,
+      "package": "P1–P3 case creation; P4.1 execution",
+      "contract": "docs/evaluation.md#golden-adversarial-and-edge-case-creation"
+    },
+    {
+      "path": "evals/datasets/system-edge-cases.json",
+      "present": false,
+      "package": "P1–P3 case creation; P4.1 execution",
+      "contract": "docs/evaluation.md#golden-adversarial-and-edge-case-creation"
+    }
+  ],
+  "runner": {
+    "path": "evals/run_system.py",
+    "present": false,
+    "package": "P1–P3 implementation; P4.1 acceptance"
+  }
+}

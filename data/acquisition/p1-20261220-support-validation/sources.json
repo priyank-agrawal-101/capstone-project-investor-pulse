@@ -1,0 +1,30 @@
+[
+  {
+    "source_id": "src_e3386e1d7dfc",
+    "url": "https://www.growwmf.in/new-kyc-regulations",
+    "checked_at": "2026-12-20T15:57:51.320989+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://www.growwmf.in/new-kyc-regulations",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 29987,
+    "sha256": "b0b904cd4cb2a9710e6f3d83f194578799551da67ef2df088e737cc8a400c2a3",
+    "elapsed_ms": 2665,
+    "redirects": [],
+    "kind": "official_support",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "extractor_version": "p1.acquire.v2",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "p1-20261220-support-validation:src_e3386e1d7dfc",
+    "snapshot_path": "data/acquisition/p1-20261220-document-catalogs/snapshots/b0b904cd4cb2a9710e6f3d83f194578799551da67ef2df088e737cc8a400c2a3.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "title": "KYC guidelines & FAQs - Growwmf",
+    "extraction_status": "text_candidate",
+    "reprocessed_from": "p1-20261220-document-catalogs:src_e3386e1d7dfc",
+    "processed_at": "2026-12-20T16:10:47.907042+00:00",
+    "canonical_url": "https://growwmf.in/new-kyc-regulations"
+  }
+]

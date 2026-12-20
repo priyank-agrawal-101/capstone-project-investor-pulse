@@ -1,0 +1,95 @@
+{
+  "provenance": "project-authored data research cases; not held-out or independently labelled",
+  "cases": [
+    {
+      "id": "DR01",
+      "question": "Does Groww charge a fee to complete KYC?",
+      "expected_document": "do-you-charge-for-processing-kyc"
+    },
+    {
+      "id": "DR02",
+      "question": "Why am I being asked to verify KYC again?",
+      "expected_document": "why-do-i-need-to-reverify-my-kyc--63"
+    },
+    {
+      "id": "DR03",
+      "question": "Can my thumb impression be accepted for online KYC?",
+      "expected_document": "can-a-thumb-impression-be-used-for-online-digital-kyc-at-groww--81"
+    },
+    {
+      "id": "DR04",
+      "question": "What does Groww charge to set up or maintain a mandate?",
+      "expected_document": "are-there-any-charges-for-mandates--18"
+    },
+    {
+      "id": "DR05",
+      "question": "Where is the payout from redeemed mutual fund units credited?",
+      "expected_document": "can-i-change-which-account-my-money-is-redeemed-to-2"
+    },
+    {
+      "id": "DR06",
+      "question": "Can I cancel an instant withdrawal?",
+      "expected_document": "is-it-possible-to-cancel-an-instant-withdrawal--12"
+    },
+    {
+      "id": "DR07",
+      "question": "How soon will an instant withdrawal reach my bank?",
+      "expected_document": "how-long-does-it-take-for-an-instant-withdrawal--39"
+    },
+    {
+      "id": "DR08",
+      "question": "Is cancelling a SIP charged?",
+      "expected_document": "will-i-be-charged-for-cancelling-my-sip--37"
+    },
+    {
+      "id": "DR09",
+      "question": "How do I modify the date or amount of an SIP?",
+      "expected_document": "how-to-change-sip-date-or-amount"
+    },
+    {
+      "id": "DR10",
+      "question": "Where can I download my profit/loss report for taxes?",
+      "expected_document": "where-can-i-get-the-profit-loss-statement-for-tax"
+    },
+    {
+      "id": "DR11",
+      "question": "My account keeps logging me out. What can I try?",
+      "expected_document": "i-am-getting-logged-out-very-often"
+    },
+    {
+      "id": "DR12",
+      "question": "My deposit payment is pending. When will it be approved?",
+      "expected_document": "my-payment-status-is-showing-as-pending-how-long-will-it-take-to-be-approved-2"
+    },
+    {
+      "id": "DR13",
+      "question": "What is the exit load for HDFC Balanced Advantage?",
+      "expected_document": "hdfc-balanced-advantage-fund-direct-growth"
+    },
+    {
+      "id": "DR14",
+      "question": "How much is the minimum SIP for HDFC Small Cap?",
+      "expected_document": "hdfc-small-cap-fund-direct-growth"
+    },
+    {
+      "id": "DR15",
+      "question": "What expense ratio does HDFC Large Cap Direct Growth have?",
+      "expected_document": "hdfc-large-cap-fund-direct-growth"
+    },
+    {
+      "id": "DR16",
+      "question": "What are Groww Liquid redemption charges in the first six days?",
+      "expected_document": "groww-liquid-fund-direct-growth"
+    },
+    {
+      "id": "DR17",
+      "question": "Give the dated NAV of HDFC Pharma and Healthcare Direct Growth.",
+      "expected_document": "hdfc-pharma-and-healthcare-fund-direct-growth"
+    },
+    {
+      "id": "DR18",
+      "question": "What is the minimum lump sum for Groww Small Cap?",
+      "expected_document": "groww-small-cap-fund-direct-growth"
+    }
+  ]
+}

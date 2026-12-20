@@ -1,0 +1,48 @@
+[
+  {
+    "source": {
+      "source_id": "src_a24262672ea2",
+      "url": "https://groww.in/mutual-funds/hdfc-mid-cap-opportunities-fund-direct-growth",
+      "checked_at": "2026-12-20T11:33:57.956813+00:00",
+      "status": "fetched",
+      "http_status": 200,
+      "resolved_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 513464,
+      "sha256": "1293d27f66989db73f52bd7f15e2149fd2138151c32676472317229c3ea705b6",
+      "elapsed_ms": 613,
+      "kind": "scheme_alias_probe",
+      "authority": "Groww official platform",
+      "role": "discovery"
+    },
+    "fields": {
+      "scheme_name": "HDFC Mid Cap Fund Direct Growth",
+      "scheme_code": "118989",
+      "isin": "INF179K01XQ0",
+      "search_id": "hdfc-mid-cap-fund-direct-growth"
+    }
+  },
+  {
+    "source": {
+      "source_id": "src_83ccec63e33e",
+      "url": "https://groww.in/mutual-funds/groww-value-fund-direct-growth",
+      "checked_at": "2026-12-20T11:33:57.956813+00:00",
+      "status": "fetched",
+      "http_status": 200,
+      "resolved_url": "https://groww.in/mutual-funds/groww-value-fund-direct-growth",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 436465,
+      "sha256": "750cbdfda1f66d56d2cb581d8e16bfab0c53ca15ab9a16d899ed178d448010cd",
+      "elapsed_ms": 438,
+      "kind": "scheme_alias_probe",
+      "authority": "Groww official platform",
+      "role": "discovery"
+    },
+    "fields": {
+      "scheme_name": "Groww Value Fund Direct Growth",
+      "scheme_code": "135341",
+      "isin": "INF666M01BE4",
+      "search_id": "groww-value-fund-direct-growth"
+    }
+  }
+]

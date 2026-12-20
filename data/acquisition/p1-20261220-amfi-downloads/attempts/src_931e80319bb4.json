@@ -1,0 +1,147 @@
+{
+  "source": {
+    "source_id": "src_931e80319bb4",
+    "url": "https://www.amfiindia.com/distributor-quick-access/downloads",
+    "checked_at": "2026-12-20T15:58:24.790707+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://www.amfiindia.com/distributor-quick-access/downloads",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 187128,
+    "sha256": "2319d04b6b5886dbe29be79389752559b9c2b971f03f4c4f25a9b1e5cdc7004a",
+    "elapsed_ms": 481,
+    "redirects": [],
+    "kind": "official_document_catalog",
+    "authority": "AMFI",
+    "role": "discovery",
+    "extractor_version": "p1.acquire.v1",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "p1-20261220-amfi-downloads:src_931e80319bb4",
+    "snapshot_path": "data/acquisition/p1-20261220-amfi-downloads/snapshots/2319d04b6b5886dbe29be79389752559b9c2b971f03f4c4f25a9b1e5cdc7004a.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "title": "AMFI | Association of Mutual Funds in India",
+    "extraction_status": "catalog_captured"
+  },
+  "record": {
+    "source_id": "src_931e80319bb4",
+    "url": "https://www.amfiindia.com/distributor-quick-access/downloads",
+    "title": "AMFI | Association of Mutual Funds in India",
+    "links": [
+      {
+        "url": "https://www.amfiindia.com/uploads/Downloads_Registration_form_for_Overseas_Distributors_7d8151f52d.pdf",
+        "label": "Overseas Distributors"
+      },
+      {
+        "url": "https://portal.amfiindia.com/spages/form-b.pdf",
+        "label": "Corporate"
+      },
+      {
+        "url": "https://portal.amfiindia.com/spages/form-a.pdf",
+        "label": "Individual/ Employee/ New Cadre of Distributors"
+      },
+      {
+        "url": "https://portal.amfiindia.com/spages/Application_form_for_Change_in_Mapping_of_Employee_Unique_Identification_Number.pdf",
+        "label": "Form for Mapping EUIN"
+      },
+      {
+        "url": "https://www.amfiindia.com/Themes/Theme1/downloads/RevisedOptionLetter.pdf",
+        "label": ""
+      },
+      {
+        "url": "https://www.amfiindia.com/uploads/Revised_Codeof_Conductfor_Mutual_Fund_Distributors_April2022_57d91fe1c4.pdf",
+        "label": "Revised Code of Conduct for Intermediaries of Mutual Funds"
+      },
+      {
+        "url": "https://portal.amfiindia.com/spages/CKYC-KRA-KYC-FormforIndividuals.pdf",
+        "label": "CKYC & KRA KYC form for Individuals"
+      },
+      {
+        "url": "https://portal.amfiindia.com/spages/SupplementaryCKYCFormforIndividuals.pdf",
+        "label": "Supplementary CKYC Form for individuals"
+      },
+      {
+        "url": "https://portal.amfiindia.com/spages/NonIndividual-KYC.pdf",
+        "label": "Revised KYC form for Non Individual"
+      },
+      {
+        "url": "https://www.amfiindia.com/Themes/Theme1/downloads/Form_for_MF_disributors_for_change_of_details.pdf",
+        "label": "Form for MF disributors for change of details-address, phone no. e-mail ID, etc."
+      },
+      {
+        "url": "https://portal.amfiindia.com/spages/AMFI%20-%20Multiple%20Bank%20Account%20Registration%20Form.pdf",
+        "label": "Multiple Bank Account Registration Form"
+      },
+      {
+        "url": "https://www.amfiindia.com/uploads/MF_Nomination_Form_d28c8b703a.pdf",
+        "label": ""
+      },
+      {
+        "url": "https://www.amfiindia.com/net-asset-value/nav-download",
+        "label": "Nav Download"
+      },
+      {
+        "url": "https://portal.amfiindia.com/DownloadSchemeData_Po.aspx?mf=0",
+        "label": "Scheme Data Download"
+      },
+      {
+        "url": "https://www.amfiindia.com/Themes/Theme1/downloads/MUTUAL_FUND_SAHI_HAI_PAGE_TURNER.zip",
+        "label": "Mutual Funds Sahi Hai – Logo Files & Guidelines"
+      },
+      {
+        "url": "https://www.amfiindia.com/Themes/Theme1/downloads/InvestorsAwarenessProgrampresentation.pdf",
+        "label": "Investor Awareness presentation"
+      },
+      {
+        "url": "https://www.amfiindia.com/uploads/AMFI_Understanding_Mutual_Funds_IAP_Booklet_Final_Website_version_860a5b77aa.pdf",
+        "label": "Mutual Funds Made Simple: Your Pocket Guide to Understanding Mutual Funds"
+      },
+      {
+        "url": "https://portal.amfiindia.com/spages/FormNo.A_CorpARN_NoSB.pdf",
+        "label": "Form A - Corporate ARN Holder who does not have sub-brokers"
+      },
+      {
+        "url": "https://portal.amfiindia.com/spages/FormNo.A1_CorpARN_WithSB.pdf",
+        "label": "Form A1 - Corporate ARN Holder has sub-brokers"
+      },
+      {
+        "url": "https://portal.amfiindia.com/spages/FormNo.B_ARN_whoisSB.pdf",
+        "label": "Form B - ARN Holder who is sub-broker, to be submitted to principal ARN Holder"
+      },
+      {
+        "url": "https://portal.amfiindia.com/spages/FormNo.C_Individual_HUF.pdf",
+        "label": "Form C - ARN Holder who is an individual / karta of HUF"
+      },
+      {
+        "url": "https://www.amfiindia.com/uploads/Nomination_Form_Format_Sep_2026_ab1877c0b1.pdf",
+        "label": "Nomination Form"
+      },
+      {
+        "url": "https://www.amfiindia.com/uploads/Nomination_Opt_out_Form_Format_Sep_2026_2d1432028a.pdf",
+        "label": "Opt Out Nomination form"
+      },
+      {
+        "url": "https://www.amfiindia.com/",
+        "label": ""
+      },
+      {
+        "url": "https://www.amfiindia.com/aboutamfi",
+        "label": "About AMFI"
+      },
+      {
+        "url": "https://www.amfiindia.com/contact",
+        "label": "Contact Us"
+      },
+      {
+        "url": "https://www.amfiindia.com/terms-of-use",
+        "label": "TERMS OF USE"
+      },
+      {
+        "url": "https://www.amfiindia.com/privacy-notice",
+        "label": "PRIVACY NOTICE"
+      }
+    ],
+    "props": {}
+  }
+}

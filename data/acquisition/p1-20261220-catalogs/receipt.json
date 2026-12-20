@@ -1,0 +1,13 @@
+{
+  "schema_version": "p1.acquisition.v1",
+  "name": "p1-20261220-catalogs",
+  "created_at": "2026-12-20T15:57:25.244126+00:00",
+  "extractor_version": "p1.acquire.v1",
+  "sources": 4,
+  "captured": 4,
+  "records": 4,
+  "model_calls": 0,
+  "external_writes": 0,
+  "admitted": 0,
+  "snapshot_scope": "Official responses are private/backend preparation assets, never active financial evidence or public frontend assets"
+}

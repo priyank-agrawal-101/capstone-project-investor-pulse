@@ -1,0 +1,73 @@
+{
+  "source": {
+    "source_id": "src_bc2211367daa",
+    "url": "https://www.growwmf.in/mutual-funds/groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+    "checked_at": "2026-12-20T16:00:04.395253+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://www.growwmf.in/mutual-funds/groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 112889,
+    "sha256": "0a75f0ebb6e2e2f4538b6ddeb9eb8ca3c8485d9cebd4f2eebe4aa5b74e02b761",
+    "elapsed_ms": 1566,
+    "redirects": [],
+    "kind": "amc_fund_snapshot",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "scheme_ids": [
+      "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth"
+    ],
+    "discovered_from": "data/acquisition/p1-20261220-catalogs/records.json",
+    "extractor_version": "p1.acquire.v1",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "p1-20261220-core:src_bc2211367daa",
+    "snapshot_path": "data/acquisition/p1-20261220-core/snapshots/0a75f0ebb6e2e2f4538b6ddeb9eb8ca3c8485d9cebd4f2eebe4aa5b74e02b761.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "canonical_url": "https://growwmf.in/mutual-funds/groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+    "title": "Groww Nifty EV & New Age Automotive ETF FOF - Direct Plan - Growth",
+    "source_effective_date": "2026-12-17",
+    "extraction_status": "identity_matched_fields"
+  },
+  "record": {
+    "source_id": "src_bc2211367daa",
+    "url": "https://www.growwmf.in/mutual-funds/groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+    "kind": "amc_fund_snapshot",
+    "authority": "Groww AMC",
+    "role": "facts",
+    "snapshot_path": "data/acquisition/p1-20261220-core/snapshots/0a75f0ebb6e2e2f4538b6ddeb9eb8ca3c8485d9cebd4f2eebe4aa5b74e02b761.bin",
+    "checked_at": "2026-12-20T16:00:04.395253+00:00",
+    "scheme_ids": [
+      "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth"
+    ],
+    "discovered_from": "data/acquisition/p1-20261220-catalogs/records.json",
+    "canonical_url": "https://growwmf.in/mutual-funds/groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+    "title": "Groww Nifty EV & New Age Automotive ETF FOF - Direct Plan - Growth",
+    "identity_match": true,
+    "expected_isin": "INF666M01IL4",
+    "expected_scheme_code": "152770",
+    "plan_identity": "AMFI-linked code/ISIN; AMC plan label retained",
+    "fields": {
+      "isin": "INF666M01IL4",
+      "schemeCode": "152770",
+      "fundName": "Groww Nifty EV & New Age Automotive ETF FOF - Direct Plan - Growth",
+      "plan": "G1",
+      "nav": 9.9716,
+      "navDate": "2026-12-17",
+      "minSipAmount": 500,
+      "minLumpsumAmount": 500,
+      "exitLoadDesc": "If redeemed within 30 days from the date of allotment: 1%; If redeemed after 30 days from the date of allotment: NIL",
+      "expenseRatio": null,
+      "lockInPeriod": null
+    },
+    "source_effective_date": "2026-12-17",
+    "expense_history": [],
+    "exclusions": [
+      "returns/rankings/peer comparisons",
+      "category_info/tax helper",
+      "historical nfo_risk",
+      "manager/contact metadata"
+    ]
+  }
+}

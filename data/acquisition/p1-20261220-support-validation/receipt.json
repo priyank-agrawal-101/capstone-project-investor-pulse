@@ -1,0 +1,20 @@
+{
+  "schema_version": "p1.acquisition.v1",
+  "name": "p1-20261220-support-validation",
+  "created_at": "2026-12-20T16:10:47.920724+00:00",
+  "extractor_version": "p1.acquire.v2",
+  "sources": 1,
+  "captured": 1,
+  "network_requests": 0,
+  "records": 1,
+  "model_calls": 0,
+  "external_writes": 0,
+  "admitted": 0,
+  "extractor_hashes": {
+    "research_acquisition.py": "2a2690406fbfdc0bd238054126ae6ebdf831cc0bf9722242bb55307fa8a9a24a",
+    "research_review.py": "5811fd66caaa2422a5c0539667ddedd1fc88e6b54bdbf2ed9142658d716a82af",
+    "research_data.py": "4c0d0d885e27d4a12875bb7d79c486517a48795f2c2f42fa04a9413619377b3d",
+    "research_acquire_p1.py": "9dcbf97668583bde7b24a10bbb009655a9e309a6ec0b4cb6275d8c9a32a40d58"
+  },
+  "snapshot_scope": "Official responses are private/backend preparation assets, never active financial evidence or public frontend assets"
+}

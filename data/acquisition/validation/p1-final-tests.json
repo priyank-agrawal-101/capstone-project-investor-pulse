@@ -1,0 +1,6 @@
+{
+  "command": ".venv/bin/python -m unittest discover -s evals/tests -q",
+  "exit_code": 0,
+  "test_file_sha256": "e40e6d6d713e558dc45f302ee621e7519d48ce74914e9033be71308ac86bf8e7",
+  "output_sha256": "52d4ec4d91e65fdf05a0ce74b604ae72d82426954081cf72ea2af41a35711deb"
+}

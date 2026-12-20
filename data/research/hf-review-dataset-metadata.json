@@ -1,0 +1,17 @@
+{
+  "id": "Avaneeshkarthik/groww-app-reviews",
+  "lastModified": "2025-09-28T14:05:15.000Z",
+  "cardData": null,
+  "downloads": 20,
+  "tags": [
+    "size_categories:100K<n<1M",
+    "format:csv",
+    "modality:tabular",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:polars",
+    "library:mlcroissant",
+    "region:us"
+  ]
+}

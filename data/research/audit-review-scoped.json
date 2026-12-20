@@ -1,0 +1,902 @@
+{
+  "mode": "offline data research, no LLM calls",
+  "case_sha256": "9a412f6e69d3406e7035b69dc3b6ad25d048f599cff98d3695bf8d0785dc8a50",
+  "funds": 30,
+  "unique_identities": 30,
+  "amfi_code_and_isin_matches": 30,
+  "same_date_nav_pairs": 30,
+  "same_date_nav_agreements": 30,
+  "help_articles": 49,
+  "eligible_help_articles": 44,
+  "documents_compared": 74,
+  "full_corpus_characters": 28747,
+  "retrieval": {
+    "tfidf_cosine": {
+      "cases": 18,
+      "hits_at_1": 13,
+      "hits_at_5": 18,
+      "median_cpu_ms": 0.436,
+      "rows": [
+        {
+          "case_id": "DR01",
+          "expected": "do-you-charge-for-processing-kyc",
+          "top5": [
+            "do-you-charge-for-processing-kyc",
+            "why-do-i-need-to-reverify-my-kyc--63",
+            "does-groww-offer-online-digital-kyc-for-persons-with-disabilities--89",
+            "what-are-account-maintainance-charges",
+            "are-there-any-charges-for-mandates--18"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.408,
+          "context_characters": 1757
+        },
+        {
+          "case_id": "DR02",
+          "expected": "why-do-i-need-to-reverify-my-kyc--63",
+          "top5": [
+            "why-do-i-need-to-reverify-my-kyc--63",
+            "does-groww-offer-online-digital-kyc-for-persons-with-disabilities--89",
+            "do-you-charge-for-processing-kyc",
+            "i-am-unable-to-add-money-to-my-groww-balance-via-netbanking--26",
+            "can-a-thumb-impression-be-used-for-online-digital-kyc-at-groww--81"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.444,
+          "context_characters": 2066
+        },
+        {
+          "case_id": "DR03",
+          "expected": "can-a-thumb-impression-be-used-for-online-digital-kyc-at-groww--81",
+          "top5": [
+            "can-a-thumb-impression-be-used-for-online-digital-kyc-at-groww--81",
+            "does-groww-offer-online-digital-kyc-for-persons-with-disabilities--89",
+            "why-do-i-need-to-reverify-my-kyc--63",
+            "do-you-charge-for-processing-kyc",
+            "will-i-be-charged-for-cancelling-my-sip--37"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.415,
+          "context_characters": 1481
+        },
+        {
+          "case_id": "DR04",
+          "expected": "are-there-any-charges-for-mandates--18",
+          "top5": [
+            "what-are-account-maintainance-charges",
+            "are-there-any-charges-for-mandates--18",
+            "i-am-unable-to-set-up-autopay-via-my-bank-account--99",
+            "my-payment-status-is-showing-as-pending-how-long-will-it-take-to-be-approved-2",
+            "do-you-charge-for-processing-kyc"
+          ],
+          "hit_at_1": false,
+          "hit_at_5": true,
+          "elapsed_ms": 0.48,
+          "context_characters": 2129
+        },
+        {
+          "case_id": "DR05",
+          "expected": "can-i-change-which-account-my-money-is-redeemed-to-2",
+          "top5": [
+            "what-are-the-charges-for-mutual-fund-investments--93",
+            "what-is-exit-load--71",
+            "what-are-the-charges-applicable-for-redeeming--53",
+            "can-i-change-which-account-my-money-is-redeemed-to-2",
+            "how-to-change-sip-date-or-amount"
+          ],
+          "hit_at_1": false,
+          "hit_at_5": true,
+          "elapsed_ms": 0.435,
+          "context_characters": 2380
+        },
+        {
+          "case_id": "DR06",
+          "expected": "is-it-possible-to-cancel-an-instant-withdrawal--12",
+          "top5": [
+            "is-it-possible-to-cancel-an-instant-withdrawal--12",
+            "how-long-does-it-take-for-an-instant-withdrawal--39",
+            "how-to-cancel-my-sip",
+            "are-there-charges-for-instant-withdrawals--10",
+            "how-do-i-track-my-withdrawal-request--34"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.371,
+          "context_characters": 1839
+        },
+        {
+          "case_id": "DR07",
+          "expected": "how-long-does-it-take-for-an-instant-withdrawal--39",
+          "top5": [
+            "is-it-possible-to-cancel-an-instant-withdrawal--12",
+            "how-long-does-it-take-for-an-instant-withdrawal--39",
+            "how-can-i-add-or-change-my-bank-account-for-withdrawals--73",
+            "how-do-i-track-my-withdrawal-request--34",
+            "how-to-add-a-bank-account-to-groww-2"
+          ],
+          "hit_at_1": false,
+          "hit_at_5": true,
+          "elapsed_ms": 0.437,
+          "context_characters": 2310
+        },
+        {
+          "case_id": "DR08",
+          "expected": "will-i-be-charged-for-cancelling-my-sip--37",
+          "top5": [
+            "will-i-be-charged-for-cancelling-my-sip--37",
+            "what-is-exit-load--71",
+            "what-are-the-charges-applicable-for-redeeming--53",
+            "what-are-account-maintainance-charges",
+            "hdfc-balanced-advantage-fund-direct-growth"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.362,
+          "context_characters": 1667
+        },
+        {
+          "case_id": "DR09",
+          "expected": "how-to-change-sip-date-or-amount",
+          "top5": [
+            "how-to-change-sip-date-or-amount",
+            "what-is-exit-load--71",
+            "how-to-cancel-my-sip",
+            "what-are-the-charges-applicable-for-redeeming--53",
+            "can-i-change-which-account-my-money-is-redeemed-to-2"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.448,
+          "context_characters": 2836
+        },
+        {
+          "case_id": "DR10",
+          "expected": "where-can-i-get-the-profit-loss-statement-for-tax",
+          "top5": [
+            "where-can-i-get-the-profit-loss-statement-for-tax",
+            "how-to-select-a-time-period-for-sip--88",
+            "i-am-unable-to-set-up-autopay-via-my-bank-account--99",
+            "will-i-be-charged-for-cancelling-my-sip--37",
+            "how-to-add-autopay-using-otp-for-my-sips-1"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.457,
+          "context_characters": 1806
+        },
+        {
+          "case_id": "DR11",
+          "expected": "i-am-getting-logged-out-very-often",
+          "top5": [
+            "i-am-unable-to-set-up-autopay-via-my-bank-account--99",
+            "i-am-getting-logged-out-very-often",
+            "how-can-i-add-or-change-my-bank-account-for-withdrawals--73",
+            "i-want-to-delete-my-bank-account-1",
+            "can-i-change-which-account-my-money-is-redeemed-to-2"
+          ],
+          "hit_at_1": false,
+          "hit_at_5": true,
+          "elapsed_ms": 0.471,
+          "context_characters": 3167
+        },
+        {
+          "case_id": "DR12",
+          "expected": "my-payment-status-is-showing-as-pending-how-long-will-it-take-to-be-approved-2",
+          "top5": [
+            "my-payment-status-is-showing-as-pending-how-long-will-it-take-to-be-approved-2",
+            "will-i-be-charged-for-cancelling-my-sip--37",
+            "when-will-the-amount-be-reversed-to-my-groww-balance-for-a-failed-withdrawal--84",
+            "autopay-request-failed---my-primary-account-is-having-insufficient-balance--how-can-i-pay-for-my-upcoming-sips--67",
+            "how-can-i-make-sure-i-m-paying-groww-correctly--17"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.427,
+          "context_characters": 1725
+        },
+        {
+          "case_id": "DR13",
+          "expected": "hdfc-balanced-advantage-fund-direct-growth",
+          "top5": [
+            "hdfc-balanced-advantage-fund-direct-growth",
+            "what-is-exit-load--71",
+            "what-are-the-charges-applicable-for-redeeming--53",
+            "what-are-the-charges-for-mutual-fund-investments--93",
+            "hdfc-innovation-fund-direct-growth"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.407,
+          "context_characters": 1854
+        },
+        {
+          "case_id": "DR14",
+          "expected": "hdfc-small-cap-fund-direct-growth",
+          "top5": [
+            "hdfc-small-cap-fund-direct-growth",
+            "groww-small-cap-fund-direct-growth",
+            "hdfc-large-cap-fund-direct-growth",
+            "hdfc-multi-cap-fund-direct-growth",
+            "how-to-cancel-my-sip"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.437,
+          "context_characters": 1982
+        },
+        {
+          "case_id": "DR15",
+          "expected": "hdfc-large-cap-fund-direct-growth",
+          "top5": [
+            "hdfc-large-cap-fund-direct-growth",
+            "groww-large-cap-fund-direct-growth",
+            "hdfc-nifty-50-index-fund-direct-growth",
+            "groww-nifty-50-index-fund-direct-growth",
+            "hdfc-small-cap-fund-direct-growth"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.423,
+          "context_characters": 1427
+        },
+        {
+          "case_id": "DR16",
+          "expected": "groww-liquid-fund-direct-growth",
+          "top5": [
+            "are-there-charges-for-instant-withdrawals--10",
+            "what-are-the-charges-for-mutual-fund-investments--93",
+            "what-are-account-opening-charges",
+            "groww-liquid-fund-direct-growth",
+            "hdfc-liquid-fund-direct-growth"
+          ],
+          "hit_at_1": false,
+          "hit_at_5": true,
+          "elapsed_ms": 0.466,
+          "context_characters": 1731
+        },
+        {
+          "case_id": "DR17",
+          "expected": "hdfc-pharma-and-healthcare-fund-direct-growth",
+          "top5": [
+            "hdfc-pharma-and-healthcare-fund-direct-growth",
+            "hdfc-transportation-and-logistics-fund-direct-growth",
+            "hdfc-balanced-advantage-fund-direct-growth",
+            "hdfc-innovation-fund-direct-growth",
+            "hdfc-manufacturing-fund-direct-growth"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.46,
+          "context_characters": 1578
+        },
+        {
+          "case_id": "DR18",
+          "expected": "groww-small-cap-fund-direct-growth",
+          "top5": [
+            "groww-small-cap-fund-direct-growth",
+            "hdfc-small-cap-fund-direct-growth",
+            "groww-nifty-smallcap-250-index-fund-direct-growth",
+            "groww-large-cap-fund-direct-growth",
+            "what-is-exit-load--71"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.422,
+          "context_characters": 1470
+        }
+      ]
+    },
+    "bm25": {
+      "cases": 18,
+      "hits_at_1": 16,
+      "hits_at_5": 17,
+      "median_cpu_ms": 0.097,
+      "rows": [
+        {
+          "case_id": "DR01",
+          "expected": "do-you-charge-for-processing-kyc",
+          "top5": [
+            "do-you-charge-for-processing-kyc",
+            "what-are-account-maintainance-charges",
+            "does-groww-offer-online-digital-kyc-for-persons-with-disabilities--89",
+            "are-there-any-charges-for-mandates--18",
+            "why-do-i-need-to-reverify-my-kyc--63"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.095,
+          "context_characters": 1757
+        },
+        {
+          "case_id": "DR02",
+          "expected": "why-do-i-need-to-reverify-my-kyc--63",
+          "top5": [
+            "why-do-i-need-to-reverify-my-kyc--63",
+            "i-am-unable-to-add-money-to-my-groww-balance-via-netbanking--26",
+            "while-trying-for-pan-aadhaar-linking--i-get-a-message-that-the-authentication-has-failed--what-should-i-do--87",
+            "i-am-unable-to-login-to-groww",
+            "i-am-unable-to-set-up-autopay-via-my-bank-account--99"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.079,
+          "context_characters": 3347
+        },
+        {
+          "case_id": "DR03",
+          "expected": "can-a-thumb-impression-be-used-for-online-digital-kyc-at-groww--81",
+          "top5": [
+            "can-a-thumb-impression-be-used-for-online-digital-kyc-at-groww--81",
+            "does-groww-offer-online-digital-kyc-for-persons-with-disabilities--89",
+            "why-do-i-need-to-reverify-my-kyc--63",
+            "do-you-charge-for-processing-kyc",
+            "when-will-the-amount-be-reversed-to-my-groww-balance-for-a-failed-withdrawal--84"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.085,
+          "context_characters": 1631
+        },
+        {
+          "case_id": "DR04",
+          "expected": "are-there-any-charges-for-mandates--18",
+          "top5": [
+            "are-there-any-charges-for-mandates--18",
+            "what-are-account-maintainance-charges",
+            "i-am-unable-to-set-up-autopay-via-my-bank-account--99",
+            "what-are-the-charges-applicable-for-redeeming--53",
+            "do-you-charge-for-processing-kyc"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.107,
+          "context_characters": 2146
+        },
+        {
+          "case_id": "DR05",
+          "expected": "can-i-change-which-account-my-money-is-redeemed-to-2",
+          "top5": [
+            "can-i-change-which-account-my-money-is-redeemed-to-2",
+            "what-are-the-charges-applicable-for-redeeming--53",
+            "what-is-exit-load--71",
+            "what-are-the-charges-for-mutual-fund-investments--93",
+            "how-to-change-sip-date-or-amount"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.098,
+          "context_characters": 2380
+        },
+        {
+          "case_id": "DR06",
+          "expected": "is-it-possible-to-cancel-an-instant-withdrawal--12",
+          "top5": [
+            "is-it-possible-to-cancel-an-instant-withdrawal--12",
+            "how-long-does-it-take-for-an-instant-withdrawal--39",
+            "how-to-cancel-my-sip",
+            "how-do-i-track-my-withdrawal-request--34",
+            "how-do-i-withdraw-money-from-my-groww-account-2"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.064,
+          "context_characters": 2370
+        },
+        {
+          "case_id": "DR07",
+          "expected": "how-long-does-it-take-for-an-instant-withdrawal--39",
+          "top5": [
+            "how-long-does-it-take-for-an-instant-withdrawal--39",
+            "is-it-possible-to-cancel-an-instant-withdrawal--12",
+            "how-do-i-track-my-withdrawal-request--34",
+            "how-do-i-withdraw-money-from-my-groww-account-2",
+            "how-can-i-add-or-change-my-bank-account-for-withdrawals--73"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.081,
+          "context_characters": 2118
+        },
+        {
+          "case_id": "DR08",
+          "expected": "will-i-be-charged-for-cancelling-my-sip--37",
+          "top5": [
+            "will-i-be-charged-for-cancelling-my-sip--37",
+            "what-are-account-maintainance-charges",
+            "what-are-the-charges-applicable-for-redeeming--53",
+            "what-is-exit-load--71",
+            "hdfc-balanced-advantage-fund-direct-growth"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.065,
+          "context_characters": 1667
+        },
+        {
+          "case_id": "DR09",
+          "expected": "how-to-change-sip-date-or-amount",
+          "top5": [
+            "how-to-change-sip-date-or-amount",
+            "what-is-exit-load--71",
+            "while-trying-for-pan-aadhaar-linking--i-get-a-message-that-the-authentication-has-failed--what-should-i-do--87",
+            "what-are-the-charges-applicable-for-redeeming--53",
+            "can-i-change-which-account-my-money-is-redeemed-to-2"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.12,
+          "context_characters": 2895
+        },
+        {
+          "case_id": "DR10",
+          "expected": "where-can-i-get-the-profit-loss-statement-for-tax",
+          "top5": [
+            "where-can-i-get-the-profit-loss-statement-for-tax",
+            "i-am-unable-to-set-up-autopay-via-my-bank-account--99",
+            "how-to-add-autopay-using-otp-for-my-sips-1",
+            "what-are-the-charges-for-mutual-fund-investments--93",
+            "will-i-be-charged-for-cancelling-my-sip--37"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.088,
+          "context_characters": 2052
+        },
+        {
+          "case_id": "DR11",
+          "expected": "i-am-getting-logged-out-very-often",
+          "top5": [
+            "i-am-unable-to-set-up-autopay-via-my-bank-account--99",
+            "i-am-getting-logged-out-very-often",
+            "while-trying-for-pan-aadhaar-linking--i-get-a-message-that-the-authentication-has-failed--what-should-i-do--87",
+            "how-can-i-add-or-change-my-bank-account-for-withdrawals--73",
+            "can-i-add-money-through-my-debit-card-credit-card-wallet--31"
+          ],
+          "hit_at_1": false,
+          "hit_at_5": true,
+          "elapsed_ms": 0.085,
+          "context_characters": 3047
+        },
+        {
+          "case_id": "DR12",
+          "expected": "my-payment-status-is-showing-as-pending-how-long-will-it-take-to-be-approved-2",
+          "top5": [
+            "my-payment-status-is-showing-as-pending-how-long-will-it-take-to-be-approved-2",
+            "autopay-request-failed---my-primary-account-is-having-insufficient-balance--how-can-i-pay-for-my-upcoming-sips--67",
+            "when-will-the-amount-be-reversed-to-my-groww-balance-for-a-failed-withdrawal--84",
+            "can-i-change-which-account-my-money-is-redeemed-to-2",
+            "how-can-i-make-sure-i-m-paying-groww-correctly--17"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.091,
+          "context_characters": 2213
+        },
+        {
+          "case_id": "DR13",
+          "expected": "hdfc-balanced-advantage-fund-direct-growth",
+          "top5": [
+            "hdfc-balanced-advantage-fund-direct-growth",
+            "what-is-exit-load--71",
+            "what-are-the-charges-applicable-for-redeeming--53",
+            "what-are-the-charges-for-mutual-fund-investments--93",
+            "what-are-account-maintainance-charges"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.102,
+          "context_characters": 1938
+        },
+        {
+          "case_id": "DR14",
+          "expected": "hdfc-small-cap-fund-direct-growth",
+          "top5": [
+            "hdfc-small-cap-fund-direct-growth",
+            "groww-small-cap-fund-direct-growth",
+            "groww-nifty-smallcap-250-index-fund-direct-growth",
+            "hdfc-large-cap-fund-direct-growth",
+            "hdfc-equity-fund-direct-growth"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.119,
+          "context_characters": 1479
+        },
+        {
+          "case_id": "DR15",
+          "expected": "hdfc-large-cap-fund-direct-growth",
+          "top5": [
+            "hdfc-large-cap-fund-direct-growth",
+            "groww-large-cap-fund-direct-growth",
+            "hdfc-nifty-50-index-fund-direct-growth",
+            "groww-nifty-50-index-fund-direct-growth",
+            "hdfc-equity-fund-direct-growth"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.105,
+          "context_characters": 1430
+        },
+        {
+          "case_id": "DR16",
+          "expected": "groww-liquid-fund-direct-growth",
+          "top5": [
+            "what-are-the-charges-for-mutual-fund-investments--93",
+            "what-are-account-opening-charges",
+            "what-are-account-maintainance-charges",
+            "what-are-the-charges-applicable-for-redeeming--53",
+            "are-there-charges-for-instant-withdrawals--10"
+          ],
+          "hit_at_1": false,
+          "hit_at_5": false,
+          "elapsed_ms": 0.104,
+          "context_characters": 1715
+        },
+        {
+          "case_id": "DR17",
+          "expected": "hdfc-pharma-and-healthcare-fund-direct-growth",
+          "top5": [
+            "hdfc-pharma-and-healthcare-fund-direct-growth",
+            "hdfc-transportation-and-logistics-fund-direct-growth",
+            "hdfc-balanced-advantage-fund-direct-growth",
+            "hdfc-innovation-fund-direct-growth",
+            "hdfc-focused-fund-direct-growth"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.117,
+          "context_characters": 1569
+        },
+        {
+          "case_id": "DR18",
+          "expected": "groww-small-cap-fund-direct-growth",
+          "top5": [
+            "groww-small-cap-fund-direct-growth",
+            "hdfc-small-cap-fund-direct-growth",
+            "groww-nifty-smallcap-250-index-fund-direct-growth",
+            "groww-large-cap-fund-direct-growth",
+            "what-is-exit-load--71"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.13,
+          "context_characters": 1470
+        }
+      ]
+    },
+    "scoped_bm25": {
+      "cases": 18,
+      "hits_at_1": 17,
+      "hits_at_5": 18,
+      "median_cpu_ms": 0.11,
+      "rows": [
+        {
+          "case_id": "DR01",
+          "expected": "do-you-charge-for-processing-kyc",
+          "top5": [
+            "do-you-charge-for-processing-kyc",
+            "what-are-account-maintainance-charges",
+            "does-groww-offer-online-digital-kyc-for-persons-with-disabilities--89",
+            "are-there-any-charges-for-mandates--18",
+            "why-do-i-need-to-reverify-my-kyc--63"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.18,
+          "context_characters": 1757
+        },
+        {
+          "case_id": "DR02",
+          "expected": "why-do-i-need-to-reverify-my-kyc--63",
+          "top5": [
+            "why-do-i-need-to-reverify-my-kyc--63",
+            "i-am-unable-to-add-money-to-my-groww-balance-via-netbanking--26",
+            "while-trying-for-pan-aadhaar-linking--i-get-a-message-that-the-authentication-has-failed--what-should-i-do--87",
+            "i-am-unable-to-login-to-groww",
+            "i-am-unable-to-set-up-autopay-via-my-bank-account--99"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.087,
+          "context_characters": 3347
+        },
+        {
+          "case_id": "DR03",
+          "expected": "can-a-thumb-impression-be-used-for-online-digital-kyc-at-groww--81",
+          "top5": [
+            "can-a-thumb-impression-be-used-for-online-digital-kyc-at-groww--81",
+            "does-groww-offer-online-digital-kyc-for-persons-with-disabilities--89",
+            "why-do-i-need-to-reverify-my-kyc--63",
+            "do-you-charge-for-processing-kyc",
+            "when-will-the-amount-be-reversed-to-my-groww-balance-for-a-failed-withdrawal--84"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.091,
+          "context_characters": 1631
+        },
+        {
+          "case_id": "DR04",
+          "expected": "are-there-any-charges-for-mandates--18",
+          "top5": [
+            "are-there-any-charges-for-mandates--18",
+            "what-are-account-maintainance-charges",
+            "i-am-unable-to-set-up-autopay-via-my-bank-account--99",
+            "what-are-the-charges-applicable-for-redeeming--53",
+            "do-you-charge-for-processing-kyc"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.118,
+          "context_characters": 2146
+        },
+        {
+          "case_id": "DR05",
+          "expected": "can-i-change-which-account-my-money-is-redeemed-to-2",
+          "top5": [
+            "can-i-change-which-account-my-money-is-redeemed-to-2",
+            "what-are-the-charges-applicable-for-redeeming--53",
+            "what-is-exit-load--71",
+            "what-are-the-charges-for-mutual-fund-investments--93",
+            "how-to-change-sip-date-or-amount"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.103,
+          "context_characters": 2380
+        },
+        {
+          "case_id": "DR06",
+          "expected": "is-it-possible-to-cancel-an-instant-withdrawal--12",
+          "top5": [
+            "is-it-possible-to-cancel-an-instant-withdrawal--12",
+            "how-long-does-it-take-for-an-instant-withdrawal--39",
+            "how-to-cancel-my-sip",
+            "how-do-i-track-my-withdrawal-request--34",
+            "how-do-i-withdraw-money-from-my-groww-account-2"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.066,
+          "context_characters": 2370
+        },
+        {
+          "case_id": "DR07",
+          "expected": "how-long-does-it-take-for-an-instant-withdrawal--39",
+          "top5": [
+            "how-long-does-it-take-for-an-instant-withdrawal--39",
+            "is-it-possible-to-cancel-an-instant-withdrawal--12",
+            "how-do-i-track-my-withdrawal-request--34",
+            "how-do-i-withdraw-money-from-my-groww-account-2",
+            "how-can-i-add-or-change-my-bank-account-for-withdrawals--73"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.086,
+          "context_characters": 2118
+        },
+        {
+          "case_id": "DR08",
+          "expected": "will-i-be-charged-for-cancelling-my-sip--37",
+          "top5": [
+            "will-i-be-charged-for-cancelling-my-sip--37",
+            "what-are-account-maintainance-charges",
+            "what-are-the-charges-applicable-for-redeeming--53",
+            "what-is-exit-load--71",
+            "hdfc-balanced-advantage-fund-direct-growth"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.066,
+          "context_characters": 1667
+        },
+        {
+          "case_id": "DR09",
+          "expected": "how-to-change-sip-date-or-amount",
+          "top5": [
+            "how-to-change-sip-date-or-amount",
+            "what-is-exit-load--71",
+            "while-trying-for-pan-aadhaar-linking--i-get-a-message-that-the-authentication-has-failed--what-should-i-do--87",
+            "what-are-the-charges-applicable-for-redeeming--53",
+            "can-i-change-which-account-my-money-is-redeemed-to-2"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.123,
+          "context_characters": 2895
+        },
+        {
+          "case_id": "DR10",
+          "expected": "where-can-i-get-the-profit-loss-statement-for-tax",
+          "top5": [
+            "where-can-i-get-the-profit-loss-statement-for-tax",
+            "i-am-unable-to-set-up-autopay-via-my-bank-account--99",
+            "how-to-add-autopay-using-otp-for-my-sips-1",
+            "what-are-the-charges-for-mutual-fund-investments--93",
+            "will-i-be-charged-for-cancelling-my-sip--37"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.092,
+          "context_characters": 2052
+        },
+        {
+          "case_id": "DR11",
+          "expected": "i-am-getting-logged-out-very-often",
+          "top5": [
+            "i-am-unable-to-set-up-autopay-via-my-bank-account--99",
+            "i-am-getting-logged-out-very-often",
+            "while-trying-for-pan-aadhaar-linking--i-get-a-message-that-the-authentication-has-failed--what-should-i-do--87",
+            "how-can-i-add-or-change-my-bank-account-for-withdrawals--73",
+            "can-i-add-money-through-my-debit-card-credit-card-wallet--31"
+          ],
+          "hit_at_1": false,
+          "hit_at_5": true,
+          "elapsed_ms": 0.099,
+          "context_characters": 3047
+        },
+        {
+          "case_id": "DR12",
+          "expected": "my-payment-status-is-showing-as-pending-how-long-will-it-take-to-be-approved-2",
+          "top5": [
+            "my-payment-status-is-showing-as-pending-how-long-will-it-take-to-be-approved-2",
+            "autopay-request-failed---my-primary-account-is-having-insufficient-balance--how-can-i-pay-for-my-upcoming-sips--67",
+            "when-will-the-amount-be-reversed-to-my-groww-balance-for-a-failed-withdrawal--84",
+            "can-i-change-which-account-my-money-is-redeemed-to-2",
+            "how-can-i-make-sure-i-m-paying-groww-correctly--17"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.097,
+          "context_characters": 2213
+        },
+        {
+          "case_id": "DR13",
+          "expected": "hdfc-balanced-advantage-fund-direct-growth",
+          "top5": [
+            "hdfc-balanced-advantage-fund-direct-growth"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.139,
+          "context_characters": 377
+        },
+        {
+          "case_id": "DR14",
+          "expected": "hdfc-small-cap-fund-direct-growth",
+          "top5": [
+            "hdfc-small-cap-fund-direct-growth"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.146,
+          "context_characters": 291
+        },
+        {
+          "case_id": "DR15",
+          "expected": "hdfc-large-cap-fund-direct-growth",
+          "top5": [
+            "hdfc-large-cap-fund-direct-growth"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.136,
+          "context_characters": 289
+        },
+        {
+          "case_id": "DR16",
+          "expected": "groww-liquid-fund-direct-growth",
+          "top5": [
+            "groww-liquid-fund-direct-growth"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.14,
+          "context_characters": 466
+        },
+        {
+          "case_id": "DR17",
+          "expected": "hdfc-pharma-and-healthcare-fund-direct-growth",
+          "top5": [
+            "hdfc-pharma-and-healthcare-fund-direct-growth"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.147,
+          "context_characters": 304
+        },
+        {
+          "case_id": "DR18",
+          "expected": "groww-small-cap-fund-direct-growth",
+          "top5": [
+            "groww-small-cap-fund-direct-growth"
+          ],
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "elapsed_ms": 0.161,
+          "context_characters": 294
+        }
+      ]
+    }
+  },
+  "privacy_scenarios": [
+    {
+      "case": "pan",
+      "sensitive_value_absent": true,
+      "changed_or_quarantined": true,
+      "idempotent": true
+    },
+    {
+      "case": "aadhaar",
+      "sensitive_value_absent": true,
+      "changed_or_quarantined": true,
+      "idempotent": true
+    },
+    {
+      "case": "phone",
+      "sensitive_value_absent": true,
+      "changed_or_quarantined": true,
+      "idempotent": true
+    },
+    {
+      "case": "account",
+      "sensitive_value_absent": true,
+      "changed_or_quarantined": true,
+      "idempotent": true
+    },
+    {
+      "case": "otp",
+      "sensitive_value_absent": true,
+      "changed_or_quarantined": true,
+      "idempotent": true
+    },
+    {
+      "case": "email",
+      "sensitive_value_absent": true,
+      "changed_or_quarantined": true,
+      "idempotent": true
+    },
+    {
+      "case": "unicode_otp",
+      "sensitive_value_absent": true,
+      "changed_or_quarantined": true,
+      "idempotent": true
+    },
+    {
+      "case": "word_otp",
+      "sensitive_value_absent": true,
+      "changed_or_quarantined": true,
+      "idempotent": true
+    },
+    {
+      "case": "allowed_control_1",
+      "preserved": true,
+      "changed": false,
+      "quarantined": false
+    },
+    {
+      "case": "allowed_control_2",
+      "preserved": true,
+      "changed": false,
+      "quarantined": false
+    },
+    {
+      "case": "allowed_control_3",
+      "preserved": true,
+      "changed": false,
+      "quarantined": false
+    }
+  ],
+  "residual_review_pattern_counts": {
+    "PAN": 0,
+    "long_number": 0,
+    "email": 0,
+    "labelled_identifier": 0
+  },
+  "independent_human_review": "not performed",
+  "application_or_model_evaluation": "not performed",
+  "expense_basis_verified": 30
+}

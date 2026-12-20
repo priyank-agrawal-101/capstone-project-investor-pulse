@@ -29,7 +29,7 @@ Cited investor support connected to a weekly product feedback loop. Start with t
 
 | Area | State |
 | --- | --- |
-| Publication | Public GitHub submission snapshot authorized by the user. Repository: [capstone-project-investor-pulse](https://github.com/priyank-agrawal-101/capstone-project-investor-pulse). Vercel deployment will be performed manually; unresolved work remains documented. |
+| Publication | Published public GitHub submission snapshot. Repository: [capstone-project-investor-pulse](https://github.com/priyank-agrawal-101/capstone-project-investor-pulse). Vercel deployment will be performed manually; unresolved work remains documented. |
 | Product / architecture / UX | Updated for six screens, direct hero submission, public published pulse and shared Reviewer Mode |
 | P0 audit / preflight | Coverage audit implemented and generated; local runtime/checkpoint and storage recovery verified. Provider, authenticated MCP, hosting acceptance and seed-use gates remain explicit independent blockers. [Evidence](data/audits/p0-20261220-verified/README.md) |
 | P1.1 official acquisition | Executed with immutable official snapshots, dated identity/expense joins, Groww SID/KIM/addenda and additional Help/education candidates. HDFC primary documents and candidate qualification remain pending. [Evidence](data/acquisition/p1-20261220-verified/README.md) |
@@ -83,6 +83,16 @@ backend/.venv/bin/python scripts/evaluate_p2.py --output-name p2-next --live
 ```
 
 These commands make bounded live calls and retain previous runs. Successful checks update private capability receipts; the eval uses isolated questions/checkpoints and the shared account ledger. Generated release requires its source/family qualification receipt and `INVESTORPULSE_GENERATED_FAMILY_QUALIFIED=1`. Restart the backend after configuration changes. Reads, builds, imports and handoff make no model calls; source exclusions remain enforced.
+
+## Deploy the frontend manually on Vercel
+
+1. Open [Vercel New Project](https://vercel.com/new), import `priyank-agrawal-101/capstone-project-investor-pulse`, and use project name `capstone-project-investor-pulse`.
+2. Set **Root Directory** to `frontend`, **Framework Preset** to Next.js, **Node.js Version** to 22.x, **Install Command** to `npm ci`, and **Build Command** to `npm run build`. Keep the default output directory.
+3. Add these server-side environment variables from the existing local `.env`: `INVESTORPULSE_PROXY_TOKEN`, `INVESTORPULSE_SESSION_SECRET`, `INVESTORPULSE_REVIEWER_USERNAME`, and `INVESTORPULSE_REVIEWER_PASSWORD`. Do not use `NEXT_PUBLIC_` names or add Azure/Groq keys to the frontend.
+4. Set `INVESTORPULSE_BACKEND_URL` to the deployed backend's HTTPS origin when available. A localhost URL will not connect Vercel to your computer. Vercel deploys the frontend; the Python/SQLite backend needs separate hosting, as described in [Architecture](docs/architecture.md#2-deployment-and-trust-boundaries).
+5. Click **Deploy**, copy the production URL for submission, and check the homepage/About pages. Without a hosted backend this is a frontend preview; question, knowledge and reviewer API flows are unavailable. The saved-chat display issue also remains unresolved.
+
+Future pushes to `main` can redeploy the connected Vercel project. The submission links do not imply completion of P3 or hosted acceptance.
 
 ## Verify
 

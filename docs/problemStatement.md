@@ -1,55 +1,114 @@
-# InvestorPulse — problem statement
+# InvestorPulse — final problem statement
+
+Release 1
+
+This document owns the problem, objective, and connected product journey. The [product brief](product-brief.md) owns detailed scope, requirement IDs, output limits, and deliverables.
 
 ## Objective
 
-Build an independent application that gives investors traceable answers from official mutual-fund/Groww information and turns reviewed app feedback into useful weekly product insights.
+Build an independent web application that answers supported investor questions using official mutual-fund and Groww support information, and turns recorded questions and app feedback into useful weekly product insights.
+
+Eligible answers appear after automated checks without waiting for a human. Uncertain cases receive clarification or human review. Every accepted question and its outcome remain traceable through privacy-safe records.
 
 ## The problem
 
-Investors interpret information spread across fund documents, disclosures and support pages. Support teams repeatedly explain the same facts, while product teams see complaints without a clear connection to official guidance. Missing evidence and uncertain interpretation need an honest limitation or review rather than a guessed answer.
-
-The system connects **what investors ask**, **what app users report**, and **what official sources support**.
+- Investors must interpret information spread across fund documents, disclosures, and support pages. Expense labels, exit-load conditions, and procedures can be confusing.
+- Support teams repeatedly explain the same facts, while product teams see recurring complaints without a clear connection to the official explanation.
+- Routine factual questions need prompt answers. Questions with missing evidence or complex interpretation need an explicit limitation or a reviewer.
+- Feedback becomes more useful when the system connects **what investors ask**, **what app users report**, and **what official sources actually support**.
 
 ## The connected solution
 
 ```mermaid
-flowchart LR
-  Q[Investor question] --> P[Privacy and scope checks]
-  P --> R[Official evidence and answer checks]
-  R --> A[Eligible answer or explicit exception]
-  A --> S[Saved question and evidence]
-  S --> C[Recurring question signals]
-  F[Reviewed app feedback] --> W[Weekly product pulse]
+flowchart TD
+  Q[Investor question] --> P[Privacy checks]
+  P -->|Accepted safe input| DB[(Safe question record)]
+  DB --> R[Agentic RAG and answer checks]
+  R --> G{Release eligible?}
+  G -->|Yes| A[Source-checked answer]
+  G -->|Needs review| H[Human review]
+  H --> A
+  R -->|Missing evidence or detail| L[Clarification or explicit limitation]
+  G -->|Blocked| L
+  A --> O[Stored answer and evidence]
+  L --> O
+  DB --> C[Recurring question signals]
+  V[Reviewed app feedback] --> W[Weekly product pulse]
   C --> W
-  W --> H[Separate human review]
-  H --> E[Approved factual explainer]
+  W --> E[Human-approved explainer]
   E --> R
-  H --> X[Separately approved Docs/Gmail actions]
+  W --> F[Separate human-approved Docs and Gmail actions]
 ```
 
-### Answer investors
+### 1. Answer investors and retain useful records
 
-Save an accepted privacy-safe question before expensive processing. Resolve intent and retrieve exact facts, official passages or an approved explanation. Code checks source identity, scope, privacy and output shape; newly generated claims also need semantic review.
+1. Accept a general factual question and check privacy before storage, logs, or model calls.
+2. Save the accepted, privacy-safe question with an identifier and timestamp before expensive processing.
+3. Use the Orchestrator and Agentic RAG specialist to resolve intent and retrieve exact facts, official passages, or an approved explanation.
+4. Apply code-owned source, scope, privacy, and formatting checks. Newly generated factual text also needs AI semantic review for automatic release.
+5. Display an eligible answer with its official citation and source date; store the answer, evidence references, delivery method, and outcome on the same question.
+6. Ask for clarification or queue a safe exception when needed. An independently supported portion can appear with an explicit limitation while the remaining part is reviewed.
 
-Eligible answers appear without human waiting, with an official citation and source-date label. Uncertain cases receive clarification, a limitation or protected review. Saved reads do not rerun generation. A supported part of a compound question remains explicitly partial.
+“Confident” means the [release conditions](architecture.md#reply-release-gate) pass. A model's confidence score does not authorize publication. Reviewed snapshots are labelled with their dates; the app makes no live-price promise.
 
-### Produce weekly insight
+**Connect with Human is deferred by user decision.** Investors retain their saved questions, answers and evidence; uncertainty still enters the protected reviewer workflow. Release 1 provides official Groww help links, with no investor-requested handoff or email-ticket pipeline.
 
-Process reviewed feedback for a specified completed week. Classify evidence-backed themes, compute counts in code, retain exact quote spans and propose product actions. Keep investor-question signals separate from review counts and do not represent all app experiences as mutual-fund complaints.
+The homepage question bar starts this same saved-chat flow directly. The [six public interfaces](ux-design.md#public-screens-and-navigation) also include learning, published pulse reports, official support resources, and About.
 
-Weekly publication and explainer activation require separate exact review. Google Docs append and Gmail draft creation require their own destination/payload approvals; there is no email sending.
+### 2. Turn feedback into weekly product insight
 
-### Close the knowledge loop
+- Process reviewed, sanitized Groww app feedback for a specified completed week.
+- Identify evidence-backed themes, relevant verbatim quotes, and actionable product ideas.
+- Compute counts in code and retain review references behind every theme.
+- Add recurring investor-question signals as a separate input; do not present them as app-review counts.
+- Produce a factual explainer for supported recurring confusion, using official evidence.
+- Require human review of weekly content and explicit approval before activating the explainer.
+- Public visitors can read cleared published pulse reports. One shared Reviewer Mode login protects drafts, private evidence, generation, imports and publication.
+- Prepare separate exact previews for a Google Docs append and Gmail draft creation through MCP. Each action needs its own approval; no automatic email send follows.
 
-Count each accepted question once. Surface equivalent questions under the recurrence rule and reuse current approved explainers for later matching questions. Retain underlying official proofs and withhold dependent content when evidence becomes ineligible. Automatic answers do not become reusable knowledge without explicit activation.
+Wider app-experience feedback can inform the pulse. It must not be represented as mutual-fund complaints without supporting evidence.
 
-## Boundaries
+### 3. Close the knowledge loop
 
-- Official sources only, with scheme/plan identity, expense basis, units, dates and conditions intact. Missing evidence is unavailable, not zero.
-- No recommendations, fund rankings/performance comparisons, return/fee calculations, transactions or account diagnosis.
-- Sensitive input must not reach stored records, logs, prompts or checkpoints.
-- Human edits and uncertain cases cannot bypass hard controls. Weekly and external-action approvals remain independent.
-- Official help links are separate resources; this app does not contact Groww staff. Connect with Human is deferred.
-- Reviewed snapshots make no live-price or current-availability promise.
+- Count each accepted question once; retries, reloads, and edits do not inflate recurrence.
+- Surface equivalent questions under the recurrence rule in R07.
+- Reuse a current, human-approved explainer for a later matching question while retaining its underlying official sources.
+- Record actual reuse and invalidate dependent content when its evidence becomes ineligible.
+- Keep automatic answers out of the reusable knowledge library until they undergo explicit knowledge review and activation.
 
-[Product brief](product-brief.md) owns requirements/deliverables, [Architecture](architecture.md) owns implementation contracts, and [Evaluation](evaluation.md) owns acceptance evidence. The original assignment is retained as reference; R15 replaces per-answer human approval for eligible replies.
+## Data and system foundation
+
+- Build a new investment corpus from official AMC, Groww, AMFI, and SEBI material. Start with the curated HDFC/Groww schemes and support topics in the [Release 1 scope](product-brief.md#release-scope).
+- Preserve scheme/plan identity, BER/TER basis, dates, units, availability, and fee conditions. Missing or ambiguous data remains explicit.
+- Keep official facts, app-review experiences, approved knowledge, and optional learning/contact links distinct.
+- Reuse earlier projects' system-design, retrieval, and MCP lessons; do not reuse their unrelated domain data.
+- Use four logical AI roles: Orchestrator, Agentic RAG specialist, Reviewer, and Weekly specialist. Code owns counts, eligibility, authorization, and limits.
+- Keep processing durable, modular, and bounded. Reads return stored results; they do not restart generation or external actions.
+
+[Research](research.md) owns data quality and admission. [Architecture](architecture.md) owns components, sequences, storage, APIs, and recovery. [App efficiency](app-efficiency.md) owns coding principles and execution budgets.
+
+## Product boundaries
+
+- Facts-only: no investment recommendations, fund rankings/performance comparisons, return or fee-amount calculations, transactions, or account diagnosis.
+- Sensitive investor information must not reach stored records, logs, prompts, or checkpoints.
+- Human edits require explicit human publication approval. A reviewer cannot bypass hard safety/source controls.
+- Missing evidence produces an honest limitation and names sources actually searched; it does not produce a fabricated answer.
+- Official learning/contact links are separate resources. Our reviewer queue does not claim to contact Groww staff.
+- Email-based support, a Google-SERP news feed, and broader capabilities remain in the [future scope](feature-request.md).
+
+[Safety/security](safety-and-security.md) owns enforcement; [UX/design](ux-design.md) owns screens, states, and copy.
+
+## Intended outcome
+
+- Investors receive traceable supported answers without unnecessary human waiting.
+- Support handles exceptions and improves reusable explanations.
+- Product teams see genuine recurring confusion connected to feedback and official knowledge.
+- Both loops demonstrate correct storage, grounding, release/review behaviour, and independent external approvals.
+
+Acceptance scenarios, actual scores, and verification belong in [Evaluation](evaluation.md). The [brief](product-brief.md#requirements) owns submission deliverables; [Implementation](implementation-plan.md) owns work order; [README](../README.md#current-status) owns current delivery state.
+
+## Relationship to the original inputs
+
+This is the final project-facing problem definition, incorporating the data-first plan and user-approved Release 1 decisions. R15 replaces the original per-answer human gate for eligible investor replies; weekly content and external-action approvals remain required.
+
+The [original assignment](problemStatement.txt), trainer transcript, and initial thoughts remain preserved inputs. Material adaptations are recorded in [Decisions](decisions.md).

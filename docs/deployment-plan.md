@@ -6,7 +6,7 @@ This document owns operational deployment, state transfer, hosted verification a
 
 ## Deployment input and release scope
 
-Use the Git-compatible package **`.local/deployment/p44-20261221-exit-definition-fix/context`**. Docker now generates `deploy/candidate.json` from the same checked Git inputs during its preparation stage; no generated manifest needs to be committed. Preserve the [earlier candidate manifest](../data/evals/no-human-20261221-verified/candidate.json) and prior rollout evidence. It incorporates the removal of Connect with Human. [Local verification](../data/evals/no-human-20261221-verified/README.md) supplies the candidate evidence; the original package and earlier runs remain preserved. Before any upload, compare the workspace/package hashes with this manifest. If application code/data/configuration changes, freeze a new name and rerun affected checks.
+Use the Git-compatible package **`.local/deployment/p44-20261221-exit-definition-fix/context`**. Docker now generates `deploy/candidate.json` from the same checked Git inputs during its preparation stage; no generated manifest needs to be committed. The [active candidate manifest](../data/evals/p44-20261221-exit-definition-fix/candidate.json) and [verification](../data/evals/p44-20261221-exit-definition-fix/README.md) include the hosted exit-load routing correction. Preserve the earlier no-human and Git-build packages/evidence. Before any upload, compare the workspace/package hashes with the active manifest. If application code/data/configuration changes, freeze a new name and rerun affected checks.
 
 The release includes sourced investor answers and saved questions, the published Weekly Pulse dashboard, protected reviewer exceptions/edits/imports, and separately approved Docs append/Gmail draft actions. **Connect with Human and email sending are unavailable.** Gmail draft creation is not delivery. Only admitted source/response families may answer; deferred [PD01 source qualification](implementation-plan.md#postdeployment-fixes) remains outstanding.
 
@@ -47,7 +47,7 @@ Work locally until the user explicitly authorizes publication, as required by [A
    ```
 
    Record the image digest, resolved Python base-image digest and installed dependency versions with the candidate evidence. The Python 3.13 base tag alone is not an immutable image identity. The Dockerfile runs the preparation command itself, then copies only the checked public context into the final image. `.dockerignore` denies files by default and admits exact public data plus code/configuration. Do not relax that input allowlist or copy private state into the image.
-4. Test the resulting image with an isolated mounted `/data` volume and a strong proxy credential. Check `/readyz`, startup candidate identity in `/healthz`, source imports, migrations and single-process worker behavior. Fresh evidence is pending; packaging never grants admission or pulse/explainer/action approval.
+4. Test the resulting image with an isolated mounted `/data` volume and a strong proxy credential. Check `/readyz`, startup candidate identity in `/healthz`, source imports, migrations and single-process worker behavior. Record evidence for each new candidate; packaging never grants admission or pulse/explainer/action approval.
 
 Candidate hashes identify code/data/configuration. Model capability/family receipts and private active-state identities are additional rollout inputs; changing them requires appropriate qualification and an updated evidence record. A linked prior evaluation is provenance, not proof that every changed byte was previously tested.
 
@@ -155,7 +155,7 @@ Use the production origin for writes, cookie/origin checks and browser journeys.
 The real-origin runner uses Playwright and actual network requests, with no route fixtures. Its default mode reads pages/APIs and checks access/origin boundaries. It records timings and safe case/status metadata. Reviewer login/logout runs when the verifier receives credentials in its process environment; credentials are not exported.
 
 ```sh
-node scripts/verify_hosted.mjs --output-name p44-hosted-initial --frontend https://your-app.vercel.app --backend https://your-api.up.railway.app --candidate .local/deployment/p44-20261221-git-build/candidate.json
+node scripts/verify_hosted.mjs --output-name p44-hosted-initial --frontend https://your-app.vercel.app --backend https://your-api.up.railway.app --candidate .local/deployment/p44-20261221-exit-definition-fix/candidate.json
 ```
 
 Add `--questions` to execute one real hero question, wait for the supported answer, verify rendering/reload, deny another owner and verify that the removed handoff route returns 404. This creates an evaluation question and may use configured models; it never publishes a pulse or performs a Workspace effect. The anonymous session and reply references are retained privately. After an independently recorded process/volume restart, run again under a new output name with `--resume p44-hosted-questions` instead of `--questions` to check the same saved owner, reply and evidence without resubmitting. SQL counts/lease/schedule diffs still need separate private evidence. `--allow-local` accepts only loopback origins and explicitly labels the results local.
@@ -163,9 +163,9 @@ Add `--questions` to execute one real hero question, wait for the supported answ
 Use different output names for each run. The resume input must name a previous **question** run, which created private session/reply records:
 
 ```sh
-node scripts/verify_hosted.mjs --output-name p44-hosted-questions --frontend https://your-app.vercel.app --backend https://your-api.up.railway.app --candidate .local/deployment/p44-20261221-git-build/candidate.json --questions
+node scripts/verify_hosted.mjs --output-name p44-hosted-questions --frontend https://your-app.vercel.app --backend https://your-api.up.railway.app --candidate .local/deployment/p44-20261221-exit-definition-fix/candidate.json --questions
 # After an independently documented Railway restart/redeploy:
-node scripts/verify_hosted.mjs --output-name p44-hosted-restart --frontend https://your-app.vercel.app --backend https://your-api.up.railway.app --candidate .local/deployment/p44-20261221-git-build/candidate.json --resume p44-hosted-questions
+node scripts/verify_hosted.mjs --output-name p44-hosted-restart --frontend https://your-app.vercel.app --backend https://your-api.up.railway.app --candidate .local/deployment/p44-20261221-exit-definition-fix/candidate.json --resume p44-hosted-questions
 ```
 
 | Remaining hosted journey | Required evidence beyond smoke checks |

@@ -15,6 +15,38 @@
     "Recovery fixture initially lacked an admitted fund identity; added NAV admission without admitting exit-load terms",
     "Retirement fixture used an invalid enum; corrected to superseded"
   ],
-  "hosted": "pending Git deployment and actual exact-wording check",
+  "hosted": {
+    "railway_deployment": "0af9c390-21cc-4998-8004-9a3719e301a0",
+    "commit": "269e5fa414aee9ffabf79237a4cb383b00871315",
+    "railway_status": "SUCCESS",
+    "candidate_matches_health": true,
+    "vercel_deployment": "dpl_Biq3PmXuLaVVMyj8wypMUkrgrvgi",
+    "vercel_status": "Ready",
+    "cases": [
+      {
+        "case": "Exact user wording through hero",
+        "status": "answered",
+        "reply": "Exit load is a fee payable to a mutual fund house for exiting a fund (fully or partially) before the completion of a specified period from the date of investment.",
+        "source_url": "https://groww.in/help/mutual-funds/order/what-is-exit-load--71",
+        "source_id": "p4-exit-load-definition-50dddc993fa97afe852bdea9",
+        "family": null,
+        "question_hash": "e1d287b2f68f19af19002b668355d723fb22930545118621675295a8875c6ac9",
+        "no_fund_clarification": true,
+        "reply_visible_after_reload": true
+      },
+      {
+        "case": "Same definition with an explicit fund choice",
+        "status": "answered",
+        "reply": "Exit load is a fee payable to a mutual fund house for exiting a fund (fully or partially) before the completion of a specified period from the date of investment.",
+        "source_url": "https://groww.in/help/mutual-funds/order/what-is-exit-load--71",
+        "source_id": "p4-exit-load-definition-50dddc993fa97afe852bdea9",
+        "family": null,
+        "question_hash": "5efc17b1d8e79eaab1770e5cf07d76f144ba3713f2ab15c25d8d870ca2cda9ee",
+        "no_fund_clarification": true,
+        "reply_visible_after_reload": true
+      }
+    ],
+    "writes": "Two controlled question submissions; no source, artifact or effect approval"
+  },
   "effects": 0
 }

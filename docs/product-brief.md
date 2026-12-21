@@ -1,7 +1,5 @@
 # Release 1 product brief
 
-Brand/voice are defined in [Positioning](product-positioning.md); screens are defined in [UX/design](ux-design.md).
-
 This document owns audiences/value, release scope, and detailed requirements. The [final problem statement](problemStatement.md) owns the problem, objective, and overview journey. Data evidence lives in [Research](research.md); current delivery state lives in [README](../README.md).
 
 ## Users and value
@@ -11,8 +9,6 @@ This document owns audiences/value, release scope, and detailed requirements. Th
 - **Product/Growth/Engineering/Leadership:** understand recurring confusion through actual feedback and support-question signals.
 - **Distinctive benefit:** a useful support explanation becomes reusable knowledge and a product insight.
 
-See the [connected solution](problemStatement.md#the-connected-solution) for the overview flow.
-
 This is an independent capstone application using public sources. It does not access a real investor account. Positioning is a hypothesis to validate.
 
 ## Release scope
@@ -20,11 +16,11 @@ This is an independent capstone application using public sources. It does not ac
 | Release 1 | Release 2 candidates |
 | --- | --- |
 | 30 unique Direct Growth schemes: 15 HDFC / 15 Groww | Additional AMCs and independently evaluated semantic retrieval |
-| Dated fund facts, explicit BER/TER labels, conditional exit loads | Broader source-refresh automation |
+| Dated fund facts, explicit BER/TER labels, conditional exit loads | Broader source coverage/refresh evaluation |
 | General KYC, SIP/AutoPay, payments, withdrawals, login, statements | Multilingual answers, voice, richer integrations |
 | Public question/status and protected reviewer workbench | Connect with Human and email-based support tickets/replies after privacy and integration design |
 | Weekly feedback pulse and approved explanation reuse | Deeper analytics and operational workflows |
-| Curated official tutorials/contact references; later UX polish | Cached Google-SERP news feed and wider video content |
+| Curated official tutorials/contact references and responsive UI | Cached Google-SERP news feed and wider video content |
 
 - Use reviewed snapshots; make no live-price promise.
 - Eligible factual answers appear as soon as automated source/safety checks finish, without waiting for a human. Existing approved explanations remain immediately readable.
@@ -61,7 +57,7 @@ Question counts represent submissions, not unique investors. They remain separat
 
 ## Release 1 submission deliverables
 
-The initial notes specify the submission artifacts; the [original assignment](problemStatement.txt) supplies the minimum assembled-system evaluation checks. Keep those historical inputs unchanged and apply the accepted R15 adaptation to eligible investor answers.
+The submission package must demonstrate the accepted requirements, including R15 automatic reply release and independent weekly/external-action approvals.
 
 | Required artifact | Final content / acceptance |
 | --- | --- |
@@ -72,7 +68,7 @@ The initial notes specify the submission artifacts; the [original assignment](pr
 | Project PPT | Problem/users, official data, system/Agentic RAG design, connected loops, UX, eval results, deployment and limitations |
 | Five-minute demo video | Final deployed app demonstrating a sourced answer, exception/review, weekly evidence and recurrence/approved reuse; distinguish previews from confirmed effects |
 
-UI improvements follow assembled local testing and receive regression checks before deployment. The implementation sequence lives in [P4](implementation-plan.md#p4--local-acceptance-ui-improvements-deployment-and-submission); Git/publication authorization remains governed by AGENTS.md. Final submission links must refer to the same verified release.
+[Implementation](implementation-plan.md) defines delivery gates. Final submission links must refer to the same verified release.
 
 ## Experience priorities and success
 

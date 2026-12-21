@@ -420,4 +420,4 @@ The user excludes HDFC primary crawling. [PD02 dispositions](../data/evals/pd02-
 
 Scheduler adverse/privacy/decision tests, real complete-week fetch and exact approved import, Monday synthesis/publication and compatible hosted restoration/image rollback now have [current evidence](evaluation.md#submitted-evals-report). The live NAV feed had no newer values: observe a later actual advance rather than calling a fixture a live activation. Google effects remain separately gated.
 
-Finish Git synchronization, volume-preserving Railway IaC cutover and same-release restart checks. Then complete PPT, five-minute video and the six submission links; do not reopen HDFC primary acquisition. README owns current state and Evaluation owns measured scores.
+Git synchronization, volume-preserving Railway IaC and same-release restart have [operational evidence](../data/evals/pd02-20261221-final-ops/README.md). Complete PPT, five-minute video and the six submission links; do not reopen HDFC primary acquisition. README owns current state and Evaluation owns measured scores.

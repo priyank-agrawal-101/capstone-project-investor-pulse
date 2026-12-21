@@ -1,0 +1,29 @@
+{
+  "available_links": [
+    {
+      "artifact": "repository",
+      "url": "https://github.com/priyank-agrawal-101/capstone-project-investor-pulse",
+      "status": 200
+    },
+    {
+      "artifact": "application",
+      "url": "https://capstone-investment-pulse.vercel.app",
+      "status": 200
+    },
+    {
+      "artifact": "evaluation",
+      "url": "https://github.com/priyank-agrawal-101/capstone-project-investor-pulse/blob/main/docs/evaluation.md",
+      "status": 200
+    },
+    {
+      "artifact": "sources",
+      "url": "https://github.com/priyank-agrawal-101/capstone-project-investor-pulse/blob/main/docs/source-manifest/README.md",
+      "status": 200
+    }
+  ],
+  "pending_artifacts": [
+    "PPT",
+    "five-minute video"
+  ],
+  "six_link_submission_complete": false
+}

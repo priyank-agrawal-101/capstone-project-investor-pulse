@@ -1,0 +1,65 @@
+{
+  "status": "passed",
+  "candidate_id": "48f2edcc341991af2eddf9f34be72f29ad72e357866d7a82b9c8b21d29487bb9",
+  "state": {
+    "counts": {
+      "questions": 105,
+      "jobs": 108,
+      "question_signals": 105,
+      "publications": 74,
+      "reviews": 1559,
+      "imports": 2,
+      "pulses": 4,
+      "approved_explainers": 3,
+      "effects": 3,
+      "weekly_runs": 7
+    },
+    "active": "corpus-5956beb9d728446026cfadd332417d6b3e906c55f51dc1a9993a68cb3ae206c3",
+    "effects": [
+      "rejected",
+      "confirmed",
+      "confirmed"
+    ],
+    "weekly_due": [
+      {
+        "week": "2026-12-07",
+        "run_id": "f550bc7f504d7594284901ef61bc6a51a6869d7e1575768bb9c24ec63c411205"
+      },
+      {
+        "week": "2026-12-14",
+        "run_id": "3db562a428faf5e050115e70cedcbbf515e58a9309d7d5f4dd533a49a9730086"
+      }
+    ],
+    "scheduled": [
+      {
+        "kind": "nav_refresh",
+        "due_key": "2026-12-21",
+        "state": "retry",
+        "attempts": 1
+      },
+      {
+        "kind": "review_fetch",
+        "due_key": "2026-12-14",
+        "state": "done",
+        "attempts": 1
+      },
+      {
+        "kind": "weekly_pulse",
+        "due_key": "2026-12-14",
+        "state": "done",
+        "attempts": 0
+      }
+    ],
+    "schema": 5
+  },
+  "source_hashes_preserved": true,
+  "generation_qualified": true,
+  "effects_enabled": false,
+  "new_due_keys": 0,
+  "new_reviews": 0,
+  "new_model_work": false,
+  "integrity": "ok",
+  "restart_requested": {
+    "id": "90ae09de-1592-4bc3-a429-265f1e953490"
+  }
+}

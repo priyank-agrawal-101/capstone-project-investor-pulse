@@ -1,0 +1,47 @@
+{
+  "status": "applied",
+  "authoring_file": ".railway/railway.ts",
+  "authoring_sha256": "0debe7c420c31ce636180eb50c44aef7e28db74dcf59c02625cb0824e88744e6",
+  "sdk": "railway 3.26.0",
+  "managed_variables": false,
+  "production_reads_legacy_config": false,
+  "initial_changes": {
+    "changes": [
+      {
+        "summary": "Update capstone-project-investor-pulse build.builder, build.dockerfilePath",
+        "severity": "safe",
+        "kind": "resource.update",
+        "details": [
+          "build.builder (null \u2192 \"DOCKERFILE\")",
+          "build.dockerfilePath (null \u2192 \"backend/Dockerfile\")"
+        ]
+      }
+    ]
+  },
+  "restart_policy_changes": {
+    "changes": [
+      {
+        "summary": "Update capstone-project-investor-pulse deploy.restartPolicyMaxRetries",
+        "severity": "safe",
+        "kind": "resource.update",
+        "details": [
+          "deploy.restartPolicyMaxRetries (null \u2192 3)"
+        ]
+      }
+    ]
+  },
+  "restart_policy": {
+    "type": "ON_FAILURE",
+    "max_retries": 3
+  },
+  "volume": {
+    "id": "aaaab38f-596b-4010-a76b-468e9ad32a99",
+    "mount": "/data",
+    "region": "us-west2",
+    "size_mb": 5000,
+    "preserved": true
+  },
+  "cutover_note": "Status verified that no production services read Config as Code. The explicit cutover command correctly refused an already-off service; subsequent safe IaC apply succeeded.",
+  "initial_plan_note": "Generated omission of the existing volume would detach it; corrected authoring explicitly preserved volume and mount before any apply. No destructive change was applied.",
+  "final_no_drift": true
+}

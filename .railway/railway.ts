@@ -9,6 +9,7 @@ export default defineRailway(() => {
     source: github("priyank-agrawal-101/capstone-project-investor-pulse", { branch: "main", checkSuites: false }),
     build: { buildEnvironment: "V3", builder: "DOCKERFILE", dockerfilePath: "backend/Dockerfile" },
     volumeMounts: { "/data": persistent },
+    deploy: { restartPolicyType: "ON_FAILURE", restartPolicyMaxRetries: 3 },
     start: "python -m investorpulse.serve",
     healthcheck: "/readyz",
     healthcheckTimeout: 120,

@@ -1,0 +1,19 @@
+{
+  "backup": "/data/backups/pd02-20261221-after",
+  "files": 6,
+  "state": {
+    "questions": 105,
+    "reviews": 1559,
+    "pulses": 4,
+    "approved_explainers": 3,
+    "effects": 3
+  },
+  "integrity": "ok",
+  "effects": {
+    "confirmed": 2,
+    "rejected": 1
+  },
+  "private_only": true,
+  "production_overwritten": false,
+  "method": "Coordinated write locks across idle durable app/checkpoint/quota stores; no stopped-worker assertion"
+}

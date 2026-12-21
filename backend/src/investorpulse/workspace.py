@@ -138,7 +138,18 @@ class WorkspaceClient:
                             if name:return value
                             return {'tools':{key:schema_structure(schema) for key,schema in schemas.items()},'authorization':self.auth_summary(value),'http_requests':boundary.requests}
         except DomainError:raise
-        except Exception:raise DomainError(boundary.failure or 'MCP_UNAVAILABLE','Workspace session did not complete.') from None
+        except Exception as error:
+            # SDK task groups wrap tool refusals during session cleanup.
+            pending=[error];failures=[];unrecognized=False
+            while pending:
+                item=pending.pop()
+                if isinstance(item,BaseExceptionGroup):pending.extend(item.exceptions)
+                elif isinstance(item,DomainError):failures.append(item)
+                else:unrecognized=True
+            if failures and not unrecognized and len({item.code for item in failures})==1:
+                failure=failures[0]
+                raise DomainError(failure.code,failure.message,failure.status) from None
+            raise DomainError(boundary.failure or 'MCP_UNAVAILABLE','Workspace session did not complete.') from None
     @staticmethod
     def normalize(result):
         if len(result.model_dump_json().encode())>262144:raise DomainError('MCP_RESULT_LIMIT','Workspace response exceeded the limit.')

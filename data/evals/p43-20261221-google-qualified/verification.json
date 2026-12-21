@@ -1,0 +1,103 @@
+{
+  "scope": "Actual deployed InvestorPulse / separate Workspace MCP / Google qualification. Two separately user-approved exact effects. No email sent.",
+  "authorization": {
+    "connected": true,
+    "gmail_draft_enabled": true,
+    "gmail_send_enabled": false,
+    "docs_create_enabled": false,
+    "docs_replace_enabled": false,
+    "docs_append_enabled": true,
+    "dry_run": false,
+    "validation": "validated",
+    "granted_scopes": [
+      "https://www.googleapis.com/auth/documents",
+      "https://www.googleapis.com/auth/gmail.compose"
+    ],
+    "missing_scopes": []
+  },
+  "credential_provisioning": {
+    "encrypted_upload": true,
+    "persistent_volume": "/data",
+    "provisioning_closed": true,
+    "validated_after_redeploy": true
+  },
+  "targets": {
+    "existing_doc_metadata_read": true,
+    "first_tab_verified": true,
+    "existing_internal_recipient_allowlist_verified": true
+  },
+  "recovery": {
+    "original_backup_hash_verified": true,
+    "original_action_state": "prepared",
+    "original_approval": false,
+    "app_history_no_approval_or_dispatch": true,
+    "full_remote_ledger_checked_across_namespaces": true,
+    "original_key_absent": true,
+    "five_previous_operations_predate_backup": true,
+    "prechange_database_snapshot_retained": true,
+    "restored_preview_reconciled_then_rejected": true,
+    "recovery_marker_cleared": true
+  },
+  "actions": [
+    {
+      "kind": "docs_append",
+      "action_id": "64932b368cf2903862b2d358b9f8ec026bdcbad9db2a25d1a428fd5a60aae524",
+      "version": 1,
+      "payload_hash": "5785944df9c8dec8b3962bc02e558b5ab77c648cc6382987a9e8d5fe855bea53",
+      "artifact": {
+        "kind": "pulse",
+        "id": "82114815c54df147ada857091fd5753ec8eca67c1ef282747d3ea9d51e257c6c",
+        "version": 1,
+        "hash": "00b7ec60bc021915e11170af3c86e5e784bbdb79d94a81ca590e6bfeead28f20"
+      },
+      "state": "confirmed",
+      "separately_user_approved": true
+    },
+    {
+      "kind": "gmail_draft",
+      "action_id": "9078ce5cc745aeb6d7fe7f20f2f4c1964ea1a63946c61ccc3f8fbae43cfca2d1",
+      "version": 1,
+      "payload_hash": "40bf9ed5f63ad4886d8518cd609f0f5b714f8c39a0ebc18fbe59d96e7e7c8198",
+      "artifact": {
+        "kind": "pulse",
+        "id": "82114815c54df147ada857091fd5753ec8eca67c1ef282747d3ea9d51e257c6c",
+        "version": 1,
+        "hash": "00b7ec60bc021915e11170af3c86e5e784bbdb79d94a81ca590e6bfeead28f20"
+      },
+      "state": "confirmed",
+      "separately_user_approved": true
+    }
+  ],
+  "confirmation": {
+    "docs_exact_inserted_block_count": 1,
+    "docs_characters_added": 1267,
+    "gmail_draft_created": true,
+    "email_sent": false,
+    "confirmed_replays_same_ids_and_hashes": true,
+    "remote_operations_before": 5,
+    "remote_operations_after": 7,
+    "remote_ledger_integrity": "ok",
+    "backend_ready": true
+  },
+  "negative_checks": {
+    "initial_adapter_result": "Two refusals incorrectly mapped to MCP_UNAVAILABLE; original failures retained privately.",
+    "server_direct_missing_confirmation": "2/2 CONFIRMATION_REQUIRED",
+    "unapproved_app_dispatch": "2/2 ACTION_APPROVAL_REQUIRED before user approval",
+    "corrected_local_adapter_missing_confirmation": "2/2 CONFIRMATION_REQUIRED",
+    "adapter_fix_deployed": false
+  },
+  "software": {
+    "targeted_effect_tests": 30,
+    "full_backend_tests": 180,
+    "failed": 0
+  },
+  "code_hashes": {
+    "backend/src/investorpulse/workspace.py": "b62afe73dd1c026a8c53c86cc6d1b6d340bf1942989d3438dfaba5e127045487",
+    "backend/tests/test_effects.py": "a58452de6487b0b68ed410634a446aa885663ddbbce163a674a4481dab75effb"
+  },
+  "limitations": [
+    "Only the configured Doc and recipient/published-pulse payload are qualified.",
+    "Local adapter exception-group correction is tested but not published/deployed.",
+    "No email send, Docs create/replace, new pulse publication or model generation in this qualification."
+  ]
+}

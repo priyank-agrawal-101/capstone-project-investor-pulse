@@ -1,0 +1,82 @@
+{
+  "candidate_backend_tests": {
+    "passed": 176,
+    "failed": 0
+  },
+  "datasets": {
+    "golden": {
+      "passed": 12
+    },
+    "adversarial": {
+      "passed": 12
+    },
+    "edge": {
+      "passed": 16,
+      "skipped": 2
+    }
+  },
+  "current_hosted_smoke": {
+    "passed": 11
+  },
+  "typed_facts": {
+    "passed": 90,
+    "total": 90
+  },
+  "deterministic_response_cases": {
+    "passed": 8,
+    "total": 8
+  },
+  "frozen_retrieval": {
+    "expected_source_matches": 2,
+    "total": 18
+  },
+  "hosted_generated_family": {
+    "cases": 8,
+    "automatic_releases": 8,
+    "audited_claims": 17,
+    "failed_claims": 0,
+    "seeded_negatives_caught": 8,
+    "model_calls_including_audits": 32,
+    "reported_tokens_including_audits": 17955,
+    "reported_elapsed_median_ms": 7323.66
+  },
+  "claim_sample": {
+    "supported": 15,
+    "total": 15
+  },
+  "reviewed_feedback": {
+    "reviews": 830,
+    "checked_assignments": 830,
+    "quote_count": 3,
+    "partial": true,
+    "active_explainers": 2,
+    "actual_reuse_families": 2,
+    "reuse_model_calls": 0
+  },
+  "google_effects": {
+    "separately_approved_confirmed": 2,
+    "docs_appends": 1,
+    "gmail_drafts": 1,
+    "email_sent": false
+  },
+  "used_official_urls": {
+    "actual": 6,
+    "required_minimum": 30
+  },
+  "local_unpublished_adapter_tests": {
+    "passed": 180,
+    "failed": 0,
+    "candidate_includes_fix": false
+  },
+  "local_overlay_assembled": {
+    "status": "passed_scoped_local",
+    "backend_tests": 180,
+    "dataset_outcomes": {
+      "passed": 40,
+      "skipped": 2
+    },
+    "weekly_evidence_reused_from": "p4-20261221-accepted",
+    "new_model_calls": 0,
+    "external_effects": 0
+  }
+}

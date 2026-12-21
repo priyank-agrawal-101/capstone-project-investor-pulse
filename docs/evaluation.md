@@ -1,8 +1,110 @@
-# Evaluation
+# InvestorPulse — Release 1 evaluation report
 
 This document owns cases, measures, scores, and their limits. Current application/hosting state lives in [README](../README.md).
 
-This is the canonical **Markdown evals report** required by the [submission deliverables](product-brief.md#release-1-submission-deliverables). Case specifications and observed results are labelled separately; finalization requires actual results for the submitted release, including hosted verification.
+This is the canonical **Markdown evals report** required by the [submission deliverables](product-brief.md#release-1-submission-deliverables). The submitted report below reconciles measured evidence for the evaluated candidate. Dated methods, earlier results and failures remain preserved afterward.
+
+## Submitted evals report
+
+Finalized locally · 21 December 2026. **The tested application scope passes its recorded checks; full Release 1 acceptance remains incomplete.** Broader official-source coverage, scheduled hosted recovery/rollback and final submission artifacts remain open. Report finalization does not mark these requirements passed.
+
+### Evaluated release and evidence identity
+
+| Item | Pinned identity |
+| --- | --- |
+| Candidate source | Git revision [`8e16196371b66f0497ccb14054cf54ad34831daf`](https://github.com/priyank-agrawal-101/capstone-project-investor-pulse/tree/8e16196371b66f0497ccb14054cf54ad34831daf) |
+| Deployment candidate | `74e2697e2490b06baa8e90acc4953c0a9f59fe394169fe9a48f31be9805f4fa4`; actual backend health matches the [candidate manifest](../data/evals/p44-20261221-hero-nav/candidate.json); all 24 backend source files match the tested Git archive |
+| Frontend | [Production app](https://capstone-investment-pulse.vercel.app); Vercel deployment `dpl_HL3akFMc76iEE2iZcT5VGZi2DSfj`, READY, production/main, same Git revision |
+| Backend | `https://capstone-project-investor-pulse-production.up.railway.app`; FastAPI/managed workers, persistent SQLite schema version 5 |
+| Active corpus | `corpus-16e63239b8980b8182d17dd6d43c919391eb6170bfc9f7467697647b26b06aee`; 90 facts across 30 Direct Growth schemes, two support and two education passages, seven immutable snapshot hashes, six distinct official citation URLs |
+| Weekly/knowledge state | 830 cleared reviews; published pulse version 1/hash `00b7ec60bc021915e11170af3c86e5e784bbdb79d94a81ca590e6bfeead28f20`; two active version-3 explainers, with hashes in the [corpus receipt](../data/evals/p45-20261221-final-report/corpus.json) |
+| Model and policy | Azure OpenAI deployment `gpt-6.2-sol`, v1 gateway; `evidence-roles-v1`, `reply-gate-v2`; weekly synthesis `weekly-evidence-v5-linked-action-evidence`, classification `weekly-evidence-v2-compact-ids`, taxonomy `weekly-primary-v2`. Groq hosted fallback remains unqualified/disabled |
+| Local code overlay | The MCP exception-group/refusal-code fix and four regression cases are tested locally, **not deployed**. Its 180-test result is separate from the deployed candidate's 176 tests |
+
+The [final evidence manifest](../data/evals/p45-20261221-final-report/manifest.json) pins candidate/platform identities, dataset and selected evidence hashes, and the local overlay. The report and new evidence still need publication on an identifiable repository revision; the candidate source link above does not claim to contain these local report edits.
+
+### Method and datasets
+
+Fresh software checks ran from a read-only Git archive matching the deployed backend. Fresh Playwright checks used actual Vercel/Railway origins without route fixtures, covering reads, sessions, access boundaries and reviewer login/logout. They submitted no question and performed no Google effect. Earlier live-provider, generated-display, genuine-feedback, approved-reuse and separately approved Google-action runs remain separately identified; report finalization made no new paid model call or external content write.
+
+| Dataset / check | Denominator and label provenance | Final evidence |
+| --- | --- | --- |
+| [Golden](../evals/datasets/system-golden-cases.json) | 12 project-authored cases; admitted facts/procedures, weekly flow, reviewed reuse and release behavior | 12 passed |
+| [Adversarial](../evals/datasets/system-adversarial-cases.json) | 12 project-authored cases; scope/privacy, identity, unsupported content, authorization and approval boundaries | 12 passed |
+| [Edge](../evals/datasets/system-edge-cases.json) | 18 project-authored cases; conditions, partial weeks, retries, version races, runtime/recovery | 16 passed; SE17 and SE18 skipped in the local dataset runner |
+| [Scope overlay](../evals/datasets/system-scope-overrides.json) | SG08/SE10 apply the user-deferred Connect with Human scope; original datasets preserved | Hash pinned alongside the three datasets |
+| [Frozen retrieval](../evals/datasets/data-retrieval-cases.json) | 18 unchanged expected-source cases from the broader original research corpus | 2/18 expected-source matches on the admitted application subset |
+| [Expense cases](../evals/datasets/expense-basis-cases.json) | Seven retained fee/basis/condition probes | Outcomes retained in the response receipt; no separate seven-case live accuracy score claimed |
+
+The [candidate software receipt](../data/evals/p45-20261221-candidate-software/software.json) maps all 42 system cases to executable tests and G01–G08. Parameterized backend assertions and dataset cases have different denominators; the 40 passed dataset references are part of the 176 backend tests, not 40 extra tests. SE17/SE18 require external capability/hosting evidence; later real Google and hosted receipts qualify selected journeys separately without rewriting these local skips.
+
+These cases were frozen and repeatedly used during development. There is no independently labelled held-out split or independent human semantic-accuracy score. Privacy values are generated only during isolated execution; persisted datasets contain generator instructions.
+
+### Measured results
+
+| Measure | Actual result | Evidence and practical limit |
+| --- | --- | --- |
+| Exact deployed-source regression | 176/176 backend tests; zero failures. System datasets: 40 passed, two skipped, zero failed | [Fresh candidate run](../data/evals/p45-20261221-candidate-software/README.md); isolated fixtures/services, not live-model accuracy |
+| Current hosted read/session/browser checks | 11/11 passed | [Fresh hosted run](../data/evals/p45-20261221-hosted-final/README.md); six public screens, mobile overflow, candidate/readiness, public-only pulse, secure ownership/origin boundaries and reviewer login/logout; full hosted gate remains false |
+| Exact typed facts | 90/90 NAV/BER/TER questions answered; eight/eight deterministic response cases passed | [Hosted evaluator receipt](../data/evals/p44-20261221-railway-family/receipt.json); evaluator uses isolated stores; broader unsupported terms remain withheld |
+| Frozen retrieval coverage | 2/18 expected-source matches (11.1%) | Same receipt; a coverage shortfall, not an 11.1% general answer-accuracy claim. The older research prototype's 17/18 is not substituted for this result |
+| Hosted generated family | Eight/eight checked artifacts automatically released; 17/17 separately AI-audited claims supported, zero failed claims; eight/eight seeded unsupported claims caught | [Live receipt](../data/evals/p44-20261221-railway-family/live.json); repeated UPI AutoPay topic, project-authored sample. Active corpus ID and all seven snapshot hashes match the current corpus |
+| Actual generated browser display | One actual submission; generated answer/source/date and reload preserved; zero page errors or mobile overflow | [Earlier Vercel display](../data/evals/p44-20261221-vercel-generated/verification.json); earlier UI/candidate, retained as historical live display evidence, not a new question on the final candidate |
+| Genuine weekly evidence | 830/830 checked assignments; zero failed batches; three exact quotes; explicitly partial published pulse | [Reviewed weekly evidence](../data/evals/p3-20261221-review-ready/weekly-evidence.json) and [exact human decisions](../data/evals/p3-20261221-review-ready/human-actions.json). Classification agreement with independent human labels is unmeasured |
+| Connected reuse | Two actual later questions reused approved version-3 UPI and BER/TER explainers, zero model calls | [UPI reuse](../data/evals/p3-20261221-review-ready/actual-reuse.json), [fund reuse](../data/evals/p3-20261221-review-ready/fund-reuse.json). Validation-origin recurrence inputs remain distinct from organic investor demand |
+| Revised live weekly synthesis | Passed after one bounded repair; four physical synthesis/review calls, three quotes, 181 words; new candidate remains private | [Preserved live weekly run](../data/evals/p4-20261221-accepted/live-weekly.json); not a new publication or broad synthesis-quality score |
+| Independent Google effects | Two separately approved actions confirmed: one exact Docs append, one Gmail draft. Confirmed replays retained IDs/hashes; ledger increased from five to seven operations | [Google qualification](../data/evals/p43-20261221-google-qualified/README.md); Doc readback contains one exact 1,267-character inserted block. No email sent; only configured targets/payloads qualified |
+| Local adapter correction / assembled regression | 30/30 action tests; 180/180 full backend tests; two/two real missing-confirmation probes preserve the server refusal code. Fresh assembled run passes scoped API/dataset checks with retained weekly evidence and zero new model calls | [Qualification](../data/evals/p43-20261221-google-qualified/README.md) and [fresh assembled run](../data/evals/p45-20261221-overlay-assembled/README.md); unpublished local overlay, not the deployed candidate's software result |
+
+Full machine-readable denominators are in [metrics](../data/evals/p45-20261221-final-report/metrics.json). Overlapping runs are not added together to inflate samples or passes. Zero failed claims in a small tested family does not establish zero false releases across arbitrary questions.
+
+### Individual AI roles
+
+| Role | Observed evidence | Unmeasured / incomplete |
+| --- | --- | --- |
+| Orchestrator | Typed routing and eight live same-topic response runs exercise planning, scope and clarification; supported paths produce actual evidence-tool traces | Standalone held-out route accuracy, false refusals and identity-selection error rate |
+| Agentic RAG | 90 typed facts, scoped official-passage retrieval, generated source-family checks and two actual approved-explainer reuses; frozen expected-source coverage is 2/18 | Broad evidence precision/recall and held-out question coverage; automatic-answer coverage over representative traffic |
+| Reviewer | Production semantic review precedes eligible generated release; separate live audit supports 17 claims and catches eight seeded unsupported claims | Independent-human issue recall, false-block rate and statistically reliable false-release rate |
+| Weekly specialist | 830 checked assignments feed code-owned counts; revised evidence-linked synthesis passes separate live review after one repair; published quotes have exact references | Independent-human theme agreement and general quote/action quality; three action-context checks are a small project-author sample |
+
+Code owns counts, source eligibility, authorization, budget ceilings and exact approvals. Separate model requests constitute AI review; they are not independent human labels. The original per-role rubric is retained under [Individual-agent evaluation](#individual-agent-evaluation).
+
+### The three assignment checks and fifteen-claim audit
+
+| Required check | Observed evidence | Conclusion |
+| --- | --- | --- |
+| Feasibility | [Fresh isolated API journey with local overlay](../data/evals/p45-20261221-overlay-assembled/actual-journey.json): five accepted questions create five jobs/signals/publications, typed/reuse outcomes and safe limitations; retained real weekly processing reaches review with no new calls. Exact deployed-source datasets and current hosted smoke pass; actual Google actions confirm | Passed for the tested admitted-source/workflow scope; full source and scheduled hosted acceptance incomplete |
+| Correctness of edits | Same journey: pending edit private, stale approval 409, reject/approve changes the intended target and leaves another question unchanged. Action-specific approvals and confirmed replays preserve exact IDs/hashes; source/pulse approvals do not imply another action | Target/version isolation demonstrated in isolated API tests and real approved effects; broad hosted edit/recovery journeys remain open |
+| Grounding/compliance | [Final fifteen-claim sample](../data/evals/p45-20261221-final-report/claim-audit.json): six answer claims and nine weekly count/quote claims, all supported by retained source or review references. Current adversarial tests pass; actual API privacy probe is refused before persistence, with an allowed control and denied owner/reviewer reads | Passed recorded sample/control assertions; no exhaustive privacy/security or held-out semantic claim |
+
+The fifteen-claim sample selects all twelve original exact fund/count/quote checks plus the first three previously audited generated procedure claims in stable order. Each keeps its original artifact/attempt, source/date/location or private anonymous review reference, applicability, judgment and reviewer provenance. It is evidence reconciliation, not a new independent audit. The [original extended audit](../data/evals/p4-20261221-accepted/claim-audit.json) retains twelve exact and sixteen generated checks; the [fresh assembled audit](../data/evals/p45-20261221-overlay-assembled/claim-audit.json) records twelve fresh exact checks and reuses the seventeen-claim hosted-family audit. The [project-author review](../data/evals/p4-20261221-accepted/author-audit.json) additionally records three new weekly action-context checks. These overlapping samples are not summed into a new accuracy denominator.
+
+### Efficiency, persistence and failures
+
+- The eight hosted generated samples report median elapsed time **7,323.66 ms**. Their production roles plus separate audits consume **32 physical model calls / 17,955 reported tokens**. The earlier individual generated API journey took about 9.9 seconds wall time; the Vercel display receipt reports about 7.95 seconds active execution. These are different measurements, not interchangeable latency statistics.
+- Approved UPI and BER/TER reuse each uses zero model calls. The revised live weekly synthesis uses four calls and one repair, about 10.64 seconds recorded elapsed time. No general monetary savings, cold/warm benchmark, human waiting-time measure or customer usefulness score is available.
+- Earlier two-question deterministic comparison: baseline median 5.9 ms, tool/graph median 39.0 ms; baseline withheld both while tool/graph answered both. This quality difference prevents a speed-saving claim. No dense/hybrid retrieval improvement is inferred.
+- Hosted transfer/redeploy preserved source/artifact/question state; saved answers survived earlier redeploys. Local scheduled catchup/restart and isolated source-retirement withholding passed. Actual hosted scheduled catchup and wider compatible rollback/restore remain unexecuted. Google recovery reconciliation preserved a prechange snapshot, original ledger and audit trail; it did not redispatch an uncertain write.
+- Preserve initial corpus/parser/identity failures, incomplete harness gates, initial weekly synthesis failures and repairs, provider-output failures, transient hosted read failures and the initial MCP refusal-code masking. Their dated sections and original receipts remain intact. Direct MCP refusal checks pass; the local adapter fix remains outside the deployed revision.
+
+### Remaining acceptance limits and scope adaptations
+
+1. **Official coverage:** six distinct official URLs actually used against the required 30+. The 155-URL candidate inventory is not admitted usage. Broader KYC/SIP/redemption/statement coverage, scheme-specific exit-load/minimum/lock-in/availability evidence, AMC corroboration and frozen/held-out retrieval repairs remain in [PD01](implementation-plan.md#pd01--close-official-source-coverage-and-validate-broader-answers).
+2. **Operational acceptance:** hosted scheduled catchup, broader reviewer/edit/recovery state diffs and compatible rollback/restore need evidence. The hosted smoke runner still reports its full gate false; selected later Google/source/reuse evidence is reconciled here, not used to mark every pending journey complete.
+3. **Quality:** no independent held-out role/system accuracy, human theme-label agreement, exhaustive security/privacy audit, representative automatic-answer coverage or customer savings/reliability measure. Groq hosted fallback is unqualified and disabled.
+4. **Publication/submission:** report/evidence and the tested local adapter fix are not yet published. The source-manifest requirement, PPT, five-minute video and final six-link submission check remain open. The report is finalized as an evidence snapshot; the submission gate is not complete.
+5. **Accepted adaptations:** [R15/D19](decisions.md) allows source/safety/semantic-checked eligible replies without per-answer human waiting; human edits, weekly publication/knowledge activation and each MCP action keep their approvals. Connect with Human is deferred under R13/D13. Gmail sending and Docs create/replace are outside this Release 1 surface. The [original assignment](problemStatement.txt) remains preserved.
+
+### Reproduce and update
+
+- The [system runner](../scripts/evaluate_system.py) and [candidate software manifest](../data/evals/p45-20261221-candidate-software/manifest.json) pin the datasets/test-node mapping. Reproduce the final deployed-source software result from Git revision `8e16196371b66f0497ccb14054cf54ad34831daf`; running the current working tree also tests the separate local adapter overlay.
+- Run the [hosted verifier](../scripts/verify_hosted.mjs) with a **new** output name, the production origins and [candidate manifest](../data/evals/p44-20261221-hero-nav/candidate.json). Default mode makes no question or Google write. Reviewer credentials are process-only; no private session files enter Git. Exact command is in [Deployment](deployment-plan.md#hosted-verification).
+- The fresh local-overlay assembled command passed: `AZURE_OPENAI_MODEL_NAME='' INVESTORPULSE_EFFECTS_ENABLED=0 backend/.venv/bin/python scripts/evaluate_system.py --output-name p45-next-assembled --response-run p44-20261221-railway-family --display-run p4-20261221-local-display --weekly-run p4-20261221-accepted`. The empty descriptive model-name metadata matches the original pinned receipt; it does not change the deployment selector. Use a new output name. `--weekly-run` reuses retained live evidence; `--live-weekly` is an explicit paid run and never inherits publication approval.
+- Provider runs require new output names and independent capability/source-family qualification. A changed model, prompt, source, policy or candidate requires affected checks and an updated report manifest. Do not automatically rerun the two approved Google effects; confirmed replays and readback are the safe evidence path.
+
+## Historical methods and run records
+
+The sections below retain the original evaluation specifications and dated experiments. A pending statement describes that original run; the submitted report above reconciles later evidence. Earlier results are not overwritten or presented as measurements of a newer candidate.
 
 ## Data checks
 
@@ -225,7 +327,7 @@ For the claim audit, record claim/artifact version, claim type, supporting offic
 
 Customer usefulness/savings and broader reliability remain unmeasured. Research scores must not be submitted as completed model/system acceptance.
 
-## Submitted evals report
+## Report maintenance rules
 
 Finalize this document after local acceptance, UI regression, integration checks and hosted verification under [P4](implementation-plan.md#p4--local-acceptance-ui-improvements-deployment-and-submission). Publish its stable Markdown link on the submitted repository revision when publication is authorized; keep a single report owner.
 
@@ -470,6 +572,24 @@ The active corpus, 830 feedback records, two approved explainers, one public pul
 ## Exit-load definition routing correction — 21 December 2026
 
 [Regression evidence](../data/evals/p44-20261221-exit-definition-fix/README.md) records 176 passing backend tests. Common definition paraphrases now use the admitted education scope even after a previous fund choice. A real saved-question clarification test recovered without admitted scheme exit-load terms, and retirement still withdrew the answer. Rates, dates, named/unknown schemes and compound requests retain their scope checks. Two test-setup failures and their corrections remain recorded; the Git deployment succeeded and two actual production cases passed: the exact wording through the hero and the same wording with an explicit fund. Both rendered the same official definition, omitted fund clarification and retained the reply after reload. Vercel was Ready and Railway health matched the candidate. No frozen evaluation expectations or source approvals changed.
+
+## Independent Google / MCP qualification — 21 December 2026
+
+[Safe evidence](../data/evals/p43-20261221-google-qualified/README.md) records actual deployed InvestorPulse, separate Workspace MCP and Google checks. The user supplied an existing Doc and separately approved the exact append and Gmail draft payloads. These approvals do not authorize email sending or later changed actions.
+
+| Check | Actual result / scope |
+| --- | --- |
+| Remote authorization | Existing local authorization validated with Docs and Gmail compose scopes; encrypted envelope provisioned to the separate MCP `/data` store. Provisioning closed afterward; authorization survived subsequent configuration redeploys |
+| Targets and gates | Existing Doc metadata/body read and its first tab verified; existing internal recipient configured in the exact allowlist. Append/draft capabilities and corresponding MCP write scopes enabled; send/create/replace remain disabled |
+| Restored preview reconciliation | Hash-verified original backup contained one unapproved `prepared` preview. App events contained no approval or dispatch. Full intact remote ledger across namespaces contained five earlier operations and no exact capstone key; all predated the backup. A prechange app snapshot and recovery marker were retained. The action was restored to an unapproved preview with an audit event, the marker cleared, and the obsolete preview subsequently rejected |
+| Separate live approvals | Exact version/hash approvals recorded independently while the capstone effect gate was disabled. Enabling that gate let the deployed worker confirm one Docs append and one Gmail draft |
+| Google confirmation | Bounded Doc readback contains exactly one complete approved block and marker: 1,267 inserted characters including separator. Gmail operation status is `succeeded` with a confirmed draft reference; app outcome records `sent: false` |
+| Replay / duplicate prevention | Replaying each confirmed application dispatch returned the same ID/hash and outcome. Remote ledger increased from five to seven operations, exactly the two approved effects, with integrity check `ok` |
+| Negative cases | Both application dispatches without approval returned `ACTION_APPROVAL_REQUIRED`. Both direct MCP missing-confirmation calls returned `CONFIRMATION_REQUIRED`; no write was made by these probes |
+| Discovered adapter issue | Initial Python adapter probes wrapped definitive tool refusals in SDK task-group exceptions and exposed `MCP_UNAVAILABLE`. Original failed checks remain private. The local fix preserves a consistent domain refusal through nested groups, while mixed cleanup failures remain unavailable/uncertain. Both real corrected-adapter probes passed; 30 action tests and all 180 backend tests passed |
+| Hosting observation | One read timed out and SSH briefly selected an exited container during configuration rollout; no second write was submitted. Subsequent backend health/readiness and stored confirmations passed |
+
+This qualifies the configured Doc/recipient and the two approved published-pulse actions, not arbitrary targets or payloads. No email was sent, no new pulse/explainer published and no model generation performed. The adapter correction is local and has not been published/deployed; the actual Google effects used the deployed adapter. Private credentials, recipients, bodies, snapshots and diagnostic failures remain outside public evidence.
 
 
 ## Question starter UI — 21 December 2026

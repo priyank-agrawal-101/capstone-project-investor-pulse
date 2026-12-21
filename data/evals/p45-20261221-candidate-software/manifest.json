@@ -1,0 +1,17 @@
+{
+  "scope": "Fresh isolated software regression of exact deployed Git revision; no provider or Google calls",
+  "git_revision": "8e16196371b66f0497ccb14054cf54ad34831daf",
+  "candidate_id": "74e2697e2490b06baa8e90acc4953c0a9f59fe394169fe9a48f31be9805f4fa4",
+  "dataset_hashes": {
+    "evals/datasets/system-scope-overrides.json": "87b76414b37c39b7a5aa8d41a4a01c90e598766c94b9f8792bca0a897a1d5187",
+    "evals/datasets/system-golden-cases.json": "2edf772a4330d24ef8e6b14a1226f97b082f6f33952fccc6442f592617ce1f6f",
+    "evals/datasets/system-adversarial-cases.json": "acb725123459bfda0ed71aa0076730a12685977f5641b36585f247c0545bb07e",
+    "evals/datasets/system-edge-cases.json": "31d8e467a87d5bb399520df4fcd296f8851ddc26fc658da0c501fab7ed40aad1"
+  },
+  "backend_tests": 176,
+  "backend_failed": 0,
+  "dataset_outcomes": {
+    "passed": 40,
+    "skipped": 2
+  }
+}

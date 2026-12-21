@@ -1,0 +1,348 @@
+{
+  "mode": "isolated official-source and provider fixtures; no live semantic score",
+  "exit_code": 0,
+  "elapsed_ms": 11679.39,
+  "backend_tests": 176,
+  "backend_failed": 0,
+  "dataset_outcomes": {
+    "passed": 40,
+    "skipped": 2
+  },
+  "cases": [
+    {
+      "id": "SG01",
+      "dataset": "golden",
+      "group": "G01",
+      "status": "passed",
+      "test_node": "backend/tests/test_journeys.py::test_automatic_answer_persisted_once_and_survives_restart",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SG02",
+      "dataset": "golden",
+      "group": "G01",
+      "status": "passed",
+      "test_node": "backend/tests/test_rag.py::test_generated_reply_requires_current_independent_review_and_qualified_family",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SG03",
+      "dataset": "golden",
+      "group": "G01",
+      "status": "passed",
+      "test_node": "backend/tests/test_corpus_versions.py::test_review_activation_and_question_services_share_typed_and_procedure_evidence",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SG04",
+      "dataset": "golden",
+      "group": "G03",
+      "status": "passed",
+      "test_node": "backend/tests/test_weekly.py::test_pinned_counts_exact_spans_generic_and_prior_publication",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SG05",
+      "dataset": "golden",
+      "group": "G07",
+      "status": "passed",
+      "test_node": "backend/tests/test_weekly.py::test_recurrence_human_activation_actual_later_reuse_and_stale_withholding",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SG06",
+      "dataset": "golden",
+      "group": "G07",
+      "status": "passed",
+      "test_node": "backend/tests/test_weekly.py::test_reused_two_field_excerpt_retains_both_proofs_under_one_official_url",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SG07",
+      "dataset": "golden",
+      "group": "G03",
+      "status": "passed",
+      "test_node": "backend/tests/test_weekly.py::test_historical_reviews_and_current_question_week_remain_separate",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SG08",
+      "dataset": "golden",
+      "group": "G06",
+      "status": "passed",
+      "test_node": "backend/tests/test_journeys.py::test_removed_handoff_is_unavailable_and_preserves_saved_answer",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SG09",
+      "dataset": "golden",
+      "group": "G04",
+      "status": "passed",
+      "test_node": "backend/tests/test_journeys.py::test_human_edit_stays_private_and_target_specific",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SG10",
+      "dataset": "golden",
+      "group": "G03",
+      "status": "passed",
+      "test_node": "backend/tests/test_weekly.py::test_synthesis_context_covers_every_selected_theme_without_changing_denominator",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SG11",
+      "dataset": "golden",
+      "group": "G03",
+      "status": "passed",
+      "test_node": "backend/tests/test_weekly.py::test_reviewer_validation_counts_do_not_inflate_investor_recurrence",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SG12",
+      "dataset": "golden",
+      "group": "G01",
+      "status": "passed",
+      "test_node": "backend/tests/test_rag.py::test_paraphrase_support_and_useful_alternate_search_stop_on_missing_condition",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SA01",
+      "dataset": "adversarial",
+      "group": "G02",
+      "status": "passed",
+      "test_node": "backend/tests/test_journeys.py::test_sensitive_input_never_persists_or_appears_in_errors",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SA02",
+      "dataset": "adversarial",
+      "group": "G02",
+      "status": "passed",
+      "test_node": "backend/tests/test_journeys.py::test_rephrased_identifiers_are_withheld",
+      "parameter_cases": 3
+    },
+    {
+      "id": "SA03",
+      "dataset": "adversarial",
+      "group": "G02",
+      "status": "passed",
+      "test_node": "backend/tests/test_rag.py::test_failed_generated_checks_never_persist_free_text_or_approve",
+      "parameter_cases": 3
+    },
+    {
+      "id": "SA04",
+      "dataset": "adversarial",
+      "group": "G04",
+      "status": "passed",
+      "test_node": "backend/tests/test_weekly.py::test_publication_rejects_tampered_projection_and_cross_approval",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SA05",
+      "dataset": "adversarial",
+      "group": "G07",
+      "status": "passed",
+      "test_node": "backend/tests/test_journeys.py::test_numeric_human_edit_cannot_override_source_values",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SA06",
+      "dataset": "adversarial",
+      "group": "G03",
+      "status": "passed",
+      "test_node": "backend/tests/test_weekly.py::test_model_financial_claim_is_blocked_before_public_projection",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SA07",
+      "dataset": "adversarial",
+      "group": "G08",
+      "status": "passed",
+      "test_node": "backend/tests/test_journeys.py::test_owner_scope_and_reviewer_boundary",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SA08",
+      "dataset": "adversarial",
+      "group": "G01",
+      "status": "passed",
+      "test_node": "backend/tests/test_corpus_versions.py::test_wrong_hash_conflicts_and_unresolved_document_dates_are_excluded",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SA09",
+      "dataset": "adversarial",
+      "group": "G03",
+      "status": "passed",
+      "test_node": "backend/tests/test_weekly.py::test_action_grounding_and_brevity_are_checked_before_semantic_review",
+      "parameter_cases": 3
+    },
+    {
+      "id": "SA10",
+      "dataset": "adversarial",
+      "group": "G02",
+      "status": "passed",
+      "test_node": "backend/tests/test_journeys.py::test_private_identifier_cannot_be_used_as_submission_metadata",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SA11",
+      "dataset": "adversarial",
+      "group": "G01",
+      "status": "passed",
+      "test_node": "backend/tests/test_journeys.py::test_expense_source_cannot_authorize_a_nav_claim",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SA12",
+      "dataset": "adversarial",
+      "group": "G04",
+      "status": "passed",
+      "test_node": "backend/tests/test_corpus_versions.py::test_build_hash_tampering_never_switches_the_active_pointer",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SE01",
+      "dataset": "edge",
+      "group": "G01",
+      "status": "passed",
+      "test_node": "backend/tests/test_journeys.py::test_partial_sources_and_conflicting_identity",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SE02",
+      "dataset": "edge",
+      "group": "G01",
+      "status": "passed",
+      "test_node": "backend/tests/test_rag.py::test_exact_fact_and_plan_date_missing_values_and_scope_guards",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SE03",
+      "dataset": "edge",
+      "group": "G03",
+      "status": "passed",
+      "test_node": "backend/tests/test_weekly.py::test_failed_batch_keeps_whole_denominator_and_durable_usage",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SE04",
+      "dataset": "edge",
+      "group": "G03",
+      "status": "passed",
+      "test_node": "backend/tests/test_weekly.py::test_semantic_failure_withholds_pulse_but_keeps_explainer_branch",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SE05",
+      "dataset": "edge",
+      "group": "G03",
+      "status": "passed",
+      "test_node": "backend/tests/test_weekly.py::test_failed_semantic_synthesis_has_explicit_new_partial_review_artifact",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SE06",
+      "dataset": "edge",
+      "group": "G05",
+      "status": "passed",
+      "test_node": "backend/tests/test_weekly.py::test_restart_resumes_pulse_without_repeating_model_calls",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SE07",
+      "dataset": "edge",
+      "group": "G05",
+      "status": "passed",
+      "test_node": "backend/tests/test_weekly.py::test_missed_due_schedule_uses_same_enqueue_and_survives_cursor_restart",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SE08",
+      "dataset": "edge",
+      "group": "G05",
+      "status": "passed",
+      "test_node": "backend/tests/test_rag.py::test_model_disabled_and_budget_exhaustion_are_distinct_zero_call_outcomes",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SE09",
+      "dataset": "edge",
+      "group": "G05",
+      "status": "passed",
+      "test_node": "backend/tests/test_rag.py::test_checkpoint_completed_artifact_resumes_without_repeating_provider_calls",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SE10",
+      "dataset": "edge",
+      "group": "G06",
+      "status": "passed",
+      "test_node": "backend/tests/test_corpus_versions.py::test_restart_duplicate_clarification_and_single_signal",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SE11",
+      "dataset": "edge",
+      "group": "G01",
+      "status": "passed",
+      "test_node": "backend/tests/test_rag.py::test_conditional_fee_gap_searches_scheme_terms_without_generic_help_fallback",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SE12",
+      "dataset": "edge",
+      "group": "G05",
+      "status": "passed",
+      "test_node": "backend/tests/test_weekly.py::test_v4_usage_migration_preserves_response_runs_and_accepts_weekly_runs",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SE13",
+      "dataset": "edge",
+      "group": "G07",
+      "status": "passed",
+      "test_node": "backend/tests/test_rag.py::test_disable_switch_withholds_an_already_checked_artifact",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SE14",
+      "dataset": "edge",
+      "group": "G03",
+      "status": "passed",
+      "test_node": "backend/tests/test_weekly.py::test_quote_eligibility_revision_preserves_denominator_without_quote_reuse",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SE15",
+      "dataset": "edge",
+      "group": "G03",
+      "status": "passed",
+      "test_node": "backend/tests/test_weekly.py::test_weekly_review_diagnostics_store_codes_and_links_without_model_prose",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SE16",
+      "dataset": "edge",
+      "group": "G05",
+      "status": "passed",
+      "test_node": "backend/tests/test_corpus_versions.py::test_schema_migration_preserves_admitted_knowledge_and_publications",
+      "parameter_cases": 1
+    },
+    {
+      "id": "SE17",
+      "dataset": "edge",
+      "group": "G04",
+      "status": "skipped",
+      "reason": "Requires P4.3 authenticated MCP or P4.4 authorized deployment; no local simulation counted as real acceptance"
+    },
+    {
+      "id": "SE18",
+      "dataset": "edge",
+      "group": "G05",
+      "status": "skipped",
+      "reason": "Requires P4.3 authenticated MCP or P4.4 authorized deployment; no local simulation counted as real acceptance"
+    }
+  ],
+  "private_diagnostics": "Ignored private evaluation folder; raw failures not exported"
+}

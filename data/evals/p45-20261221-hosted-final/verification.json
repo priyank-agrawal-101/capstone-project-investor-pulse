@@ -1,0 +1,78 @@
+{
+  "scope": "Actual hosted read/session checks and explicitly selected question writes",
+  "frontend": "https://capstone-investment-pulse.vercel.app",
+  "backend": "https://capstone-project-investor-pulse-production.up.railway.app",
+  "candidate_id": "74e2697e2490b06baa8e90acc4953c0a9f59fe394169fe9a48f31be9805f4fa4",
+  "checks": [
+    {
+      "id": "backend-readiness-and-identity",
+      "status": "passed",
+      "elapsed_ms": 1528
+    },
+    {
+      "id": "public-home",
+      "status": "passed",
+      "elapsed_ms": 2906
+    },
+    {
+      "id": "public-chat",
+      "status": "passed",
+      "elapsed_ms": 787
+    },
+    {
+      "id": "public-learn",
+      "status": "passed",
+      "elapsed_ms": 788
+    },
+    {
+      "id": "public-pulse",
+      "status": "passed",
+      "elapsed_ms": 375
+    },
+    {
+      "id": "public-support",
+      "status": "passed",
+      "elapsed_ms": 750
+    },
+    {
+      "id": "public-about",
+      "status": "passed",
+      "elapsed_ms": 696
+    },
+    {
+      "id": "anonymous-cookie-and-private-access",
+      "status": "passed",
+      "elapsed_ms": 1211
+    },
+    {
+      "id": "public-pulse-projection",
+      "status": "passed",
+      "elapsed_ms": 634,
+      "published_pulses": 1,
+      "note": "Public projection read"
+    },
+    {
+      "id": "mobile-home",
+      "status": "passed",
+      "elapsed_ms": 105
+    },
+    {
+      "id": "reviewer-login-private-access-and-logout",
+      "status": "passed",
+      "elapsed_ms": 1886
+    }
+  ],
+  "pending": [
+    "Reviewed private import on hosted storage",
+    "Checked human answer through private review",
+    "Scheduled weekly catchup after process restart",
+    "Approved explainer and later actual reuse",
+    "Volume restart/redeploy with state diff",
+    "Backup restore and compatible image rollback",
+    "Independent provider/MCP qualification",
+    "Frontend platform revision matches frozen frontend",
+    "Real hero submission, supported answer, reload, denied owner and removed handoff (--questions)"
+  ],
+  "hosted_gate_passed": false,
+  "actual_external_effects": 0
+}

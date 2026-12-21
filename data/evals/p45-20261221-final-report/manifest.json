@@ -1,0 +1,62 @@
+{
+  "schema": "final-report-evidence.v1",
+  "report": "docs/evaluation.md#submitted-evals-report",
+  "date": "2026-12-21",
+  "evaluated_release": {
+    "git_revision": "8e16196371b66f0497ccb14054cf54ad34831daf",
+    "candidate_id": "74e2697e2490b06baa8e90acc4953c0a9f59fe394169fe9a48f31be9805f4fa4",
+    "backend_candidate_files_match_git": 24,
+    "vercel": {
+      "deployment_id": "dpl_HL3akFMc76iEE2iZcT5VGZi2DSfj",
+      "ready_state": "READY",
+      "target": "production",
+      "git_sha": "8e16196371b66f0497ccb14054cf54ad34831daf",
+      "git_ref": "main",
+      "project_id": "prj_oxsNEkyz28klmZNZbOkjo2hHKZJZ",
+      "created_at": 1797843257283
+    },
+    "active_corpus": "corpus-16e63239b8980b8182d17dd6d43c919391eb6170bfc9f7467697647b26b06aee",
+    "schema_version": 5
+  },
+  "dataset_hashes": {
+    "evals/datasets/system-scope-overrides.json": "87b76414b37c39b7a5aa8d41a4a01c90e598766c94b9f8792bca0a897a1d5187",
+    "evals/datasets/system-golden-cases.json": "2edf772a4330d24ef8e6b14a1226f97b082f6f33952fccc6442f592617ce1f6f",
+    "evals/datasets/system-adversarial-cases.json": "acb725123459bfda0ed71aa0076730a12685977f5641b36585f247c0545bb07e",
+    "evals/datasets/system-edge-cases.json": "31d8e467a87d5bb399520df4fcd296f8851ddc26fc658da0c501fab7ed40aad1"
+  },
+  "evidence_hashes": {
+    "data/evals/p45-20261221-candidate-software/manifest.json": "e4c8840b48acb27fcb18c50a5b5e1274d7001dffb6dbe7d776b9798cdbd1455a",
+    "data/evals/p45-20261221-candidate-software/software.json": "359084a3e97f2696c4fa79c72b2fe9d080751cbb05ae77555f4ba004c8f8c144",
+    "data/evals/p45-20261221-hosted-final/verification.json": "dc2aa2c39e9790ac8321df97f266eb5d90acc263f5c6c11b84b3090331fc27bc",
+    "data/evals/p44-20261221-hero-nav/candidate.json": "1ef0a970ae1690405860e4afc199fc4fdfe46da398a3d8d4f95bc319fc3e9670",
+    "data/evals/p44-20261221-railway-family/receipt.json": "3f1d1589def1ab2e2715179bed95932fe1920785fabbdf282f43656bd5d49a02",
+    "data/evals/p44-20261221-railway-family/live.json": "7b51e1ff39b75db33a09c97e0ae3b05a42d879bfb6a95d7dce5789cbaf5bd7ad",
+    "data/evals/p4-20261221-accepted/claim-audit.json": "974e5e4d4742eb93d17ef547e11cb9597e4b0ad789be7c637b9b83bae12dcd6c",
+    "data/evals/p4-20261221-accepted/author-audit.json": "cdcb930b2f92d8c6d9e4501dc7717777feb15ff71931ee86b4799757d93c4182",
+    "data/evals/p4-20261221-accepted/actual-journey.json": "2d2abe86bcceed07fd20a80949e842aabd43830c42051dfbc9b72eb150f8d8aa",
+    "data/evals/p4-20261221-accepted/live-weekly.json": "f6d2eadacab0d8b83426eb663cf8c7d13b6c055c22a4414504b31c5c605a7529",
+    "data/evals/p3-20261221-review-ready/actual-reuse.json": "93f31c36ed7b6717b7c8ea3dc7d9c6215bf81f790ce23afb97535d14f87fe09a",
+    "data/evals/p3-20261221-review-ready/fund-reuse.json": "68a81d487aeb02803a33130de4e76231b994154410a501eebd434da69addcaae",
+    "data/evals/p43-20261221-google-qualified/verification.json": "6be11857d256b1bd288d1498b198e649bfa7723be156386fe1e64c9e96d4b2d0",
+    "data/evals/p45-20261221-overlay-assembled/manifest.json": "33f7886c587e5ea1bcc5b68b20f46f8b4abc9eddd8806f00ad1e86978374fdee",
+    "data/evals/p45-20261221-overlay-assembled/software.json": "bc985fdab4ed6c07dd0fd113cf86fc70a95f4d86a2f3f3ba6cec186235dd1f9a",
+    "data/evals/p45-20261221-overlay-assembled/actual-journey.json": "ea96d79684d274e5d40588a48ef3f2b1468fd94031277a7b00155986bd81d0e9",
+    "data/evals/p45-20261221-overlay-assembled/claim-audit.json": "da38d1d974c18a2ee8ab8b93a6672bd145eab05dca305582b084cac003fc2f13",
+    "data/evals/p45-20261221-overlay-assembled/gate.json": "930b65fd7cbdf4499176cd14259be685b774b801cdd71fde999d2ed0a561aef6",
+    "data/evals/p45-20261221-overlay-assembled/live-weekly.json": "6b027473b88b057ada6e6f50f843346b2b820c1a2611a1682cc5a6d036681b72"
+  },
+  "local_overlay": {
+    "published": false,
+    "files": [
+      "backend/src/investorpulse/workspace.py",
+      "backend/tests/test_effects.py"
+    ],
+    "code_hashes": {
+      "backend/src/investorpulse/workspace.py": "b62afe73dd1c026a8c53c86cc6d1b6d340bf1942989d3438dfaba5e127045487",
+      "backend/tests/test_effects.py": "a58452de6487b0b68ed410634a446aa885663ddbbce163a674a4481dab75effb"
+    }
+  },
+  "reused_evidence": "Prior live model/weekly/reuse/effect runs retained under their own identities. No new model call or Google effect was made to finalize the report.",
+  "acceptance": "Scoped evidence complete; full Release 1 source coverage and remaining operational/submission gates incomplete",
+  "report_sha256": "3a60d20eb36ae1eb883ebb85c4439cf39ff7e07aeacfe24f5d11f1290810e06d"
+}

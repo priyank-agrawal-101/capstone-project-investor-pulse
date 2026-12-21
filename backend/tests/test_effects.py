@@ -134,6 +134,42 @@ def test_forbidden_workspace_tools_fail_before_network():
         with pytest.raises(DomainError,match='MCP_CALL_DENIED'):client.call(tool,{})
 
 
+@pytest.mark.parametrize('code,cleanup_failure,expected',[
+    ('CONFIRMATION_REQUIRED',False,'CONFIRMATION_REQUIRED'),
+    ('AUTH_REQUIRED',False,'AUTH_REQUIRED'),
+    ('OUTCOME_UNKNOWN',False,'OUTCOME_UNKNOWN'),
+    ('CONFIRMATION_REQUIRED',True,'MCP_UNAVAILABLE'),
+])
+def test_sdk_task_group_preserves_tool_refusal_without_hiding_cleanup_failure(monkeypatch,code,cleanup_failure,expected):
+    from contextlib import asynccontextmanager
+    from types import SimpleNamespace
+    from mcp import types
+    import investorpulse.workspace as module
+
+    @asynccontextmanager
+    async def transport(*args,**kwargs):
+        try:yield None,None,None
+        except DomainError as error:
+            failures=[ExceptionGroup('session',[error])]
+            if cleanup_failure:failures.append(ValueError('fixture cleanup failed'))
+            raise ExceptionGroup('transport',failures)
+
+    class Session:
+        def __init__(self,*args,**kwargs):pass
+        async def __aenter__(self):return self
+        async def __aexit__(self,*args):return False
+        async def initialize(self):pass
+        async def list_tools(self,**kwargs):
+            return SimpleNamespace(tools=[SimpleNamespace(name='gmail_create_draft',inputSchema={'type':'object'})],nextCursor=None)
+        async def call_tool(self,*args):
+            return types.CallToolResult(content=[],structuredContent={'status':'error','code':code},isError=True)
+
+    monkeypatch.setattr(module,'streamable_http_client',transport)
+    monkeypatch.setattr(module,'ClientSession',Session)
+    client=WorkspaceClient(WorkspaceConfig(endpoint='https://fixture.example/mcp',token='fixture-token'))
+    with pytest.raises(DomainError,match=expected):client.call('gmail_create_draft',{})
+
+
 def test_preview_mismatch_is_not_saved_or_approved(effects):
     s,p,t,*_=effects;original=t.call
     def wrong(name,args):

@@ -1,0 +1,22 @@
+{
+  "scope": "Question starter UI software checks",
+  "candidate_id": "5164d457a96614d989fe75649d18a74935b670bc3397d1136fc8277aee214fcb",
+  "frontend_typecheck": "passed",
+  "frontend_production_build": "passed",
+  "existing_usability_tests_passed": 7,
+  "existing_usability_tests_failed": 0,
+  "ui_check": {
+    "pages": [
+      "homepage",
+      "new chat",
+      "saved chat"
+    ],
+    "examples_per_composer": 2,
+    "fills_and_focuses_input": true,
+    "mobile_width": 320,
+    "overflow": false,
+    "question_posts_when_choosing_examples": 0
+  },
+  "initial_setup_failure": "Temporary local server lacked session secret and returned 500; supplied a fixture-only session secret and reran successfully",
+  "effects": 0
+}

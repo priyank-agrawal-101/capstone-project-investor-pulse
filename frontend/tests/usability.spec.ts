@@ -13,7 +13,7 @@ test("a general question needs no fund selection and submits once on repeated En
   await route.fulfill({status:200,json:data});
  });
  await page.goto("/chat");await expect(page.getByRole("combobox")).toHaveCount(0);
- await page.getByRole("link",{name:"What does exit load mean?"}).click();
+ await page.getByRole("button",{name:"What does exit load mean?",exact:true}).click();
  await expect(page.getByRole("textbox",{name:"Your question"})).toHaveValue(q.text);expect(submits).toBe(0);
  await page.getByRole("textbox",{name:"Your question"}).press("Enter");
  await page.keyboard.press("Enter");

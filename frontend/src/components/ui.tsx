@@ -22,6 +22,7 @@ export function Composer({ initial = "", fundId, hero = false }: { initial?: str
   const [text, setText] = useState(initial);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const input = useRef<HTMLTextAreaElement>(null);
   const attempt = useRef({ fingerprint: "", key: "" });
   const submitting = useRef(false);
   async function submit(event: React.FormEvent) {
@@ -35,7 +36,7 @@ export function Composer({ initial = "", fundId, hero = false }: { initial?: str
       router.push("/chat/" + q.id);
     } catch (error) { setError(error instanceof Error ? error.message : "Try again."); submitting.current=false; setBusy(false); }
   }
-  return <div className={hero ? "hero-composer" : "composer"}><form onSubmit={submit} aria-busy={busy}><label className={hero ? "sr-only" : "composer-label"} htmlFor={hero ? "hero-question" : "question"}>Your question</label><textarea id={hero ? "hero-question" : "question"} aria-describedby={hero ? "hero-question-hint" : "question-hint"} rows={hero ? 2 : 3} maxLength={1500} placeholder="e.g. What does exit load mean?" value={text} onChange={event => setText(event.target.value)} onKeyDown={event => { if (event.key === "Enter" && !event.shiftKey && !event.nativeEvent.isComposing) { event.preventDefault(); event.currentTarget.form?.requestSubmit(); } }} /><button type="submit" disabled={busy || !text.trim()}>{busy ? "Saving…" : "Ask"}<span aria-hidden="true">↗</span></button></form><Alert text={error} /><p className="input-hint" id={hero ? "hero-question-hint" : "question-hint"}>Leave out personal details and verification codes.</p></div>;
+  return <div className={hero ? "hero-composer" : "composer"}><form onSubmit={submit} aria-busy={busy}><label className={hero ? "sr-only" : "composer-label"} htmlFor={hero ? "hero-question" : "question"}>Your question</label><textarea ref={input} id={hero ? "hero-question" : "question"} aria-describedby={hero ? "hero-question-hint" : "question-hint"} rows={hero ? 2 : 3} maxLength={1500} placeholder="e.g. What does exit load mean?" value={text} onChange={event => setText(event.target.value)} onKeyDown={event => { if (event.key === "Enter" && !event.shiftKey && !event.nativeEvent.isComposing) { event.preventDefault(); event.currentTarget.form?.requestSubmit(); } }} /><button type="submit" disabled={busy || !text.trim()}>{busy ? "Saving…" : "Ask"}<span aria-hidden="true">↗</span></button></form><div className="composer-examples" role="group" aria-label="Example questions"><span>Try asking</span>{["What does exit load mean?", "How does UPI AutoPay work?"].map(question => <button type="button" key={question} disabled={busy} onClick={() => { setText(question); setError(""); input.current?.focus(); }}>{question}</button>)}</div><Alert text={error} /><p className="input-hint" id={hero ? "hero-question-hint" : "question-hint"}>Leave out personal details and verification codes.</p></div>;
 }
 export function KnowledgeCard({ item }: { item: Knowledge }) {
   const [open, setOpen] = useState(false);

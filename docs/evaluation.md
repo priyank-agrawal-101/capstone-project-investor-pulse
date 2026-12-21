@@ -470,3 +470,8 @@ The active corpus, 830 feedback records, two approved explainers, one public pul
 ## Exit-load definition routing correction — 21 December 2026
 
 [Regression evidence](../data/evals/p44-20261221-exit-definition-fix/README.md) records 176 passing backend tests. Common definition paraphrases now use the admitted education scope even after a previous fund choice. A real saved-question clarification test recovered without admitted scheme exit-load terms, and retirement still withdrew the answer. Rates, dates, named/unknown schemes and compound requests retain their scope checks. Two test-setup failures and their corrections remain recorded; the Git deployment succeeded and two actual production cases passed: the exact wording through the hero and the same wording with an explicit fund. Both rendered the same official definition, omitted fund clarification and retained the reply after reload. Vercel was Ready and Railway health matched the candidate. No frozen evaluation expectations or source approvals changed.
+
+
+## Question starter UI — 21 December 2026
+
+[UI verification](../data/evals/p44-20261221-question-starters/README.md) records passing frontend typecheck/build, all seven existing usability cases and targeted homepage/new-chat/saved-chat checks at desktop and 320px. Both examples fill and focus the box without submitting; Ask remains explicit. The initial temporary local session-secret configuration failure was corrected with a fixture-only secret. No new model calls or Workspace effects occurred during local checks.

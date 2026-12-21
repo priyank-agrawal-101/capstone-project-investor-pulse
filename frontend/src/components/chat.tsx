@@ -74,7 +74,6 @@ export function Chat({ id }: { id?: string }) {
         <div className="answer-actions"><Link href="/groww-support">Official Groww help ↗</Link></div>
       </> : id ? <p className="saved-status" role="status">{error ? "Your saved question could not be read. Refresh it to try again." : "Reading your saved question…"}</p> : null}
       <div className="chat-composer">{id && <h2>Ask another question</h2>}{contextFund && <div className="fund-context"><span>About {contextFund.title}</span><Link href="/chat">Remove</Link></div>}<Composer key={id || initial} initial={id ? "" : initial} fundId={contextFund?.id}/></div>
-      {!id && <div className="ask-examples"><p>Try a question</p>{["What does exit load mean?", "How does UPI AutoPay work?", "What is the difference between BER and TER?"].map(text=><Link key={text} href={"/chat?question="+encodeURIComponent(text)}>{text}<span aria-hidden="true">↗</span></Link>)}</div>}
       {question && related.length > 0 && <details className="related-learning"><summary>More on this topic</summary>{related.map(item=><KnowledgeCard key={item.id} item={item}/>)}</details>}
       <p className="ask-library"><Link href="/learn">Explore the learning library ↗</Link></p>
     </section>

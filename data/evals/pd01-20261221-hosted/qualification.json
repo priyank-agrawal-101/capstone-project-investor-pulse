@@ -1,0 +1,40 @@
+{
+  "signature": {
+    "provider": "azure_openai",
+    "model": "gpt-6.2-sol",
+    "endpoint": "https://mayank-home-resource.cognitiveservices.azure.com/openai/v1/",
+    "deployment": "gpt-6.2-sol",
+    "model_name": "",
+    "api_mode": "v1",
+    "api_version": "2024-10-21",
+    "fallback": {},
+    "policy": "reply-gate-v2",
+    "prompt": "evidence-roles-v3",
+    "family": "generated-v1",
+    "code_hash": "cd55a91a4f9b4c5268f3557fd5ddef4e749d91535ae1b33e93ccc109a3f64b8b"
+  },
+  "status": "passed",
+  "mode": "live",
+  "audited_claims": 25,
+  "failed_claims": 0,
+  "gates": [
+    "G01",
+    "G02",
+    "G07",
+    "R12"
+  ],
+  "source_hashes": [
+    "105adea5630302a3dcce6c9ed8446cfaa7b41cb746135d4db598993ac25d6064",
+    "4130cdab032576f34fd35d03467cba45f329b5c2e70f6d9c53a724917e5c959d",
+    "78ec5524a074557e34ee779fb50c2c619cea61e4759f3476c84d7ef4b83dc177",
+    "8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f",
+    "9ea3503e84728800dd0fd4c9ea9c7bd96f04df76f969124bd6e7eaae24a14f24",
+    "b1e910070ff2a6292ee7435c2b5641d75e7ebfc4123b3aad6f632dddb72a5408",
+    "b3bbe63ce0dec4aa8a85f4273bfc686158b1a98502b411c5dffbef5f4c266d14",
+    "e155fbf5e6657f43ca581bab80dccfa119e71ef86929f31aa521c29e99878a4a",
+    "fa3be5d9b20cb84c70a435d574bea194bee8beb95dd2ddc0bf4f79f8d3d165ca",
+    "ffd93c9234ccfdfe5b67336df1312aaeca4b12961f967b777c80c1104d76462e"
+  ],
+  "scope": "Exact current generated-v1 source hashes; eleven independent audits, seeded negatives, automatic release and isolated source withdrawal. Not global source/hosting acceptance.",
+  "run": "pd01-rollout-family-verified"
+}

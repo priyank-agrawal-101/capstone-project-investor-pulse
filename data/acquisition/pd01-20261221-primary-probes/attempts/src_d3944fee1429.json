@@ -1,0 +1,21 @@
+{
+  "source": {
+    "source_id": "src_d3944fee1429",
+    "url": "https://www.amfiindia.com/scheme-information",
+    "checked_at": "2026-12-21T09:31:37.949316+00:00",
+    "status": "failed",
+    "error_type": "HTTPError",
+    "http_status": 404,
+    "elapsed_ms": 291,
+    "redirects": [],
+    "kind": "official_catalog",
+    "authority": "AMFI",
+    "role": "discovery",
+    "extractor_version": "p1.acquire.v2",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "pd01-20261221-primary-probes:src_d3944fee1429",
+    "extraction_status": "unavailable"
+  },
+  "record": null
+}

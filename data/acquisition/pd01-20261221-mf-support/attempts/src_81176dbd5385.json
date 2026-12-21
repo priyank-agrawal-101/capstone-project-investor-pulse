@@ -1,0 +1,567 @@
+{
+  "source": {
+    "source_id": "src_81176dbd5385",
+    "url": "https://groww.in/help/mutual-funds",
+    "checked_at": "2026-12-21T09:32:11.654892+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://groww.in/help/mutual-funds",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 115214,
+    "sha256": "462539f4f3f91d8b4874fb46332a29b888e6210338f00962c6e79385767286e1",
+    "elapsed_ms": 311,
+    "redirects": [],
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "support",
+    "extractor_version": "p1.acquire.v2",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "pd01-20261221-mf-support:src_81176dbd5385",
+    "snapshot_path": "data/acquisition/pd01-20261221-mf-support/snapshots/462539f4f3f91d8b4874fb46332a29b888e6210338f00962c6e79385767286e1.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "extraction_status": "answer_unavailable"
+  },
+  "record": {
+    "source_id": "src_81176dbd5385",
+    "url": "https://groww.in/help/mutual-funds",
+    "blocks": [],
+    "reason": "answer_unavailable",
+    "canonical_url": "https://groww.in/help/mutual-funds",
+    "catalog_props": {
+      "hnsLandingData": {
+        "caseDtoList": null,
+        "contactUsWidgetInfoDto": {
+          "call": "+91 9108800604",
+          "chat": "Get an instant reply",
+          "ticket": "support@groww.in"
+        },
+        "homePageInfo": "",
+        "inProgressCases": null,
+        "inProgressTickets": null,
+        "noOfCases": null,
+        "noOfTickets": null,
+        "openTickets": null,
+        "purgedQueryUserResponseDtos": null,
+        "recentCMBQuery": null,
+        "recentQueryMainPageResponseDto": null,
+        "superCategory": [
+          {
+            "categories": [
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreyscaleIcons/FD.png",
+                "categoryName": "MOSTASKEDFAQ",
+                "displayName": "Most Visited FAQs",
+                "displaySubNames": "Most asked questions ",
+                "featureConfigId": "MOSTASKEDFAQ-MOST_ASKED",
+                "isSeoEnable": true,
+                "subCategories": null
+              }
+            ],
+            "description": "Answers to frequently raised queries",
+            "featureConfigId": "MOST_ASKED",
+            "imageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_mostAsked_icon_mds.png",
+            "isSeo": null,
+            "superCategoryId": "MOST_ASKED",
+            "superCategoryName": "Most Asked"
+          },
+          {
+            "categories": [
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_myAccount_cat_KYC_icon_mds.png",
+                "categoryName": "MA_KYC",
+                "displayName": "KYC",
+                "displaySubNames": "Documents | eSign | PAN",
+                "featureConfigId": "MA_KYC-MY_ACCOUNT",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_myAccount_cat_growwAccount_icon_mds.png",
+                "categoryName": "MA_ACCOUNT_DETAILS",
+                "displayName": "Groww Account",
+                "displaySubNames": "Login | Password | Mobile No.",
+                "featureConfigId": "MA_ACCOUNT_DETAILS-MY_ACCOUNT",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_myAccount_cat_bankAccounts_icon_mds.png",
+                "categoryName": "MA_BANK_ACCOUNTS",
+                "displayName": "Bank Accounts",
+                "displaySubNames": "Primary Bank | NEFT | Bank verification",
+                "featureConfigId": "MA_BANK_ACCOUNTS-MY_ACCOUNT",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_myAccount_cat_others_icon_mds.png",
+                "categoryName": "MA_OTHERS",
+                "displayName": "Others",
+                "displaySubNames": "Reports | Login | Aadhaar PAN linking",
+                "featureConfigId": "MA_OTHERS-MY_ACCOUNT",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_loans_cat_loanApplication_icon_mds.png",
+                "categoryName": "NON_INDIVIDUAL_DEMAT_ACCOUNT",
+                "displayName": "Other Demat Accounts",
+                "displaySubNames": "Demat account for HUF, Minor, Corporate & Partnership",
+                "featureConfigId": "NON_INDIVIDUAL_DEMAT_ACCOUNT-MY_ACCOUNT",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_dematAccount_icon_mds.png",
+                "categoryName": "MY_ACCOUNT_NRI_ACCOUNTS",
+                "displayName": "NRI Accounts",
+                "displaySubNames": "NRI Onboarding",
+                "featureConfigId": "MY_ACCOUNT_NRI_ACCOUNTS-MY_ACCOUNT",
+                "isSeoEnable": true,
+                "subCategories": null
+              }
+            ],
+            "description": "KYC - Referral - Bank",
+            "featureConfigId": "MY_ACCOUNT",
+            "imageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_myAccount_icon_mds.png",
+            "isSeo": null,
+            "superCategoryId": "MY_ACCOUNT",
+            "superCategoryName": "My Account"
+          },
+          {
+            "categories": [
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_investments_icon_mds.png",
+                "categoryName": "SX_DASHBOARD",
+                "displayName": "Stocks & Intraday",
+                "displaySubNames": "Holdings | Positions",
+                "featureConfigId": "SX_DASHBOARD-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_futuresOptions_icon_mds.png",
+                "categoryName": "SX_FNO",
+                "displayName": "Futures & Options",
+                "displaySubNames": "High risk markets",
+                "featureConfigId": "SX_FNO-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_IPO_icon_mds.png",
+                "categoryName": "SX_IPO",
+                "displayName": "IPO",
+                "displaySubNames": "Status | Refund | UPI Mandate",
+                "featureConfigId": "SX_IPO-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_reports_icon_mds.png",
+                "categoryName": "SX_REPORTS",
+                "displayName": "Reports",
+                "displaySubNames": "P&L | Trades | Charges",
+                "featureConfigId": "SX_REPORTS-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_margin_icon_mds.png",
+                "categoryName": "SX_MARGIN",
+                "displayName": "Margin",
+                "displaySubNames": "Intraday | Margin | Negative Balance",
+                "featureConfigId": "SX_MARGIN-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_charges_icon_mds.png",
+                "categoryName": "SX_PRICING",
+                "displayName": "Charges",
+                "displaySubNames": "Brokerage | Tax | DP Charges",
+                "featureConfigId": "SX_PRICING-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_dematAccount_icon_mds.png",
+                "categoryName": "SX_DEMAT_ACCOUNT",
+                "displayName": "Demat Account",
+                "displaySubNames": "Demat details | BOID | TPIN",
+                "featureConfigId": "SX_DEMAT_ACCOUNT-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_corporateActions_icon_mds.png",
+                "categoryName": "CORPORATE_ACTION",
+                "displayName": "Corporate Action",
+                "displaySubNames": "Bonus | Split | Dividend | Buyback",
+                "featureConfigId": "CORPORATE_ACTION-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_pledge_icon_mds.png",
+                "categoryName": "PLEDGE",
+                "displayName": "Pledge",
+                "displaySubNames": "Margin | Pledge | Haircut | DPC",
+                "featureConfigId": "PLEDGE-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_SGB_icon_mds.png",
+                "categoryName": "STOCKS_SGB",
+                "displayName": "SGB",
+                "displaySubNames": "SGB Series | Status | Application",
+                "featureConfigId": "STOCKS_SGB-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_IPO_icon_mds.png",
+                "categoryName": "ETF_NFO",
+                "displayName": "ETF NFO",
+                "displaySubNames": "About | Orders | Charges",
+                "featureConfigId": "ETF_NFO-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_others_icon_mds.png",
+                "categoryName": "SX_FAQ",
+                "displayName": "Others",
+                "displaySubNames": "ETF | Demat Transfer",
+                "featureConfigId": "SX_FAQ-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_myOrders_icon_mds.png",
+                "categoryName": "STOCKS_COMMODITIES",
+                "displayName": "Commodities",
+                "displaySubNames": "Crude Oil - Gold - Futures & Options",
+                "featureConfigId": "STOCKS_COMMODITIES-STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              }
+            ],
+            "description": "Orders - IPO - Holdings - Demat - Charges",
+            "featureConfigId": "STOCKS",
+            "imageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_icon_mds.png",
+            "isSeo": null,
+            "superCategoryId": "STOCKS",
+            "superCategoryName": "Stocks, F&O, IPO & MTF"
+          },
+          {
+            "categories": [
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_payments_cat_withdrawal_icon_mds.png",
+                "categoryName": "WITHDRAWAL",
+                "displayName": "Withdrawal",
+                "displaySubNames": "All about withdrawals from GB",
+                "featureConfigId": "WITHDRAWAL-PAYMENTS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_payments_cat_growwBalance_icon_mds.png",
+                "categoryName": "GROWW_BALANCE",
+                "displayName": "Groww Balance",
+                "displaySubNames": "Balances | Transactions",
+                "featureConfigId": "GROWW_BALANCE-PAYMENTS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/Groww%20balance%20(2).png",
+                "categoryName": "GROWW_UPI",
+                "displayName": "Groww Pay",
+                "displaySubNames": "General doubts | Transactions ",
+                "featureConfigId": "GROWW_UPI-PAYMENTS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_payments_cat_charges_icon_mds.png",
+                "categoryName": "PAYMENTS_CHARGES",
+                "displayName": "Charges",
+                "displaySubNames": "Brokerage | Regulatory Charges | DP Charges",
+                "featureConfigId": "PAYMENTS_CHARGES-PAYMENTS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_payments_cat_deposit_icon_mds.png",
+                "categoryName": "DEPOSIT",
+                "displayName": "Deposit",
+                "displaySubNames": "Netbanking | UPI | Other payment methods",
+                "featureConfigId": "DEPOSIT-PAYMENTS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_payments_cat_mandatesAutopay_icon_mds.png",
+                "categoryName": "MANDATES_AUTOPAY",
+                "displayName": "Mandates & Autopay",
+                "displaySubNames": "Autopay | Mandates | OTM",
+                "featureConfigId": "MANDATES_AUTOPAY-PAYMENTS",
+                "isSeoEnable": true,
+                "subCategories": null
+              }
+            ],
+            "description": "Groww Balance - Withdrawals - Groww Pay",
+            "featureConfigId": "PAYMENTS",
+            "imageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_payments_icon_mds.png",
+            "isSeo": null,
+            "superCategoryId": "PAYMENTS",
+            "superCategoryName": "Payments & Withdrawals"
+          },
+          {
+            "categories": [
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_mf_cat_mySIPs_icon_mds.png",
+                "categoryName": "MF_SIP",
+                "displayName": "My SIPs",
+                "displaySubNames": "Common SIP Issues",
+                "featureConfigId": "MF_SIP-MUTUAL_FUNDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_mf_cat_myInvestments_icon_mds.png",
+                "categoryName": "MF_DASHBOARD",
+                "displayName": "My Investments",
+                "displaySubNames": "Dashboard | NAV",
+                "featureConfigId": "MF_DASHBOARD-MUTUAL_FUNDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_mf_cat_autopay_icon_mds.png",
+                "categoryName": "MF_AUTOPAY",
+                "displayName": "AutoPay",
+                "displaySubNames": "Mandate | Missed SIPs",
+                "featureConfigId": "MF_AUTOPAY-MUTUAL_FUNDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_mf_cat_switchToDirect_icon_mds.png",
+                "categoryName": "SWITCH_TO_DIRECT",
+                "displayName": "Switch to Direct",
+                "displaySubNames": "Regular to Direct",
+                "featureConfigId": "SWITCH_TO_DIRECT-MUTUAL_FUNDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_mf_cat_importFunds_icon_mds.png",
+                "categoryName": "MF_TRACK_AND_SWITCH",
+                "displayName": "Import Funds",
+                "displaySubNames": "External Funds",
+                "featureConfigId": "MF_TRACK_AND_SWITCH-MUTUAL_FUNDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_mf_cat_others_icon_mds.png",
+                "categoryName": "MF_OTHERS",
+                "displayName": "Others",
+                "displaySubNames": "NFO | SmartSave | Tax",
+                "featureConfigId": "MF_OTHERS-MUTUAL_FUNDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              }
+            ],
+            "description": "Orders - SIP - AutoPay - External Funds",
+            "featureConfigId": "MUTUAL_FUNDS",
+            "imageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_mf_icon_mds.png",
+            "isSeo": null,
+            "superCategoryId": "MUTUAL_FUNDS",
+            "superCategoryName": "Mutual Funds"
+          },
+          {
+            "categories": [
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_fd_cat_aboutFDs_icon_mds.png",
+                "categoryName": "DP_FD_ABOUT",
+                "displayName": "About FDs",
+                "displaySubNames": "Getting Started | Eligibility",
+                "featureConfigId": "DP_FD_ABOUT-FDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreyscaleIcons/fd/Taxation.png",
+                "categoryName": "DP_FD_TAXATION",
+                "displayName": "Taxation",
+                "displaySubNames": "Form 15G 15H",
+                "featureConfigId": "DP_FD_TAXATION-FDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreyscaleIcons/fd/Withdrawal.png",
+                "categoryName": "DP_FD_WITHDRAW",
+                "displayName": "Withdrawal",
+                "displaySubNames": "Withdraw | Maturity",
+                "featureConfigId": "DP_FD_WITHDRAW-FDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_fd_cat_howTo_icon_mds.png",
+                "categoryName": "DP_FD_HOW_TO",
+                "displayName": "How To",
+                "displaySubNames": "How to Invest | Track KYC",
+                "featureConfigId": "DP_FD_HOW_TO-FDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              }
+            ],
+            "description": "About - Orders - Taxation - Withdrawal",
+            "featureConfigId": "FDS",
+            "imageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_fd_icon_mds.png",
+            "isSeo": null,
+            "superCategoryId": "FDS",
+            "superCategoryName": "FDs"
+          },
+          {
+            "categories": [
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreyscaleIcons/usstocks/AboutUSStocks.png",
+                "categoryName": "US_STOCKS_INVESTING",
+                "displayName": "Trading & Investing",
+                "displaySubNames": "Orders - Instruments - Market Data",
+                "featureConfigId": "US_STOCKS_INVESTING-US_STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreyscaleIcons/usstocks/MyUSStocksAccount.png",
+                "categoryName": "MY_US_STOCKS_ACCOUNT",
+                "displayName": "My Account",
+                "displaySubNames": "US stocks account",
+                "featureConfigId": "MY_US_STOCKS_ACCOUNT-US_STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreyscaleIcons/usstocks/FundingUSDBalance.png",
+                "categoryName": "FUNDING_USD_BALANCE",
+                "displayName": "Adding Dollars",
+                "displaySubNames": "Supported banks - Payments TAT",
+                "featureConfigId": "FUNDING_USD_BALANCE-US_STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreyscaleIcons/usstocks/ChargesTaxes.png",
+                "categoryName": "CHARGES_AND_TAXES",
+                "displayName": "Reports & Tax Filing",
+                "displaySubNames": "Order charges - Payment charges",
+                "featureConfigId": "CHARGES_AND_TAXES-US_STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_myAccount_cat_growwAccount_icon_mds.png",
+                "categoryName": "US_STOCKS_WITHDRAWAL",
+                "displayName": "Withdrawal",
+                "displaySubNames": "Redeeming dollars back to US",
+                "featureConfigId": "US_STOCKS_WITHDRAWAL-US_STOCKS",
+                "isSeoEnable": true,
+                "subCategories": null
+              }
+            ],
+            "description": "About - Getting Started - Withdrawal",
+            "featureConfigId": "US_STOCKS",
+            "imageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_usStocks_icon_mds.png",
+            "isSeo": null,
+            "superCategoryId": "US_STOCKS",
+            "superCategoryName": "US Stocks"
+          },
+          {
+            "categories": [
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_loans_cat_gettingStarted_icon_mds.png",
+                "categoryName": "BONDS_GETTING_STARTED",
+                "displayName": "Getting Started",
+                "displaySubNames": "Loan | Amount | Interest",
+                "featureConfigId": "BONDS_GETTING_STARTED-BONDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/Groww%20balance%20(2).png",
+                "categoryName": "MINIMUM_INVESTMENT",
+                "displayName": "Minimum investment",
+                "displaySubNames": "Minimum investment",
+                "featureConfigId": "MINIMUM_INVESTMENT-BONDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_payments_cat_withdrawal_icon_mds.png",
+                "categoryName": "PAYMENTS_UPI",
+                "displayName": "Payments & UPI",
+                "displaySubNames": "Payments & UPI",
+                "featureConfigId": "PAYMENTS_UPI-BONDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreyscaleIcons/usstocks/Insurance.png",
+                "categoryName": "APP_SAFETY_TRUST",
+                "displayName": "App safety & trust",
+                "displaySubNames": "App safety & trust",
+                "featureConfigId": "APP_SAFETY_TRUST-BONDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_loans_cat_repayment_icon_mds.png",
+                "categoryName": "RETURNS_OPERATIONS",
+                "displayName": "Returns & operations",
+                "displaySubNames": "Returns & operations",
+                "featureConfigId": "RETURNS_OPERATIONS-BONDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_IPO_icon_mds.png",
+                "categoryName": "BOND_IPO",
+                "displayName": "Bond IPO",
+                "displaySubNames": "Bond IPO",
+                "featureConfigId": "BOND_IPO-BONDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              },
+              {
+                "categoryImageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_charges_icon_mds.png",
+                "categoryName": "FEES",
+                "displayName": "Fees",
+                "displaySubNames": "Fees",
+                "featureConfigId": "FEES-BONDS",
+                "isSeoEnable": true,
+                "subCategories": null
+              }
+            ],
+            "description": "Bonds",
+            "featureConfigId": "BONDS",
+            "imageUrl": "https://storage.googleapis.com/groww-static-content/img/helpsupport/GreenIcons/superCat_stocks_cat_others_icon_mds.png",
+            "isSeo": null,
+            "superCategoryId": "BONDS",
+            "superCategoryName": "Bonds"
+          }
+        ]
+      },
+      "isUserLoggedIn": false
+    }
+  }
+}

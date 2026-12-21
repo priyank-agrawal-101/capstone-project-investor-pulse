@@ -1,0 +1,25 @@
+[
+  {
+    "scheme_id": "groww-liquid-fund-direct-growth",
+    "amc": "Groww",
+    "scheme_code": "119135",
+    "isin": "INF666M01451",
+    "plan": "Direct",
+    "option": "Growth",
+    "name": "Groww Liquid Fund Direct Growth",
+    "aliases": [
+      "Groww Liquid Fund Direct Growth"
+    ],
+    "urls": [
+      "https://groww.in/mutual-funds/groww-liquid-fund-direct-growth",
+      "https://growwmf.in/mutual-funds/groww-liquid-fund-direct-growth",
+      "https://www.growwmf.in/mutual-funds/groww-liquid-fund-direct-growth"
+    ],
+    "proof_source_ids": [
+      "src_a6f3f0f9591d",
+      "src_f50b8886b014"
+    ],
+    "verification": "unique_code_isin_plan",
+    "admission": "pending"
+  }
+]

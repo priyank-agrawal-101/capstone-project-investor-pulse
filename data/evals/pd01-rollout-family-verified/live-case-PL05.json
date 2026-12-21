@@ -1,0 +1,263 @@
+{
+  "id": "PL05",
+  "question_id": "c542164d-9951-4315-bbd6-829efa9b158f",
+  "question": "Briefly summarize the charges for setting up a UPI AutoPay mandate.",
+  "family": null,
+  "passed": false,
+  "evidence_match": false,
+  "status": "needs_review",
+  "outcome": "supported",
+  "elapsed_ms": 6770.531582995318,
+  "reply": null,
+  "artifact": {
+    "outcome": "supported",
+    "evidence": [
+      {
+        "id": "pd01-1065de4b3d32419a08b3b77f",
+        "role": "support",
+        "source": {
+          "id": "pd01-1065de4b3d32419a08b3b77f",
+          "url": "https://groww.in/help/payments-&-withdrawals/discoverable/are-there-any-charges-for-setting-up-a-upi-autopay-mandate--25",
+          "date": "2026-12-21",
+          "checked_at": "2026-12-21T09:35:23.970208+00:00",
+          "text": "Setting up a UPI AutoPay mandate on the Groww app is free. Here's what you need to know:\n1. A small amount of \u20b91 is deducted during the setup, but don't worry, it will be refunded by the Indian Clearing Corporation (Bombay Stock Exchange) within 3-5 business days.\n2. If your SIP payment fails due to insufficient balance in your account, there won't be any penalty or charges.\nIn short, you won't incur any charges during the setup or in the future for using the UPI AutoPay mandate on Groww.",
+          "date_basis": "snapshot",
+          "snapshot_id": "pd01-snapshot-b1e910070ff2a6292ee7435c",
+          "content_hash": "b1e910070ff2a6292ee7435c2b5641d75e7ebfc4123b3aad6f632dddb72a5408",
+          "location": {
+            "format": "html",
+            "section": 1,
+            "anchor": null
+          },
+          "unit": null,
+          "conditions": null
+        },
+        "scheme_id": null,
+        "scheme_ids": [],
+        "field": null,
+        "value": null,
+        "unit": null,
+        "basis": null,
+        "conditions": null,
+        "topic_tags": [
+          "SIP/AutoPay"
+        ],
+        "text": "Setting up a UPI AutoPay mandate on the Groww app is free. Here's what you need to know:\n1. A small amount of \u20b91 is deducted during the setup, but don't worry, it will be refunded by the Indian Clearing Corporation (Bombay Stock Exchange) within 3-5 business days.\n2. If your SIP payment fails due to insufficient balance in your account, there won't be any penalty or charges.\nIn short, you won't incur any charges during the setup or in the future for using the UPI AutoPay mandate on Groww.",
+        "excerpt_id": null
+      }
+    ],
+    "traces": [
+      {
+        "tool": "get_approved_explainer",
+        "attempt_id": "f2cdbb65-6df6-4834-a19f-e81f9cff0460",
+        "filters": {
+          "canonical_key": "support:briefly summarize the charges for setting up a upi autopay mandate",
+          "corpus_version": "corpus-57885a1728ecdcf308bd3e04f7f2f4413bae9217b388bf00ff0505b113bea0f2",
+          "policy_version": "reply-gate-v2"
+        },
+        "evidence_ids": [],
+        "searched_source_ids": [],
+        "gaps": [
+          "no_approved_excerpt"
+        ],
+        "outcome": "miss",
+        "elapsed_ms": 2.3359580081887543
+      },
+      {
+        "tool": "search_official_passages",
+        "attempt_id": "d29b69ed-c55d-42c5-9f73-1eba97ba17fe",
+        "filters": {
+          "topic": "SIP/AutoPay",
+          "scheme_id": null,
+          "corpus_version": "corpus-57885a1728ecdcf308bd3e04f7f2f4413bae9217b388bf00ff0505b113bea0f2",
+          "role": "support",
+          "limit": 2,
+          "query_hash": "8da15d0b98b91a97c7ff2dc704b2b6939a8a84777032c642807ff43949c71429"
+        },
+        "evidence_ids": [
+          "p3-autopay-definition-2a19ca6a4accccf5814eec38",
+          "pd01-1065de4b3d32419a08b3b77f"
+        ],
+        "searched_source_ids": [
+          "pd01-snapshot-0b9b624851f8ac4045ec3695",
+          "pd01-snapshot-105adea5630302a3dcce6c9e",
+          "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+          "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+          "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+          "pd01-snapshot-b1e910070ff2a6292ee7435c",
+          "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+          "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+          "snapshot_eb919dfc84d164d988e43547",
+          "snapshot_f33e028c038e3b67cdf4658d"
+        ],
+        "gaps": [],
+        "outcome": "hit",
+        "elapsed_ms": 16.182541992748156
+      }
+    ],
+    "dependencies": [],
+    "candidate": {
+      "attempt_id": "1add41e8-3313-470a-b4d0-9c4d305e1a82",
+      "claims": [
+        {
+          "id": "c1",
+          "text": "According to Groww\u2019s 2026-12-21 information, setting up and using a UPI AutoPay mandate on the Groww app is free.",
+          "evidence_ids": [
+            "pd01-1065de4b3d32419a08b3b77f"
+          ]
+        },
+        {
+          "id": "c2",
+          "text": "During setup, \u20b91 is deducted and refunded by the Indian Clearing Corporation (Bombay Stock Exchange) within 3\u20135 business days.",
+          "evidence_ids": [
+            "pd01-1065de4b3d32419a08b3b77f"
+          ]
+        },
+        {
+          "id": "c3",
+          "text": "There is no penalty or charge if a SIP payment fails because of insufficient funds in your account.",
+          "evidence_ids": [
+            "pd01-1065de4b3d32419a08b3b77f"
+          ]
+        }
+      ]
+    },
+    "family": "generated-v1",
+    "verifier": "ai_review",
+    "review": {
+      "attempt_id": "1add41e8-3313-470a-b4d0-9c4d305e1a82",
+      "supported_claim_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "unsupported_claim_ids": [],
+      "issues": []
+    },
+    "unresolved_scopes": [],
+    "reason": "complete_applicable_passage"
+  },
+  "traces": [
+    {
+      "intent": "support",
+      "scheme_id": null,
+      "fields": [],
+      "topic": "SIP/AutoPay",
+      "procedure": "briefly summarize the charges for setting up a upi autopay mandate",
+      "reason": "supported_topic_scope"
+    },
+    {
+      "evidence_ids": [
+        "pd01-1065de4b3d32419a08b3b77f"
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "f2cdbb65-6df6-4834-a19f-e81f9cff0460",
+          "filters": {
+            "canonical_key": "support:briefly summarize the charges for setting up a upi autopay mandate",
+            "corpus_version": "corpus-57885a1728ecdcf308bd3e04f7f2f4413bae9217b388bf00ff0505b113bea0f2",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 2.3359580081887543
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "d29b69ed-c55d-42c5-9f73-1eba97ba17fe",
+          "filters": {
+            "topic": "SIP/AutoPay",
+            "scheme_id": null,
+            "corpus_version": "corpus-57885a1728ecdcf308bd3e04f7f2f4413bae9217b388bf00ff0505b113bea0f2",
+            "role": "support",
+            "limit": 2,
+            "query_hash": "8da15d0b98b91a97c7ff2dc704b2b6939a8a84777032c642807ff43949c71429"
+          },
+          "evidence_ids": [
+            "p3-autopay-definition-2a19ca6a4accccf5814eec38",
+            "pd01-1065de4b3d32419a08b3b77f"
+          ],
+          "searched_source_ids": [
+            "pd01-snapshot-0b9b624851f8ac4045ec3695",
+            "pd01-snapshot-105adea5630302a3dcce6c9e",
+            "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+            "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+            "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+            "pd01-snapshot-b1e910070ff2a6292ee7435c",
+            "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+            "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+            "snapshot_eb919dfc84d164d988e43547",
+            "snapshot_f33e028c038e3b67cdf4658d"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 16.182541992748156
+        }
+      ],
+      "outcome": "supported",
+      "family": "generated-v1",
+      "unresolved_scopes": [],
+      "reason": "complete_applicable_passage"
+    }
+  ],
+  "usage": {
+    "calls": 4,
+    "tools": 2,
+    "context": 744,
+    "repairs": 0,
+    "steps": 4,
+    "passages": 2,
+    "active_seconds": 8.382727749994956
+  },
+  "stopped": [],
+  "provider_attempts": [
+    {
+      "stage": "azure_openai:gpt-6.2-sol:plan",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 305
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:generate",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 701
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:review",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 702
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:audit",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 755
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "claims": 3,
+    "seeded_negative_caught": true,
+    "findings": {
+      "attempt_id": "1add41e8-3313-470a-b4d0-9c4d305e1a82",
+      "supported_claim_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "unsupported_claim_ids": [
+        "seeded_negative"
+      ],
+      "issues": [
+        "unsupported_claim"
+      ]
+    }
+  }
+}

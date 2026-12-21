@@ -6,16 +6,17 @@ from .corpus import normal
 from .domain import DomainError
 from .evidence import EvidenceTools
 from .execution import Budget
-from .privacy import OUT_OF_SCOPE, procedure_excerpt, safe_input, sensitive, validate_evidence_reply
+from .privacy import OUT_OF_SCOPE, policy_limited_input, procedure_excerpt, safe_input, sensitive, validate_evidence_reply
 from .provider import ModelGateway
 from .rag_models import (Candidate, Claim, EvidencePlan, ExplainerRequest, FactRequest, PassageRequest,
                          RagRequest, RagResult, ReviewFindings, RouteDecision, Selection)
 from .store import digest
 
 POLICY='reply-gate-v2'
-PROMPT='evidence-roles-v1'
+PROMPT='evidence-roles-v3'
 
 from .support_scopes import support_scope
+from .retrieval_terms import search_tokens
 
 
 def canonical_key(text,scheme=None,fields=None):
@@ -29,14 +30,21 @@ class Orchestrator:
 
     def route(self,text,selected,version,budget: Budget) -> RouteDecision:
         safe_input(text)
-        if OUT_OF_SCOPE.search(text):return RouteDecision(intent='policy_limited',reason='unsupported_decision_or_account_scope')
+        if policy_limited_input(text):return RouteDecision(intent='policy_limited',reason='unsupported_decision_or_account_scope')
         query=normal(text)
         if re.search(r'\b(regular|idcw|dividend)\b',query):return RouteDecision(intent='policy_limited',reason='unsupported_plan')
+        if re.search(r'\binstant withdraw', query):
+            return RouteDecision(intent='clarification',reason='withdrawal_product_required')
+        if re.search(r'\b(?:deposit|trading balance|stocks|f o)\b', query):
+            return RouteDecision(intent='policy_limited',reason='trading_source_outside_mutual_fund_scope')
+        if re.search(r'\b(?:19|20)\d{2}\b',query) and not re.search(r'\bnav|\bber|\bter|expense|exit load|minimum|lock in',query):
+            return RouteDecision(intent='unsupported',reason='requested_date_needs_evidence')
         evidence,identities,_,titles=self.tools.view(version)
         fields=[]
         patterns={'nav':r'\b(nav|net asset value)\b','ber':r'\b(ber|base expense)\b','ter':r'\b(ter|total expense)\b',
-                  'exit_load':r'\bexit load\b','lock_in':r'\block in\b','minimum_sip':r'minimum sip','minimum_lumpsum':r'minimum (?:lump sum|lumpsum)',
-                  'sip_allowed':r'(?:is|are) sips? (?:allowed|available)','lumpsum_allowed':r'(?:is|are) lump ?sum (?:allowed|available)'}
+                  'exit_load':r'\bexit load\b','lock_in':r'\block in\b','minimum_sip':r'\bminimum (?:monthly )?sip\b|\b(?:smallest|minimum).*\bsip (?:amount|investment)\b',
+                  'minimum_lumpsum':r'\bminimum (?:lump sum|lumpsum|one time)|\bsmallest lump sum',
+                  'sip_allowed':r'(?:is|are) sips? (?:allowed|available)|\bsip availability\b','lumpsum_allowed':r'(?:is|are) lump ?sum (?:allowed|available)|\blump sum availability\b'}
         for field,pattern in patterns.items():
             if re.search(pattern,query):fields.append(field)
         if re.search(r'expense (?:ratio|figure)',query) and not set(fields)&{'ber','ter'}:fields.extend(['ber','ter'])
@@ -49,15 +57,19 @@ class Orchestrator:
         if fields == ['exit_load'] and concept:
             return RouteDecision(intent='support',topic='MF expenses',procedure='What is exit load?',reason='fund_concept_scope')
         matches=[]
+        match_query=normal(re.sub(r'\band\b',' ',query))
         for id,identity in identities.items():
             aliases=[identity['name'],*identity.get('aliases',[])]
             for alias in aliases:
                 alias=normal(re.sub(r'\b(Direct|Plan|Growth|Fund)\b','',alias,flags=re.I))
-                if alias and re.search(r'(?<!\w)'+re.escape(alias)+r'(?!\w)',query):matches.append(id);break
+                alias=normal(re.sub(r'\band\b',' ',alias))
+                if alias and re.search(r'(?<!\w)'+re.escape(alias)+r'(?!\w)',match_query):matches.append(id);break
         if selected and selected not in identities:return RouteDecision(intent='clarification',reason='unverified_selected_scheme')
         if len(matches)>1:return RouteDecision(intent='clarification',reason='multiple_schemes')
         if selected and matches and selected!=matches[0]:return RouteDecision(intent='clarification',reason='selected_scheme_differs')
         scheme=matches[0] if matches else selected
+        if scheme and re.search(r'\binstant access|\biaf\b',query):
+            return RouteDecision(intent='support',scheme_id=scheme,topic='instant_access',procedure=query,reason='scheme_facility_scope')
         if scheme and re.search(r'redemption charges|(?:charge|fee).*\b(?:day|days)\b',query) and not fields:fields=['exit_load']
         if fields:
             if not scheme and set(fields) <= {'ber','ter'} and re.search(r'why|difference|separately|charged|reflected',query):
@@ -67,8 +79,8 @@ class Orchestrator:
             return RouteDecision(intent='fund_facts',scheme_id=scheme,fields=fields,reason='verified_exact_fields')
         exact=next((e for e in evidence if e.role in {'support','education'} and normal(titles.get(e.id,''))==query),None)
         topic=exact.topic_tags[0] if exact and exact.topic_tags else None
-        mapping=[('SIP/AutoPay',r'sip|autopay|mandate'),('KYC',r'kyc|know your customer'),('MF redemption',r'redeem|redemption|withdraw'),
-                 ('MF payments',r'pay|payment|deposit'),('statements/CAS',r'statement|cas|report'),('login/security',r'log in|login|logged out|security')]
+        mapping=[('statements/CAS',r'statement|\bcas\b|report'),('SIP/AutoPay',r'\bsips?\b|autopay|auto pay|mandate'),('KYC',r'kyc|know your customer'),('MF redemption',r'redeem|redemption|withdraw|payout'),
+                 ('MF payments',r'pay|payment'),('login/security',r'log in|login|log(?:ging|ged)?(?: me)? out|logout|security')]
         if not topic:topic=next((name for name,pattern in mapping if re.search(pattern,query)),None)
         if topic:return RouteDecision(intent='support',scheme_id=scheme,topic=topic,procedure=query,reason='supported_topic_scope')
         if self.gateway.enabled:
@@ -91,17 +103,25 @@ class RagService:
         if re.search(r'how long|duration|how soon',query) and not re.search(r'\d+.*(?:days?|minutes?|hours?|weeks?)',body):return False
         if re.search(r'\bwhen\b',query) and not re.search(r'due date|\d+.*(?:days?|minutes?|hours?)',body):return False
         if normal(title)==query:return True
+        question_words=set(search_tokens(query));body_words=set(search_tokens(body))
+        for action in ('fee','cancel','change','maintenance','reverify','thumb','logout','upi','penalty'):
+            if action in question_words and action not in body_words:return False
+        procedure='cancel' in question_words or bool(re.search(r'\bhow (?:can i |do i |to )?(?:set up|setup|create|start)\b',query))
+        if re.search(r'\bhow\b',query) and procedure and 'fee' not in question_words and not re.search(r'\bclick|select|navigate|open|go to|enter|confirm\b',body):return False
         actions=[(r'cancel|stop|terminate',r'cancel|stop|terminate'),(r'change|modify|update',r'change|modify|update'),
                  (r'set up|setup|create|start',r'set up|setting up|setup|create|start'),(r'fee|charge|cost',r'fee|charge|cost|free'),
                  (r'limit|maximum',r'limit|maximum'),(r'holiday|weekend',r'holiday|weekend'),(r'pending|failed',r'pending|failed')]
         for ask,required in actions:
-            if re.search(ask,query) and not re.search(required,body):return False
+            if re.search(ask,' '.join(search_tokens(query))) and not re.search(required,' '.join(search_tokens(body))):return False
         for specificity in ('cancel','date','amount','limit','holiday','refund','penalty','weekly','bank','statement'):
-            if re.search(r'\b'+specificity+r'\b',query) and not re.search(r'\b'+specificity+r'\b',body):return False
+            if specificity in question_words and specificity not in body_words:return False
         numbers=set(re.findall(r'\b\d+\b',query))
         if numbers-set(re.findall(r'\b\d+\b',body)):return False
-        terms=set(query.split())-{'what','is','the','a','an','how','can','i','do','does','on','in','for','of','to','and','please','explain','summarize','briefly','it','work','works','payments','payment','set','up'}
-        return bool(terms) and len(terms&set(body.split()))/len(terms)>=.65
+        requested_periods=set(re.findall(r'\b(\d+)\s+(?:working |business )?(days?|months?|years?)\b',query))
+        if requested_periods-set(re.findall(r'\b(\d+)\s+(?:working |business )?(days?|months?|years?)\b',body)):return False
+        terms=question_words-{'what','is','the','a','an','how','can','i','do','does','on','in','for','of','to','and','please','explain','summarize','briefly','it','work','works','payment','setup',
+                             'my','your','am','being','be','will','where','which','why','at','from','with','me','asked','again','much','this','that','keeps','keep','try','very','often','get','getting','mutual','fund','units','initial','account','possible'}
+        return bool(terms) and len(terms&body_words)/len(terms)>=.65
 
     def select(self,request: RagRequest) -> Selection:
         route=request.route
@@ -118,6 +138,26 @@ class RagService:
         if reuse.evidence:return Selection(outcome='supported',evidence_ids=[e.id for e in reuse.evidence],traces=traces,family='approved-reuse-v1',reason='current_approved_excerpt')
         if route.intent=='fund_facts':
             result=self.tools.lookup_fund_facts(FactRequest(scheme_id=route.scheme_id,fields=route.fields,corpus_version=request.corpus_version));traces.append(result.trace)
+            # Exact reviewed terms preserve units, multiples and all conditions.
+            # They never substitute for another requested field or an unknown date.
+            missing=[field for field in route.fields if field not in {e.field for e in result.evidence}]
+            if missing:
+                items,*_=self.tools.view(request.corpus_version)
+                _,_,_,titles=self.tools.view(request.corpus_version)
+                for field in missing:
+                    if not any(e.role=='scheme_terms' and route.scheme_id in e.scheme_ids and field in e.topic_tags for e in items):continue
+                    terms=self.tools.search_official_passages(PassageRequest(topic=field,query=request.text,
+                        scheme_id=route.scheme_id,corpus_version=request.corpus_version,role='scheme_terms'))
+                    traces.append(terms.trace)
+                    complete=[e for e in terms.evidence if isinstance(e.conditions,dict) and e.conditions.get('complete_excerpt')
+                              and self.sufficient(request.text,e,titles.get(e.id,''))]
+                    if complete:
+                        unresolved=[f for f in route.fields if f not in complete[0].topic_tags]
+                        family='generated-v1' if generated or len(procedure_excerpt(complete[0].text))>700 else 'excerpt-v2'
+                        return Selection(outcome='partial' if unresolved else 'supported',traces=traces,evidence_ids=[complete[0].id],
+                            family=family,unresolved_scopes=unresolved,reason='complete_reviewed_scheme_terms')
+                    if any(isinstance(e.conditions,dict) and e.conditions.get('complete_excerpt') for e in terms.evidence):
+                        return Selection(outcome='evidence_gap',traces=traces,unresolved_scopes=route.fields,reason='requested_condition_not_admitted')
             if 'exit_load' in route.fields and (not result.evidence or re.search(r'\b(day|days|amount|calculate)\b',normal(request.text)) or len(route.fields)>1):
                 items,*_=self.tools.view(request.corpus_version)
                 topics=sorted({tag for e in items if e.role=='scheme_terms' and route.scheme_id in e.scheme_ids for tag in e.topic_tags if 'exit' in tag.lower() or 'charge' in tag.lower()})
@@ -141,7 +181,7 @@ class RagService:
             included=[e for e in evidence if e.source.url==url]
             unresolved=[field for field in route.fields if field not in {e.field for e in included}]
             return Selection(outcome='partial' if unresolved else 'supported',traces=traces,evidence_ids=[e.id for e in included],family='typed-v2',unresolved_scopes=unresolved,reason='typed_evidence_selected')
-        role = 'education' if route.topic == 'MF expenses' else 'support'
+        role = 'scheme_terms' if route.topic=='instant_access' and route.scheme_id else 'education' if route.topic == 'MF expenses' else 'support'
         plan=EvidencePlan(tool='search_official_passages',topic=route.topic,query=request.text,role=role)
         if self.gateway.enabled and generated:
             proposed=self.gateway.structured('plan',{'question':request.text,'topic':route.topic,'allowed_tools':['search_official_passages'],'role':role},EvidencePlan,self.budget)
@@ -153,10 +193,10 @@ class RagService:
             if fingerprint in seen:break
             seen.add(fingerprint)
             result=self.tools.search_official_passages(PassageRequest(topic=plan.topic,query=plan.query or request.text,scheme_id=route.scheme_id,
-                corpus_version=request.corpus_version,role=plan.role));traces.append(result.trace)
+                corpus_version=request.corpus_version,role=plan.role,limit=2 if attempt==0 else 1));traces.append(result.trace)
             eligible=[e for e in result.evidence if self.sufficient(request.text,e,titles.get(e.id,''))]
             if eligible:
-                family='generated-v1' if generated else 'excerpt-v2'
+                family='generated-v1' if generated or len(procedure_excerpt(eligible[0].text))>700 else 'excerpt-v2'
                 return Selection(outcome='supported',evidence_ids=[eligible[0].id],traces=traces,family=family,reason='complete_applicable_passage')
             # A materially different deterministic query seeks the missing action, within the same scope.
             replacements={'setup':'setting up','create':'setting up','stop':'cancel terminate','modify':'change update','charges':'fees cost'}
@@ -247,7 +287,8 @@ class RagService:
                     dependencies=[Source.model_validate(s) for s in json.loads(row['data'])['sources']]
             return RagResult(**common,evidence=evidence,dependencies=dependencies,candidate=candidate,verifier='approved_excerpt' if selection.family=='approved-reuse-v1' else 'complete_excerpt')
         if not self.gateway.enabled:return RagResult(outcome='service_failure',evidence=evidence,traces=selection.traces,family=selection.family,reason='provider_disabled')
-        payload={'question':request.text,'evidence':[{'id':e.id,'text':e.text,'date':e.source.date,'scope':e.scheme_id} for e in evidence]}
+        payload={'question':request.text,'evidence':[{'id':e.id,'text':e.text,'date':e.source.date,'scope':e.scheme_id} for e in evidence],
+                 'instruction':'Return at most three claims, each one plain-text sentence; the entire reply must be at most three sentences and 700 characters. Preserve every applicable condition, numeric unit and source scope; use the supplied source date rather than claiming current freshness. Do not give calculation instructions; describe any sourced holding-day basis without an imperative.'}
         seen=set();candidate=None;review=None
         for attempt in range(2):
             if self.budget.used()['calls']+2>self.budget.limits.model_calls:raise DomainError('BUDGET_EXHAUSTED','Generation must preserve allowance for independent review.')

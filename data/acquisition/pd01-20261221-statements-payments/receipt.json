@@ -1,0 +1,20 @@
+{
+  "schema_version": "p1.acquisition.v1",
+  "name": "pd01-20261221-statements-payments",
+  "created_at": "2026-12-21T09:35:27.864112+00:00",
+  "extractor_version": "p1.acquire.v2",
+  "sources": 6,
+  "captured": 6,
+  "network_requests": 6,
+  "records": 6,
+  "model_calls": 0,
+  "external_writes": 0,
+  "admitted": 0,
+  "extractor_hashes": {
+    "research_acquisition.py": "2a2690406fbfdc0bd238054126ae6ebdf831cc0bf9722242bb55307fa8a9a24a",
+    "research_review.py": "5811fd66caaa2422a5c0539667ddedd1fc88e6b54bdbf2ed9142658d716a82af",
+    "research_data.py": "4c0d0d885e27d4a12875bb7d79c486517a48795f2c2f42fa04a9413619377b3d",
+    "research_acquire_p1.py": "9d5152c0bfb9a86fcd6aa04b21f102c097e528d9e66ffa84149d43ed20aa5881"
+  },
+  "snapshot_scope": "Official responses are private/backend preparation assets, never active financial evidence or public frontend assets"
+}

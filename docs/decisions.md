@@ -35,3 +35,18 @@ Source counts and scores are not repeated here. Names belong in Positioning; sta
 - User selected Azure OpenAI as primary and Groq as explicit fallback. Azure deployment names select requests; optional underlying model labels serve only provenance. [Architecture](architecture.md#response-implementation-and-provider-configuration) owns the adapters and release contracts.
 - User explicitly requested unlimited daily call/token ceilings. Retained parent response/tool/repair/deadline limits, independent provider checks and shared usage accounting. [App Efficiency](app-efficiency.md#initial-execution-budgets) owns those controls.
 - User deferred debugging the real saved-chat answer display. Keep it unresolved in [Evaluation](evaluation.md#p2-evidence-response-execution-and-provider-qualification) and the local G05/P4 gate; backend/model success cannot stand in for browser delivery.
+
+
+## PD01 source and retrieval decisions — 21 December 2026
+
+- Preserved the original frozen expectations and reported source eligibility separately. Official stocks/F&O reports and trading-balance timelines do not establish MF support coverage.
+- Kept scoped lexical retrieval and added shared action aliases rather than another retrieval provider. A larger corpus exposed excessive context consumption, so support reads select at most two passages before a bounded alternate read.
+- Used exact AMC term excerpts to retain multiples and all applicable conditions. HDFC access failures and Liquid Day 7 conflicts remain explicit gaps. Corrected one supplementary PDF page reference through a new immutable candidate.
+- Broader generated checks exposed the missing reply-shape instruction and rupee-abbreviation sentence-count defect. Repaired those without changing the three-sentence/700-character cap or numeric grounding. [Evaluation evidence](evaluation.md#pd01-source-coverage-and-broader-answer-validation) preserves the failed and successful runs.
+
+
+## PD01 deployment and qualification decisions — 21 December 2026
+
+- Deployed a tested package from the published baseline plus PD01 overlays. Unrelated local features and private stores stayed outside platform uploads; Git publication remains separate.
+- Bound generated activation to exact current code/provider/source hashes after live audit, automatic release and withdrawal controls. The initial withdrawal-harness enum failure did not produce a qualification.
+- Preserved existing volume state and verified saved replies after restart. Browser-harness failures remain separate from actual application results; no new Google action or weekly publication occurred. [Measured evidence](evaluation.md#pd01-deployed-qualification-and-recovery--21-december-2026).

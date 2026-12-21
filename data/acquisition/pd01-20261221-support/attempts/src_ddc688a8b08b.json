@@ -1,0 +1,50 @@
+{
+  "source": {
+    "source_id": "src_ddc688a8b08b",
+    "url": "https://groww.in/help/my-account/ma-others/i-am-getting-logged-out-very-often",
+    "checked_at": "2026-12-21T09:31:29.336713+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://groww.in/help/my-account/ma-others/i-am-getting-logged-out-very-often",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 115252,
+    "sha256": "3dae4c13f4c93fc339236500d7b7729051b417fbe1143b89a2a24d05f6ba542e",
+    "elapsed_ms": 302,
+    "redirects": [],
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "support",
+    "extractor_version": "p1.acquire.v2",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "pd01-20261221-support:src_ddc688a8b08b",
+    "snapshot_path": "data/acquisition/pd01-20261221-support/snapshots/3dae4c13f4c93fc339236500d7b7729051b417fbe1143b89a2a24d05f6ba542e.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "extraction_status": "structural_answer_extracted"
+  },
+  "record": {
+    "source_id": "src_ddc688a8b08b",
+    "url": "https://groww.in/help/my-account/ma-others/i-am-getting-logged-out-very-often",
+    "blocks": [
+      {
+        "text": "We understand that this issue can be frustrating. Here are a couple of steps you can try: 1. Reset your password or PIN: Simply go to your profile, tap on the settings icon, and select the 'Change password' or 'Change PIN' option. Follow the on-screen instructions to complete the process. 2. Log out of all devices: You can do this in the app's Settings under the profile section. This might help resolve the issue. If you’re still experiencing problems, please don’t hesitate to raise a ticket. We will do our best to resolve the issue quickly.",
+        "heading_ancestry": [
+          "I am getting logged out very often."
+        ],
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "tables": [],
+        "links": []
+      }
+    ],
+    "reason": null,
+    "title": "I am getting logged out very often.",
+    "canonical_url": "https://groww.in/help/my-account/ma-others/i-am-getting-logged-out-very-often",
+    "publisher_date": null,
+    "active": true
+  }
+}

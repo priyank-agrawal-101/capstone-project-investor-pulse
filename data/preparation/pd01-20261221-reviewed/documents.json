@@ -1,0 +1,318 @@
+[
+  {
+    "source_id": "snapshot_c2471d2410eb968a07e9f5ba",
+    "kind": "scheme_document",
+    "scheme_ids": [
+      "groww-small-cap-fund-direct-growth"
+    ],
+    "document_date": "2026-10-30",
+    "document_date_candidates": [
+      "2026-10-30"
+    ],
+    "effective_dates": [],
+    "historical_effective_date_mentions": [
+      "2012-12-01"
+    ],
+    "page_count": 35,
+    "quality_reasons": [],
+    "currency_review": "pending",
+    "applicable_addenda": [
+      "snapshot_ae9532afd94ebd2f12e57931",
+      "snapshot_bdb4d4218968189982a65125",
+      "snapshot_f4d377cfe95b83e6fd14c02e"
+    ],
+    "supersession_review": "pending: compare document, effective dates and applicable terms"
+  },
+  {
+    "source_id": "snapshot_4af1f7bbfaccc25f650d4d19",
+    "kind": "scheme_document",
+    "scheme_ids": [
+      "groww-large-cap-fund-direct-growth"
+    ],
+    "document_date": "2026-10-30",
+    "document_date_candidates": [
+      "2026-10-30"
+    ],
+    "effective_dates": [],
+    "historical_effective_date_mentions": [
+      "2012-12-01"
+    ],
+    "page_count": 36,
+    "quality_reasons": [],
+    "currency_review": "pending",
+    "applicable_addenda": [
+      "snapshot_ae9532afd94ebd2f12e57931"
+    ],
+    "supersession_review": "pending: compare document, effective dates and applicable terms"
+  },
+  {
+    "source_id": "snapshot_93c5a7909bc3ea05703a3f6a",
+    "kind": "scheme_document",
+    "scheme_ids": [
+      "groww-elss-tax-saver-fund-direct-growth"
+    ],
+    "document_date": "2026-10-30",
+    "document_date_candidates": [
+      "2026-10-30"
+    ],
+    "effective_dates": [],
+    "historical_effective_date_mentions": [
+      "2012-12-01"
+    ],
+    "page_count": 35,
+    "quality_reasons": [],
+    "currency_review": "pending",
+    "applicable_addenda": [
+      "snapshot_ae9532afd94ebd2f12e57931"
+    ],
+    "supersession_review": "pending: compare document, effective dates and applicable terms"
+  },
+  {
+    "source_id": "snapshot_e65180c2aafcd66cbe4aafc0",
+    "kind": "scheme_document",
+    "scheme_ids": [
+      "groww-aggressive-hybrid-fund-direct-growth"
+    ],
+    "document_date": "2026-10-29",
+    "document_date_candidates": [
+      "2026-10-29"
+    ],
+    "effective_dates": [],
+    "historical_effective_date_mentions": [
+      "2012-12-01"
+    ],
+    "page_count": 37,
+    "quality_reasons": [],
+    "currency_review": "pending",
+    "applicable_addenda": [
+      "snapshot_ae9532afd94ebd2f12e57931"
+    ],
+    "supersession_review": "pending: compare document, effective dates and applicable terms"
+  },
+  {
+    "source_id": "snapshot_8cea326f49f768b55849ae71",
+    "kind": "scheme_document",
+    "scheme_ids": [
+      "groww-arbitrage-fund-direct-growth"
+    ],
+    "document_date": "2026-10-29",
+    "document_date_candidates": [
+      "2026-10-29"
+    ],
+    "effective_dates": [],
+    "historical_effective_date_mentions": [
+      "2012-12-01"
+    ],
+    "page_count": 38,
+    "quality_reasons": [],
+    "currency_review": "pending",
+    "applicable_addenda": [
+      "snapshot_2aac898198649c08e9afac02",
+      "snapshot_93babafceed420e660a6c15c",
+      "snapshot_ae9532afd94ebd2f12e57931"
+    ],
+    "supersession_review": "pending: compare document, effective dates and applicable terms"
+  },
+  {
+    "source_id": "snapshot_8baf7564982962a527348472",
+    "kind": "scheme_document",
+    "scheme_ids": [
+      "groww-overnight-fund-direct-growth"
+    ],
+    "document_date": "2026-10-30",
+    "document_date_candidates": [
+      "2026-10-30"
+    ],
+    "effective_dates": [],
+    "historical_effective_date_mentions": [
+      "2012-12-01"
+    ],
+    "page_count": 34,
+    "quality_reasons": [],
+    "currency_review": "pending",
+    "applicable_addenda": [],
+    "supersession_review": "pending: compare document, effective dates and applicable terms"
+  },
+  {
+    "source_id": "snapshot_9c7e0a623d29659d8c7401e6",
+    "kind": "scheme_document",
+    "scheme_ids": [
+      "groww-dynamic-term-fund-direct-growth"
+    ],
+    "document_date": "2026-10-30",
+    "document_date_candidates": [
+      "2026-10-30"
+    ],
+    "effective_dates": [],
+    "historical_effective_date_mentions": [
+      "2012-12-01"
+    ],
+    "page_count": 36,
+    "quality_reasons": [],
+    "currency_review": "pending",
+    "applicable_addenda": [],
+    "supersession_review": "pending: compare document, effective dates and applicable terms"
+  },
+  {
+    "source_id": "snapshot_a7933ded6402aa04a7fe4c22",
+    "kind": "scheme_document",
+    "scheme_ids": [
+      "groww-nifty-total-market-index-fund-direct-growth"
+    ],
+    "document_date": "2026-10-23",
+    "document_date_candidates": [
+      "2026-10-23"
+    ],
+    "effective_dates": [],
+    "historical_effective_date_mentions": [
+      "2012-12-01"
+    ],
+    "page_count": 32,
+    "quality_reasons": [],
+    "currency_review": "pending",
+    "applicable_addenda": [],
+    "supersession_review": "pending: compare document, effective dates and applicable terms"
+  },
+  {
+    "source_id": "snapshot_01e8c99bfb0f70be6ec2844e",
+    "kind": "scheme_document",
+    "scheme_ids": [
+      "groww-nifty-smallcap-250-index-fund-direct-growth"
+    ],
+    "document_date": "2026-10-23",
+    "document_date_candidates": [
+      "2026-10-23"
+    ],
+    "effective_dates": [],
+    "historical_effective_date_mentions": [
+      "2012-12-01"
+    ],
+    "page_count": 33,
+    "quality_reasons": [],
+    "currency_review": "pending",
+    "applicable_addenda": [],
+    "supersession_review": "pending: compare document, effective dates and applicable terms"
+  },
+  {
+    "source_id": "snapshot_98bbdd1dcfd673c796cb8647",
+    "kind": "scheme_document",
+    "scheme_ids": [
+      "groww-nifty-50-index-fund-direct-growth"
+    ],
+    "document_date": "2025-07-21",
+    "document_date_candidates": [
+      "2025-07-21"
+    ],
+    "effective_dates": [],
+    "historical_effective_date_mentions": [
+      "2012-12-01"
+    ],
+    "page_count": 34,
+    "quality_reasons": [],
+    "currency_review": "pending",
+    "applicable_addenda": [],
+    "supersession_review": "pending: compare document, effective dates and applicable terms"
+  },
+  {
+    "source_id": "snapshot_97a0de45bec79abe2a962bd1",
+    "kind": "scheme_document",
+    "scheme_ids": [
+      "groww-silver-etf-fof-direct-growth"
+    ],
+    "document_date": "2026-10-23",
+    "document_date_candidates": [
+      "2026-10-23"
+    ],
+    "effective_dates": [],
+    "historical_effective_date_mentions": [
+      "2012-12-01"
+    ],
+    "page_count": 34,
+    "quality_reasons": [],
+    "currency_review": "pending",
+    "applicable_addenda": [],
+    "supersession_review": "pending: compare document, effective dates and applicable terms"
+  },
+  {
+    "source_id": "snapshot_05fed6ae0b5da19dea98fa97",
+    "kind": "scheme_document",
+    "scheme_ids": [
+      "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth"
+    ],
+    "document_date": "2026-10-23",
+    "document_date_candidates": [
+      "2026-10-23"
+    ],
+    "effective_dates": [],
+    "historical_effective_date_mentions": [
+      "2012-12-01"
+    ],
+    "page_count": 33,
+    "quality_reasons": [],
+    "currency_review": "pending",
+    "applicable_addenda": [],
+    "supersession_review": "pending: compare document, effective dates and applicable terms"
+  },
+  {
+    "source_id": "snapshot_4feae6fd1a9d02fd7097b8ec",
+    "kind": "scheme_document",
+    "scheme_ids": [
+      "groww-liquid-fund-direct-growth"
+    ],
+    "document_date": "2026-10-30",
+    "document_date_candidates": [
+      "2026-10-30"
+    ],
+    "effective_dates": [],
+    "historical_effective_date_mentions": [
+      "2021-09-24"
+    ],
+    "page_count": 79,
+    "quality_reasons": [],
+    "currency_review": "pending",
+    "applicable_addenda": [
+      "snapshot_19eec9d62179675709d1a767"
+    ],
+    "supersession_review": "pending: compare document, effective dates and applicable terms"
+  },
+  {
+    "source_id": "snapshot_19eec9d62179675709d1a767",
+    "kind": "scheme_addendum",
+    "scheme_ids": [
+      "groww-liquid-fund-direct-growth"
+    ],
+    "document_date": "2026-12-03",
+    "document_date_candidates": [
+      "2026-12-03"
+    ],
+    "effective_dates": [
+      "2026-12-03"
+    ],
+    "historical_effective_date_mentions": [
+      "2026-12-03"
+    ],
+    "page_count": 1,
+    "quality_reasons": [],
+    "currency_review": "pending"
+  },
+  {
+    "source_id": "snapshot_19a15076829785e32065e2eb",
+    "kind": "scheme_document",
+    "scheme_ids": [
+      "groww-short-term-fund-direct-growth"
+    ],
+    "document_date": "2026-10-30",
+    "document_date_candidates": [
+      "2026-10-30"
+    ],
+    "effective_dates": [],
+    "historical_effective_date_mentions": [
+      "2012-12-01"
+    ],
+    "page_count": 42,
+    "quality_reasons": [],
+    "currency_review": "pending",
+    "applicable_addenda": [],
+    "supersession_review": "pending: compare document, effective dates and applicable terms"
+  }
+]

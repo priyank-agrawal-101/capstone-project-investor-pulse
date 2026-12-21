@@ -11,16 +11,17 @@ from urllib.parse import urlparse
 from .domain import CandidateDecision, CorpusActivation, DomainError, EvidenceRetirement, Knowledge, Question, QuestionStatus, Source, now
 from .privacy import OFFICIAL_EVIDENCE_HOSTS, sensitive
 from .store import Store, digest
+from .retrieval_terms import search_tokens
 
 SCHEMA = "corpus.v1"
-INDEX = {"algorithm": "scoped-bm25-v1", "k1": 1.2, "b": 0.75, "tokenizer": "ascii-alphanumeric-v1"}
+INDEX = {"algorithm": "scoped-bm25-v1", "k1": 1.2, "b": 0.75, "tokenizer": "support-aliases-v2"}
 OFFICIAL_HOSTS = OFFICIAL_EVIDENCE_HOSTS
 FIELDS = frozenset({"nav", "ber", "ter", "exit_load", "lock_in", "minimum_sip", "minimum_lumpsum", "minimum_application", "sip_allowed", "lumpsum_allowed"})
 FAMILIES = ("KYC", "SIP/AutoPay", "MF payments", "MF redemption", "login", "statements/CAS")
 
 
 def tokens(text: str) -> list[str]:
-    return re.findall(r"[a-z0-9]+", text.lower())
+    return search_tokens(text)
 
 
 def official(url: str) -> bool:
@@ -125,6 +126,10 @@ class CorpusVersions:
         urls = [source.get("citation_url") or source["url"], source.get("resolved_url") or source["url"]]
         if not all(official(url) for url in urls):
             raise DomainError("SOURCE_BLOCKED", "Only explicitly approved official HTTPS hosts are supported.")
+        if urlparse(urls[0]).hostname == 'assets-netstorage.growwmf.in' and source.get('discovered_from') not in {
+            'https://www.growwmf.in/downloads', 'https://www.growwmf.in/downloads/kim',
+            'https://www.growwmf.in/downloads/sid', 'https://www.growwmf.in/downloads/addendum'}:
+            raise DomainError("SOURCE_BLOCKED", "AMC document assets require official download-catalog provenance.")
         if any(i["verification"] != "unique_code_isin_plan" or i["plan"] != "Direct" or i["option"] != "Growth" for i in candidate["identities"]):
             raise DomainError("INVALID_IDENTITY", "Evidence requires a unique Direct Growth identity.")
         effective = record.get("effective_date") or record.get("document_date")

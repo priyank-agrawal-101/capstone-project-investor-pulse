@@ -1,0 +1,144 @@
+{
+  "status": "verified",
+  "candidate_id": "238a714ccf21ae5c11125d75d0c755be733e24c0e474e4bf0175ee26b8f41cdc",
+  "frontend": "https://capstone-investment-pulse.vercel.app",
+  "backend": "https://capstone-project-investor-pulse-production.up.railway.app",
+  "qualification": {
+    "audited_claims": 25,
+    "failed_claims": 0,
+    "seeded_negatives_caught": 11,
+    "automatic_releases": 11,
+    "source_withdrawal_withheld": true,
+    "qualified_source_hashes": 10
+  },
+  "hosted_api": {
+    "origin": "https://capstone-project-investor-pulse-production.up.railway.app",
+    "candidate_id": "238a714ccf21ae5c11125d75d0c755be733e24c0e474e4bf0175ee26b8f41cdc",
+    "generated_family_active": true,
+    "frozen_matches": 12,
+    "frozen_total": 18,
+    "generated_passed": 3,
+    "generated_total": 3,
+    "controls_passed": 4,
+    "controls_total": 4,
+    "controlled_questions": 25,
+    "origin_label": "reviewer_validation",
+    "published_pulses": 1,
+    "external_effects": 0
+  },
+  "browser": {
+    "frontend": "https://capstone-investment-pulse.vercel.app",
+    "backend": "https://capstone-project-investor-pulse-production.up.railway.app",
+    "public_screens": [
+      {
+        "screen": "/",
+        "passed": true
+      },
+      {
+        "screen": "/chat",
+        "passed": true
+      },
+      {
+        "screen": "/learn",
+        "passed": true
+      },
+      {
+        "screen": "/pulse",
+        "passed": true
+      },
+      {
+        "screen": "/groww-support",
+        "passed": true
+      },
+      {
+        "screen": "/about",
+        "passed": true
+      }
+    ],
+    "reviewer_login_logout": true,
+    "submissions": 1,
+    "origin": "reviewer_validation",
+    "automatic_generated_reply": true,
+    "source_url": "https://groww.in/help/mutual-funds/mf-sip/how-to-cancel-my-sip",
+    "source_date": "2026-12-21",
+    "family": "generated-v1",
+    "usage": {
+      "calls": 3,
+      "tools": 2,
+      "context": 1308,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 2,
+      "active_seconds": 9.306459423154593
+    },
+    "citation_displayed": true,
+    "reload_preserved": true,
+    "mobile_overflow": false,
+    "owner_denied": true,
+    "private_and_origin_denied": true,
+    "browser_errors": 0,
+    "question_id_hash": "3bfdf08863ddf27038741321015b553e47787860eb2d5577b7919c31dc939669",
+    "controlled_questions": 1,
+    "external_effects": 0
+  },
+  "state_preservation": {
+    "candidate_id": "238a714ccf21ae5c11125d75d0c755be733e24c0e474e4bf0175ee26b8f41cdc",
+    "generated_family_active": true,
+    "active_corpus": "corpus-83dca9858ebe4d0a9c4b390ae418f1c7da103fe82a7a24028f9b24b1b51045f9",
+    "original_questions": 48,
+    "saved_replies_and_evidence_preserved": 48,
+    "state": {
+      "reviews": {
+        "before": 830,
+        "after": 830,
+        "exact_rows_preserved": true
+      },
+      "pulses": {
+        "before": 3,
+        "after": 3,
+        "exact_rows_preserved": true
+      },
+      "approved_explainers": {
+        "before": 2,
+        "after": 2,
+        "exact_rows_preserved": true
+      },
+      "effects": {
+        "before": 3,
+        "after": 3,
+        "exact_rows_preserved": true
+      }
+    },
+    "new_questions": 27,
+    "new_question_origins": [
+      "reviewer_validation"
+    ],
+    "pending_effects": 0
+  },
+  "restart_api": {
+    "candidate_id": "238a714ccf21ae5c11125d75d0c755be733e24c0e474e4bf0175ee26b8f41cdc",
+    "readiness": true,
+    "saved_api_questions": 25,
+    "saved_reply_and_evidence_preserved": 25,
+    "new_questions": 0,
+    "new_model_calls": 0,
+    "deployment": {
+      "id": "adf23812-64e5-4985-b5cf-97727c758039",
+      "status": "SUCCESS"
+    }
+  },
+  "restart_browser": {
+    "saved_owner_session": true,
+    "saved_generated_reply_and_evidence": true,
+    "displayed_after_backend_restart": true,
+    "submissions": 0,
+    "model_calls": 0
+  },
+  "software": {
+    "isolated_pd01_candidate_backend_tests_passed": 188,
+    "frontend_typecheck": "passed",
+    "frontend_production_build": "passed"
+  },
+  "scope": "Verified PD01 deployment and exact generated source-family activation. Remaining primary-source and broader hosting/submission gates remain separate.",
+  "external_effects": 0
+}

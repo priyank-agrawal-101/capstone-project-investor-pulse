@@ -1,0 +1,51 @@
+{
+  "source": {
+    "source_id": "src_7d64eb557692",
+    "url": "https://groww.in/help/mutual-funds/mf-sip/how-to-cancel-my-sip",
+    "checked_at": "2026-12-21T09:32:10.841968+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://groww.in/help/mutual-funds/mf-sip/how-to-cancel-my-sip",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 118469,
+    "sha256": "b3bbe63ce0dec4aa8a85f4273bfc686158b1a98502b411c5dffbef5f4c266d14",
+    "elapsed_ms": 444,
+    "redirects": [],
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "support",
+    "extractor_version": "p1.acquire.v2",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "pd01-20261221-mf-support:src_7d64eb557692",
+    "snapshot_path": "data/acquisition/pd01-20261221-mf-support/snapshots/b3bbe63ce0dec4aa8a85f4273bfc686158b1a98502b411c5dffbef5f4c266d14.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "extraction_status": "structural_answer_extracted"
+  },
+  "record": {
+    "source_id": "src_7d64eb557692",
+    "url": "https://groww.in/help/mutual-funds/mf-sip/how-to-cancel-my-sip",
+    "blocks": [
+      {
+        "text": "To cancel your ongoing SIP, follow these steps:\n1. On your home screen, navigate to the 'Mutual Funds' section.\n2. Select the ‘SIPs' tab at the top.\n3. Choose the SIP you want to cancel.\n4. Click on 'Cancel SIP' in the top right corner.\n5. Select your reason for cancellation.\n6. Confirm by clicking 'Cancel SIP' once more.\nNote:\n1. You cannot cancel your SIP if the next installment is due within the next 7 days. The installment must be paid before you can cancel it.\n2. Canceling the SIP will stop future installments, but your invested amount will remain as is until you redeem it.\n3. Once you place the request to cancel the SIP, it cannot be undone. You can create a new SIP in the same fund, and the amount will be added to the investment.\nClick the 'SIPs' button below to go directly to the SIP section.",
+        "heading_ancestry": [
+          "How can I cancel an ongoing SIP?"
+        ],
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "tables": [],
+        "links": []
+      }
+    ],
+    "reason": null,
+    "title": "How can I cancel an ongoing SIP?",
+    "canonical_url": "https://groww.in/help/mutual-funds/mf-sip/how-to-cancel-my-sip",
+    "publisher_date": null,
+    "active": true,
+    "catalog_props": {}
+  }
+}

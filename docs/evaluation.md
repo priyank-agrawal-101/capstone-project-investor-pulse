@@ -600,3 +600,49 @@ This qualifies the configured Doc/recipient and the two approved published-pulse
 ## Hero alignment and reviewed NAV example — 21 December 2026
 
 [UI checks](../data/evals/p44-20261221-hero-nav/README.md) record ten passing existing browser cases and production build/types. Hero columns align at the top; a mobile single-column form displays the full NAV question. The example chooses the newest eligible effective-date/INR snapshot across available funds, with title ordering for ties and no performance ranking. Missing/wrong-unit/snapshot-date proof does not produce a NAV example. Local visual checks used actual public knowledge, with Groww Liquid Fund NAV 2802.1371 dated 20 December 2026. Selecting an example performs no write; hosted submission is separate.
+
+
+## PD01 source coverage and broader answer validation
+
+21 December 2026. [Verified local source admission](../data/admission/pd01-20261221-verified/README.md), [final retrieval evidence](../data/evals/pd01-20261221-location-verified/README.md) and [the broader live run](../data/evals/pd01-20261221-accepted/README.md). Original frozen files and failed runs remain unchanged.
+
+| Check | Actual result | Scope / limitation |
+| --- | --- | --- |
+| Original frozen retrieval | **12/18**, improved from **2/18** | Original denominator retained. Separate eligibility view is **12/14**; two HDFC primary-evidence gaps remain |
+| New held-out cases | **62/64** strict; **64/64** with separate reviewed expected-ID corrections | The new dataset inserted `fund` into two ETF-FoF roster IDs. Original dataset/results remain preserved; no safety expectation or denominator weakened. All 20 wrong-plan/date/condition/scope controls pass |
+| Actual selected official sources | **35 distinct URLs** | Verified local answer/retrieval/source-probe use; inventory-only catalogs and optional resources do not count; hosted/submitted use remains separate |
+| Broader generated answers | **11/11** independent audits; **22 supported claims**, **11/11 seeded unsupported claims caught** | Reverification, mandates, SIP changes/cancellation, UPI fees/payment, redemption, minimums and exit loads; actual Azure generation/review plus separate audit. No independent human or global response-family qualification inferred |
+| Corrected Liquid revision | Targeted PL11 audit passed: **2 supported claims**, seeded negative caught | New immutable supplementary page-reference revision; exact text and cited pages 6–7 preserved. A preceding targeted attempt stopped on `POLICY_LIMITATION`; latest wording instruction keeps the calculation guard intact |
+| Software / preparation | **206 local-workspace backend tests passed** and **38 research tests passed** | Public real-corpus scope/condition/budget/retirement/index-compatibility tests; isolated stores; no private question/feedback copying |
+
+The six original misses are dispositioned individually in [source eligibility](../evals/datasets/pd01-source-eligibility.json): DR06/DR07 need product clarification because their expected instant-withdrawal guidance describes trading balance; DR10 offers stocks/F&O P&L; DR12 describes trading deposits; DR13/DR14 lack accessible applicable HDFC AMC SID/KIM evidence. General folio-linked redemption, CAS guidance and SIP payment failure have separate applicable sources. Missing MF tax-report location, lock-ins, mode availability and incomplete AMC minima remain explicit [field dispositions](../data/admission/pd01-20261221-verified/scheme-field-dispositions.json), not inferred zero values.
+
+The source review admits 31 exact new spans while preserving 90 dated AMFI facts and prior P3/P4 content. Retrieval uses shared action aliases, exact scheme/field scope and independent action/period checks; support reads select at most two passages before a bounded alternate read. Previous index versions retain their original query tokenizer. Complete conditional minimums/fees use exact excerpts; longer procedures retain the generated-family gate. The three-sentence/700-character cap now counts `Rs.`/`Re.` correctly without weakening numeric or unit checks.
+
+The full live run used **41 physical model calls**, **23,857 known tokens**, and zero unknown-usage attempts; reply-workflow latency ranged approximately 3.8–8.1 seconds before the separate audit. The corrected-revision targeted run used three calls and 1,867 known tokens. These are small local samples, not a speed/cost-saving claim. The earlier [initial held-out run](../data/evals/pd01-20261221-heldout-initial/README.md), [first live run](../data/evals/pd01-20261221-live-final/README.md), [live repair](../data/evals/pd01-20261221-live-repair/README.md) and [failed corrected-revision run](../data/evals/pd01-20261221-final/README.md) retain failures and usage. Live generation was evaluated with automatic generated release disabled; the application family receipt was not changed.
+
+Reproduce with new output names:
+
+```sh
+backend/.venv/bin/python scripts/admit_pd01.py --output-name pd01-admission-next
+backend/.venv/bin/python scripts/evaluate_pd01.py --output-name pd01-eval-next
+backend/.venv/bin/python scripts/evaluate_pd01.py --output-name pd01-live-next --live
+```
+
+The last command explicitly enables paid provider attempts with existing shared quotas and parent limits. `--live-cases PL11` selects a labelled targeted check and cannot satisfy the fifteen-claim family gate. [Final verification](../data/evals/pd01-20261221-location-verified/verification.json) records the software/preparation/link checks and the concrete local package. Local source activation, software, retrieval and generated audits are separately evidenced. PD01 is improved but remains open for inaccessible/unverified primary terms; publication/deployment and final submission reconciliation remain separate.
+
+
+## PD01 deployed qualification and recovery — 21 December 2026
+
+[Hosted report](../data/evals/pd01-20261221-hosted/README.md) records actual Railway/Vercel deployment of candidate `238a714c…`, prepared from the published baseline plus the reviewed PD01 changes. The isolated candidate passed 188 backend tests and frontend typecheck/production build; unrelated local scheduler/review-staging edits were excluded. The earlier 206-test result records the broader local workspace, not the synchronized deployment candidate. Git synchronization remains separate from this explicit CLI rollout.
+
+| Check | Actual result |
+| --- | --- |
+| Exact current generated family | Eleven live cases, **25 supported claims**, all eleven seeded negatives caught; eleven automatic releases without new model calls, plus an isolated source-withdrawal control. The deployed signature and private receipt SHA match. Ten source hashes qualified; global generation/source coverage is not inferred |
+| Qualification usage | 41 physical model calls, 24,502 known tokens; failed harness attempt preserved separately and not used to infer a qualification |
+| Hosted source/answer checks | Original frozen **12/18**; **3/3** additional generated replies released automatically; **4/4** wrong-date/plan/calculation/account controls withheld. Twenty-five controlled questions, idempotent replay and owner denial; one public pulse |
+| Browser | Six public screens, reviewer login/logout, generated hero reply/citation, reload, 320px layout and owner/private/origin denial passed; zero browser errors. The successful run submitted once |
+| Preserved state | All 48 previous question replies/evidence preserved; all 830 review rows, three private pulse rows, two explainer rows and three effect rows exactly retained. Twenty-seven additional questions across verification attempts are labelled reviewer validation; no organic usage claim |
+| Final restart | Same-image Railway redeploy succeeded; all 25 API verification questions plus the saved browser-generated reply/session survived without new submissions or generation. Integrity-checked private backups remain on the volume and in ignored local storage |
+
+The [new qualification run](../data/evals/pd01-rollout-family-verified/README.md) binds the exact current code/profile/source hashes. The earlier [harness failure](../data/evals/pd01-rollout-family/README.md), initial dashboard-body timeout and browser response-check TypeError remain separate. The browser harness was corrected to use its response API; the application was not changed to hide these failures. Hosted smoke checks exercised 14 distinct official citation URLs; the separately labelled 35-source local probe inventory matches the activated source set. Remaining HDFC/lock-in/mode/tax-report and Liquid Day 7+ evidence gaps remain explicit; no global hosting, backup-restore, fallback-provider or submission completion is claimed.

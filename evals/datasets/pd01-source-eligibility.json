@@ -1,0 +1,133 @@
+{
+  "schema_version": "pd01.eligibility.v1",
+  "original_dataset_sha256": "9a412f6e69d3406e7035b69dc3b6ad25d048f599cff98d3695bf8d0785dc8a50",
+  "review_type": "User-authorized implementation review; original expectations and denominator remain unchanged.",
+  "cases": [
+    {
+      "id": "DR01",
+      "expected_document": "do-you-charge-for-processing-kyc",
+      "cause": "missing_evidence",
+      "eligible": true,
+      "reason": "Exact KYC-fee Help answer newly admitted; canonical category changed, stable question ID retained."
+    },
+    {
+      "id": "DR02",
+      "expected_document": "why-do-i-need-to-reverify-my-kyc--63",
+      "cause": "missing_evidence",
+      "eligible": true,
+      "reason": "Exact KRA/reverification reasons, steps and 5\u20137 working-day qualification newly admitted."
+    },
+    {
+      "id": "DR03",
+      "expected_document": "can-a-thumb-impression-be-used-for-online-digital-kyc-at-groww--81",
+      "cause": "missing_evidence",
+      "eligible": true,
+      "reason": "Exact online-KYC thumb-impression answer newly admitted; no account eligibility diagnosis."
+    },
+    {
+      "id": "DR04",
+      "expected_document": "are-there-any-charges-for-mandates--18",
+      "cause": "missing_evidence",
+      "eligible": true,
+      "reason": "Groww setup/maintenance exemption plus bank penalty/maintenance caveat retained; UPI failure exception has a separate source."
+    },
+    {
+      "id": "DR05",
+      "expected_document": "can-i-change-which-account-my-money-is-redeemed-to-2",
+      "cause": "missing_evidence",
+      "eligible": true,
+      "reason": "Exact folio-linked payout destination and bank-change procedure newly admitted; retrieval aliases repair payout/credit phrasing."
+    },
+    {
+      "id": "DR06",
+      "expected_document": "is-it-possible-to-cancel-an-instant-withdrawal--12",
+      "cause": "source_eligibility",
+      "eligible": false,
+      "reason": "Expected instant-withdrawal answer is Groww trading-balance guidance. Product is unspecified; clarify before using it for MF redemption/IAF."
+    },
+    {
+      "id": "DR07",
+      "expected_document": "how-long-does-it-take-for-an-instant-withdrawal--39",
+      "cause": "source_eligibility",
+      "eligible": false,
+      "reason": "Expected five-minute timeline is trading-balance instant withdrawal, not MF redemption. Product clarification required; Liquid IAF is suspended."
+    },
+    {
+      "id": "DR08",
+      "expected_document": "will-i-be-charged-for-cancelling-my-sip--37",
+      "cause": "missing_evidence",
+      "eligible": true,
+      "reason": "Exact SIP cancellation fee answer newly admitted; separate cancellation-procedure conditions retained."
+    },
+    {
+      "id": "DR09",
+      "expected_document": "how-to-change-sip-date-or-amount",
+      "cause": "missing_evidence",
+      "eligible": true,
+      "reason": "Exact date/amount procedure and within-two-working-days qualification newly admitted; bounded search fixes expanded-corpus context exhaustion."
+    },
+    {
+      "id": "DR10",
+      "expected_document": "where-can-i-get-the-profit-loss-statement-for-tax",
+      "cause": "source_eligibility",
+      "eligible": false,
+      "reason": "Expected report source explicitly offers stocks/F&O P&L, not MF tax reporting. CAS education admitted separately; MF tax-report location remains a gap."
+    },
+    {
+      "id": "DR11",
+      "expected_document": "i-am-getting-logged-out-very-often",
+      "cause": "routing",
+      "eligible": true,
+      "reason": "General logout troubleshooting was incorrectly blocked by my-account rule; narrow exception permits guidance and keeps diagnosis/credential controls."
+    },
+    {
+      "id": "DR12",
+      "expected_document": "my-payment-status-is-showing-as-pending-how-long-will-it-take-to-be-approved-2",
+      "cause": "source_eligibility",
+      "eligible": false,
+      "reason": "Expected pending-deposit timeline explicitly describes Groww Balance for trading. MF/SIP payment-failure procedure admitted separately."
+    },
+    {
+      "id": "DR13",
+      "expected_document": "hdfc-balanced-advantage-fund-direct-growth",
+      "cause": "missing_evidence",
+      "eligible": true,
+      "reason": "HDFC Balanced Advantage AMC SID/KIM inaccessible in current and preserved probes. Platform-only conditional fee is excluded; exact redemption boundary remains unresolved."
+    },
+    {
+      "id": "DR14",
+      "expected_document": "hdfc-small-cap-fund-direct-growth",
+      "cause": "missing_evidence",
+      "eligible": true,
+      "reason": "HDFC Small Cap AMC SIP minimum/frequency/installment evidence unavailable; platform minimum is not promoted to an AMC term."
+    },
+    {
+      "id": "DR15",
+      "expected_document": "hdfc-large-cap-fund-direct-growth",
+      "cause": "covered",
+      "eligible": true,
+      "reason": "Existing dated AMFI BER and TER identity/disclosure retained; no basis substitution."
+    },
+    {
+      "id": "DR16",
+      "expected_document": "groww-liquid-fund-direct-growth",
+      "cause": "missing_evidence",
+      "eligible": true,
+      "reason": "AMC SID first-six-day ladder and applicable-NAV date basis reviewed; Day 7+ conflict remains excluded and IAF suspension retained separately."
+    },
+    {
+      "id": "DR17",
+      "expected_document": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "cause": "covered",
+      "eligible": true,
+      "reason": "Existing dated AMFI NAV retained; does not claim live NAV."
+    },
+    {
+      "id": "DR18",
+      "expected_document": "groww-small-cap-fund-direct-growth",
+      "cause": "missing_evidence",
+      "eligible": true,
+      "reason": "AMC Small Cap KIM ongoing minimum, switch-in amount, multiples and per-option condition newly admitted; conflicting-date SID remains excluded."
+    }
+  ]
+}

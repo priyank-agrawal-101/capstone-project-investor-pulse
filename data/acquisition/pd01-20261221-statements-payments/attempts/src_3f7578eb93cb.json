@@ -1,0 +1,51 @@
+{
+  "source": {
+    "source_id": "src_3f7578eb93cb",
+    "url": "https://groww.in/help/mutual-funds/mf-sip/how-to-change-autopay---bank-for-sip-on-groww--38",
+    "checked_at": "2026-12-21T09:35:24.374283+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://groww.in/help/mutual-funds/mf-sip/how-to-change-autopay---bank-for-sip-on-groww--38",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 114269,
+    "sha256": "0b9b624851f8ac4045ec36958f36c88b10c6d471cef4ceefe98db277ced4862d",
+    "elapsed_ms": 447,
+    "redirects": [],
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "support",
+    "extractor_version": "p1.acquire.v2",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "pd01-20261221-statements-payments:src_3f7578eb93cb",
+    "snapshot_path": "data/acquisition/pd01-20261221-statements-payments/snapshots/0b9b624851f8ac4045ec36958f36c88b10c6d471cef4ceefe98db277ced4862d.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "extraction_status": "structural_answer_extracted"
+  },
+  "record": {
+    "source_id": "src_3f7578eb93cb",
+    "url": "https://groww.in/help/mutual-funds/mf-sip/how-to-change-autopay---bank-for-sip-on-groww--38",
+    "blocks": [
+      {
+        "text": "To change AutoPay or bank for your SIP: 1. Go to the SIPs section. 2. Select the SIP you want to update. 3. Click 'CHANGE AUTOPAY' and choose the new bank. Note: If you don’t have AutoPay set up for the new bank, set it up in the 'Bank and AutoPay' section first.",
+        "heading_ancestry": [
+          "How do I change the AutoPay or bank for my SIP on Groww?"
+        ],
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "tables": [],
+        "links": []
+      }
+    ],
+    "reason": null,
+    "title": "How do I change the AutoPay or bank for my SIP on Groww?",
+    "canonical_url": "https://groww.in/help/mutual-funds/mf-sip/how-to-change-autopay---bank-for-sip-on-groww--38",
+    "publisher_date": null,
+    "active": true,
+    "questions": []
+  }
+}

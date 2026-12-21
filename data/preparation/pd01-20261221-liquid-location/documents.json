@@ -1,0 +1,24 @@
+[
+  {
+    "source_id": "snapshot_4feae6fd1a9d02fd7097b8ec",
+    "kind": "scheme_document",
+    "scheme_ids": [
+      "groww-liquid-fund-direct-growth"
+    ],
+    "document_date": "2026-10-30",
+    "document_date_candidates": [
+      "2026-10-30"
+    ],
+    "effective_dates": [],
+    "historical_effective_date_mentions": [
+      "2021-09-24"
+    ],
+    "page_count": 79,
+    "quality_reasons": [],
+    "currency_review": "pending",
+    "applicable_addenda": [
+      "snapshot_19eec9d62179675709d1a767"
+    ],
+    "supersession_review": "pending: compare document, effective dates and applicable terms"
+  }
+]

@@ -307,3 +307,48 @@ Together with the initial subset, these add two distinct citation URLs, for five
 ## P4.2 exit-load meaning
 
 The existing inventory’s Groww “What is exit load?” Help URL now contributes one exact complete definition. [Preparation](../../data/preparation/p4-20261221-exit-load-definition/README.md) pins a new official snapshot, visible-text offsets and the selected sentence; [admission](../../data/evals/p4-20261221-ui-after/concept-admission.json) records the exact role/hash/build. Approximate percentages, examples and scheme rates remain excluded. This adds one distinct used official URL, bringing this local scope to six; the final 30+ requirement remains open. Original source candidates and exclusions are preserved.
+
+
+## PD01 verified local used sources
+The verified local retrieval candidate uses **35 distinct official URLs**, derived from selected evidence in frozen/held-out answers and individual source probes. This exceeds the 30-URL inventory threshold for this local candidate; it does not establish use by the hosted/submitted revision. Optional resources and acquisition-only catalogs are excluded. [Machine-readable use](../../data/evals/pd01-20261221-location-verified/used-sources.json) preserves source hashes, evidence roles, dates, case IDs and which cases actually answered.
+[Exact admission](../../data/admission/pd01-20261221-verified/README.md) preserves prior exclusions and the corrected Liquid page-reference revision. [Research](../research.md#pd01--exact-source-coverage-and-scope-boundaries) owns source eligibility and unresolved terms.
+| Official URL actually selected | Roles | Evidence dates |
+| --- | --- | --- |
+| [40. Notice cum addendum-Temporary Suspension of IAF Facility under Groww Liquid Fund](https://assets-netstorage.growwmf.in/compliance_docs/Downloads/Addendum/2026%20-%202027/40.%20Notice%20cum%20addendum-Temporary%20Suspension%20of%20IAF%20Facility%20under%20Groww%20Liquid%20Fund.pdf) | scheme_terms | 2026-12-03 |
+| [KIM Groww Dynamic Term Fund](https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Dynamic%20Term%20Fund.pdf) | scheme_terms | 2026-10-30 |
+| [KIM Groww Overnight Fund](https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Overnight%20Fund.pdf) | scheme_terms | 2026-10-30 |
+| [KIM Groww Short Term Fund](https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Short%20Term%20Fund.pdf) | scheme_terms | 2026-10-30 |
+| [KIM Groww ELSS Tax Saver Fund](https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20ELSS%20Tax%20Saver%20Fund.pdf) | scheme_terms | 2026-10-30 |
+| [KIM Groww Largecap Fund](https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Largecap%20Fund.pdf) | scheme_terms | 2026-10-30 |
+| [KIM Groww Small cap Fund](https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf) | scheme_terms | 2026-10-30 |
+| [KIM Groww Nifty EV & New Age Automotive ETF FOF](https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf) | scheme_terms | 2026-10-23 |
+| [KIM Groww Silver ETF FOF](https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Silver%20ETF%20FOF.pdf) | scheme_terms | 2026-10-23 |
+| [KIM Groww Aggresive Hybrid Fund](https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Aggresive%20Hybrid%20Fund.pdf) | scheme_terms | 2026-10-29 |
+| [KIM Groww Arbitrage Fund](https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Arbitrage%20Fund.pdf) | scheme_terms | 2026-10-29 |
+| [KIM Groww Nifty 50 Index Fund](https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%2050%20Index%20Fund.pdf) | scheme_terms | 2025-07-21 |
+| [KIM Groww Nifty Smallcap250 Index Fund](https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf) | scheme_terms | 2026-10-23 |
+| [KIM Groww Nifty Total Market Index Fund](https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf) | scheme_terms | 2026-10-23 |
+| [SID Groww Liquid Fund](https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf) | scheme_terms | 2026-10-30 |
+| [do-you-charge-for-processing-kyc](https://groww.in/help/complete-setup/completesetupfaq/do-you-charge-for-processing-kyc) | support | 2026-12-21 |
+| [why-do-i-need-to-reverify-my-kyc--63](https://groww.in/help/most-visited-faqs/most-visited-faqs/why-do-i-need-to-reverify-my-kyc--63) | support | 2026-12-21 |
+| [how-do-i-pay-for-my-sip-installment-if-the-autopay-debit-has-failed--40](https://groww.in/help/mutual-funds/mf-sip/how-do-i-pay-for-my-sip-installment-if-the-autopay-debit-has-failed--40) | support | 2026-12-21 |
+| [how-to-cancel-my-sip](https://groww.in/help/mutual-funds/mf-sip/how-to-cancel-my-sip) | support | 2026-12-21 |
+| [how-to-change-autopay---bank-for-sip-on-groww--38](https://groww.in/help/mutual-funds/mf-sip/how-to-change-autopay---bank-for-sip-on-groww--38) | support | 2026-12-21 |
+| [how-to-change-sip-date-or-amount](https://groww.in/help/mutual-funds/mf-sip/how-to-change-sip-date-or-amount) | support | 2026-12-21 |
+| [how-long-will-it-take-for-my-redeem-amount-to-reflect-in-my-bank-account-groww-balance--16](https://groww.in/help/mutual-funds/order/how-long-will-it-take-for-my-redeem-amount-to-reflect-in-my-bank-account-groww-balance--16) | support | 2026-12-21 |
+| [what-is-exit-load--71](https://groww.in/help/mutual-funds/order/what-is-exit-load--71) | education | 2026-12-21 |
+| [will-i-be-charged-for-cancelling-my-sip--37](https://groww.in/help/mutual-funds/sip/will-i-be-charged-for-cancelling-my-sip--37) | support | 2026-12-21 |
+| [are-there-any-charges-for-mandates--18](https://groww.in/help/my-account/ma-bank-accounts/are-there-any-charges-for-mandates--18) | support | 2026-12-21 |
+| [can-i-change-which-account-my-money-is-redeemed-to-2](https://groww.in/help/my-account/ma-bank-accounts/can-i-change-which-account-my-money-is-redeemed-to-2) | support | 2026-12-21 |
+| [what-does-autopay-mandate-limit-mean--49](https://groww.in/help/my-account/ma-bank-accounts/what-does-autopay-mandate-limit-mean--49) | support | 2026-12-20 |
+| [can-a-thumb-impression-be-used-for-online-digital-kyc-at-groww--81](https://groww.in/help/my-account/ma-kyc/can-a-thumb-impression-be-used-for-online-digital-kyc-at-groww--81) | support | 2026-12-21 |
+| [i-am-getting-logged-out-very-often](https://groww.in/help/my-account/ma-others/i-am-getting-logged-out-very-often) | support | 2026-12-21 |
+| [are-there-any-charges-for-setting-up-a-upi-autopay-mandate--25](https://groww.in/help/payments-&-withdrawals/discoverable/are-there-any-charges-for-setting-up-a-upi-autopay-mandate--25) | support | 2026-12-21 |
+| [what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11](https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11) | support | 2026-12-20 |
+| [will-there-be-any-penalty-charges-if-my-sip-payment-via-upi-autopay-fails-due-to-insufficient-balance--22](https://groww.in/help/payments-&-withdrawals/discoverable/will-there-be-any-penalty-charges-if-my-sip-payment-via-upi-autopay-fails-due-to-insufficient-balance--22) | support | 2026-12-21 |
+| [consolidated account statement](https://investor.sebi.gov.in/consolidated_account_statement.html) | support | 2026-12-21 |
+| [NAVAll.txt](https://portal.amfiindia.com/spages/NAVAll.txt) | fact | 2026-12-18 |
+| [ter-of-mf-schemes](https://www.amfiindia.com/ter-of-mf-schemes) | fact | 2026-12-17 |
+
+
+The same reviewed PD01 source set is now active in production. [Deployment/source admission](../../data/evals/pd01-20261221-hosted/source-admission.json) pins the hosted corpus and preserves earlier exclusions. Hosted controlled questions served [14 distinct citation URLs](../../data/evals/pd01-20261221-hosted/hosted-used-urls.json); the 35-row table above retains its local full-corpus probe-use provenance rather than implying every URL was exercised in hosted smoke checks. Generated activation covers only the ten source hashes in [the exact qualified receipt](../../data/evals/pd01-20261221-hosted/qualification.json).

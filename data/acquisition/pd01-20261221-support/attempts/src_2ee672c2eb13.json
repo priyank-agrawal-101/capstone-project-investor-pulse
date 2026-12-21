@@ -1,0 +1,50 @@
+{
+  "source": {
+    "source_id": "src_2ee672c2eb13",
+    "url": "https://groww.in/help/my-account/ma-others/where-can-i-get-the-profit-loss-statement-for-tax",
+    "checked_at": "2026-12-21T09:31:29.182301+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://groww.in/help/my-account/ma-others/where-can-i-get-the-profit-loss-statement-for-tax",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 116024,
+    "sha256": "92f864883a681cd8b1b10a911e9f937f6928036bf3387e82356a22cd02772f76",
+    "elapsed_ms": 490,
+    "redirects": [],
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "support",
+    "extractor_version": "p1.acquire.v2",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "pd01-20261221-support:src_2ee672c2eb13",
+    "snapshot_path": "data/acquisition/pd01-20261221-support/snapshots/92f864883a681cd8b1b10a911e9f937f6928036bf3387e82356a22cd02772f76.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "extraction_status": "structural_answer_extracted"
+  },
+  "record": {
+    "source_id": "src_2ee672c2eb13",
+    "url": "https://groww.in/help/my-account/ma-others/where-can-i-get-the-profit-loss-statement-for-tax",
+    "blocks": [
+      {
+        "text": "You can obtain your Profit/Loss statement for a specific time frame in the 'Reports' section of your profile. Steps to request your Profit/Loss Statement:\n1. Go to your profile.\n2. Select the 'Reports' option.\n3. Under 'Profit & Loss', choose either stocks or F&O P&L.\n4. Select the relevant financial year or date range.\n5. Click 'View'.\nClick the button below to go directly to the 'Reports' section.",
+        "heading_ancestry": [
+          "Where can I get the Profit/Loss statement for tax?"
+        ],
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "tables": [],
+        "links": []
+      }
+    ],
+    "reason": null,
+    "title": "Where can I get the Profit/Loss statement for tax?",
+    "canonical_url": "https://groww.in/help/my-account/ma-others/where-can-i-get-the-profit-loss-statement-for-tax",
+    "publisher_date": null,
+    "active": true
+  }
+}

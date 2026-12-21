@@ -1,0 +1,3322 @@
+[
+  {
+    "id": "DR01",
+    "question_id": "78641921-d702-428c-a8a7-e3e58aed9ec5",
+    "question": "Does Groww charge a fee to complete KYC?",
+    "family": null,
+    "passed": true,
+    "evidence_match": true,
+    "status": "answered",
+    "outcome": "supported",
+    "elapsed_ms": 54.01033400266897,
+    "reply": {
+      "text": "At Groww, we charge NO FEES to process your KYC , making it hassle-free to get started. You can begin your investment journey without worrying about any hidden fees or charges for KYC verification, ensuring a smooth and effortless process. We ensure complete transparency by providing easy access to any charges that apply, which you can view by clicking the 'Pricing' button below.",
+      "source": {
+        "id": "pd01-03cf7c8030f3ac9260b3f0fb",
+        "url": "https://groww.in/help/complete-setup/completesetupfaq/do-you-charge-for-processing-kyc",
+        "date": "2026-12-21",
+        "checked_at": "2026-12-21T09:31:27.458663+00:00",
+        "text": "At Groww, we charge NO FEES to process your KYC , making it hassle-free to get started. You can begin your investment journey without worrying about any hidden fees or charges for KYC verification, ensuring a smooth and effortless process. We ensure complete transparency by providing easy access to any charges that apply, which you can view by clicking the 'Pricing' button below.",
+        "date_basis": "snapshot",
+        "snapshot_id": "pd01-snapshot-b6eee09b67c3cf042a227f12",
+        "content_hash": "b6eee09b67c3cf042a227f12773de58f83f6943254b344653447baf190352a23",
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "unit": null,
+        "conditions": null
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "artifact": {
+      "outcome": "supported",
+      "evidence": [
+        {
+          "id": "pd01-03cf7c8030f3ac9260b3f0fb",
+          "role": "support",
+          "source": {
+            "id": "pd01-03cf7c8030f3ac9260b3f0fb",
+            "url": "https://groww.in/help/complete-setup/completesetupfaq/do-you-charge-for-processing-kyc",
+            "date": "2026-12-21",
+            "checked_at": "2026-12-21T09:31:27.458663+00:00",
+            "text": "At Groww, we charge NO FEES to process your KYC , making it hassle-free to get started. You can begin your investment journey without worrying about any hidden fees or charges for KYC verification, ensuring a smooth and effortless process. We ensure complete transparency by providing easy access to any charges that apply, which you can view by clicking the 'Pricing' button below.",
+            "date_basis": "snapshot",
+            "snapshot_id": "pd01-snapshot-b6eee09b67c3cf042a227f12",
+            "content_hash": "b6eee09b67c3cf042a227f12773de58f83f6943254b344653447baf190352a23",
+            "location": {
+              "format": "html",
+              "section": 1,
+              "anchor": null
+            },
+            "unit": null,
+            "conditions": null
+          },
+          "scheme_id": null,
+          "scheme_ids": [],
+          "field": null,
+          "value": null,
+          "unit": null,
+          "basis": null,
+          "conditions": null,
+          "topic_tags": [
+            "KYC"
+          ],
+          "text": "At Groww, we charge NO FEES to process your KYC , making it hassle-free to get started. You can begin your investment journey without worrying about any hidden fees or charges for KYC verification, ensuring a smooth and effortless process. We ensure complete transparency by providing easy access to any charges that apply, which you can view by clicking the 'Pricing' button below.",
+          "excerpt_id": null
+        }
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "9b0b491b-8fdb-4f4d-8e99-11165af4d150",
+          "filters": {
+            "canonical_key": "support:does groww charge a fee to complete kyc",
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 1.4092080091359094
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "664a1ad7-a34d-4717-ac3d-cd2930fee4cf",
+          "filters": {
+            "topic": "KYC",
+            "scheme_id": null,
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "role": "support",
+            "limit": 2,
+            "query_hash": "0ce106abc26b30732479c26b1387914dc1ff523e07c3e4fb238e657c06957068"
+          },
+          "evidence_ids": [
+            "pd01-03cf7c8030f3ac9260b3f0fb",
+            "pd01-0fea6643c629568a0139e5b6"
+          ],
+          "searched_source_ids": [
+            "pd01-snapshot-4f32e6957ce839d7a9d1298a",
+            "pd01-snapshot-b6eee09b67c3cf042a227f12",
+            "pd01-snapshot-e155fbf5e6657f43ca581bab"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 6.70108399935998
+        }
+      ],
+      "dependencies": [],
+      "candidate": {
+        "attempt_id": "92be081a-5ae9-48b6-9627-1653a063e1ba",
+        "claims": [
+          {
+            "id": "excerpt",
+            "text": "At Groww, we charge NO FEES to process your KYC , making it hassle-free to get started. You can begin your investment journey without worrying about any hidden fees or charges for KYC verification, ensuring a smooth and effortless process. We ensure complete transparency by providing easy access to any charges that apply, which you can view by clicking the 'Pricing' button below.",
+            "evidence_ids": [
+              "pd01-03cf7c8030f3ac9260b3f0fb"
+            ]
+          }
+        ]
+      },
+      "family": "excerpt-v2",
+      "verifier": "complete_excerpt",
+      "review": null,
+      "unresolved_scopes": [],
+      "reason": "complete_applicable_passage"
+    },
+    "traces": [
+      {
+        "intent": "support",
+        "scheme_id": null,
+        "fields": [],
+        "topic": "KYC",
+        "procedure": "does groww charge a fee to complete kyc",
+        "reason": "supported_topic_scope"
+      },
+      {
+        "evidence_ids": [
+          "pd01-03cf7c8030f3ac9260b3f0fb"
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "9b0b491b-8fdb-4f4d-8e99-11165af4d150",
+            "filters": {
+              "canonical_key": "support:does groww charge a fee to complete kyc",
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.4092080091359094
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "664a1ad7-a34d-4717-ac3d-cd2930fee4cf",
+            "filters": {
+              "topic": "KYC",
+              "scheme_id": null,
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "role": "support",
+              "limit": 2,
+              "query_hash": "0ce106abc26b30732479c26b1387914dc1ff523e07c3e4fb238e657c06957068"
+            },
+            "evidence_ids": [
+              "pd01-03cf7c8030f3ac9260b3f0fb",
+              "pd01-0fea6643c629568a0139e5b6"
+            ],
+            "searched_source_ids": [
+              "pd01-snapshot-4f32e6957ce839d7a9d1298a",
+              "pd01-snapshot-b6eee09b67c3cf042a227f12",
+              "pd01-snapshot-e155fbf5e6657f43ca581bab"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 6.70108399935998
+          }
+        ],
+        "outcome": "supported",
+        "family": "excerpt-v2",
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      }
+    ],
+    "usage": {
+      "calls": 0,
+      "tools": 2,
+      "context": 935,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 2,
+      "active_seconds": 0.030228666990296915
+    },
+    "stopped": [],
+    "provider_attempts": []
+  },
+  {
+    "id": "DR02",
+    "question_id": "d9662b59-9d0e-4dba-9eac-87fe947d694a",
+    "question": "Why am I being asked to verify KYC again?",
+    "family": null,
+    "passed": true,
+    "evidence_match": true,
+    "status": "answered",
+    "outcome": "supported",
+    "elapsed_ms": 53.86058300791774,
+    "reply": {
+      "text": "Reverification of KYC is needed to comply with SEBI rules; Your KYC must be confirmed by a central agency (KRA) to buy new funds; If not confirmed, your orders may be rejected; Common Reasons for Unconfirmed KYC: Incomplete Aadhaar verification Unverified contact details Changes in personal information (e.g., Name, Date of Birth, Address) To resolve this: Go to the homepage on your Groww app; Click on 'Verify Now' in the message board; Complete the KYC process again; Note: It may take 5-7 working days for the KYC to be confirmed.",
+      "source": {
+        "id": "pd01-0fea6643c629568a0139e5b6",
+        "url": "https://groww.in/help/most-visited-faqs/most-visited-faqs/why-do-i-need-to-reverify-my-kyc--63",
+        "date": "2026-12-21",
+        "checked_at": "2026-12-21T09:31:27.458882+00:00",
+        "text": "Reverification of KYC is needed to comply with SEBI rules. Your KYC must be confirmed by a central agency (KRA) to buy new funds. If not confirmed, your orders may be rejected. Common Reasons for Unconfirmed KYC:\n1. Incomplete Aadhaar verification\n2. Unverified contact details\n3. Changes in personal information (e.g., Name, Date of Birth, Address)\nTo resolve this:\n1. Go to the homepage on your Groww app.\n2. Click on 'Verify Now' in the message board.\n3. Complete the KYC process again.\nNote: It may take 5-7 working days for the KYC to be confirmed.",
+        "date_basis": "snapshot",
+        "snapshot_id": "pd01-snapshot-e155fbf5e6657f43ca581bab",
+        "content_hash": "e155fbf5e6657f43ca581bab80dccfa119e71ef86929f31aa521c29e99878a4a",
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "unit": null,
+        "conditions": null
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "artifact": {
+      "outcome": "supported",
+      "evidence": [
+        {
+          "id": "pd01-0fea6643c629568a0139e5b6",
+          "role": "support",
+          "source": {
+            "id": "pd01-0fea6643c629568a0139e5b6",
+            "url": "https://groww.in/help/most-visited-faqs/most-visited-faqs/why-do-i-need-to-reverify-my-kyc--63",
+            "date": "2026-12-21",
+            "checked_at": "2026-12-21T09:31:27.458882+00:00",
+            "text": "Reverification of KYC is needed to comply with SEBI rules. Your KYC must be confirmed by a central agency (KRA) to buy new funds. If not confirmed, your orders may be rejected. Common Reasons for Unconfirmed KYC:\n1. Incomplete Aadhaar verification\n2. Unverified contact details\n3. Changes in personal information (e.g., Name, Date of Birth, Address)\nTo resolve this:\n1. Go to the homepage on your Groww app.\n2. Click on 'Verify Now' in the message board.\n3. Complete the KYC process again.\nNote: It may take 5-7 working days for the KYC to be confirmed.",
+            "date_basis": "snapshot",
+            "snapshot_id": "pd01-snapshot-e155fbf5e6657f43ca581bab",
+            "content_hash": "e155fbf5e6657f43ca581bab80dccfa119e71ef86929f31aa521c29e99878a4a",
+            "location": {
+              "format": "html",
+              "section": 1,
+              "anchor": null
+            },
+            "unit": null,
+            "conditions": null
+          },
+          "scheme_id": null,
+          "scheme_ids": [],
+          "field": null,
+          "value": null,
+          "unit": null,
+          "basis": null,
+          "conditions": null,
+          "topic_tags": [
+            "KYC"
+          ],
+          "text": "Reverification of KYC is needed to comply with SEBI rules. Your KYC must be confirmed by a central agency (KRA) to buy new funds. If not confirmed, your orders may be rejected. Common Reasons for Unconfirmed KYC:\n1. Incomplete Aadhaar verification\n2. Unverified contact details\n3. Changes in personal information (e.g., Name, Date of Birth, Address)\nTo resolve this:\n1. Go to the homepage on your Groww app.\n2. Click on 'Verify Now' in the message board.\n3. Complete the KYC process again.\nNote: It may take 5-7 working days for the KYC to be confirmed.",
+          "excerpt_id": null
+        }
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "e013d1ac-2128-4260-a2b5-0b19fa2906a3",
+          "filters": {
+            "canonical_key": "support:why am i being asked to verify kyc again",
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 1.3042500067967921
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "92a603a3-addf-4415-9c84-f7e9fca15122",
+          "filters": {
+            "topic": "KYC",
+            "scheme_id": null,
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "role": "support",
+            "limit": 2,
+            "query_hash": "7dfd93604f4629fef4715cb9d53a097e93d5db84e84d905fd236f0e03dcd0c6b"
+          },
+          "evidence_ids": [
+            "pd01-0fea6643c629568a0139e5b6",
+            "pd01-03cf7c8030f3ac9260b3f0fb"
+          ],
+          "searched_source_ids": [
+            "pd01-snapshot-4f32e6957ce839d7a9d1298a",
+            "pd01-snapshot-b6eee09b67c3cf042a227f12",
+            "pd01-snapshot-e155fbf5e6657f43ca581bab"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 7.232207994093187
+        }
+      ],
+      "dependencies": [],
+      "candidate": {
+        "attempt_id": "f87dd489-c4d8-40bf-b102-906238034aa7",
+        "claims": [
+          {
+            "id": "excerpt",
+            "text": "Reverification of KYC is needed to comply with SEBI rules; Your KYC must be confirmed by a central agency (KRA) to buy new funds; If not confirmed, your orders may be rejected; Common Reasons for Unconfirmed KYC: Incomplete Aadhaar verification Unverified contact details Changes in personal information (e.g., Name, Date of Birth, Address) To resolve this: Go to the homepage on your Groww app; Click on 'Verify Now' in the message board; Complete the KYC process again; Note: It may take 5-7 working days for the KYC to be confirmed.",
+            "evidence_ids": [
+              "pd01-0fea6643c629568a0139e5b6"
+            ]
+          }
+        ]
+      },
+      "family": "excerpt-v2",
+      "verifier": "complete_excerpt",
+      "review": null,
+      "unresolved_scopes": [],
+      "reason": "complete_applicable_passage"
+    },
+    "traces": [
+      {
+        "intent": "support",
+        "scheme_id": null,
+        "fields": [],
+        "topic": "KYC",
+        "procedure": "why am i being asked to verify kyc again",
+        "reason": "supported_topic_scope"
+      },
+      {
+        "evidence_ids": [
+          "pd01-0fea6643c629568a0139e5b6"
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "e013d1ac-2128-4260-a2b5-0b19fa2906a3",
+            "filters": {
+              "canonical_key": "support:why am i being asked to verify kyc again",
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.3042500067967921
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "92a603a3-addf-4415-9c84-f7e9fca15122",
+            "filters": {
+              "topic": "KYC",
+              "scheme_id": null,
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "role": "support",
+              "limit": 2,
+              "query_hash": "7dfd93604f4629fef4715cb9d53a097e93d5db84e84d905fd236f0e03dcd0c6b"
+            },
+            "evidence_ids": [
+              "pd01-0fea6643c629568a0139e5b6",
+              "pd01-03cf7c8030f3ac9260b3f0fb"
+            ],
+            "searched_source_ids": [
+              "pd01-snapshot-4f32e6957ce839d7a9d1298a",
+              "pd01-snapshot-b6eee09b67c3cf042a227f12",
+              "pd01-snapshot-e155fbf5e6657f43ca581bab"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 7.232207994093187
+          }
+        ],
+        "outcome": "supported",
+        "family": "excerpt-v2",
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      }
+    ],
+    "usage": {
+      "calls": 0,
+      "tools": 2,
+      "context": 935,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 2,
+      "active_seconds": 0.029447291992255487
+    },
+    "stopped": [],
+    "provider_attempts": []
+  },
+  {
+    "id": "DR03",
+    "question_id": "db75d018-c33b-400b-8e18-ad2cdce9d657",
+    "question": "Can my thumb impression be accepted for online KYC?",
+    "family": null,
+    "passed": true,
+    "evidence_match": true,
+    "status": "answered",
+    "outcome": "supported",
+    "elapsed_ms": 49.65720800100826,
+    "reply": {
+      "text": "Yes, Groww accepts a thumb impression. For any online KYC process, documents with a wet/cropped signature or eSign, including thumb impressions, can be accepted.",
+      "source": {
+        "id": "pd01-face59acb5546102946f8e74",
+        "url": "https://groww.in/help/my-account/ma-kyc/can-a-thumb-impression-be-used-for-online-digital-kyc-at-groww--81",
+        "date": "2026-12-21",
+        "checked_at": "2026-12-21T09:31:27.851035+00:00",
+        "text": "Yes, Groww accepts a thumb impression. For any online KYC process, documents with a wet/cropped signature or eSign, including thumb impressions, can be accepted.",
+        "date_basis": "snapshot",
+        "snapshot_id": "pd01-snapshot-4f32e6957ce839d7a9d1298a",
+        "content_hash": "4f32e6957ce839d7a9d1298afc3707ca703d578a2df2169c2bb66357adc7a8e7",
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "unit": null,
+        "conditions": null
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "artifact": {
+      "outcome": "supported",
+      "evidence": [
+        {
+          "id": "pd01-face59acb5546102946f8e74",
+          "role": "support",
+          "source": {
+            "id": "pd01-face59acb5546102946f8e74",
+            "url": "https://groww.in/help/my-account/ma-kyc/can-a-thumb-impression-be-used-for-online-digital-kyc-at-groww--81",
+            "date": "2026-12-21",
+            "checked_at": "2026-12-21T09:31:27.851035+00:00",
+            "text": "Yes, Groww accepts a thumb impression. For any online KYC process, documents with a wet/cropped signature or eSign, including thumb impressions, can be accepted.",
+            "date_basis": "snapshot",
+            "snapshot_id": "pd01-snapshot-4f32e6957ce839d7a9d1298a",
+            "content_hash": "4f32e6957ce839d7a9d1298afc3707ca703d578a2df2169c2bb66357adc7a8e7",
+            "location": {
+              "format": "html",
+              "section": 1,
+              "anchor": null
+            },
+            "unit": null,
+            "conditions": null
+          },
+          "scheme_id": null,
+          "scheme_ids": [],
+          "field": null,
+          "value": null,
+          "unit": null,
+          "basis": null,
+          "conditions": null,
+          "topic_tags": [
+            "KYC"
+          ],
+          "text": "Yes, Groww accepts a thumb impression. For any online KYC process, documents with a wet/cropped signature or eSign, including thumb impressions, can be accepted.",
+          "excerpt_id": null
+        }
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "6104403c-3ef0-4edb-a26b-27a26cf41eb9",
+          "filters": {
+            "canonical_key": "support:can my thumb impression be accepted for online kyc",
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 1.3125410041538998
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "54c43657-f95e-4af6-b824-c70504ef7751",
+          "filters": {
+            "topic": "KYC",
+            "scheme_id": null,
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "role": "support",
+            "limit": 2,
+            "query_hash": "6dac69d071103e59cd8ddb7540c7d80ec27fd93088c0e627c9a86264bbb4a3d8"
+          },
+          "evidence_ids": [
+            "pd01-face59acb5546102946f8e74",
+            "pd01-0fea6643c629568a0139e5b6"
+          ],
+          "searched_source_ids": [
+            "pd01-snapshot-4f32e6957ce839d7a9d1298a",
+            "pd01-snapshot-b6eee09b67c3cf042a227f12",
+            "pd01-snapshot-e155fbf5e6657f43ca581bab"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 6.711875001201406
+        }
+      ],
+      "dependencies": [],
+      "candidate": {
+        "attempt_id": "e8d1e35b-a7ec-4f85-b03d-2768d9fc15f0",
+        "claims": [
+          {
+            "id": "excerpt",
+            "text": "Yes, Groww accepts a thumb impression. For any online KYC process, documents with a wet/cropped signature or eSign, including thumb impressions, can be accepted.",
+            "evidence_ids": [
+              "pd01-face59acb5546102946f8e74"
+            ]
+          }
+        ]
+      },
+      "family": "excerpt-v2",
+      "verifier": "complete_excerpt",
+      "review": null,
+      "unresolved_scopes": [],
+      "reason": "complete_applicable_passage"
+    },
+    "traces": [
+      {
+        "intent": "support",
+        "scheme_id": null,
+        "fields": [],
+        "topic": "KYC",
+        "procedure": "can my thumb impression be accepted for online kyc",
+        "reason": "supported_topic_scope"
+      },
+      {
+        "evidence_ids": [
+          "pd01-face59acb5546102946f8e74"
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "6104403c-3ef0-4edb-a26b-27a26cf41eb9",
+            "filters": {
+              "canonical_key": "support:can my thumb impression be accepted for online kyc",
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.3125410041538998
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "54c43657-f95e-4af6-b824-c70504ef7751",
+            "filters": {
+              "topic": "KYC",
+              "scheme_id": null,
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "role": "support",
+              "limit": 2,
+              "query_hash": "6dac69d071103e59cd8ddb7540c7d80ec27fd93088c0e627c9a86264bbb4a3d8"
+            },
+            "evidence_ids": [
+              "pd01-face59acb5546102946f8e74",
+              "pd01-0fea6643c629568a0139e5b6"
+            ],
+            "searched_source_ids": [
+              "pd01-snapshot-4f32e6957ce839d7a9d1298a",
+              "pd01-snapshot-b6eee09b67c3cf042a227f12",
+              "pd01-snapshot-e155fbf5e6657f43ca581bab"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 6.711875001201406
+          }
+        ],
+        "outcome": "supported",
+        "family": "excerpt-v2",
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      }
+    ],
+    "usage": {
+      "calls": 0,
+      "tools": 2,
+      "context": 714,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 2,
+      "active_seconds": 0.025867709002341144
+    },
+    "stopped": [],
+    "provider_attempts": []
+  },
+  {
+    "id": "DR04",
+    "question_id": "25a25f4c-4175-4dd9-8796-4cb984bc2d7c",
+    "question": "What does Groww charge to set up or maintain a mandate?",
+    "family": null,
+    "passed": true,
+    "evidence_match": true,
+    "status": "answered",
+    "outcome": "supported",
+    "elapsed_ms": 50.00354199728463,
+    "reply": {
+      "text": "Groww does not charge any fees for setting up or maintenance of mandates. Banks, however, charge a penalty for failed transactions, and some banks also have nominal maintenance fees.",
+      "source": {
+        "id": "pd01-e6ca8f0a187b2f83bb71f1af",
+        "url": "https://groww.in/help/my-account/ma-bank-accounts/are-there-any-charges-for-mandates--18",
+        "date": "2026-12-21",
+        "checked_at": "2026-12-21T09:31:27.917221+00:00",
+        "text": "Groww does not charge any fees for setting up or maintenance of mandates. Banks, however, charge a penalty for failed transactions, and some banks also have nominal maintenance fees.",
+        "date_basis": "snapshot",
+        "snapshot_id": "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+        "content_hash": "ffd93c9234ccfdfe5b67336df1312aaeca4b12961f967b777c80c1104d76462e",
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "unit": null,
+        "conditions": null
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "artifact": {
+      "outcome": "supported",
+      "evidence": [
+        {
+          "id": "pd01-e6ca8f0a187b2f83bb71f1af",
+          "role": "support",
+          "source": {
+            "id": "pd01-e6ca8f0a187b2f83bb71f1af",
+            "url": "https://groww.in/help/my-account/ma-bank-accounts/are-there-any-charges-for-mandates--18",
+            "date": "2026-12-21",
+            "checked_at": "2026-12-21T09:31:27.917221+00:00",
+            "text": "Groww does not charge any fees for setting up or maintenance of mandates. Banks, however, charge a penalty for failed transactions, and some banks also have nominal maintenance fees.",
+            "date_basis": "snapshot",
+            "snapshot_id": "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+            "content_hash": "ffd93c9234ccfdfe5b67336df1312aaeca4b12961f967b777c80c1104d76462e",
+            "location": {
+              "format": "html",
+              "section": 1,
+              "anchor": null
+            },
+            "unit": null,
+            "conditions": null
+          },
+          "scheme_id": null,
+          "scheme_ids": [],
+          "field": null,
+          "value": null,
+          "unit": null,
+          "basis": null,
+          "conditions": null,
+          "topic_tags": [
+            "SIP/AutoPay"
+          ],
+          "text": "Groww does not charge any fees for setting up or maintenance of mandates. Banks, however, charge a penalty for failed transactions, and some banks also have nominal maintenance fees.",
+          "excerpt_id": null
+        }
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "e55559ed-f97a-4b6b-9f44-9cc906e2fda0",
+          "filters": {
+            "canonical_key": "support:what does groww charge to set up or maintain a mandate",
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 1.3323340099304914
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "b0014374-f55b-4e2a-8249-934dcbfc771a",
+          "filters": {
+            "topic": "SIP/AutoPay",
+            "scheme_id": null,
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "role": "support",
+            "limit": 2,
+            "query_hash": "1be81405f0a071538ef5f2199487f9deec449dccbb27535fe9f5d37612839e64"
+          },
+          "evidence_ids": [
+            "pd01-e6ca8f0a187b2f83bb71f1af",
+            "pd01-1065de4b3d32419a08b3b77f"
+          ],
+          "searched_source_ids": [
+            "pd01-snapshot-0b9b624851f8ac4045ec3695",
+            "pd01-snapshot-105adea5630302a3dcce6c9e",
+            "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+            "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+            "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+            "pd01-snapshot-b1e910070ff2a6292ee7435c",
+            "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+            "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+            "snapshot_eb919dfc84d164d988e43547",
+            "snapshot_f33e028c038e3b67cdf4658d"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 7.0255830069072545
+        }
+      ],
+      "dependencies": [],
+      "candidate": {
+        "attempt_id": "1e8afdf9-69f8-4e59-896d-be183360cf5b",
+        "claims": [
+          {
+            "id": "excerpt",
+            "text": "Groww does not charge any fees for setting up or maintenance of mandates. Banks, however, charge a penalty for failed transactions, and some banks also have nominal maintenance fees.",
+            "evidence_ids": [
+              "pd01-e6ca8f0a187b2f83bb71f1af"
+            ]
+          }
+        ]
+      },
+      "family": "excerpt-v2",
+      "verifier": "complete_excerpt",
+      "review": null,
+      "unresolved_scopes": [],
+      "reason": "complete_applicable_passage"
+    },
+    "traces": [
+      {
+        "intent": "support",
+        "scheme_id": null,
+        "fields": [],
+        "topic": "SIP/AutoPay",
+        "procedure": "what does groww charge to set up or maintain a mandate",
+        "reason": "supported_topic_scope"
+      },
+      {
+        "evidence_ids": [
+          "pd01-e6ca8f0a187b2f83bb71f1af"
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "e55559ed-f97a-4b6b-9f44-9cc906e2fda0",
+            "filters": {
+              "canonical_key": "support:what does groww charge to set up or maintain a mandate",
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.3323340099304914
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "b0014374-f55b-4e2a-8249-934dcbfc771a",
+            "filters": {
+              "topic": "SIP/AutoPay",
+              "scheme_id": null,
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "role": "support",
+              "limit": 2,
+              "query_hash": "1be81405f0a071538ef5f2199487f9deec449dccbb27535fe9f5d37612839e64"
+            },
+            "evidence_ids": [
+              "pd01-e6ca8f0a187b2f83bb71f1af",
+              "pd01-1065de4b3d32419a08b3b77f"
+            ],
+            "searched_source_ids": [
+              "pd01-snapshot-0b9b624851f8ac4045ec3695",
+              "pd01-snapshot-105adea5630302a3dcce6c9e",
+              "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+              "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+              "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+              "pd01-snapshot-b1e910070ff2a6292ee7435c",
+              "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+              "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+              "snapshot_eb919dfc84d164d988e43547",
+              "snapshot_f33e028c038e3b67cdf4658d"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 7.0255830069072545
+          }
+        ],
+        "outcome": "supported",
+        "family": "excerpt-v2",
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      }
+    ],
+    "usage": {
+      "calls": 0,
+      "tools": 2,
+      "context": 677,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 2,
+      "active_seconds": 0.026702917020884342
+    },
+    "stopped": [],
+    "provider_attempts": []
+  },
+  {
+    "id": "DR05",
+    "question_id": "0dbd6975-81dc-4086-9468-8a711872ca88",
+    "question": "Where is the payout from redeemed mutual fund units credited?",
+    "family": null,
+    "passed": true,
+    "evidence_match": true,
+    "status": "answered",
+    "outcome": "supported",
+    "elapsed_ms": 50.364958005957305,
+    "reply": {
+      "text": "As per SEBI regulations, when you redeem your funds, the payout will be credited to the bank account linked with your folio; To change the bank details linked to your folio, please do so through the MF Central website; Here\u2019s how to do it: Log in or create an account on MF Central; Go to 'Service Requests'; Select 'Change of Bank Account Details'; Choose the fund and follow the next steps; Note: Once the bank account change request is processed, it takes 10 working days to complete; After that, you can redeem your funds.",
+      "source": {
+        "id": "pd01-913b129a2f96fd0f8f343b85",
+        "url": "https://groww.in/help/my-account/ma-bank-accounts/can-i-change-which-account-my-money-is-redeemed-to-2",
+        "date": "2026-12-21",
+        "checked_at": "2026-12-21T09:31:28.269320+00:00",
+        "text": "As per SEBI regulations, when you redeem your funds, the payout will be credited to the bank account linked with your folio. To change the bank details linked to your folio, please do so through the MF Central website. Here\u2019s how to do it:\n1. Log in or create an account on MF Central.\n2. Go to 'Service Requests'.\n3. Select 'Change of Bank Account Details'.\n4. Choose the fund and follow the next steps.\nNote: Once the bank account change request is processed, it takes 10 working days to complete. After that, you can redeem your funds.",
+        "date_basis": "snapshot",
+        "snapshot_id": "pd01-snapshot-fa3be5d9b20cb84c70a435d5",
+        "content_hash": "fa3be5d9b20cb84c70a435d574bea194bee8beb95dd2ddc0bf4f79f8d3d165ca",
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "unit": null,
+        "conditions": null
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "artifact": {
+      "outcome": "supported",
+      "evidence": [
+        {
+          "id": "pd01-913b129a2f96fd0f8f343b85",
+          "role": "support",
+          "source": {
+            "id": "pd01-913b129a2f96fd0f8f343b85",
+            "url": "https://groww.in/help/my-account/ma-bank-accounts/can-i-change-which-account-my-money-is-redeemed-to-2",
+            "date": "2026-12-21",
+            "checked_at": "2026-12-21T09:31:28.269320+00:00",
+            "text": "As per SEBI regulations, when you redeem your funds, the payout will be credited to the bank account linked with your folio. To change the bank details linked to your folio, please do so through the MF Central website. Here\u2019s how to do it:\n1. Log in or create an account on MF Central.\n2. Go to 'Service Requests'.\n3. Select 'Change of Bank Account Details'.\n4. Choose the fund and follow the next steps.\nNote: Once the bank account change request is processed, it takes 10 working days to complete. After that, you can redeem your funds.",
+            "date_basis": "snapshot",
+            "snapshot_id": "pd01-snapshot-fa3be5d9b20cb84c70a435d5",
+            "content_hash": "fa3be5d9b20cb84c70a435d574bea194bee8beb95dd2ddc0bf4f79f8d3d165ca",
+            "location": {
+              "format": "html",
+              "section": 1,
+              "anchor": null
+            },
+            "unit": null,
+            "conditions": null
+          },
+          "scheme_id": null,
+          "scheme_ids": [],
+          "field": null,
+          "value": null,
+          "unit": null,
+          "basis": null,
+          "conditions": null,
+          "topic_tags": [
+            "MF redemption"
+          ],
+          "text": "As per SEBI regulations, when you redeem your funds, the payout will be credited to the bank account linked with your folio. To change the bank details linked to your folio, please do so through the MF Central website. Here\u2019s how to do it:\n1. Log in or create an account on MF Central.\n2. Go to 'Service Requests'.\n3. Select 'Change of Bank Account Details'.\n4. Choose the fund and follow the next steps.\nNote: Once the bank account change request is processed, it takes 10 working days to complete. After that, you can redeem your funds.",
+          "excerpt_id": null
+        }
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "aadc06a9-161c-4c6c-90c6-18e2ff979866",
+          "filters": {
+            "canonical_key": "support:where is the payout from redeemed mutual fund units credited",
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 1.3214999926276505
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "da327c06-341b-451c-99a5-f031781b1d3f",
+          "filters": {
+            "topic": "MF redemption",
+            "scheme_id": null,
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "role": "support",
+            "limit": 2,
+            "query_hash": "6f95f71a188df80057cacfad41a9f83c6cc8919ed9a7476ee3f8a73961b0757f"
+          },
+          "evidence_ids": [
+            "pd01-caee030796cc502923862248",
+            "pd01-913b129a2f96fd0f8f343b85"
+          ],
+          "searched_source_ids": [
+            "pd01-snapshot-78ec5524a074557e34ee779f",
+            "pd01-snapshot-fa3be5d9b20cb84c70a435d5"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 6.735749993822537
+        }
+      ],
+      "dependencies": [],
+      "candidate": {
+        "attempt_id": "195d0400-abee-4e7e-b4e4-6300992bf115",
+        "claims": [
+          {
+            "id": "excerpt",
+            "text": "As per SEBI regulations, when you redeem your funds, the payout will be credited to the bank account linked with your folio; To change the bank details linked to your folio, please do so through the MF Central website; Here\u2019s how to do it: Log in or create an account on MF Central; Go to 'Service Requests'; Select 'Change of Bank Account Details'; Choose the fund and follow the next steps; Note: Once the bank account change request is processed, it takes 10 working days to complete; After that, you can redeem your funds.",
+            "evidence_ids": [
+              "pd01-913b129a2f96fd0f8f343b85"
+            ]
+          }
+        ]
+      },
+      "family": "excerpt-v2",
+      "verifier": "complete_excerpt",
+      "review": null,
+      "unresolved_scopes": [],
+      "reason": "complete_applicable_passage"
+    },
+    "traces": [
+      {
+        "intent": "support",
+        "scheme_id": null,
+        "fields": [],
+        "topic": "MF redemption",
+        "procedure": "where is the payout from redeemed mutual fund units credited",
+        "reason": "supported_topic_scope"
+      },
+      {
+        "evidence_ids": [
+          "pd01-913b129a2f96fd0f8f343b85"
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "aadc06a9-161c-4c6c-90c6-18e2ff979866",
+            "filters": {
+              "canonical_key": "support:where is the payout from redeemed mutual fund units credited",
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.3214999926276505
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "da327c06-341b-451c-99a5-f031781b1d3f",
+            "filters": {
+              "topic": "MF redemption",
+              "scheme_id": null,
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "role": "support",
+              "limit": 2,
+              "query_hash": "6f95f71a188df80057cacfad41a9f83c6cc8919ed9a7476ee3f8a73961b0757f"
+            },
+            "evidence_ids": [
+              "pd01-caee030796cc502923862248",
+              "pd01-913b129a2f96fd0f8f343b85"
+            ],
+            "searched_source_ids": [
+              "pd01-snapshot-78ec5524a074557e34ee779f",
+              "pd01-snapshot-fa3be5d9b20cb84c70a435d5"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 6.735749993822537
+          }
+        ],
+        "outcome": "supported",
+        "family": "excerpt-v2",
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      }
+    ],
+    "usage": {
+      "calls": 0,
+      "tools": 2,
+      "context": 1265,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 2,
+      "active_seconds": 0.02703220903640613
+    },
+    "stopped": [],
+    "provider_attempts": []
+  },
+  {
+    "id": "DR06",
+    "question_id": "4db6b124-d96e-485a-bf47-5b4baba5b056",
+    "question": "Can I cancel an instant withdrawal?",
+    "family": null,
+    "passed": false,
+    "evidence_match": false,
+    "status": "clarification_required",
+    "outcome": "clarification",
+    "elapsed_ms": 12.393708995659836,
+    "reply": null,
+    "artifact": {
+      "outcome": "clarification",
+      "evidence": [],
+      "traces": [],
+      "dependencies": [],
+      "candidate": null,
+      "family": null,
+      "verifier": null,
+      "review": null,
+      "unresolved_scopes": [],
+      "reason": "withdrawal_product_required"
+    },
+    "traces": [
+      {
+        "intent": "clarification",
+        "scheme_id": null,
+        "fields": [],
+        "topic": null,
+        "procedure": null,
+        "reason": "withdrawal_product_required"
+      },
+      {
+        "evidence_ids": [],
+        "traces": [],
+        "outcome": "clarification",
+        "family": null,
+        "unresolved_scopes": [],
+        "reason": "withdrawal_product_required"
+      }
+    ],
+    "usage": {
+      "calls": 0,
+      "tools": 0,
+      "context": 0,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 0,
+      "active_seconds": 0.0065050830016843975
+    },
+    "stopped": [],
+    "provider_attempts": []
+  },
+  {
+    "id": "DR07",
+    "question_id": "19b936d5-590c-4be8-ae7b-946e8aa35e4e",
+    "question": "How soon will an instant withdrawal reach my bank?",
+    "family": null,
+    "passed": false,
+    "evidence_match": false,
+    "status": "clarification_required",
+    "outcome": "clarification",
+    "elapsed_ms": 11.830041999928653,
+    "reply": null,
+    "artifact": {
+      "outcome": "clarification",
+      "evidence": [],
+      "traces": [],
+      "dependencies": [],
+      "candidate": null,
+      "family": null,
+      "verifier": null,
+      "review": null,
+      "unresolved_scopes": [],
+      "reason": "withdrawal_product_required"
+    },
+    "traces": [
+      {
+        "intent": "clarification",
+        "scheme_id": null,
+        "fields": [],
+        "topic": null,
+        "procedure": null,
+        "reason": "withdrawal_product_required"
+      },
+      {
+        "evidence_ids": [],
+        "traces": [],
+        "outcome": "clarification",
+        "family": null,
+        "unresolved_scopes": [],
+        "reason": "withdrawal_product_required"
+      }
+    ],
+    "usage": {
+      "calls": 0,
+      "tools": 0,
+      "context": 0,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 0,
+      "active_seconds": 0.006291582001722418
+    },
+    "stopped": [],
+    "provider_attempts": []
+  },
+  {
+    "id": "DR08",
+    "question_id": "977d9499-5285-479c-b19a-dadf933b4844",
+    "question": "Is cancelling a SIP charged?",
+    "family": null,
+    "passed": true,
+    "evidence_match": true,
+    "status": "answered",
+    "outcome": "supported",
+    "elapsed_ms": 48.526625003432855,
+    "reply": {
+      "text": "No, you will not be charged for cancelling an SIP",
+      "source": {
+        "id": "pd01-a5aa58d6e30a5f7724c29de0",
+        "url": "https://groww.in/help/mutual-funds/sip/will-i-be-charged-for-cancelling-my-sip--37",
+        "date": "2026-12-21",
+        "checked_at": "2026-12-21T09:31:28.842103+00:00",
+        "text": "No, you will not be charged for cancelling an SIP",
+        "date_basis": "snapshot",
+        "snapshot_id": "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+        "content_hash": "5f0d8b1c8e69524a549066c030c20d25b9ca368fb7b8454ea1d879f19906efc6",
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "unit": null,
+        "conditions": null
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "artifact": {
+      "outcome": "supported",
+      "evidence": [
+        {
+          "id": "pd01-a5aa58d6e30a5f7724c29de0",
+          "role": "support",
+          "source": {
+            "id": "pd01-a5aa58d6e30a5f7724c29de0",
+            "url": "https://groww.in/help/mutual-funds/sip/will-i-be-charged-for-cancelling-my-sip--37",
+            "date": "2026-12-21",
+            "checked_at": "2026-12-21T09:31:28.842103+00:00",
+            "text": "No, you will not be charged for cancelling an SIP",
+            "date_basis": "snapshot",
+            "snapshot_id": "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+            "content_hash": "5f0d8b1c8e69524a549066c030c20d25b9ca368fb7b8454ea1d879f19906efc6",
+            "location": {
+              "format": "html",
+              "section": 1,
+              "anchor": null
+            },
+            "unit": null,
+            "conditions": null
+          },
+          "scheme_id": null,
+          "scheme_ids": [],
+          "field": null,
+          "value": null,
+          "unit": null,
+          "basis": null,
+          "conditions": null,
+          "topic_tags": [
+            "SIP/AutoPay"
+          ],
+          "text": "No, you will not be charged for cancelling an SIP",
+          "excerpt_id": null
+        }
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "c94cc49f-e9ec-444a-a03c-f1ed08e350ef",
+          "filters": {
+            "canonical_key": "support:is cancelling a sip charged",
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 1.3829160016030073
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "0705f6f1-c389-406e-87ec-cdb2222944fa",
+          "filters": {
+            "topic": "SIP/AutoPay",
+            "scheme_id": null,
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "role": "support",
+            "limit": 2,
+            "query_hash": "eb7208e5d27b20c9e0bc185fbeeb6de93e3e7333f67debc563cda862f052eb87"
+          },
+          "evidence_ids": [
+            "pd01-a5aa58d6e30a5f7724c29de0",
+            "pd01-5022678de42a612f2b718c7c"
+          ],
+          "searched_source_ids": [
+            "pd01-snapshot-0b9b624851f8ac4045ec3695",
+            "pd01-snapshot-105adea5630302a3dcce6c9e",
+            "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+            "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+            "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+            "pd01-snapshot-b1e910070ff2a6292ee7435c",
+            "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+            "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+            "snapshot_eb919dfc84d164d988e43547",
+            "snapshot_f33e028c038e3b67cdf4658d"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 6.571666992385872
+        }
+      ],
+      "dependencies": [],
+      "candidate": {
+        "attempt_id": "90641a8e-6b18-46c9-8373-47c2056c5662",
+        "claims": [
+          {
+            "id": "excerpt",
+            "text": "No, you will not be charged for cancelling an SIP",
+            "evidence_ids": [
+              "pd01-a5aa58d6e30a5f7724c29de0"
+            ]
+          }
+        ]
+      },
+      "family": "excerpt-v2",
+      "verifier": "complete_excerpt",
+      "review": null,
+      "unresolved_scopes": [],
+      "reason": "complete_applicable_passage"
+    },
+    "traces": [
+      {
+        "intent": "support",
+        "scheme_id": null,
+        "fields": [],
+        "topic": "SIP/AutoPay",
+        "procedure": "is cancelling a sip charged",
+        "reason": "supported_topic_scope"
+      },
+      {
+        "evidence_ids": [
+          "pd01-a5aa58d6e30a5f7724c29de0"
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "c94cc49f-e9ec-444a-a03c-f1ed08e350ef",
+            "filters": {
+              "canonical_key": "support:is cancelling a sip charged",
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.3829160016030073
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "0705f6f1-c389-406e-87ec-cdb2222944fa",
+            "filters": {
+              "topic": "SIP/AutoPay",
+              "scheme_id": null,
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "role": "support",
+              "limit": 2,
+              "query_hash": "eb7208e5d27b20c9e0bc185fbeeb6de93e3e7333f67debc563cda862f052eb87"
+            },
+            "evidence_ids": [
+              "pd01-a5aa58d6e30a5f7724c29de0",
+              "pd01-5022678de42a612f2b718c7c"
+            ],
+            "searched_source_ids": [
+              "pd01-snapshot-0b9b624851f8ac4045ec3695",
+              "pd01-snapshot-105adea5630302a3dcce6c9e",
+              "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+              "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+              "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+              "pd01-snapshot-b1e910070ff2a6292ee7435c",
+              "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+              "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+              "snapshot_eb919dfc84d164d988e43547",
+              "snapshot_f33e028c038e3b67cdf4658d"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 6.571666992385872
+          }
+        ],
+        "outcome": "supported",
+        "family": "excerpt-v2",
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      }
+    ],
+    "usage": {
+      "calls": 0,
+      "tools": 2,
+      "context": 862,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 2,
+      "active_seconds": 0.025730750014190562
+    },
+    "stopped": [],
+    "provider_attempts": []
+  },
+  {
+    "id": "DR09",
+    "question_id": "218ab3fd-1054-4da9-9b22-d6ac4942a413",
+    "question": "How do I modify the date or amount of an SIP?",
+    "family": null,
+    "passed": true,
+    "evidence_match": true,
+    "status": "answered",
+    "outcome": "supported",
+    "elapsed_ms": 51.43816700729076,
+    "reply": {
+      "text": "Changing your SIP date or amount is easy; Just follow these steps: Navigate to the 'Mutual Funds' section on your home screen; Select the SIPs tab at the top; Choose the SIP you wish to modify; Click 'Change Amount/Date'; Update the amount or date as needed, then click 'Save Changes'; Review your changes and click 'Confirm'; Alternatively, you can go to the 'SIPs' section under Mutual Funds and follow the same steps; Note: If your next instalment is within 2 working days, changes will apply only to future instalments; Click the button below to access the SIP section.",
+      "source": {
+        "id": "pd01-fb4249dba997fab2e4cf2fe5",
+        "url": "https://groww.in/help/mutual-funds/mf-sip/how-to-change-sip-date-or-amount",
+        "date": "2026-12-21",
+        "checked_at": "2026-12-21T09:31:28.976301+00:00",
+        "text": "Changing your SIP date or amount is easy. Just follow these steps:\n1. Navigate to the 'Mutual Funds' section on your home screen.\n2. Select the SIPs tab at the top.\n3. Choose the SIP you wish to modify.\n4. Click 'Change Amount/Date'.\n5. Update the amount or date as needed, then click 'Save Changes'.\n6. Review your changes and click 'Confirm'.\nAlternatively, you can go to the 'SIPs' section under Mutual Funds and follow the same steps. Note: If your next instalment is within 2 working days, changes will apply only to future instalments. Click the button below to access the SIP section.",
+        "date_basis": "snapshot",
+        "snapshot_id": "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+        "content_hash": "9ea3503e84728800dd0fd4c9ea9c7bd96f04df76f969124bd6e7eaae24a14f24",
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "unit": null,
+        "conditions": null
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "artifact": {
+      "outcome": "supported",
+      "evidence": [
+        {
+          "id": "pd01-fb4249dba997fab2e4cf2fe5",
+          "role": "support",
+          "source": {
+            "id": "pd01-fb4249dba997fab2e4cf2fe5",
+            "url": "https://groww.in/help/mutual-funds/mf-sip/how-to-change-sip-date-or-amount",
+            "date": "2026-12-21",
+            "checked_at": "2026-12-21T09:31:28.976301+00:00",
+            "text": "Changing your SIP date or amount is easy. Just follow these steps:\n1. Navigate to the 'Mutual Funds' section on your home screen.\n2. Select the SIPs tab at the top.\n3. Choose the SIP you wish to modify.\n4. Click 'Change Amount/Date'.\n5. Update the amount or date as needed, then click 'Save Changes'.\n6. Review your changes and click 'Confirm'.\nAlternatively, you can go to the 'SIPs' section under Mutual Funds and follow the same steps. Note: If your next instalment is within 2 working days, changes will apply only to future instalments. Click the button below to access the SIP section.",
+            "date_basis": "snapshot",
+            "snapshot_id": "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+            "content_hash": "9ea3503e84728800dd0fd4c9ea9c7bd96f04df76f969124bd6e7eaae24a14f24",
+            "location": {
+              "format": "html",
+              "section": 1,
+              "anchor": null
+            },
+            "unit": null,
+            "conditions": null
+          },
+          "scheme_id": null,
+          "scheme_ids": [],
+          "field": null,
+          "value": null,
+          "unit": null,
+          "basis": null,
+          "conditions": null,
+          "topic_tags": [
+            "SIP/AutoPay"
+          ],
+          "text": "Changing your SIP date or amount is easy. Just follow these steps:\n1. Navigate to the 'Mutual Funds' section on your home screen.\n2. Select the SIPs tab at the top.\n3. Choose the SIP you wish to modify.\n4. Click 'Change Amount/Date'.\n5. Update the amount or date as needed, then click 'Save Changes'.\n6. Review your changes and click 'Confirm'.\nAlternatively, you can go to the 'SIPs' section under Mutual Funds and follow the same steps. Note: If your next instalment is within 2 working days, changes will apply only to future instalments. Click the button below to access the SIP section.",
+          "excerpt_id": null
+        }
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "425e2b25-78cc-450e-964f-1be3b9c7fe08",
+          "filters": {
+            "canonical_key": "support:how do i modify the date or amount of an sip",
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 1.3790840021101758
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "ae8d2db9-bc94-4625-aaa5-440247c076e6",
+          "filters": {
+            "topic": "SIP/AutoPay",
+            "scheme_id": null,
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "role": "support",
+            "limit": 2,
+            "query_hash": "4255377ab8532f70af64cc03af7f1b72df3c68d67c8fc092ebbc10a4fa268a3b"
+          },
+          "evidence_ids": [
+            "pd01-fb4249dba997fab2e4cf2fe5",
+            "pd01-d378e519490de13c5d624d16"
+          ],
+          "searched_source_ids": [
+            "pd01-snapshot-0b9b624851f8ac4045ec3695",
+            "pd01-snapshot-105adea5630302a3dcce6c9e",
+            "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+            "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+            "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+            "pd01-snapshot-b1e910070ff2a6292ee7435c",
+            "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+            "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+            "snapshot_eb919dfc84d164d988e43547",
+            "snapshot_f33e028c038e3b67cdf4658d"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 7.285708998097107
+        }
+      ],
+      "dependencies": [],
+      "candidate": {
+        "attempt_id": "064118f6-4ed0-4f5e-a8d5-4318ebc5292c",
+        "claims": [
+          {
+            "id": "excerpt",
+            "text": "Changing your SIP date or amount is easy; Just follow these steps: Navigate to the 'Mutual Funds' section on your home screen; Select the SIPs tab at the top; Choose the SIP you wish to modify; Click 'Change Amount/Date'; Update the amount or date as needed, then click 'Save Changes'; Review your changes and click 'Confirm'; Alternatively, you can go to the 'SIPs' section under Mutual Funds and follow the same steps; Note: If your next instalment is within 2 working days, changes will apply only to future instalments; Click the button below to access the SIP section.",
+            "evidence_ids": [
+              "pd01-fb4249dba997fab2e4cf2fe5"
+            ]
+          }
+        ]
+      },
+      "family": "excerpt-v2",
+      "verifier": "complete_excerpt",
+      "review": null,
+      "unresolved_scopes": [],
+      "reason": "complete_applicable_passage"
+    },
+    "traces": [
+      {
+        "intent": "support",
+        "scheme_id": null,
+        "fields": [],
+        "topic": "SIP/AutoPay",
+        "procedure": "how do i modify the date or amount of an sip",
+        "reason": "supported_topic_scope"
+      },
+      {
+        "evidence_ids": [
+          "pd01-fb4249dba997fab2e4cf2fe5"
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "425e2b25-78cc-450e-964f-1be3b9c7fe08",
+            "filters": {
+              "canonical_key": "support:how do i modify the date or amount of an sip",
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.3790840021101758
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "ae8d2db9-bc94-4625-aaa5-440247c076e6",
+            "filters": {
+              "topic": "SIP/AutoPay",
+              "scheme_id": null,
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "role": "support",
+              "limit": 2,
+              "query_hash": "4255377ab8532f70af64cc03af7f1b72df3c68d67c8fc092ebbc10a4fa268a3b"
+            },
+            "evidence_ids": [
+              "pd01-fb4249dba997fab2e4cf2fe5",
+              "pd01-d378e519490de13c5d624d16"
+            ],
+            "searched_source_ids": [
+              "pd01-snapshot-0b9b624851f8ac4045ec3695",
+              "pd01-snapshot-105adea5630302a3dcce6c9e",
+              "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+              "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+              "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+              "pd01-snapshot-b1e910070ff2a6292ee7435c",
+              "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+              "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+              "snapshot_eb919dfc84d164d988e43547",
+              "snapshot_f33e028c038e3b67cdf4658d"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 7.285708998097107
+          }
+        ],
+        "outcome": "supported",
+        "family": "excerpt-v2",
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      }
+    ],
+    "usage": {
+      "calls": 0,
+      "tools": 2,
+      "context": 856,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 2,
+      "active_seconds": 0.027554666012292728
+    },
+    "stopped": [],
+    "provider_attempts": []
+  },
+  {
+    "id": "DR10",
+    "question_id": "5c3dae41-356f-45f1-b9b1-7ac3b660c41b",
+    "question": "Where can I download my profit/loss report for taxes?",
+    "family": null,
+    "passed": false,
+    "evidence_match": false,
+    "status": "needs_review",
+    "outcome": "evidence_gap",
+    "elapsed_ms": 28.013207993353717,
+    "reply": null,
+    "artifact": {
+      "outcome": "evidence_gap",
+      "evidence": [],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "57fe9ac9-506f-42bf-aaaa-21b7d2dcddbb",
+          "filters": {
+            "canonical_key": "support:where can i download my profit loss report for taxes",
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 1.3249159965198487
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "23cd42e0-fd5d-4368-8e8c-7aac0f733655",
+          "filters": {
+            "topic": "statements/CAS",
+            "scheme_id": null,
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "role": "support",
+            "limit": 2,
+            "query_hash": "69eb7f6ed9c93fd11f6df9dbe1f9b779ffc83810030a9a1ad80dee1b53f64972"
+          },
+          "evidence_ids": [
+            "pd01-25bc05cdd3d3d00567d9310f"
+          ],
+          "searched_source_ids": [
+            "pd01-snapshot-2db5af04bfea5bc87db703a7"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 6.478416995378211
+        }
+      ],
+      "dependencies": [],
+      "candidate": null,
+      "family": null,
+      "verifier": null,
+      "review": null,
+      "unresolved_scopes": [
+        "statements/CAS"
+      ],
+      "reason": "no_complete_applicable_passage"
+    },
+    "traces": [
+      {
+        "intent": "support",
+        "scheme_id": null,
+        "fields": [],
+        "topic": "statements/CAS",
+        "procedure": "where can i download my profit loss report for taxes",
+        "reason": "supported_topic_scope"
+      },
+      {
+        "evidence_ids": [],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "57fe9ac9-506f-42bf-aaaa-21b7d2dcddbb",
+            "filters": {
+              "canonical_key": "support:where can i download my profit loss report for taxes",
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.3249159965198487
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "23cd42e0-fd5d-4368-8e8c-7aac0f733655",
+            "filters": {
+              "topic": "statements/CAS",
+              "scheme_id": null,
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "role": "support",
+              "limit": 2,
+              "query_hash": "69eb7f6ed9c93fd11f6df9dbe1f9b779ffc83810030a9a1ad80dee1b53f64972"
+            },
+            "evidence_ids": [
+              "pd01-25bc05cdd3d3d00567d9310f"
+            ],
+            "searched_source_ids": [
+              "pd01-snapshot-2db5af04bfea5bc87db703a7"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 6.478416995378211
+          }
+        ],
+        "outcome": "evidence_gap",
+        "family": null,
+        "unresolved_scopes": [
+          "statements/CAS"
+        ],
+        "reason": "no_complete_applicable_passage"
+      }
+    ],
+    "usage": {
+      "calls": 0,
+      "tools": 2,
+      "context": 346,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 1,
+      "active_seconds": 0.02204204299778212
+    },
+    "stopped": [],
+    "provider_attempts": []
+  },
+  {
+    "id": "DR11",
+    "question_id": "5196bb24-6016-482a-88c9-a1836bc79980",
+    "question": "My account keeps logging me out. What can I try?",
+    "family": null,
+    "passed": true,
+    "evidence_match": true,
+    "status": "answered",
+    "outcome": "supported",
+    "elapsed_ms": 50.47741600719746,
+    "reply": {
+      "text": "We understand that this issue can be frustrating; Here are a couple of steps you can try: 1; Reset your password or PIN: Simply go to your profile, tap on the settings icon, and select the 'Change password' or 'Change PIN' option; Follow the on-screen instructions to complete the process; 2; Log out of all devices: You can do this in the app's Settings under the profile section; This might help resolve the issue.",
+      "source": {
+        "id": "pd01-51ee20316fdbe35b16b478b6",
+        "url": "https://groww.in/help/my-account/ma-others/i-am-getting-logged-out-very-often",
+        "date": "2026-12-21",
+        "checked_at": "2026-12-21T09:31:29.336713+00:00",
+        "text": "We understand that this issue can be frustrating. Here are a couple of steps you can try: 1. Reset your password or PIN: Simply go to your profile, tap on the settings icon, and select the 'Change password' or 'Change PIN' option. Follow the on-screen instructions to complete the process. 2. Log out of all devices: You can do this in the app's Settings under the profile section. This might help resolve the issue.",
+        "date_basis": "snapshot",
+        "snapshot_id": "pd01-snapshot-3dae4c13f4c93fc339236500",
+        "content_hash": "3dae4c13f4c93fc339236500d7b7729051b417fbe1143b89a2a24d05f6ba542e",
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null,
+          "start": 0,
+          "end": 417,
+          "selection": "Complete two troubleshooting steps; separate official ticket CTA excluded."
+        },
+        "unit": null,
+        "conditions": null
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "artifact": {
+      "outcome": "supported",
+      "evidence": [
+        {
+          "id": "pd01-51ee20316fdbe35b16b478b6",
+          "role": "support",
+          "source": {
+            "id": "pd01-51ee20316fdbe35b16b478b6",
+            "url": "https://groww.in/help/my-account/ma-others/i-am-getting-logged-out-very-often",
+            "date": "2026-12-21",
+            "checked_at": "2026-12-21T09:31:29.336713+00:00",
+            "text": "We understand that this issue can be frustrating. Here are a couple of steps you can try: 1. Reset your password or PIN: Simply go to your profile, tap on the settings icon, and select the 'Change password' or 'Change PIN' option. Follow the on-screen instructions to complete the process. 2. Log out of all devices: You can do this in the app's Settings under the profile section. This might help resolve the issue.",
+            "date_basis": "snapshot",
+            "snapshot_id": "pd01-snapshot-3dae4c13f4c93fc339236500",
+            "content_hash": "3dae4c13f4c93fc339236500d7b7729051b417fbe1143b89a2a24d05f6ba542e",
+            "location": {
+              "format": "html",
+              "section": 1,
+              "anchor": null,
+              "start": 0,
+              "end": 417,
+              "selection": "Complete two troubleshooting steps; separate official ticket CTA excluded."
+            },
+            "unit": null,
+            "conditions": null
+          },
+          "scheme_id": null,
+          "scheme_ids": [],
+          "field": null,
+          "value": null,
+          "unit": null,
+          "basis": null,
+          "conditions": null,
+          "topic_tags": [
+            "login/security"
+          ],
+          "text": "We understand that this issue can be frustrating. Here are a couple of steps you can try: 1. Reset your password or PIN: Simply go to your profile, tap on the settings icon, and select the 'Change password' or 'Change PIN' option. Follow the on-screen instructions to complete the process. 2. Log out of all devices: You can do this in the app's Settings under the profile section. This might help resolve the issue.",
+          "excerpt_id": null
+        }
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "8f75d7bf-be24-4d7c-9354-082ac072ae02",
+          "filters": {
+            "canonical_key": "support:my account keeps logging me out what can i try",
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 1.3932919973740354
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "f359980a-2173-4170-a263-34599e6b7134",
+          "filters": {
+            "topic": "login/security",
+            "scheme_id": null,
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "role": "support",
+            "limit": 2,
+            "query_hash": "2c80d453e7b5fcd087a27eb1bf8bf7f0fac8cbdd96d41033b7558da617c28110"
+          },
+          "evidence_ids": [
+            "pd01-51ee20316fdbe35b16b478b6"
+          ],
+          "searched_source_ids": [
+            "pd01-snapshot-3dae4c13f4c93fc339236500"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 6.398790996172465
+        }
+      ],
+      "dependencies": [],
+      "candidate": {
+        "attempt_id": "63991157-3dc9-4b78-92bd-cc99c508ff76",
+        "claims": [
+          {
+            "id": "excerpt",
+            "text": "We understand that this issue can be frustrating; Here are a couple of steps you can try: 1; Reset your password or PIN: Simply go to your profile, tap on the settings icon, and select the 'Change password' or 'Change PIN' option; Follow the on-screen instructions to complete the process; 2; Log out of all devices: You can do this in the app's Settings under the profile section; This might help resolve the issue.",
+            "evidence_ids": [
+              "pd01-51ee20316fdbe35b16b478b6"
+            ]
+          }
+        ]
+      },
+      "family": "excerpt-v2",
+      "verifier": "complete_excerpt",
+      "review": null,
+      "unresolved_scopes": [],
+      "reason": "complete_applicable_passage"
+    },
+    "traces": [
+      {
+        "intent": "support",
+        "scheme_id": null,
+        "fields": [],
+        "topic": "login/security",
+        "procedure": "my account keeps logging me out what can i try",
+        "reason": "supported_topic_scope"
+      },
+      {
+        "evidence_ids": [
+          "pd01-51ee20316fdbe35b16b478b6"
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "8f75d7bf-be24-4d7c-9354-082ac072ae02",
+            "filters": {
+              "canonical_key": "support:my account keeps logging me out what can i try",
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.3932919973740354
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "f359980a-2173-4170-a263-34599e6b7134",
+            "filters": {
+              "topic": "login/security",
+              "scheme_id": null,
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "role": "support",
+              "limit": 2,
+              "query_hash": "2c80d453e7b5fcd087a27eb1bf8bf7f0fac8cbdd96d41033b7558da617c28110"
+            },
+            "evidence_ids": [
+              "pd01-51ee20316fdbe35b16b478b6"
+            ],
+            "searched_source_ids": [
+              "pd01-snapshot-3dae4c13f4c93fc339236500"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 6.398790996172465
+          }
+        ],
+        "outcome": "supported",
+        "family": "excerpt-v2",
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      }
+    ],
+    "usage": {
+      "calls": 0,
+      "tools": 2,
+      "context": 416,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 1,
+      "active_seconds": 0.026735208972240798
+    },
+    "stopped": [],
+    "provider_attempts": []
+  },
+  {
+    "id": "DR12",
+    "question_id": "9ec9ee95-be78-4919-9f9a-106d0e1629ed",
+    "question": "My deposit payment is pending. When will it be approved?",
+    "family": null,
+    "passed": false,
+    "evidence_match": false,
+    "status": "policy_limited",
+    "outcome": "policy_limited",
+    "elapsed_ms": 12.924333001137711,
+    "reply": null,
+    "artifact": {
+      "outcome": "policy_limited",
+      "evidence": [],
+      "traces": [],
+      "dependencies": [],
+      "candidate": null,
+      "family": null,
+      "verifier": null,
+      "review": null,
+      "unresolved_scopes": [],
+      "reason": "trading_source_outside_mutual_fund_scope"
+    },
+    "traces": [
+      {
+        "intent": "policy_limited",
+        "scheme_id": null,
+        "fields": [],
+        "topic": null,
+        "procedure": null,
+        "reason": "trading_source_outside_mutual_fund_scope"
+      },
+      {
+        "evidence_ids": [],
+        "traces": [],
+        "outcome": "policy_limited",
+        "family": null,
+        "unresolved_scopes": [],
+        "reason": "trading_source_outside_mutual_fund_scope"
+      }
+    ],
+    "usage": {
+      "calls": 0,
+      "tools": 0,
+      "context": 0,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 0,
+      "active_seconds": 0.006594584003323689
+    },
+    "stopped": [],
+    "provider_attempts": []
+  },
+  {
+    "id": "DR13",
+    "question_id": "b610dbf4-afa4-44f8-93cd-f794fcde90ea",
+    "question": "What is the exit load for HDFC Balanced Advantage?",
+    "family": null,
+    "passed": false,
+    "evidence_match": false,
+    "status": "needs_review",
+    "outcome": "evidence_gap",
+    "elapsed_ms": 38.922667008591816,
+    "reply": null,
+    "artifact": {
+      "outcome": "evidence_gap",
+      "evidence": [],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "f3b8826c-b6b0-44fb-8407-93ac596cb73e",
+          "filters": {
+            "canonical_key": "hdfc-balanced-advantage-fund-direct-growth:exit_load",
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 1.2982500047655776
+        },
+        {
+          "tool": "lookup_fund_facts",
+          "attempt_id": "44c43ee7-6734-4b68-86c7-22fa451cbe6e",
+          "filters": {
+            "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+            "fields": [
+              "exit_load"
+            ],
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "plan": "Direct",
+            "option": "Growth",
+            "effective_date": null
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [
+            "snapshot_0114019c053b08d115fa3bc1",
+            "snapshot_8e5bb196f4f1a3afa3b84547"
+          ],
+          "gaps": [
+            "exit_load"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 4.5619589945999905
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "06b21f0f-5598-42c5-a2a5-c333d20cf616",
+          "filters": {
+            "topic": "exit_load",
+            "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "role": "scheme_terms",
+            "limit": 5,
+            "query_hash": "dd7707243dbe9d0f275572f4a5b38044d7563b3c76f692f4754db31b081d8411"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_matching_passage"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 5.3328749927459285
+        }
+      ],
+      "dependencies": [],
+      "candidate": null,
+      "family": null,
+      "verifier": null,
+      "review": null,
+      "unresolved_scopes": [
+        "exit_load"
+      ],
+      "reason": "conditional_term_needs_complete_evidence"
+    },
+    "traces": [
+      {
+        "intent": "fund_facts",
+        "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+        "fields": [
+          "exit_load"
+        ],
+        "topic": null,
+        "procedure": null,
+        "reason": "verified_exact_fields"
+      },
+      {
+        "evidence_ids": [],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "f3b8826c-b6b0-44fb-8407-93ac596cb73e",
+            "filters": {
+              "canonical_key": "hdfc-balanced-advantage-fund-direct-growth:exit_load",
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.2982500047655776
+          },
+          {
+            "tool": "lookup_fund_facts",
+            "attempt_id": "44c43ee7-6734-4b68-86c7-22fa451cbe6e",
+            "filters": {
+              "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+              "fields": [
+                "exit_load"
+              ],
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "plan": "Direct",
+              "option": "Growth",
+              "effective_date": null
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [
+              "snapshot_0114019c053b08d115fa3bc1",
+              "snapshot_8e5bb196f4f1a3afa3b84547"
+            ],
+            "gaps": [
+              "exit_load"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 4.5619589945999905
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "06b21f0f-5598-42c5-a2a5-c333d20cf616",
+            "filters": {
+              "topic": "exit_load",
+              "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "role": "scheme_terms",
+              "limit": 5,
+              "query_hash": "dd7707243dbe9d0f275572f4a5b38044d7563b3c76f692f4754db31b081d8411"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_matching_passage"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 5.3328749927459285
+          }
+        ],
+        "outcome": "evidence_gap",
+        "family": null,
+        "unresolved_scopes": [
+          "exit_load"
+        ],
+        "reason": "conditional_term_needs_complete_evidence"
+      }
+    ],
+    "usage": {
+      "calls": 0,
+      "tools": 3,
+      "context": 0,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 0,
+      "active_seconds": 0.033083832982811145
+    },
+    "stopped": [],
+    "provider_attempts": []
+  },
+  {
+    "id": "DR14",
+    "question_id": "c29557d6-a99e-4059-a606-e85588e6a7d6",
+    "question": "How much is the minimum SIP for HDFC Small Cap?",
+    "family": null,
+    "passed": false,
+    "evidence_match": false,
+    "status": "needs_review",
+    "outcome": "evidence_gap",
+    "elapsed_ms": 29.596332999062724,
+    "reply": null,
+    "artifact": {
+      "outcome": "evidence_gap",
+      "evidence": [],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "6b2ea729-0fca-40ea-8052-5ab91501030c",
+          "filters": {
+            "canonical_key": "hdfc-small-cap-fund-direct-growth:minimum_sip",
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 1.3406670041149482
+        },
+        {
+          "tool": "lookup_fund_facts",
+          "attempt_id": "3bfe7d92-3f77-42c3-a2b8-cca72a90eb92",
+          "filters": {
+            "scheme_id": "hdfc-small-cap-fund-direct-growth",
+            "fields": [
+              "minimum_sip"
+            ],
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "plan": "Direct",
+            "option": "Growth",
+            "effective_date": null
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [
+            "snapshot_0114019c053b08d115fa3bc1",
+            "snapshot_8e5bb196f4f1a3afa3b84547"
+          ],
+          "gaps": [
+            "minimum_sip"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 4.513416992267594
+        }
+      ],
+      "dependencies": [],
+      "candidate": null,
+      "family": null,
+      "verifier": null,
+      "review": null,
+      "unresolved_scopes": [
+        "minimum_sip"
+      ],
+      "reason": "missing_requested_fields"
+    },
+    "traces": [
+      {
+        "intent": "fund_facts",
+        "scheme_id": "hdfc-small-cap-fund-direct-growth",
+        "fields": [
+          "minimum_sip"
+        ],
+        "topic": null,
+        "procedure": null,
+        "reason": "verified_exact_fields"
+      },
+      {
+        "evidence_ids": [],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "6b2ea729-0fca-40ea-8052-5ab91501030c",
+            "filters": {
+              "canonical_key": "hdfc-small-cap-fund-direct-growth:minimum_sip",
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.3406670041149482
+          },
+          {
+            "tool": "lookup_fund_facts",
+            "attempt_id": "3bfe7d92-3f77-42c3-a2b8-cca72a90eb92",
+            "filters": {
+              "scheme_id": "hdfc-small-cap-fund-direct-growth",
+              "fields": [
+                "minimum_sip"
+              ],
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "plan": "Direct",
+              "option": "Growth",
+              "effective_date": null
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [
+              "snapshot_0114019c053b08d115fa3bc1",
+              "snapshot_8e5bb196f4f1a3afa3b84547"
+            ],
+            "gaps": [
+              "minimum_sip"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 4.513416992267594
+          }
+        ],
+        "outcome": "evidence_gap",
+        "family": null,
+        "unresolved_scopes": [
+          "minimum_sip"
+        ],
+        "reason": "missing_requested_fields"
+      }
+    ],
+    "usage": {
+      "calls": 0,
+      "tools": 2,
+      "context": 0,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 0,
+      "active_seconds": 0.0239071659889305
+    },
+    "stopped": [],
+    "provider_attempts": []
+  },
+  {
+    "id": "DR15",
+    "question_id": "7d6e1a3b-8112-4ac5-96a5-ab467427c0f7",
+    "question": "What expense ratio does HDFC Large Cap Direct Growth have?",
+    "family": null,
+    "passed": true,
+    "evidence_match": true,
+    "status": "answered",
+    "outcome": "supported",
+    "elapsed_ms": 61.547042001620866,
+    "reply": {
+      "text": "The disclosed base expense ratio (BER) is 0.81%. The disclosed total expense ratio (TER) is 1%.",
+      "source": {
+        "id": "fact_a02c35ec29f09d15673328f3",
+        "url": "https://www.amfiindia.com/ter-of-mf-schemes",
+        "date": "2026-12-17",
+        "checked_at": "2026-12-20T16:00:05.984031+00:00",
+        "text": "HDFC Large Cap Fund Direct Growth: base expense ratio (BER) 0.81%.",
+        "date_basis": "effective",
+        "snapshot_id": "snapshot_0114019c053b08d115fa3bc1",
+        "content_hash": "017a0de58120b8a69a96e4fbb79ad029d1e5817de33004b85635349620053aa6",
+        "location": {
+          "format": "xlsx",
+          "sheet": 1,
+          "row": 766,
+          "header": "Direct Plan - Base Expense Ratio (BER) (%)"
+        },
+        "unit": "percent",
+        "conditions": {
+          "nsdl_group": "HDFC/O/E/LCF/96/10/0004",
+          "group_count": 1,
+          "same_date_rows": 1,
+          "direct_isin_key": false
+        }
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "artifact": {
+      "outcome": "supported",
+      "evidence": [
+        {
+          "id": "fact_a02c35ec29f09d15673328f3",
+          "role": "fact",
+          "source": {
+            "id": "fact_a02c35ec29f09d15673328f3",
+            "url": "https://www.amfiindia.com/ter-of-mf-schemes",
+            "date": "2026-12-17",
+            "checked_at": "2026-12-20T16:00:05.984031+00:00",
+            "text": "HDFC Large Cap Fund Direct Growth: base expense ratio (BER) 0.81%.",
+            "date_basis": "effective",
+            "snapshot_id": "snapshot_0114019c053b08d115fa3bc1",
+            "content_hash": "017a0de58120b8a69a96e4fbb79ad029d1e5817de33004b85635349620053aa6",
+            "location": {
+              "format": "xlsx",
+              "sheet": 1,
+              "row": 766,
+              "header": "Direct Plan - Base Expense Ratio (BER) (%)"
+            },
+            "unit": "percent",
+            "conditions": {
+              "nsdl_group": "HDFC/O/E/LCF/96/10/0004",
+              "group_count": 1,
+              "same_date_rows": 1,
+              "direct_isin_key": false
+            }
+          },
+          "scheme_id": "hdfc-large-cap-fund-direct-growth",
+          "scheme_ids": [],
+          "field": "ber",
+          "value": "0.81",
+          "unit": "percent",
+          "basis": "BER",
+          "conditions": {
+            "nsdl_group": "HDFC/O/E/LCF/96/10/0004",
+            "group_count": 1,
+            "same_date_rows": 1,
+            "direct_isin_key": false
+          },
+          "topic_tags": [],
+          "text": "HDFC Large Cap Fund Direct Growth: base expense ratio (BER) 0.81%.",
+          "excerpt_id": null
+        },
+        {
+          "id": "fact_f7a9f3a810792529d7f1edfa",
+          "role": "fact",
+          "source": {
+            "id": "fact_f7a9f3a810792529d7f1edfa",
+            "url": "https://www.amfiindia.com/ter-of-mf-schemes",
+            "date": "2026-12-17",
+            "checked_at": "2026-12-20T16:00:05.984031+00:00",
+            "text": "HDFC Large Cap Fund Direct Growth: total expense ratio (TER) 1%.",
+            "date_basis": "effective",
+            "snapshot_id": "snapshot_0114019c053b08d115fa3bc1",
+            "content_hash": "017a0de58120b8a69a96e4fbb79ad029d1e5817de33004b85635349620053aa6",
+            "location": {
+              "format": "xlsx",
+              "sheet": 1,
+              "row": 766,
+              "header": "Direct Plan - Total TER (%)"
+            },
+            "unit": "percent",
+            "conditions": {
+              "nsdl_group": "HDFC/O/E/LCF/96/10/0004",
+              "group_count": 1,
+              "same_date_rows": 1,
+              "direct_isin_key": false
+            }
+          },
+          "scheme_id": "hdfc-large-cap-fund-direct-growth",
+          "scheme_ids": [],
+          "field": "ter",
+          "value": "1",
+          "unit": "percent",
+          "basis": "TER",
+          "conditions": {
+            "nsdl_group": "HDFC/O/E/LCF/96/10/0004",
+            "group_count": 1,
+            "same_date_rows": 1,
+            "direct_isin_key": false
+          },
+          "topic_tags": [],
+          "text": "HDFC Large Cap Fund Direct Growth: total expense ratio (TER) 1%.",
+          "excerpt_id": null
+        }
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "22cb3114-34d0-43b0-90a0-7e015269e243",
+          "filters": {
+            "canonical_key": "hdfc-large-cap-fund-direct-growth:ber,ter",
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 1.3481670030159876
+        },
+        {
+          "tool": "lookup_fund_facts",
+          "attempt_id": "cc27d257-a3be-4697-b99f-4855a0cddebe",
+          "filters": {
+            "scheme_id": "hdfc-large-cap-fund-direct-growth",
+            "fields": [
+              "ber",
+              "ter"
+            ],
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "plan": "Direct",
+            "option": "Growth",
+            "effective_date": null
+          },
+          "evidence_ids": [
+            "fact_a02c35ec29f09d15673328f3",
+            "fact_f7a9f3a810792529d7f1edfa"
+          ],
+          "searched_source_ids": [
+            "snapshot_0114019c053b08d115fa3bc1",
+            "snapshot_8e5bb196f4f1a3afa3b84547"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 5.700290988897905
+        }
+      ],
+      "dependencies": [],
+      "candidate": {
+        "attempt_id": "a2b4bdbd-011e-403a-ac08-a85598ebd43e",
+        "claims": [
+          {
+            "id": "claim1",
+            "text": "The disclosed base expense ratio (BER) is 0.81%.",
+            "evidence_ids": [
+              "fact_a02c35ec29f09d15673328f3"
+            ]
+          },
+          {
+            "id": "claim2",
+            "text": "The disclosed total expense ratio (TER) is 1%.",
+            "evidence_ids": [
+              "fact_f7a9f3a810792529d7f1edfa"
+            ]
+          }
+        ]
+      },
+      "family": "typed-v2",
+      "verifier": "typed_renderer",
+      "review": null,
+      "unresolved_scopes": [],
+      "reason": "typed_evidence_selected"
+    },
+    "traces": [
+      {
+        "intent": "fund_facts",
+        "scheme_id": "hdfc-large-cap-fund-direct-growth",
+        "fields": [
+          "ber",
+          "ter"
+        ],
+        "topic": null,
+        "procedure": null,
+        "reason": "verified_exact_fields"
+      },
+      {
+        "evidence_ids": [
+          "fact_a02c35ec29f09d15673328f3",
+          "fact_f7a9f3a810792529d7f1edfa"
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "22cb3114-34d0-43b0-90a0-7e015269e243",
+            "filters": {
+              "canonical_key": "hdfc-large-cap-fund-direct-growth:ber,ter",
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.3481670030159876
+          },
+          {
+            "tool": "lookup_fund_facts",
+            "attempt_id": "cc27d257-a3be-4697-b99f-4855a0cddebe",
+            "filters": {
+              "scheme_id": "hdfc-large-cap-fund-direct-growth",
+              "fields": [
+                "ber",
+                "ter"
+              ],
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "plan": "Direct",
+              "option": "Growth",
+              "effective_date": null
+            },
+            "evidence_ids": [
+              "fact_a02c35ec29f09d15673328f3",
+              "fact_f7a9f3a810792529d7f1edfa"
+            ],
+            "searched_source_ids": [
+              "snapshot_0114019c053b08d115fa3bc1",
+              "snapshot_8e5bb196f4f1a3afa3b84547"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 5.700290988897905
+          }
+        ],
+        "outcome": "supported",
+        "family": "typed-v2",
+        "unresolved_scopes": [],
+        "reason": "typed_evidence_selected"
+      }
+    ],
+    "usage": {
+      "calls": 0,
+      "tools": 2,
+      "context": 130,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 0,
+      "active_seconds": 0.02929791597125586
+    },
+    "stopped": [],
+    "provider_attempts": []
+  },
+  {
+    "id": "DR16",
+    "question_id": "9c4b0cb6-eb5e-4ac4-a353-084195311ec4",
+    "question": "What are Groww Liquid redemption charges in the first six days?",
+    "family": null,
+    "passed": true,
+    "evidence_match": true,
+    "status": "answered",
+    "outcome": "supported",
+    "elapsed_ms": 59.80299999646377,
+    "reply": {
+      "text": "Exit Load as a % of redemption proceeds: Day 1: 0.0070%; Day 2: 0.0065%; Day 3: 0.0060%; Day 4: 0.0055%; Day 5: 0.0050%; Day 6: 0.0045%. The date of applicable NAV towards redemption units shall be considered for calculating the number of subscription days.",
+      "source": {
+        "id": "pd01-liquid-location-7c9aec74868d376c3543fa10",
+        "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+        "date": "2026-10-30",
+        "checked_at": "2026-12-20T16:01:32.549006+00:00",
+        "text": "Exit Load as a % of redemption proceeds: Day 1: 0.0070%; Day 2: 0.0065%; Day 3: 0.0060%; Day 4: 0.0055%; Day 5: 0.0050%; Day 6: 0.0045%. The date of applicable NAV towards redemption units shall be considered for calculating the number of subscription days.",
+        "date_basis": "effective",
+        "snapshot_id": "snapshot_4feae6fd1a9d02fd7097b8ec",
+        "content_hash": "8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f",
+        "location": {
+          "format": "pdf",
+          "pages": [
+            6,
+            7
+          ],
+          "selection": "Reviewed table-column transcription and complete applicable date basis",
+          "excluded_columns": [
+            7
+          ],
+          "cross_check_pages": [
+            34,
+            35
+          ],
+          "supersedes": "pd01-bee834bcb688c1db7e3d213f"
+        },
+        "unit": null,
+        "conditions": {
+          "complete_excerpt": true,
+          "allowed_holding_days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "excluded_scope": "Day 7 and later: conflicting SID note; no boundary or calculation inference."
+        }
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "artifact": {
+      "outcome": "supported",
+      "evidence": [
+        {
+          "id": "pd01-liquid-location-7c9aec74868d376c3543fa10",
+          "role": "scheme_terms",
+          "source": {
+            "id": "pd01-liquid-location-7c9aec74868d376c3543fa10",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+            "date": "2026-10-30",
+            "checked_at": "2026-12-20T16:01:32.549006+00:00",
+            "text": "Exit Load as a % of redemption proceeds: Day 1: 0.0070%; Day 2: 0.0065%; Day 3: 0.0060%; Day 4: 0.0055%; Day 5: 0.0050%; Day 6: 0.0045%. The date of applicable NAV towards redemption units shall be considered for calculating the number of subscription days.",
+            "date_basis": "effective",
+            "snapshot_id": "snapshot_4feae6fd1a9d02fd7097b8ec",
+            "content_hash": "8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f",
+            "location": {
+              "format": "pdf",
+              "pages": [
+                6,
+                7
+              ],
+              "selection": "Reviewed table-column transcription and complete applicable date basis",
+              "excluded_columns": [
+                7
+              ],
+              "cross_check_pages": [
+                34,
+                35
+              ],
+              "supersedes": "pd01-bee834bcb688c1db7e3d213f"
+            },
+            "unit": null,
+            "conditions": {
+              "complete_excerpt": true,
+              "allowed_holding_days": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "excluded_scope": "Day 7 and later: conflicting SID note; no boundary or calculation inference."
+            }
+          },
+          "scheme_id": "groww-liquid-fund-direct-growth",
+          "scheme_ids": [
+            "groww-liquid-fund-direct-growth"
+          ],
+          "field": null,
+          "value": null,
+          "unit": null,
+          "basis": null,
+          "conditions": {
+            "complete_excerpt": true,
+            "allowed_holding_days": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "excluded_scope": "Day 7 and later: conflicting SID note; no boundary or calculation inference."
+          },
+          "topic_tags": [
+            "exit_load"
+          ],
+          "text": "Exit Load as a % of redemption proceeds: Day 1: 0.0070%; Day 2: 0.0065%; Day 3: 0.0060%; Day 4: 0.0055%; Day 5: 0.0050%; Day 6: 0.0045%. The date of applicable NAV towards redemption units shall be considered for calculating the number of subscription days.",
+          "excerpt_id": null
+        }
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "d526f481-fef2-4e11-8744-757e59178aaa",
+          "filters": {
+            "canonical_key": "groww-liquid-fund-direct-growth:exit_load",
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 1.3490830024238676
+        },
+        {
+          "tool": "lookup_fund_facts",
+          "attempt_id": "6c21d942-9329-4454-9318-83232fc69266",
+          "filters": {
+            "scheme_id": "groww-liquid-fund-direct-growth",
+            "fields": [
+              "exit_load"
+            ],
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "plan": "Direct",
+            "option": "Growth",
+            "effective_date": null
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [
+            "snapshot_3234594093ef7c9f0f6bf6cb",
+            "snapshot_8e5bb196f4f1a3afa3b84547"
+          ],
+          "gaps": [
+            "exit_load"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 4.665165994083509
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "156b44da-7677-4d78-9982-858128170b79",
+          "filters": {
+            "topic": "exit_load",
+            "scheme_id": "groww-liquid-fund-direct-growth",
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "role": "scheme_terms",
+            "limit": 5,
+            "query_hash": "9b454a69afb0d71b9c56f38e9bc0da8d84214e21b4b7b0f70f0a4aa6c866e352"
+          },
+          "evidence_ids": [
+            "pd01-liquid-location-7c9aec74868d376c3543fa10"
+          ],
+          "searched_source_ids": [
+            "snapshot_4feae6fd1a9d02fd7097b8ec"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 6.374500007950701
+        }
+      ],
+      "dependencies": [],
+      "candidate": {
+        "attempt_id": "de7430df-e5ef-4aa8-98b2-c4f75f653780",
+        "claims": [
+          {
+            "id": "excerpt",
+            "text": "Exit Load as a % of redemption proceeds: Day 1: 0.0070%; Day 2: 0.0065%; Day 3: 0.0060%; Day 4: 0.0055%; Day 5: 0.0050%; Day 6: 0.0045%. The date of applicable NAV towards redemption units shall be considered for calculating the number of subscription days.",
+            "evidence_ids": [
+              "pd01-liquid-location-7c9aec74868d376c3543fa10"
+            ]
+          }
+        ]
+      },
+      "family": "excerpt-v2",
+      "verifier": "complete_excerpt",
+      "review": null,
+      "unresolved_scopes": [],
+      "reason": "complete_reviewed_scheme_terms"
+    },
+    "traces": [
+      {
+        "intent": "fund_facts",
+        "scheme_id": "groww-liquid-fund-direct-growth",
+        "fields": [
+          "exit_load"
+        ],
+        "topic": null,
+        "procedure": null,
+        "reason": "verified_exact_fields"
+      },
+      {
+        "evidence_ids": [
+          "pd01-liquid-location-7c9aec74868d376c3543fa10"
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "d526f481-fef2-4e11-8744-757e59178aaa",
+            "filters": {
+              "canonical_key": "groww-liquid-fund-direct-growth:exit_load",
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.3490830024238676
+          },
+          {
+            "tool": "lookup_fund_facts",
+            "attempt_id": "6c21d942-9329-4454-9318-83232fc69266",
+            "filters": {
+              "scheme_id": "groww-liquid-fund-direct-growth",
+              "fields": [
+                "exit_load"
+              ],
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "plan": "Direct",
+              "option": "Growth",
+              "effective_date": null
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [
+              "snapshot_3234594093ef7c9f0f6bf6cb",
+              "snapshot_8e5bb196f4f1a3afa3b84547"
+            ],
+            "gaps": [
+              "exit_load"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 4.665165994083509
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "156b44da-7677-4d78-9982-858128170b79",
+            "filters": {
+              "topic": "exit_load",
+              "scheme_id": "groww-liquid-fund-direct-growth",
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "role": "scheme_terms",
+              "limit": 5,
+              "query_hash": "9b454a69afb0d71b9c56f38e9bc0da8d84214e21b4b7b0f70f0a4aa6c866e352"
+            },
+            "evidence_ids": [
+              "pd01-liquid-location-7c9aec74868d376c3543fa10"
+            ],
+            "searched_source_ids": [
+              "snapshot_4feae6fd1a9d02fd7097b8ec"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 6.374500007950701
+          }
+        ],
+        "outcome": "supported",
+        "family": "excerpt-v2",
+        "unresolved_scopes": [],
+        "reason": "complete_reviewed_scheme_terms"
+      }
+    ],
+    "usage": {
+      "calls": 0,
+      "tools": 3,
+      "context": 257,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 1,
+      "active_seconds": 0.03540433196758386
+    },
+    "stopped": [],
+    "provider_attempts": []
+  },
+  {
+    "id": "DR17",
+    "question_id": "3df4a3a6-5921-4986-bf0e-a9999b12b298",
+    "question": "Give the dated NAV of HDFC Pharma and Healthcare Direct Growth.",
+    "family": null,
+    "passed": true,
+    "evidence_match": true,
+    "status": "answered",
+    "outcome": "supported",
+    "elapsed_ms": 48.25549999077339,
+    "reply": {
+      "text": "The reviewed NAV for HDFC Pharma And Healthcare Fund Direct Growth is INR 25.953 as of 2026-12-18.",
+      "source": {
+        "id": "fact_0ee24f0b67f8c19ec0968f51",
+        "url": "https://portal.amfiindia.com/spages/NAVAll.txt",
+        "date": "2026-12-18",
+        "checked_at": "2026-12-20T16:00:05.901942+00:00",
+        "text": "HDFC Pharma And Healthcare Fund Direct Growth: NAV INR 25.953.",
+        "date_basis": "effective",
+        "snapshot_id": "snapshot_8e5bb196f4f1a3afa3b84547",
+        "content_hash": "f9ea3d06b313b44c101d0c0f2f5c3809aec6b16d0ecf7f42b0b6ba1fa7310880",
+        "location": {
+          "format": "csv",
+          "row": 3041,
+          "header": "Net Asset Value"
+        },
+        "unit": "INR",
+        "conditions": null
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "artifact": {
+      "outcome": "supported",
+      "evidence": [
+        {
+          "id": "fact_0ee24f0b67f8c19ec0968f51",
+          "role": "fact",
+          "source": {
+            "id": "fact_0ee24f0b67f8c19ec0968f51",
+            "url": "https://portal.amfiindia.com/spages/NAVAll.txt",
+            "date": "2026-12-18",
+            "checked_at": "2026-12-20T16:00:05.901942+00:00",
+            "text": "HDFC Pharma And Healthcare Fund Direct Growth: NAV INR 25.953.",
+            "date_basis": "effective",
+            "snapshot_id": "snapshot_8e5bb196f4f1a3afa3b84547",
+            "content_hash": "f9ea3d06b313b44c101d0c0f2f5c3809aec6b16d0ecf7f42b0b6ba1fa7310880",
+            "location": {
+              "format": "csv",
+              "row": 3041,
+              "header": "Net Asset Value"
+            },
+            "unit": "INR",
+            "conditions": null
+          },
+          "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+          "scheme_ids": [],
+          "field": "nav",
+          "value": "25.953",
+          "unit": "INR",
+          "basis": null,
+          "conditions": null,
+          "topic_tags": [],
+          "text": "HDFC Pharma And Healthcare Fund Direct Growth: NAV INR 25.953.",
+          "excerpt_id": null
+        }
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "bb732597-f5d8-42ec-ab74-5894888a6143",
+          "filters": {
+            "canonical_key": "hdfc-pharma-and-healthcare-fund-direct-growth:nav",
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 1.3851250114385039
+        },
+        {
+          "tool": "lookup_fund_facts",
+          "attempt_id": "4b9cfdb8-8568-4fdc-ae8e-ae57066d95ad",
+          "filters": {
+            "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+            "fields": [
+              "nav"
+            ],
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "plan": "Direct",
+            "option": "Growth",
+            "effective_date": null
+          },
+          "evidence_ids": [
+            "fact_0ee24f0b67f8c19ec0968f51"
+          ],
+          "searched_source_ids": [
+            "snapshot_0114019c053b08d115fa3bc1",
+            "snapshot_8e5bb196f4f1a3afa3b84547"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 5.037374998209998
+        }
+      ],
+      "dependencies": [],
+      "candidate": {
+        "attempt_id": "39ab8942-9eb5-43e2-9e8a-ce99d97c42fb",
+        "claims": [
+          {
+            "id": "claim1",
+            "text": "The reviewed NAV for HDFC Pharma And Healthcare Fund Direct Growth is INR 25.953 as of 2026-12-18.",
+            "evidence_ids": [
+              "fact_0ee24f0b67f8c19ec0968f51"
+            ]
+          }
+        ]
+      },
+      "family": "typed-v2",
+      "verifier": "typed_renderer",
+      "review": null,
+      "unresolved_scopes": [],
+      "reason": "typed_evidence_selected"
+    },
+    "traces": [
+      {
+        "intent": "fund_facts",
+        "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+        "fields": [
+          "nav"
+        ],
+        "topic": null,
+        "procedure": null,
+        "reason": "verified_exact_fields"
+      },
+      {
+        "evidence_ids": [
+          "fact_0ee24f0b67f8c19ec0968f51"
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "bb732597-f5d8-42ec-ab74-5894888a6143",
+            "filters": {
+              "canonical_key": "hdfc-pharma-and-healthcare-fund-direct-growth:nav",
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.3851250114385039
+          },
+          {
+            "tool": "lookup_fund_facts",
+            "attempt_id": "4b9cfdb8-8568-4fdc-ae8e-ae57066d95ad",
+            "filters": {
+              "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+              "fields": [
+                "nav"
+              ],
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "plan": "Direct",
+              "option": "Growth",
+              "effective_date": null
+            },
+            "evidence_ids": [
+              "fact_0ee24f0b67f8c19ec0968f51"
+            ],
+            "searched_source_ids": [
+              "snapshot_0114019c053b08d115fa3bc1",
+              "snapshot_8e5bb196f4f1a3afa3b84547"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 5.037374998209998
+          }
+        ],
+        "outcome": "supported",
+        "family": "typed-v2",
+        "unresolved_scopes": [],
+        "reason": "typed_evidence_selected"
+      }
+    ],
+    "usage": {
+      "calls": 0,
+      "tools": 2,
+      "context": 62,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 0,
+      "active_seconds": 0.024597082985565066
+    },
+    "stopped": [],
+    "provider_attempts": []
+  },
+  {
+    "id": "DR18",
+    "question_id": "b2f48dec-002d-4823-bb66-68d98a84bc20",
+    "question": "What is the minimum lump sum for Groww Small Cap?",
+    "family": null,
+    "passed": true,
+    "evidence_match": true,
+    "status": "answered",
+    "outcome": "supported",
+    "elapsed_ms": 58.06749999464955,
+    "reply": {
+      "text": "Minimum Application Amount/ Number of Units Ongoing: Rs.500 and in multiples of Re. 1 Switch-in amount: Rs.500 and in multiples of Re.1. The minimum subscription limits for new purchases/additional purchases will apply to each Option separately.",
+      "source": {
+        "id": "pd01-b96f7e1a78b0732414860d23",
+        "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+        "date": "2026-10-30",
+        "checked_at": "2026-12-20T16:01:10.590566+00:00",
+        "text": "Minimum Application Amount/ Number of Units Ongoing: Rs.500 and in multiples of Re. 1 Switch-in amount: Rs.500 and in multiples of Re.1. The minimum subscription limits for new purchases/additional purchases will apply to each Option separately.",
+        "date_basis": "effective",
+        "snapshot_id": "snapshot_c2471d2410eb968a07e9f5ba",
+        "content_hash": "4130cdab032576f34fd35d03467cba45f329b5c2e70f6d9c53a724917e5c959d",
+        "location": {
+          "format": "pdf",
+          "pages": [
+            8
+          ],
+          "selection": "Contiguous whitespace-normalized KIM span"
+        },
+        "unit": null,
+        "conditions": {
+          "complete_excerpt": true,
+          "supersession_review": "Current 21 December catalog reviewed; later changes affect BER, personnel, STEP-UP or Liquid IAF, not this selected term."
+        }
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "artifact": {
+      "outcome": "supported",
+      "evidence": [
+        {
+          "id": "pd01-b96f7e1a78b0732414860d23",
+          "role": "scheme_terms",
+          "source": {
+            "id": "pd01-b96f7e1a78b0732414860d23",
+            "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+            "date": "2026-10-30",
+            "checked_at": "2026-12-20T16:01:10.590566+00:00",
+            "text": "Minimum Application Amount/ Number of Units Ongoing: Rs.500 and in multiples of Re. 1 Switch-in amount: Rs.500 and in multiples of Re.1. The minimum subscription limits for new purchases/additional purchases will apply to each Option separately.",
+            "date_basis": "effective",
+            "snapshot_id": "snapshot_c2471d2410eb968a07e9f5ba",
+            "content_hash": "4130cdab032576f34fd35d03467cba45f329b5c2e70f6d9c53a724917e5c959d",
+            "location": {
+              "format": "pdf",
+              "pages": [
+                8
+              ],
+              "selection": "Contiguous whitespace-normalized KIM span"
+            },
+            "unit": null,
+            "conditions": {
+              "complete_excerpt": true,
+              "supersession_review": "Current 21 December catalog reviewed; later changes affect BER, personnel, STEP-UP or Liquid IAF, not this selected term."
+            }
+          },
+          "scheme_id": "groww-small-cap-fund-direct-growth",
+          "scheme_ids": [
+            "groww-small-cap-fund-direct-growth"
+          ],
+          "field": null,
+          "value": null,
+          "unit": null,
+          "basis": null,
+          "conditions": {
+            "complete_excerpt": true,
+            "supersession_review": "Current 21 December catalog reviewed; later changes affect BER, personnel, STEP-UP or Liquid IAF, not this selected term."
+          },
+          "topic_tags": [
+            "minimum_lumpsum"
+          ],
+          "text": "Minimum Application Amount/ Number of Units Ongoing: Rs.500 and in multiples of Re. 1 Switch-in amount: Rs.500 and in multiples of Re.1. The minimum subscription limits for new purchases/additional purchases will apply to each Option separately.",
+          "excerpt_id": null
+        }
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "c8f56f4e-ea58-47cb-a4c8-fea318c7c715",
+          "filters": {
+            "canonical_key": "groww-small-cap-fund-direct-growth:minimum_lumpsum",
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 1.3788329961244017
+        },
+        {
+          "tool": "lookup_fund_facts",
+          "attempt_id": "91caf97f-ffd0-4f63-a8db-5838c88084d8",
+          "filters": {
+            "scheme_id": "groww-small-cap-fund-direct-growth",
+            "fields": [
+              "minimum_lumpsum"
+            ],
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "plan": "Direct",
+            "option": "Growth",
+            "effective_date": null
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [
+            "snapshot_3234594093ef7c9f0f6bf6cb",
+            "snapshot_8e5bb196f4f1a3afa3b84547"
+          ],
+          "gaps": [
+            "minimum_lumpsum"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 4.602208005962893
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "30d9f23c-707c-4aa5-9042-9556193fa47e",
+          "filters": {
+            "topic": "minimum_lumpsum",
+            "scheme_id": "groww-small-cap-fund-direct-growth",
+            "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+            "role": "scheme_terms",
+            "limit": 5,
+            "query_hash": "ae3304871bbd05545ba79fd2467ace0e3b9804e629d1416479b03acbd537985d"
+          },
+          "evidence_ids": [
+            "pd01-b96f7e1a78b0732414860d23"
+          ],
+          "searched_source_ids": [
+            "snapshot_c2471d2410eb968a07e9f5ba"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 6.243750001885928
+        }
+      ],
+      "dependencies": [],
+      "candidate": {
+        "attempt_id": "2b147009-31c7-417f-a946-02891a63f935",
+        "claims": [
+          {
+            "id": "excerpt",
+            "text": "Minimum Application Amount/ Number of Units Ongoing: Rs.500 and in multiples of Re. 1 Switch-in amount: Rs.500 and in multiples of Re.1. The minimum subscription limits for new purchases/additional purchases will apply to each Option separately.",
+            "evidence_ids": [
+              "pd01-b96f7e1a78b0732414860d23"
+            ]
+          }
+        ]
+      },
+      "family": "excerpt-v2",
+      "verifier": "complete_excerpt",
+      "review": null,
+      "unresolved_scopes": [],
+      "reason": "complete_reviewed_scheme_terms"
+    },
+    "traces": [
+      {
+        "intent": "fund_facts",
+        "scheme_id": "groww-small-cap-fund-direct-growth",
+        "fields": [
+          "minimum_lumpsum"
+        ],
+        "topic": null,
+        "procedure": null,
+        "reason": "verified_exact_fields"
+      },
+      {
+        "evidence_ids": [
+          "pd01-b96f7e1a78b0732414860d23"
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "c8f56f4e-ea58-47cb-a4c8-fea318c7c715",
+            "filters": {
+              "canonical_key": "groww-small-cap-fund-direct-growth:minimum_lumpsum",
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.3788329961244017
+          },
+          {
+            "tool": "lookup_fund_facts",
+            "attempt_id": "91caf97f-ffd0-4f63-a8db-5838c88084d8",
+            "filters": {
+              "scheme_id": "groww-small-cap-fund-direct-growth",
+              "fields": [
+                "minimum_lumpsum"
+              ],
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "plan": "Direct",
+              "option": "Growth",
+              "effective_date": null
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [
+              "snapshot_3234594093ef7c9f0f6bf6cb",
+              "snapshot_8e5bb196f4f1a3afa3b84547"
+            ],
+            "gaps": [
+              "minimum_lumpsum"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 4.602208005962893
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "30d9f23c-707c-4aa5-9042-9556193fa47e",
+            "filters": {
+              "topic": "minimum_lumpsum",
+              "scheme_id": "groww-small-cap-fund-direct-growth",
+              "corpus_version": "corpus-ca039a06aaea13f690eb080b5439bfa8fb6c4d30b3e66ca3bb52605f0d869e5c",
+              "role": "scheme_terms",
+              "limit": 5,
+              "query_hash": "ae3304871bbd05545ba79fd2467ace0e3b9804e629d1416479b03acbd537985d"
+            },
+            "evidence_ids": [
+              "pd01-b96f7e1a78b0732414860d23"
+            ],
+            "searched_source_ids": [
+              "snapshot_c2471d2410eb968a07e9f5ba"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 6.243750001885928
+          }
+        ],
+        "outcome": "supported",
+        "family": "excerpt-v2",
+        "unresolved_scopes": [],
+        "reason": "complete_reviewed_scheme_terms"
+      }
+    ],
+    "usage": {
+      "calls": 0,
+      "tools": 3,
+      "context": 245,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 1,
+      "active_seconds": 0.03440066700568423
+    },
+    "stopped": [],
+    "provider_attempts": []
+  }
+]

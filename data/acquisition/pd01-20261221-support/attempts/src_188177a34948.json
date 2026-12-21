@@ -1,0 +1,50 @@
+{
+  "source": {
+    "source_id": "src_188177a34948",
+    "url": "https://groww.in/help/my-account/ma-kyc/why-do-i-need-to-reverify-my-kyc--63",
+    "checked_at": "2026-12-21T09:31:27.458882+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://groww.in/help/my-account/ma-kyc/why-do-i-need-to-reverify-my-kyc--63",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 115665,
+    "sha256": "e155fbf5e6657f43ca581bab80dccfa119e71ef86929f31aa521c29e99878a4a",
+    "elapsed_ms": 356,
+    "redirects": [],
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "support",
+    "extractor_version": "p1.acquire.v2",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "pd01-20261221-support:src_188177a34948",
+    "snapshot_path": "data/acquisition/pd01-20261221-support/snapshots/e155fbf5e6657f43ca581bab80dccfa119e71ef86929f31aa521c29e99878a4a.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "extraction_status": "structural_answer_extracted"
+  },
+  "record": {
+    "source_id": "src_188177a34948",
+    "url": "https://groww.in/help/my-account/ma-kyc/why-do-i-need-to-reverify-my-kyc--63",
+    "blocks": [
+      {
+        "text": "Reverification of KYC is needed to comply with SEBI rules. Your KYC must be confirmed by a central agency (KRA) to buy new funds. If not confirmed, your orders may be rejected. Common Reasons for Unconfirmed KYC:\n1. Incomplete Aadhaar verification\n2. Unverified contact details\n3. Changes in personal information (e.g., Name, Date of Birth, Address)\nTo resolve this:\n1. Go to the homepage on your Groww app.\n2. Click on 'Verify Now' in the message board.\n3. Complete the KYC process again.\nNote: It may take 5-7 working days for the KYC to be confirmed.",
+        "heading_ancestry": [
+          "Why do I need to reverify my KYC?"
+        ],
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "tables": [],
+        "links": []
+      }
+    ],
+    "reason": null,
+    "title": "Why do I need to reverify my KYC?",
+    "canonical_url": "https://groww.in/help/most-visited-faqs/most-visited-faqs/why-do-i-need-to-reverify-my-kyc--63",
+    "publisher_date": null,
+    "active": true
+  }
+}

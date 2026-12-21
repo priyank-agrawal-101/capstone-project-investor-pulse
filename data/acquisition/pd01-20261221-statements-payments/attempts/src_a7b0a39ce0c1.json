@@ -1,0 +1,51 @@
+{
+  "source": {
+    "source_id": "src_a7b0a39ce0c1",
+    "url": "https://groww.in/help/mutual-funds/mf-autopay/are-there-any-charges-for-setting-up-a-upi-autopay-mandate--25",
+    "checked_at": "2026-12-21T09:35:23.970208+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://groww.in/help/mutual-funds/mf-autopay/are-there-any-charges-for-setting-up-a-upi-autopay-mandate--25",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 114856,
+    "sha256": "b1e910070ff2a6292ee7435c2b5641d75e7ebfc4123b3aad6f632dddb72a5408",
+    "elapsed_ms": 355,
+    "redirects": [],
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "support",
+    "extractor_version": "p1.acquire.v2",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "pd01-20261221-statements-payments:src_a7b0a39ce0c1",
+    "snapshot_path": "data/acquisition/pd01-20261221-statements-payments/snapshots/b1e910070ff2a6292ee7435c2b5641d75e7ebfc4123b3aad6f632dddb72a5408.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "extraction_status": "structural_answer_extracted"
+  },
+  "record": {
+    "source_id": "src_a7b0a39ce0c1",
+    "url": "https://groww.in/help/mutual-funds/mf-autopay/are-there-any-charges-for-setting-up-a-upi-autopay-mandate--25",
+    "blocks": [
+      {
+        "text": "Setting up a UPI AutoPay mandate on the Groww app is free. Here's what you need to know:\n1. A small amount of ₹1 is deducted during the setup, but don't worry, it will be refunded by the Indian Clearing Corporation (Bombay Stock Exchange) within 3-5 business days.\n2. If your SIP payment fails due to insufficient balance in your account, there won't be any penalty or charges.\nIn short, you won't incur any charges during the setup or in the future for using the UPI AutoPay mandate on Groww.",
+        "heading_ancestry": [
+          "Are there any charges for setting up a UPI AutoPay mandate?"
+        ],
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "tables": [],
+        "links": []
+      }
+    ],
+    "reason": null,
+    "title": "Are there any charges for setting up a UPI AutoPay mandate?",
+    "canonical_url": "https://groww.in/help/payments-&-withdrawals/discoverable/are-there-any-charges-for-setting-up-a-upi-autopay-mandate--25",
+    "publisher_date": null,
+    "active": true,
+    "questions": []
+  }
+}

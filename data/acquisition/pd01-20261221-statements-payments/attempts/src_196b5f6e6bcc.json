@@ -1,0 +1,51 @@
+{
+  "source": {
+    "source_id": "src_196b5f6e6bcc",
+    "url": "https://investor.sebi.gov.in/consolidated_account_statement.html",
+    "checked_at": "2026-12-21T09:35:24.696622+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://investor.sebi.gov.in/consolidated_account_statement.html",
+    "content_type": "text/html; charset=UTF-8",
+    "last_modified": "Thu, 19 Feb 2026 05:30:47 GMT",
+    "bytes": 9832,
+    "sha256": "2db5af04bfea5bc87db703a7fdcf8869c325c9b6dbbc10929c28bc7fcf6b8b65",
+    "elapsed_ms": 3143,
+    "redirects": [],
+    "kind": "official_support",
+    "authority": "SEBI",
+    "role": "support",
+    "extractor_version": "p1.acquire.v2",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "pd01-20261221-statements-payments:src_196b5f6e6bcc",
+    "snapshot_path": "data/acquisition/pd01-20261221-statements-payments/snapshots/2db5af04bfea5bc87db703a7fdcf8869c325c9b6dbbc10929c28bc7fcf6b8b65.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "extraction_status": "structural_answer_extracted"
+  },
+  "record": {
+    "source_id": "src_196b5f6e6bcc",
+    "url": "https://investor.sebi.gov.in/consolidated_account_statement.html",
+    "blocks": [
+      {
+        "text": "Consolidated Account Statement (CAS) is a single/ combined account statement which shows the details of transactions made by an investor during a month across all Mutual Funds and also other securities held in their demat account(s).\nIn order to get your CAS, you should update your PAN card number with your depository participant /stock broker.\nPlease watch the videos on CAS: -",
+        "heading_ancestry": [
+          "Consolidated Account Statement"
+        ],
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "tables": [],
+        "links": []
+      }
+    ],
+    "reason": null,
+    "title": ":: Topic of Interest | Consolidated Account Statement | SEBI Investor ::",
+    "canonical_url": "https://investor.sebi.gov.in/consolidated_account_statement.html",
+    "publisher_date": null,
+    "active": null,
+    "questions": []
+  }
+}

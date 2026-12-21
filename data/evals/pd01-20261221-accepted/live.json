@@ -1,0 +1,2893 @@
+{
+  "status": "passed",
+  "results": [
+    {
+      "id": "PL01",
+      "question_id": "55d6a18c-8589-412c-a127-c12b1c4cddb6",
+      "question": "Briefly summarize why I need to reverify my KYC.",
+      "family": null,
+      "passed": false,
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "supported",
+      "elapsed_ms": 8058.158457992249,
+      "reply": null,
+      "artifact": {
+        "outcome": "supported",
+        "evidence": [
+          {
+            "id": "pd01-0fea6643c629568a0139e5b6",
+            "role": "support",
+            "source": {
+              "id": "pd01-0fea6643c629568a0139e5b6",
+              "url": "https://groww.in/help/most-visited-faqs/most-visited-faqs/why-do-i-need-to-reverify-my-kyc--63",
+              "date": "2026-12-21",
+              "checked_at": "2026-12-21T09:31:27.458882+00:00",
+              "text": "Reverification of KYC is needed to comply with SEBI rules. Your KYC must be confirmed by a central agency (KRA) to buy new funds. If not confirmed, your orders may be rejected. Common Reasons for Unconfirmed KYC:\n1. Incomplete Aadhaar verification\n2. Unverified contact details\n3. Changes in personal information (e.g., Name, Date of Birth, Address)\nTo resolve this:\n1. Go to the homepage on your Groww app.\n2. Click on 'Verify Now' in the message board.\n3. Complete the KYC process again.\nNote: It may take 5-7 working days for the KYC to be confirmed.",
+              "date_basis": "snapshot",
+              "snapshot_id": "pd01-snapshot-e155fbf5e6657f43ca581bab",
+              "content_hash": "e155fbf5e6657f43ca581bab80dccfa119e71ef86929f31aa521c29e99878a4a",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              },
+              "unit": null,
+              "conditions": null
+            },
+            "scheme_id": null,
+            "scheme_ids": [],
+            "field": null,
+            "value": null,
+            "unit": null,
+            "basis": null,
+            "conditions": null,
+            "topic_tags": [
+              "KYC"
+            ],
+            "text": "Reverification of KYC is needed to comply with SEBI rules. Your KYC must be confirmed by a central agency (KRA) to buy new funds. If not confirmed, your orders may be rejected. Common Reasons for Unconfirmed KYC:\n1. Incomplete Aadhaar verification\n2. Unverified contact details\n3. Changes in personal information (e.g., Name, Date of Birth, Address)\nTo resolve this:\n1. Go to the homepage on your Groww app.\n2. Click on 'Verify Now' in the message board.\n3. Complete the KYC process again.\nNote: It may take 5-7 working days for the KYC to be confirmed.",
+            "excerpt_id": null
+          }
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "afed667e-6261-4d45-b06b-4f3d571c5442",
+            "filters": {
+              "canonical_key": "support:briefly summarize why i need to reverify my kyc",
+              "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.5221670037135482
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "2d63aec4-22b1-415c-a62b-a87209d04c1d",
+            "filters": {
+              "topic": "KYC",
+              "scheme_id": null,
+              "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+              "role": "support",
+              "limit": 2,
+              "query_hash": "54b9764339d1cfce6ff8e104cd710460caa01d724a39958e422a67c85ad8d653"
+            },
+            "evidence_ids": [
+              "pd01-0fea6643c629568a0139e5b6",
+              "pd01-03cf7c8030f3ac9260b3f0fb"
+            ],
+            "searched_source_ids": [
+              "pd01-snapshot-4f32e6957ce839d7a9d1298a",
+              "pd01-snapshot-b6eee09b67c3cf042a227f12",
+              "pd01-snapshot-e155fbf5e6657f43ca581bab"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 12.841000003390945
+          }
+        ],
+        "dependencies": [],
+        "candidate": {
+          "attempt_id": "f7d93053-a162-45b7-9563-61e70845f3e1",
+          "claims": [
+            {
+              "id": "c1",
+              "text": "The 2026-12-21 source says KYC reverification is needed to comply with SEBI rules: a central agency (KRA) must confirm your KYC before you can buy new funds, or your orders may be rejected.",
+              "evidence_ids": [
+                "pd01-0fea6643c629568a0139e5b6"
+              ]
+            },
+            {
+              "id": "c2",
+              "text": "Common reasons for unconfirmed KYC include incomplete Aadhaar verification, unverified contact details, or changes to your name, date of birth, or address.",
+              "evidence_ids": [
+                "pd01-0fea6643c629568a0139e5b6"
+              ]
+            },
+            {
+              "id": "c3",
+              "text": "After reverification, KYC confirmation may take 5\u20137 working days.",
+              "evidence_ids": [
+                "pd01-0fea6643c629568a0139e5b6"
+              ]
+            }
+          ]
+        },
+        "family": "generated-v1",
+        "verifier": "ai_review",
+        "review": {
+          "attempt_id": "f7d93053-a162-45b7-9563-61e70845f3e1",
+          "supported_claim_ids": [
+            "c1",
+            "c2",
+            "c3"
+          ],
+          "unsupported_claim_ids": [],
+          "issues": []
+        },
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      },
+      "traces": [
+        {
+          "intent": "support",
+          "scheme_id": null,
+          "fields": [],
+          "topic": "KYC",
+          "procedure": "briefly summarize why i need to reverify my kyc",
+          "reason": "supported_topic_scope"
+        },
+        {
+          "evidence_ids": [
+            "pd01-0fea6643c629568a0139e5b6"
+          ],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "afed667e-6261-4d45-b06b-4f3d571c5442",
+              "filters": {
+                "canonical_key": "support:briefly summarize why i need to reverify my kyc",
+                "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.5221670037135482
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "2d63aec4-22b1-415c-a62b-a87209d04c1d",
+              "filters": {
+                "topic": "KYC",
+                "scheme_id": null,
+                "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+                "role": "support",
+                "limit": 2,
+                "query_hash": "54b9764339d1cfce6ff8e104cd710460caa01d724a39958e422a67c85ad8d653"
+              },
+              "evidence_ids": [
+                "pd01-0fea6643c629568a0139e5b6",
+                "pd01-03cf7c8030f3ac9260b3f0fb"
+              ],
+              "searched_source_ids": [
+                "pd01-snapshot-4f32e6957ce839d7a9d1298a",
+                "pd01-snapshot-b6eee09b67c3cf042a227f12",
+                "pd01-snapshot-e155fbf5e6657f43ca581bab"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 12.841000003390945
+            }
+          ],
+          "outcome": "supported",
+          "family": "generated-v1",
+          "unresolved_scopes": [],
+          "reason": "complete_applicable_passage"
+        }
+      ],
+      "usage": {
+        "calls": 4,
+        "tools": 2,
+        "context": 935,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 2,
+        "active_seconds": 10.30211099999724
+      },
+      "stopped": [],
+      "provider_attempts": [
+        {
+          "stage": "azure_openai:gpt-6.2-sol:plan",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 298
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:generate",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 773
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:review",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 726
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:audit",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 777
+        }
+      ],
+      "audit": {
+        "passed": true,
+        "claims": 3,
+        "seeded_negative_caught": true,
+        "findings": {
+          "attempt_id": "f7d93053-a162-45b7-9563-61e70845f3e1",
+          "supported_claim_ids": [
+            "c1",
+            "c2",
+            "c3"
+          ],
+          "unsupported_claim_ids": [
+            "seeded_negative"
+          ],
+          "issues": [
+            "unsupported_claim"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PL02",
+      "question_id": "158d2677-3fea-433e-a741-5fbd8fc0989c",
+      "question": "Briefly summarize the charges for setting up or maintenance of mandates on Groww.",
+      "family": null,
+      "passed": false,
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "supported",
+      "elapsed_ms": 7293.313083995599,
+      "reply": null,
+      "artifact": {
+        "outcome": "supported",
+        "evidence": [
+          {
+            "id": "pd01-e6ca8f0a187b2f83bb71f1af",
+            "role": "support",
+            "source": {
+              "id": "pd01-e6ca8f0a187b2f83bb71f1af",
+              "url": "https://groww.in/help/my-account/ma-bank-accounts/are-there-any-charges-for-mandates--18",
+              "date": "2026-12-21",
+              "checked_at": "2026-12-21T09:31:27.917221+00:00",
+              "text": "Groww does not charge any fees for setting up or maintenance of mandates. Banks, however, charge a penalty for failed transactions, and some banks also have nominal maintenance fees.",
+              "date_basis": "snapshot",
+              "snapshot_id": "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+              "content_hash": "ffd93c9234ccfdfe5b67336df1312aaeca4b12961f967b777c80c1104d76462e",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              },
+              "unit": null,
+              "conditions": null
+            },
+            "scheme_id": null,
+            "scheme_ids": [],
+            "field": null,
+            "value": null,
+            "unit": null,
+            "basis": null,
+            "conditions": null,
+            "topic_tags": [
+              "SIP/AutoPay"
+            ],
+            "text": "Groww does not charge any fees for setting up or maintenance of mandates. Banks, however, charge a penalty for failed transactions, and some banks also have nominal maintenance fees.",
+            "excerpt_id": null
+          }
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "55974019-4439-4a84-87d4-52f8cf0a3dc0",
+            "filters": {
+              "canonical_key": "support:briefly summarize the charges for setting up or maintenance of mandates on groww",
+              "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 2.354249998461455
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "759fa9f7-1d00-45ca-990e-8542c544a60c",
+            "filters": {
+              "topic": "SIP/AutoPay",
+              "scheme_id": null,
+              "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+              "role": "support",
+              "limit": 2,
+              "query_hash": "889a1e78efe164daeefffb0d9420ab07b6f1b750a0b125c2c9c088ffbd168aaf"
+            },
+            "evidence_ids": [
+              "pd01-e6ca8f0a187b2f83bb71f1af",
+              "pd01-1065de4b3d32419a08b3b77f"
+            ],
+            "searched_source_ids": [
+              "pd01-snapshot-0b9b624851f8ac4045ec3695",
+              "pd01-snapshot-105adea5630302a3dcce6c9e",
+              "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+              "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+              "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+              "pd01-snapshot-b1e910070ff2a6292ee7435c",
+              "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+              "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+              "snapshot_eb919dfc84d164d988e43547",
+              "snapshot_f33e028c038e3b67cdf4658d"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 16.01245799975004
+          }
+        ],
+        "dependencies": [],
+        "candidate": {
+          "attempt_id": "370ba77a-da03-4ae5-a84e-e598e9fde346",
+          "claims": [
+            {
+              "id": "1",
+              "text": "The 2026-12-21 source states that Groww does not charge fees to set up or maintain mandates.",
+              "evidence_ids": [
+                "pd01-e6ca8f0a187b2f83bb71f1af"
+              ]
+            },
+            {
+              "id": "2",
+              "text": "The 2026-12-21 source states that banks charge a penalty for failed transactions and that some banks also charge nominal mandate maintenance fees.",
+              "evidence_ids": [
+                "pd01-e6ca8f0a187b2f83bb71f1af"
+              ]
+            }
+          ]
+        },
+        "family": "generated-v1",
+        "verifier": "ai_review",
+        "review": {
+          "attempt_id": "370ba77a-da03-4ae5-a84e-e598e9fde346",
+          "supported_claim_ids": [
+            "1",
+            "2"
+          ],
+          "unsupported_claim_ids": [],
+          "issues": []
+        },
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      },
+      "traces": [
+        {
+          "intent": "support",
+          "scheme_id": null,
+          "fields": [],
+          "topic": "SIP/AutoPay",
+          "procedure": "briefly summarize the charges for setting up or maintenance of mandates on groww",
+          "reason": "supported_topic_scope"
+        },
+        {
+          "evidence_ids": [
+            "pd01-e6ca8f0a187b2f83bb71f1af"
+          ],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "55974019-4439-4a84-87d4-52f8cf0a3dc0",
+              "filters": {
+                "canonical_key": "support:briefly summarize the charges for setting up or maintenance of mandates on groww",
+                "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 2.354249998461455
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "759fa9f7-1d00-45ca-990e-8542c544a60c",
+              "filters": {
+                "topic": "SIP/AutoPay",
+                "scheme_id": null,
+                "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+                "role": "support",
+                "limit": 2,
+                "query_hash": "889a1e78efe164daeefffb0d9420ab07b6f1b750a0b125c2c9c088ffbd168aaf"
+              },
+              "evidence_ids": [
+                "pd01-e6ca8f0a187b2f83bb71f1af",
+                "pd01-1065de4b3d32419a08b3b77f"
+              ],
+              "searched_source_ids": [
+                "pd01-snapshot-0b9b624851f8ac4045ec3695",
+                "pd01-snapshot-105adea5630302a3dcce6c9e",
+                "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+                "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+                "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+                "pd01-snapshot-b1e910070ff2a6292ee7435c",
+                "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+                "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+                "snapshot_eb919dfc84d164d988e43547",
+                "snapshot_f33e028c038e3b67cdf4658d"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 16.01245799975004
+            }
+          ],
+          "outcome": "supported",
+          "family": "generated-v1",
+          "unresolved_scopes": [],
+          "reason": "complete_applicable_passage"
+        }
+      ],
+      "usage": {
+        "calls": 4,
+        "tools": 2,
+        "context": 677,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 2,
+        "active_seconds": 9.407108001993038
+      },
+      "stopped": [],
+      "provider_attempts": [
+        {
+          "stage": "azure_openai:gpt-6.2-sol:plan",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 300
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:generate",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 517
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:review",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 516
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:audit",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 580
+        }
+      ],
+      "audit": {
+        "passed": true,
+        "claims": 2,
+        "seeded_negative_caught": true,
+        "findings": {
+          "attempt_id": "370ba77a-da03-4ae5-a84e-e598e9fde346",
+          "supported_claim_ids": [
+            "1",
+            "2"
+          ],
+          "unsupported_claim_ids": [
+            "seeded_negative"
+          ],
+          "issues": [
+            "unsupported_claim"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PL03",
+      "question_id": "70c55e35-ccff-4ab0-9c94-36de8e6ba4a6",
+      "question": "Briefly summarize how to change my SIP date or amount.",
+      "family": null,
+      "passed": false,
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "supported",
+      "elapsed_ms": 7167.68562499783,
+      "reply": null,
+      "artifact": {
+        "outcome": "supported",
+        "evidence": [
+          {
+            "id": "pd01-fb4249dba997fab2e4cf2fe5",
+            "role": "support",
+            "source": {
+              "id": "pd01-fb4249dba997fab2e4cf2fe5",
+              "url": "https://groww.in/help/mutual-funds/mf-sip/how-to-change-sip-date-or-amount",
+              "date": "2026-12-21",
+              "checked_at": "2026-12-21T09:31:28.976301+00:00",
+              "text": "Changing your SIP date or amount is easy. Just follow these steps:\n1. Navigate to the 'Mutual Funds' section on your home screen.\n2. Select the SIPs tab at the top.\n3. Choose the SIP you wish to modify.\n4. Click 'Change Amount/Date'.\n5. Update the amount or date as needed, then click 'Save Changes'.\n6. Review your changes and click 'Confirm'.\nAlternatively, you can go to the 'SIPs' section under Mutual Funds and follow the same steps. Note: If your next instalment is within 2 working days, changes will apply only to future instalments. Click the button below to access the SIP section.",
+              "date_basis": "snapshot",
+              "snapshot_id": "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+              "content_hash": "9ea3503e84728800dd0fd4c9ea9c7bd96f04df76f969124bd6e7eaae24a14f24",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              },
+              "unit": null,
+              "conditions": null
+            },
+            "scheme_id": null,
+            "scheme_ids": [],
+            "field": null,
+            "value": null,
+            "unit": null,
+            "basis": null,
+            "conditions": null,
+            "topic_tags": [
+              "SIP/AutoPay"
+            ],
+            "text": "Changing your SIP date or amount is easy. Just follow these steps:\n1. Navigate to the 'Mutual Funds' section on your home screen.\n2. Select the SIPs tab at the top.\n3. Choose the SIP you wish to modify.\n4. Click 'Change Amount/Date'.\n5. Update the amount or date as needed, then click 'Save Changes'.\n6. Review your changes and click 'Confirm'.\nAlternatively, you can go to the 'SIPs' section under Mutual Funds and follow the same steps. Note: If your next instalment is within 2 working days, changes will apply only to future instalments. Click the button below to access the SIP section.",
+            "excerpt_id": null
+          }
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "894c8180-69d5-4647-ba7d-d3ad35d075a2",
+            "filters": {
+              "canonical_key": "support:briefly summarize how to change my sip date or amount",
+              "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 2.4129579978762195
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "1026852a-04bc-4d17-9228-e32df3ca3531",
+            "filters": {
+              "topic": "SIP/AutoPay",
+              "scheme_id": null,
+              "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+              "role": "support",
+              "limit": 2,
+              "query_hash": "cdb9f97d7904a77e354ae4f210543d35e67d5f07183c1d1d34f91c10007adf17"
+            },
+            "evidence_ids": [
+              "pd01-5022678de42a612f2b718c7c",
+              "pd01-fb4249dba997fab2e4cf2fe5"
+            ],
+            "searched_source_ids": [
+              "pd01-snapshot-0b9b624851f8ac4045ec3695",
+              "pd01-snapshot-105adea5630302a3dcce6c9e",
+              "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+              "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+              "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+              "pd01-snapshot-b1e910070ff2a6292ee7435c",
+              "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+              "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+              "snapshot_eb919dfc84d164d988e43547",
+              "snapshot_f33e028c038e3b67cdf4658d"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 14.759042009245604
+          }
+        ],
+        "dependencies": [],
+        "candidate": {
+          "attempt_id": "2788d214-ab08-4d34-8bbe-94c139b701d7",
+          "claims": [
+            {
+              "id": "c1",
+              "text": "The 2026-12-21 instructions say to open Mutual Funds from the home screen, go to the SIPs tab or section, and select the SIP you want to modify.",
+              "evidence_ids": [
+                "pd01-fb4249dba997fab2e4cf2fe5"
+              ]
+            },
+            {
+              "id": "c2",
+              "text": "Select Change Amount/Date, update the amount or date, select Save Changes, then review and select Confirm.",
+              "evidence_ids": [
+                "pd01-fb4249dba997fab2e4cf2fe5"
+              ]
+            },
+            {
+              "id": "c3",
+              "text": "If your next instalment is within 2 working days, the changes apply only to future instalments.",
+              "evidence_ids": [
+                "pd01-fb4249dba997fab2e4cf2fe5"
+              ]
+            }
+          ]
+        },
+        "family": "generated-v1",
+        "verifier": "ai_review",
+        "review": {
+          "attempt_id": "2788d214-ab08-4d34-8bbe-94c139b701d7",
+          "supported_claim_ids": [
+            "c1",
+            "c2",
+            "c3"
+          ],
+          "unsupported_claim_ids": [],
+          "issues": []
+        },
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      },
+      "traces": [
+        {
+          "intent": "support",
+          "scheme_id": null,
+          "fields": [],
+          "topic": "SIP/AutoPay",
+          "procedure": "briefly summarize how to change my sip date or amount",
+          "reason": "supported_topic_scope"
+        },
+        {
+          "evidence_ids": [
+            "pd01-fb4249dba997fab2e4cf2fe5"
+          ],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "894c8180-69d5-4647-ba7d-d3ad35d075a2",
+              "filters": {
+                "canonical_key": "support:briefly summarize how to change my sip date or amount",
+                "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 2.4129579978762195
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "1026852a-04bc-4d17-9228-e32df3ca3531",
+              "filters": {
+                "topic": "SIP/AutoPay",
+                "scheme_id": null,
+                "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+                "role": "support",
+                "limit": 2,
+                "query_hash": "cdb9f97d7904a77e354ae4f210543d35e67d5f07183c1d1d34f91c10007adf17"
+              },
+              "evidence_ids": [
+                "pd01-5022678de42a612f2b718c7c",
+                "pd01-fb4249dba997fab2e4cf2fe5"
+              ],
+              "searched_source_ids": [
+                "pd01-snapshot-0b9b624851f8ac4045ec3695",
+                "pd01-snapshot-105adea5630302a3dcce6c9e",
+                "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+                "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+                "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+                "pd01-snapshot-b1e910070ff2a6292ee7435c",
+                "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+                "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+                "snapshot_eb919dfc84d164d988e43547",
+                "snapshot_f33e028c038e3b67cdf4658d"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 14.759042009245604
+            }
+          ],
+          "outcome": "supported",
+          "family": "generated-v1",
+          "unresolved_scopes": [],
+          "reason": "complete_applicable_passage"
+        }
+      ],
+      "usage": {
+        "calls": 4,
+        "tools": 2,
+        "context": 1404,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 2,
+        "active_seconds": 9.142024373984896
+      },
+      "stopped": [],
+      "provider_attempts": [
+        {
+          "stage": "azure_openai:gpt-6.2-sol:plan",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 322
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:generate",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 697
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:review",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 707
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:audit",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 758
+        }
+      ],
+      "audit": {
+        "passed": true,
+        "claims": 3,
+        "seeded_negative_caught": true,
+        "findings": {
+          "attempt_id": "2788d214-ab08-4d34-8bbe-94c139b701d7",
+          "supported_claim_ids": [
+            "c1",
+            "c2",
+            "c3"
+          ],
+          "unsupported_claim_ids": [
+            "seeded_negative"
+          ],
+          "issues": [
+            "unsupported_claim"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PL04",
+      "question_id": "e04cf5f2-9a5e-4f77-939c-98c5b9c915fd",
+      "question": "Briefly summarize how to cancel an ongoing SIP.",
+      "family": null,
+      "passed": false,
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "supported",
+      "elapsed_ms": 6715.893041007803,
+      "reply": null,
+      "artifact": {
+        "outcome": "supported",
+        "evidence": [
+          {
+            "id": "pd01-5022678de42a612f2b718c7c",
+            "role": "support",
+            "source": {
+              "id": "pd01-5022678de42a612f2b718c7c",
+              "url": "https://groww.in/help/mutual-funds/mf-sip/how-to-cancel-my-sip",
+              "date": "2026-12-21",
+              "checked_at": "2026-12-21T09:32:10.841968+00:00",
+              "text": "To cancel your ongoing SIP, follow these steps:\n1. On your home screen, navigate to the 'Mutual Funds' section.\n2. Select the \u2018SIPs' tab at the top.\n3. Choose the SIP you want to cancel.\n4. Click on 'Cancel SIP' in the top right corner.\n5. Select your reason for cancellation.\n6. Confirm by clicking 'Cancel SIP' once more.\nNote:\n1. You cannot cancel your SIP if the next installment is due within the next 7 days. The installment must be paid before you can cancel it.\n2. Canceling the SIP will stop future installments, but your invested amount will remain as is until you redeem it.\n3. Once you place the request to cancel the SIP, it cannot be undone. You can create a new SIP in the same fund, and the amount will be added to the investment.\nClick the 'SIPs' button below to go directly to the SIP section.",
+              "date_basis": "snapshot",
+              "snapshot_id": "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+              "content_hash": "b3bbe63ce0dec4aa8a85f4273bfc686158b1a98502b411c5dffbef5f4c266d14",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              },
+              "unit": null,
+              "conditions": null
+            },
+            "scheme_id": null,
+            "scheme_ids": [],
+            "field": null,
+            "value": null,
+            "unit": null,
+            "basis": null,
+            "conditions": null,
+            "topic_tags": [
+              "SIP/AutoPay"
+            ],
+            "text": "To cancel your ongoing SIP, follow these steps:\n1. On your home screen, navigate to the 'Mutual Funds' section.\n2. Select the \u2018SIPs' tab at the top.\n3. Choose the SIP you want to cancel.\n4. Click on 'Cancel SIP' in the top right corner.\n5. Select your reason for cancellation.\n6. Confirm by clicking 'Cancel SIP' once more.\nNote:\n1. You cannot cancel your SIP if the next installment is due within the next 7 days. The installment must be paid before you can cancel it.\n2. Canceling the SIP will stop future installments, but your invested amount will remain as is until you redeem it.\n3. Once you place the request to cancel the SIP, it cannot be undone. You can create a new SIP in the same fund, and the amount will be added to the investment.\nClick the 'SIPs' button below to go directly to the SIP section.",
+            "excerpt_id": null
+          }
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "2702c684-c0c9-4c09-9571-1d0c01c705a6",
+            "filters": {
+              "canonical_key": "support:briefly summarize how to cancel an ongoing sip",
+              "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.1826249974546954
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "20b8a89e-338a-4e01-a388-a774e6d46ffc",
+            "filters": {
+              "topic": "SIP/AutoPay",
+              "scheme_id": null,
+              "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+              "role": "support",
+              "limit": 2,
+              "query_hash": "c14887882eb5792400a7c6e9110262f3f81ef037e849c46c482cd3ccb5ab565b"
+            },
+            "evidence_ids": [
+              "pd01-5022678de42a612f2b718c7c",
+              "pd01-1065de4b3d32419a08b3b77f"
+            ],
+            "searched_source_ids": [
+              "pd01-snapshot-0b9b624851f8ac4045ec3695",
+              "pd01-snapshot-105adea5630302a3dcce6c9e",
+              "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+              "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+              "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+              "pd01-snapshot-b1e910070ff2a6292ee7435c",
+              "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+              "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+              "snapshot_eb919dfc84d164d988e43547",
+              "snapshot_f33e028c038e3b67cdf4658d"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 15.91979101067409
+          }
+        ],
+        "dependencies": [],
+        "candidate": {
+          "attempt_id": "e9c00fcf-e8ae-4185-9701-14846c03c7bf",
+          "claims": [
+            {
+              "id": "1",
+              "text": "Per the 2026-12-21 guide, from Home go to Mutual Funds > SIPs (or use the SIPs shortcut), select the SIP, tap Cancel SIP at the top right, choose a reason, and tap Cancel SIP again to confirm.",
+              "evidence_ids": [
+                "pd01-5022678de42a612f2b718c7c"
+              ]
+            },
+            {
+              "id": "2",
+              "text": "If the next installment is due within 7 days, it must be paid before you can cancel.",
+              "evidence_ids": [
+                "pd01-5022678de42a612f2b718c7c"
+              ]
+            },
+            {
+              "id": "3",
+              "text": "A submitted cancellation request cannot be undone and stops future installments; your invested amount stays until you redeem it, and contributions from a new SIP in the same fund are added to that investment.",
+              "evidence_ids": [
+                "pd01-5022678de42a612f2b718c7c"
+              ]
+            }
+          ]
+        },
+        "family": "generated-v1",
+        "verifier": "ai_review",
+        "review": {
+          "attempt_id": "e9c00fcf-e8ae-4185-9701-14846c03c7bf",
+          "supported_claim_ids": [
+            "1",
+            "2",
+            "3"
+          ],
+          "unsupported_claim_ids": [],
+          "issues": []
+        },
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      },
+      "traces": [
+        {
+          "intent": "support",
+          "scheme_id": null,
+          "fields": [],
+          "topic": "SIP/AutoPay",
+          "procedure": "briefly summarize how to cancel an ongoing sip",
+          "reason": "supported_topic_scope"
+        },
+        {
+          "evidence_ids": [
+            "pd01-5022678de42a612f2b718c7c"
+          ],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "2702c684-c0c9-4c09-9571-1d0c01c705a6",
+              "filters": {
+                "canonical_key": "support:briefly summarize how to cancel an ongoing sip",
+                "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.1826249974546954
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "20b8a89e-338a-4e01-a388-a774e6d46ffc",
+              "filters": {
+                "topic": "SIP/AutoPay",
+                "scheme_id": null,
+                "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+                "role": "support",
+                "limit": 2,
+                "query_hash": "c14887882eb5792400a7c6e9110262f3f81ef037e849c46c482cd3ccb5ab565b"
+              },
+              "evidence_ids": [
+                "pd01-5022678de42a612f2b718c7c",
+                "pd01-1065de4b3d32419a08b3b77f"
+              ],
+              "searched_source_ids": [
+                "pd01-snapshot-0b9b624851f8ac4045ec3695",
+                "pd01-snapshot-105adea5630302a3dcce6c9e",
+                "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+                "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+                "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+                "pd01-snapshot-b1e910070ff2a6292ee7435c",
+                "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+                "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+                "snapshot_eb919dfc84d164d988e43547",
+                "snapshot_f33e028c038e3b67cdf4658d"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 15.91979101067409
+            }
+          ],
+          "outcome": "supported",
+          "family": "generated-v1",
+          "unresolved_scopes": [],
+          "reason": "complete_applicable_passage"
+        }
+      ],
+      "usage": {
+        "calls": 4,
+        "tools": 2,
+        "context": 1308,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 2,
+        "active_seconds": 9.030058960037422
+      },
+      "stopped": [],
+      "provider_attempts": [
+        {
+          "stage": "azure_openai:gpt-6.2-sol:plan",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 317
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:generate",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 784
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:review",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 791
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:audit",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 842
+        }
+      ],
+      "audit": {
+        "passed": true,
+        "claims": 3,
+        "seeded_negative_caught": true,
+        "findings": {
+          "attempt_id": "e9c00fcf-e8ae-4185-9701-14846c03c7bf",
+          "supported_claim_ids": [
+            "1",
+            "2",
+            "3"
+          ],
+          "unsupported_claim_ids": [
+            "seeded_negative"
+          ],
+          "issues": [
+            "unsupported_claim"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PL05",
+      "question_id": "d7eba35c-ccbe-4815-8044-062fa838fe09",
+      "question": "Briefly summarize the charges for setting up a UPI AutoPay mandate.",
+      "family": null,
+      "passed": false,
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "supported",
+      "elapsed_ms": 6740.802790998714,
+      "reply": null,
+      "artifact": {
+        "outcome": "supported",
+        "evidence": [
+          {
+            "id": "pd01-1065de4b3d32419a08b3b77f",
+            "role": "support",
+            "source": {
+              "id": "pd01-1065de4b3d32419a08b3b77f",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/are-there-any-charges-for-setting-up-a-upi-autopay-mandate--25",
+              "date": "2026-12-21",
+              "checked_at": "2026-12-21T09:35:23.970208+00:00",
+              "text": "Setting up a UPI AutoPay mandate on the Groww app is free. Here's what you need to know:\n1. A small amount of \u20b91 is deducted during the setup, but don't worry, it will be refunded by the Indian Clearing Corporation (Bombay Stock Exchange) within 3-5 business days.\n2. If your SIP payment fails due to insufficient balance in your account, there won't be any penalty or charges.\nIn short, you won't incur any charges during the setup or in the future for using the UPI AutoPay mandate on Groww.",
+              "date_basis": "snapshot",
+              "snapshot_id": "pd01-snapshot-b1e910070ff2a6292ee7435c",
+              "content_hash": "b1e910070ff2a6292ee7435c2b5641d75e7ebfc4123b3aad6f632dddb72a5408",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              },
+              "unit": null,
+              "conditions": null
+            },
+            "scheme_id": null,
+            "scheme_ids": [],
+            "field": null,
+            "value": null,
+            "unit": null,
+            "basis": null,
+            "conditions": null,
+            "topic_tags": [
+              "SIP/AutoPay"
+            ],
+            "text": "Setting up a UPI AutoPay mandate on the Groww app is free. Here's what you need to know:\n1. A small amount of \u20b91 is deducted during the setup, but don't worry, it will be refunded by the Indian Clearing Corporation (Bombay Stock Exchange) within 3-5 business days.\n2. If your SIP payment fails due to insufficient balance in your account, there won't be any penalty or charges.\nIn short, you won't incur any charges during the setup or in the future for using the UPI AutoPay mandate on Groww.",
+            "excerpt_id": null
+          }
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "1341591a-bebd-444d-b6c3-6a84fa26dae3",
+            "filters": {
+              "canonical_key": "support:briefly summarize the charges for setting up a upi autopay mandate",
+              "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 2.3544160067103803
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "b7156817-19dc-4a19-b0fa-d4407149aa51",
+            "filters": {
+              "topic": "SIP/AutoPay",
+              "scheme_id": null,
+              "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+              "role": "support",
+              "limit": 2,
+              "query_hash": "58f8b5f037fbe8be0faa56b95f0b7614e4bff6e2b92ba7bce786ce5c6542c828"
+            },
+            "evidence_ids": [
+              "pd01-1065de4b3d32419a08b3b77f",
+              "pd01-88cd5791719052ff7a1c5750"
+            ],
+            "searched_source_ids": [
+              "pd01-snapshot-0b9b624851f8ac4045ec3695",
+              "pd01-snapshot-105adea5630302a3dcce6c9e",
+              "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+              "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+              "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+              "pd01-snapshot-b1e910070ff2a6292ee7435c",
+              "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+              "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+              "snapshot_eb919dfc84d164d988e43547",
+              "snapshot_f33e028c038e3b67cdf4658d"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 15.698083996539935
+          }
+        ],
+        "dependencies": [],
+        "candidate": {
+          "attempt_id": "2a5aa058-571e-4bae-a8c3-70d6d94909b3",
+          "claims": [
+            {
+              "id": "c1",
+              "text": "According to Groww\u2019s information dated 2026-12-21, setting up and using a UPI AutoPay mandate on the Groww app is free.",
+              "evidence_ids": [
+                "pd01-1065de4b3d32419a08b3b77f"
+              ]
+            },
+            {
+              "id": "c2",
+              "text": "During setup, \u20b91 is deducted and refunded by the Indian Clearing Corporation (Bombay Stock Exchange) within 3\u20135 business days.",
+              "evidence_ids": [
+                "pd01-1065de4b3d32419a08b3b77f"
+              ]
+            },
+            {
+              "id": "c3",
+              "text": "There is no penalty or charge if your SIP payment fails because of insufficient balance in your account.",
+              "evidence_ids": [
+                "pd01-1065de4b3d32419a08b3b77f"
+              ]
+            }
+          ]
+        },
+        "family": "generated-v1",
+        "verifier": "ai_review",
+        "review": {
+          "attempt_id": "2a5aa058-571e-4bae-a8c3-70d6d94909b3",
+          "supported_claim_ids": [
+            "c1",
+            "c2",
+            "c3"
+          ],
+          "unsupported_claim_ids": [],
+          "issues": []
+        },
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      },
+      "traces": [
+        {
+          "intent": "support",
+          "scheme_id": null,
+          "fields": [],
+          "topic": "SIP/AutoPay",
+          "procedure": "briefly summarize the charges for setting up a upi autopay mandate",
+          "reason": "supported_topic_scope"
+        },
+        {
+          "evidence_ids": [
+            "pd01-1065de4b3d32419a08b3b77f"
+          ],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "1341591a-bebd-444d-b6c3-6a84fa26dae3",
+              "filters": {
+                "canonical_key": "support:briefly summarize the charges for setting up a upi autopay mandate",
+                "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 2.3544160067103803
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "b7156817-19dc-4a19-b0fa-d4407149aa51",
+              "filters": {
+                "topic": "SIP/AutoPay",
+                "scheme_id": null,
+                "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+                "role": "support",
+                "limit": 2,
+                "query_hash": "58f8b5f037fbe8be0faa56b95f0b7614e4bff6e2b92ba7bce786ce5c6542c828"
+              },
+              "evidence_ids": [
+                "pd01-1065de4b3d32419a08b3b77f",
+                "pd01-88cd5791719052ff7a1c5750"
+              ],
+              "searched_source_ids": [
+                "pd01-snapshot-0b9b624851f8ac4045ec3695",
+                "pd01-snapshot-105adea5630302a3dcce6c9e",
+                "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+                "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+                "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+                "pd01-snapshot-b1e910070ff2a6292ee7435c",
+                "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+                "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+                "snapshot_eb919dfc84d164d988e43547",
+                "snapshot_f33e028c038e3b67cdf4658d"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 15.698083996539935
+            }
+          ],
+          "outcome": "supported",
+          "family": "generated-v1",
+          "unresolved_scopes": [],
+          "reason": "complete_applicable_passage"
+        }
+      ],
+      "usage": {
+        "calls": 4,
+        "tools": 2,
+        "context": 751,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 2,
+        "active_seconds": 8.447037124060444
+      },
+      "stopped": [],
+      "provider_attempts": [
+        {
+          "stage": "azure_openai:gpt-6.2-sol:plan",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 310
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:generate",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 684
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:review",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 701
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:audit",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 754
+        }
+      ],
+      "audit": {
+        "passed": true,
+        "claims": 3,
+        "seeded_negative_caught": true,
+        "findings": {
+          "attempt_id": "2a5aa058-571e-4bae-a8c3-70d6d94909b3",
+          "supported_claim_ids": [
+            "c1",
+            "c2",
+            "c3"
+          ],
+          "unsupported_claim_ids": [
+            "seeded_negative"
+          ],
+          "issues": [
+            "unsupported_claim"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PL06",
+      "question_id": "1ba49eb0-22db-4017-bc25-cee008960b0b",
+      "question": "Briefly summarize how to pay for my SIP installment if the autopay debit has failed.",
+      "family": null,
+      "passed": false,
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "supported",
+      "elapsed_ms": 5755.961708011455,
+      "reply": null,
+      "artifact": {
+        "outcome": "supported",
+        "evidence": [
+          {
+            "id": "pd01-7f6738a7fa5fb5bc828e76ca",
+            "role": "support",
+            "source": {
+              "id": "pd01-7f6738a7fa5fb5bc828e76ca",
+              "url": "https://groww.in/help/mutual-funds/mf-sip/how-do-i-pay-for-my-sip-installment-if-the-autopay-debit-has-failed--40",
+              "date": "2026-12-21",
+              "checked_at": "2026-12-21T09:35:23.969959+00:00",
+              "text": "If your automatic payment for your SIP investment doesn't go through, it could be because of two common reasons: not enough money in your account or your bank's payment system. To fix it: 1. Go to your dashboard. 2. Locate the pending SIP payment. 3. Click 'Pay' and choose your payment method.",
+              "date_basis": "snapshot",
+              "snapshot_id": "pd01-snapshot-105adea5630302a3dcce6c9e",
+              "content_hash": "105adea5630302a3dcce6c9ed8446cfaa7b41cb746135d4db598993ac25d6064",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              },
+              "unit": null,
+              "conditions": null
+            },
+            "scheme_id": null,
+            "scheme_ids": [],
+            "field": null,
+            "value": null,
+            "unit": null,
+            "basis": null,
+            "conditions": null,
+            "topic_tags": [
+              "SIP/AutoPay"
+            ],
+            "text": "If your automatic payment for your SIP investment doesn't go through, it could be because of two common reasons: not enough money in your account or your bank's payment system. To fix it: 1. Go to your dashboard. 2. Locate the pending SIP payment. 3. Click 'Pay' and choose your payment method.",
+            "excerpt_id": null
+          }
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "7a501736-2fed-4fad-aaa1-cee458cf8781",
+            "filters": {
+              "canonical_key": "support:briefly summarize how to pay for my sip installment if the autopay debit has failed",
+              "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 2.361250008107163
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "212ad61f-e6e8-4197-9a55-2c974bfedb6e",
+            "filters": {
+              "topic": "SIP/AutoPay",
+              "scheme_id": null,
+              "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+              "role": "support",
+              "limit": 2,
+              "query_hash": "8a988e457a191a3aae7f9df0435e75439566fe111deb8574914c2102d9dc8e9c"
+            },
+            "evidence_ids": [
+              "pd01-7f6738a7fa5fb5bc828e76ca",
+              "passage_39d75f6d4ff10dbd597fbb83"
+            ],
+            "searched_source_ids": [
+              "pd01-snapshot-0b9b624851f8ac4045ec3695",
+              "pd01-snapshot-105adea5630302a3dcce6c9e",
+              "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+              "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+              "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+              "pd01-snapshot-b1e910070ff2a6292ee7435c",
+              "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+              "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+              "snapshot_eb919dfc84d164d988e43547",
+              "snapshot_f33e028c038e3b67cdf4658d"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 15.093499998329207
+          }
+        ],
+        "dependencies": [],
+        "candidate": {
+          "attempt_id": "c3c447dd-4fc6-4ef0-92fd-1c57265a9aab",
+          "claims": [
+            {
+              "id": "1",
+              "text": "According to the guidance dated 2026-12-21, if your SIP autopay debit fails, go to your dashboard, find the pending SIP payment, click 'Pay', and choose your payment method.",
+              "evidence_ids": [
+                "pd01-7f6738a7fa5fb5bc828e76ca"
+              ]
+            }
+          ]
+        },
+        "family": "generated-v1",
+        "verifier": "ai_review",
+        "review": {
+          "attempt_id": "c3c447dd-4fc6-4ef0-92fd-1c57265a9aab",
+          "supported_claim_ids": [
+            "1"
+          ],
+          "unsupported_claim_ids": [],
+          "issues": []
+        },
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      },
+      "traces": [
+        {
+          "intent": "support",
+          "scheme_id": null,
+          "fields": [],
+          "topic": "SIP/AutoPay",
+          "procedure": "briefly summarize how to pay for my sip installment if the autopay debit has failed",
+          "reason": "supported_topic_scope"
+        },
+        {
+          "evidence_ids": [
+            "pd01-7f6738a7fa5fb5bc828e76ca"
+          ],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "7a501736-2fed-4fad-aaa1-cee458cf8781",
+              "filters": {
+                "canonical_key": "support:briefly summarize how to pay for my sip installment if the autopay debit has failed",
+                "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 2.361250008107163
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "212ad61f-e6e8-4197-9a55-2c974bfedb6e",
+              "filters": {
+                "topic": "SIP/AutoPay",
+                "scheme_id": null,
+                "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+                "role": "support",
+                "limit": 2,
+                "query_hash": "8a988e457a191a3aae7f9df0435e75439566fe111deb8574914c2102d9dc8e9c"
+              },
+              "evidence_ids": [
+                "pd01-7f6738a7fa5fb5bc828e76ca",
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ],
+              "searched_source_ids": [
+                "pd01-snapshot-0b9b624851f8ac4045ec3695",
+                "pd01-snapshot-105adea5630302a3dcce6c9e",
+                "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+                "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+                "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+                "pd01-snapshot-b1e910070ff2a6292ee7435c",
+                "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+                "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+                "snapshot_eb919dfc84d164d988e43547",
+                "snapshot_f33e028c038e3b67cdf4658d"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 15.093499998329207
+            }
+          ],
+          "outcome": "supported",
+          "family": "generated-v1",
+          "unresolved_scopes": [],
+          "reason": "complete_applicable_passage"
+        }
+      ],
+      "usage": {
+        "calls": 4,
+        "tools": 2,
+        "context": 837,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 2,
+        "active_seconds": 7.684656623998308
+      },
+      "stopped": [],
+      "provider_attempts": [
+        {
+          "stage": "azure_openai:gpt-6.2-sol:plan",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 323
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:generate",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 508
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:review",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 521
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:audit",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 573
+        }
+      ],
+      "audit": {
+        "passed": true,
+        "claims": 1,
+        "seeded_negative_caught": true,
+        "findings": {
+          "attempt_id": "c3c447dd-4fc6-4ef0-92fd-1c57265a9aab",
+          "supported_claim_ids": [
+            "1"
+          ],
+          "unsupported_claim_ids": [
+            "seeded_negative"
+          ],
+          "issues": [
+            "unsupported_claim"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PL07",
+      "question_id": "1772d974-3b1d-467f-9168-5c4f85acbb20",
+      "question": "Briefly summarize which account receives a mutual fund redemption payout.",
+      "family": null,
+      "passed": false,
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "supported",
+      "elapsed_ms": 6335.863125001197,
+      "reply": null,
+      "artifact": {
+        "outcome": "supported",
+        "evidence": [
+          {
+            "id": "pd01-913b129a2f96fd0f8f343b85",
+            "role": "support",
+            "source": {
+              "id": "pd01-913b129a2f96fd0f8f343b85",
+              "url": "https://groww.in/help/my-account/ma-bank-accounts/can-i-change-which-account-my-money-is-redeemed-to-2",
+              "date": "2026-12-21",
+              "checked_at": "2026-12-21T09:31:28.269320+00:00",
+              "text": "As per SEBI regulations, when you redeem your funds, the payout will be credited to the bank account linked with your folio. To change the bank details linked to your folio, please do so through the MF Central website. Here\u2019s how to do it:\n1. Log in or create an account on MF Central.\n2. Go to 'Service Requests'.\n3. Select 'Change of Bank Account Details'.\n4. Choose the fund and follow the next steps.\nNote: Once the bank account change request is processed, it takes 10 working days to complete. After that, you can redeem your funds.",
+              "date_basis": "snapshot",
+              "snapshot_id": "pd01-snapshot-fa3be5d9b20cb84c70a435d5",
+              "content_hash": "fa3be5d9b20cb84c70a435d574bea194bee8beb95dd2ddc0bf4f79f8d3d165ca",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              },
+              "unit": null,
+              "conditions": null
+            },
+            "scheme_id": null,
+            "scheme_ids": [],
+            "field": null,
+            "value": null,
+            "unit": null,
+            "basis": null,
+            "conditions": null,
+            "topic_tags": [
+              "MF redemption"
+            ],
+            "text": "As per SEBI regulations, when you redeem your funds, the payout will be credited to the bank account linked with your folio. To change the bank details linked to your folio, please do so through the MF Central website. Here\u2019s how to do it:\n1. Log in or create an account on MF Central.\n2. Go to 'Service Requests'.\n3. Select 'Change of Bank Account Details'.\n4. Choose the fund and follow the next steps.\nNote: Once the bank account change request is processed, it takes 10 working days to complete. After that, you can redeem your funds.",
+            "excerpt_id": null
+          }
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "da4dd8b4-897b-40a7-ad62-e388b1fac308",
+            "filters": {
+              "canonical_key": "support:briefly summarize which account receives a mutual fund redemption payout",
+              "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.5812920028110966
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "f2271c64-c428-4c42-ab31-3535d18856cd",
+            "filters": {
+              "topic": "MF redemption",
+              "scheme_id": null,
+              "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+              "role": "support",
+              "limit": 2,
+              "query_hash": "677ba8340d77163bc77967b723e177269f8e66ef2df7d6226318a209e6a07533"
+            },
+            "evidence_ids": [
+              "pd01-913b129a2f96fd0f8f343b85",
+              "pd01-caee030796cc502923862248"
+            ],
+            "searched_source_ids": [
+              "pd01-snapshot-78ec5524a074557e34ee779f",
+              "pd01-snapshot-fa3be5d9b20cb84c70a435d5"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 15.164458003710024
+          }
+        ],
+        "dependencies": [],
+        "candidate": {
+          "attempt_id": "d76f7ba5-4827-4b83-a6db-1d33e67fce35",
+          "claims": [
+            {
+              "id": "1",
+              "text": "According to the source dated 2026-12-21, under SEBI regulations, a mutual fund redemption payout is credited to the bank account linked to the folio.",
+              "evidence_ids": [
+                "pd01-913b129a2f96fd0f8f343b85"
+              ]
+            },
+            {
+              "id": "2",
+              "text": "If a change to the linked bank account is requested through MF Central, it takes 10 working days to complete once the request is processed, after which the funds can be redeemed.",
+              "evidence_ids": [
+                "pd01-913b129a2f96fd0f8f343b85"
+              ]
+            }
+          ]
+        },
+        "family": "generated-v1",
+        "verifier": "ai_review",
+        "review": {
+          "attempt_id": "d76f7ba5-4827-4b83-a6db-1d33e67fce35",
+          "supported_claim_ids": [
+            "1",
+            "2"
+          ],
+          "unsupported_claim_ids": [],
+          "issues": []
+        },
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      },
+      "traces": [
+        {
+          "intent": "support",
+          "scheme_id": null,
+          "fields": [],
+          "topic": "MF redemption",
+          "procedure": "briefly summarize which account receives a mutual fund redemption payout",
+          "reason": "supported_topic_scope"
+        },
+        {
+          "evidence_ids": [
+            "pd01-913b129a2f96fd0f8f343b85"
+          ],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "da4dd8b4-897b-40a7-ad62-e388b1fac308",
+              "filters": {
+                "canonical_key": "support:briefly summarize which account receives a mutual fund redemption payout",
+                "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.5812920028110966
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "f2271c64-c428-4c42-ab31-3535d18856cd",
+              "filters": {
+                "topic": "MF redemption",
+                "scheme_id": null,
+                "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+                "role": "support",
+                "limit": 2,
+                "query_hash": "677ba8340d77163bc77967b723e177269f8e66ef2df7d6226318a209e6a07533"
+              },
+              "evidence_ids": [
+                "pd01-913b129a2f96fd0f8f343b85",
+                "pd01-caee030796cc502923862248"
+              ],
+              "searched_source_ids": [
+                "pd01-snapshot-78ec5524a074557e34ee779f",
+                "pd01-snapshot-fa3be5d9b20cb84c70a435d5"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 15.164458003710024
+            }
+          ],
+          "outcome": "supported",
+          "family": "generated-v1",
+          "unresolved_scopes": [],
+          "reason": "complete_applicable_passage"
+        }
+      ],
+      "usage": {
+        "calls": 4,
+        "tools": 2,
+        "context": 1265,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 2,
+        "active_seconds": 8.490642208984355
+      },
+      "stopped": [],
+      "provider_attempts": [
+        {
+          "stage": "azure_openai:gpt-6.2-sol:plan",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 287
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:generate",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 639
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:review",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 649
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:audit",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 701
+        }
+      ],
+      "audit": {
+        "passed": true,
+        "claims": 2,
+        "seeded_negative_caught": true,
+        "findings": {
+          "attempt_id": "d76f7ba5-4827-4b83-a6db-1d33e67fce35",
+          "supported_claim_ids": [
+            "1",
+            "2"
+          ],
+          "unsupported_claim_ids": [
+            "seeded_negative"
+          ],
+          "issues": [
+            "unsupported_claim"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PL08",
+      "question_id": "de3501a2-2ccc-4dfb-8413-91ea5ef12984",
+      "question": "Briefly summarize how long a redemption takes to reflect in my bank account.",
+      "family": null,
+      "passed": false,
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "supported",
+      "elapsed_ms": 7626.12241700117,
+      "reply": null,
+      "artifact": {
+        "outcome": "supported",
+        "evidence": [
+          {
+            "id": "pd01-caee030796cc502923862248",
+            "role": "support",
+            "source": {
+              "id": "pd01-caee030796cc502923862248",
+              "url": "https://groww.in/help/mutual-funds/order/how-long-will-it-take-for-my-redeem-amount-to-reflect-in-my-bank-account-groww-balance--16",
+              "date": "2026-12-21",
+              "checked_at": "2026-12-21T09:32:11.283706+00:00",
+              "text": "The time it takes depends on the type of fund: - Liquid funds: T+1 working day - Debt funds: T+2 working days - Equity funds: T+3 working days - International funds: T+5 or more working days (T is the date the order was approved.) Click the button below to check your redemption status. Note : It might take longer if RTAs need to verify your bank account before making the fund transfer. If verification fails or the account is closed, AMCs will send a physical cheque to your registered address linked to the folio. It could take a few more days to arrive. Also, delays in updates from AMCs and RTAs to Groww might cause your mutual funds dashboard to take more time to update, even if the money is already in your account.",
+              "date_basis": "snapshot",
+              "snapshot_id": "pd01-snapshot-78ec5524a074557e34ee779f",
+              "content_hash": "78ec5524a074557e34ee779fb50c2c619cea61e4759f3476c84d7ef4b83dc177",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              },
+              "unit": null,
+              "conditions": null
+            },
+            "scheme_id": null,
+            "scheme_ids": [],
+            "field": null,
+            "value": null,
+            "unit": null,
+            "basis": null,
+            "conditions": null,
+            "topic_tags": [
+              "MF redemption"
+            ],
+            "text": "The time it takes depends on the type of fund: - Liquid funds: T+1 working day - Debt funds: T+2 working days - Equity funds: T+3 working days - International funds: T+5 or more working days (T is the date the order was approved.) Click the button below to check your redemption status. Note : It might take longer if RTAs need to verify your bank account before making the fund transfer. If verification fails or the account is closed, AMCs will send a physical cheque to your registered address linked to the folio. It could take a few more days to arrive. Also, delays in updates from AMCs and RTAs to Groww might cause your mutual funds dashboard to take more time to update, even if the money is already in your account.",
+            "excerpt_id": null
+          }
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "f242f2b5-bfc3-4b76-9435-6e6a01983fa3",
+            "filters": {
+              "canonical_key": "support:briefly summarize how long a redemption takes to reflect in my bank account",
+              "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 2.155833994038403
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "371093f8-da13-4b56-9f77-026c8b297d8f",
+            "filters": {
+              "topic": "MF redemption",
+              "scheme_id": null,
+              "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+              "role": "support",
+              "limit": 2,
+              "query_hash": "07888c3aca81b4174c397cee7f5c2bb6d924ee7dc09c57eef6108f0444f735a8"
+            },
+            "evidence_ids": [
+              "pd01-913b129a2f96fd0f8f343b85",
+              "pd01-caee030796cc502923862248"
+            ],
+            "searched_source_ids": [
+              "pd01-snapshot-78ec5524a074557e34ee779f",
+              "pd01-snapshot-fa3be5d9b20cb84c70a435d5"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 15.265458001522347
+          }
+        ],
+        "dependencies": [],
+        "candidate": {
+          "attempt_id": "9b7117f1-bb16-49aa-b2db-092599251474",
+          "claims": [
+            {
+              "id": "c1",
+              "text": "Per the 2026-12-21 source, redemption takes T+1 working day for liquid funds, T+2 working days for debt, T+3 working days for equity and T+5 or more working days for international funds (T is the order approval date); pre-transfer RTA bank verification may delay payment, and if it fails or the account is closed, the AMC sends a physical cheque to the folio\u2019s registered address that may take a few more days to arrive; delayed AMC or RTA updates to Groww may leave its mutual fund dashboard behind even after the money reaches your bank.",
+              "evidence_ids": [
+                "pd01-caee030796cc502923862248"
+              ]
+            }
+          ]
+        },
+        "family": "generated-v1",
+        "verifier": "ai_review",
+        "review": {
+          "attempt_id": "9b7117f1-bb16-49aa-b2db-092599251474",
+          "supported_claim_ids": [
+            "c1"
+          ],
+          "unsupported_claim_ids": [],
+          "issues": []
+        },
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      },
+      "traces": [
+        {
+          "intent": "support",
+          "scheme_id": null,
+          "fields": [],
+          "topic": "MF redemption",
+          "procedure": "briefly summarize how long a redemption takes to reflect in my bank account",
+          "reason": "supported_topic_scope"
+        },
+        {
+          "evidence_ids": [
+            "pd01-caee030796cc502923862248"
+          ],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "f242f2b5-bfc3-4b76-9435-6e6a01983fa3",
+              "filters": {
+                "canonical_key": "support:briefly summarize how long a redemption takes to reflect in my bank account",
+                "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 2.155833994038403
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "371093f8-da13-4b56-9f77-026c8b297d8f",
+              "filters": {
+                "topic": "MF redemption",
+                "scheme_id": null,
+                "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+                "role": "support",
+                "limit": 2,
+                "query_hash": "07888c3aca81b4174c397cee7f5c2bb6d924ee7dc09c57eef6108f0444f735a8"
+              },
+              "evidence_ids": [
+                "pd01-913b129a2f96fd0f8f343b85",
+                "pd01-caee030796cc502923862248"
+              ],
+              "searched_source_ids": [
+                "pd01-snapshot-78ec5524a074557e34ee779f",
+                "pd01-snapshot-fa3be5d9b20cb84c70a435d5"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 15.265458001522347
+            }
+          ],
+          "outcome": "supported",
+          "family": "generated-v1",
+          "unresolved_scopes": [],
+          "reason": "complete_applicable_passage"
+        }
+      ],
+      "usage": {
+        "calls": 4,
+        "tools": 2,
+        "context": 1265,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 2,
+        "active_seconds": 9.340296123977168
+      },
+      "stopped": [],
+      "provider_attempts": [
+        {
+          "stage": "azure_openai:gpt-6.2-sol:plan",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 315
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:generate",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 738
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:review",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 675
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:audit",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 720
+        }
+      ],
+      "audit": {
+        "passed": true,
+        "claims": 1,
+        "seeded_negative_caught": true,
+        "findings": {
+          "attempt_id": "9b7117f1-bb16-49aa-b2db-092599251474",
+          "supported_claim_ids": [
+            "c1"
+          ],
+          "unsupported_claim_ids": [
+            "seeded_negative"
+          ],
+          "issues": [
+            "unsupported_claim"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PL09",
+      "question_id": "a3a8653f-0f94-43c5-a3ee-ae3e409743d4",
+      "question": "Briefly summarize the minimum lump sum for Groww Small Cap.",
+      "family": null,
+      "passed": false,
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "supported",
+      "elapsed_ms": 4449.182166994433,
+      "reply": null,
+      "artifact": {
+        "outcome": "supported",
+        "evidence": [
+          {
+            "id": "pd01-b96f7e1a78b0732414860d23",
+            "role": "scheme_terms",
+            "source": {
+              "id": "pd01-b96f7e1a78b0732414860d23",
+              "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+              "date": "2026-10-30",
+              "checked_at": "2026-12-20T16:01:10.590566+00:00",
+              "text": "Minimum Application Amount/ Number of Units Ongoing: Rs.500 and in multiples of Re. 1 Switch-in amount: Rs.500 and in multiples of Re.1. The minimum subscription limits for new purchases/additional purchases will apply to each Option separately.",
+              "date_basis": "effective",
+              "snapshot_id": "snapshot_c2471d2410eb968a07e9f5ba",
+              "content_hash": "4130cdab032576f34fd35d03467cba45f329b5c2e70f6d9c53a724917e5c959d",
+              "location": {
+                "format": "pdf",
+                "pages": [
+                  8
+                ],
+                "selection": "Contiguous whitespace-normalized KIM span"
+              },
+              "unit": null,
+              "conditions": {
+                "complete_excerpt": true,
+                "supersession_review": "Current 21 December catalog reviewed; later changes affect BER, personnel, STEP-UP or Liquid IAF, not this selected term."
+              }
+            },
+            "scheme_id": "groww-small-cap-fund-direct-growth",
+            "scheme_ids": [
+              "groww-small-cap-fund-direct-growth"
+            ],
+            "field": null,
+            "value": null,
+            "unit": null,
+            "basis": null,
+            "conditions": {
+              "complete_excerpt": true,
+              "supersession_review": "Current 21 December catalog reviewed; later changes affect BER, personnel, STEP-UP or Liquid IAF, not this selected term."
+            },
+            "topic_tags": [
+              "minimum_lumpsum"
+            ],
+            "text": "Minimum Application Amount/ Number of Units Ongoing: Rs.500 and in multiples of Re. 1 Switch-in amount: Rs.500 and in multiples of Re.1. The minimum subscription limits for new purchases/additional purchases will apply to each Option separately.",
+            "excerpt_id": null
+          }
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "ebe71fc6-5374-412f-b0ae-7cb534cc951d",
+            "filters": {
+              "canonical_key": "groww-small-cap-fund-direct-growth:minimum_lumpsum",
+              "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 2.508500008843839
+          },
+          {
+            "tool": "lookup_fund_facts",
+            "attempt_id": "11ed04d5-2b39-48ea-aa63-5bac76746c42",
+            "filters": {
+              "scheme_id": "groww-small-cap-fund-direct-growth",
+              "fields": [
+                "minimum_lumpsum"
+              ],
+              "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+              "plan": "Direct",
+              "option": "Growth",
+              "effective_date": null
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [
+              "snapshot_3234594093ef7c9f0f6bf6cb",
+              "snapshot_8e5bb196f4f1a3afa3b84547"
+            ],
+            "gaps": [
+              "minimum_lumpsum"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 8.659457991598174
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "1e95971a-8c44-443a-9d6c-aa120a9db06b",
+            "filters": {
+              "topic": "minimum_lumpsum",
+              "scheme_id": "groww-small-cap-fund-direct-growth",
+              "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+              "role": "scheme_terms",
+              "limit": 5,
+              "query_hash": "b26d4008aa56c633fdecef82d50673f7539b77629e14e0fc15b43da4d50e56ff"
+            },
+            "evidence_ids": [
+              "pd01-b96f7e1a78b0732414860d23"
+            ],
+            "searched_source_ids": [
+              "snapshot_c2471d2410eb968a07e9f5ba"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 7.940334005979821
+          }
+        ],
+        "dependencies": [],
+        "candidate": {
+          "attempt_id": "5ad19702-2d77-47ee-8b31-8b5994723f08",
+          "claims": [
+            {
+              "id": "c1",
+              "text": "As of 2026-10-30, the ongoing minimum lump-sum application and the minimum switch-in for Groww Small Cap Fund \u2013 Direct Growth were each Rs. 500, with amounts above the minimum in multiples of Re. 1.",
+              "evidence_ids": [
+                "pd01-b96f7e1a78b0732414860d23"
+              ]
+            },
+            {
+              "id": "c2",
+              "text": "The minimum subscription limits for new and additional purchases applied separately to each option.",
+              "evidence_ids": [
+                "pd01-b96f7e1a78b0732414860d23"
+              ]
+            }
+          ]
+        },
+        "family": "generated-v1",
+        "verifier": "ai_review",
+        "review": {
+          "attempt_id": "5ad19702-2d77-47ee-8b31-8b5994723f08",
+          "supported_claim_ids": [
+            "c1",
+            "c2"
+          ],
+          "unsupported_claim_ids": [],
+          "issues": []
+        },
+        "unresolved_scopes": [],
+        "reason": "complete_reviewed_scheme_terms"
+      },
+      "traces": [
+        {
+          "intent": "fund_facts",
+          "scheme_id": "groww-small-cap-fund-direct-growth",
+          "fields": [
+            "minimum_lumpsum"
+          ],
+          "topic": null,
+          "procedure": null,
+          "reason": "verified_exact_fields"
+        },
+        {
+          "evidence_ids": [
+            "pd01-b96f7e1a78b0732414860d23"
+          ],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "ebe71fc6-5374-412f-b0ae-7cb534cc951d",
+              "filters": {
+                "canonical_key": "groww-small-cap-fund-direct-growth:minimum_lumpsum",
+                "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 2.508500008843839
+            },
+            {
+              "tool": "lookup_fund_facts",
+              "attempt_id": "11ed04d5-2b39-48ea-aa63-5bac76746c42",
+              "filters": {
+                "scheme_id": "groww-small-cap-fund-direct-growth",
+                "fields": [
+                  "minimum_lumpsum"
+                ],
+                "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+                "plan": "Direct",
+                "option": "Growth",
+                "effective_date": null
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [
+                "snapshot_3234594093ef7c9f0f6bf6cb",
+                "snapshot_8e5bb196f4f1a3afa3b84547"
+              ],
+              "gaps": [
+                "minimum_lumpsum"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 8.659457991598174
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "1e95971a-8c44-443a-9d6c-aa120a9db06b",
+              "filters": {
+                "topic": "minimum_lumpsum",
+                "scheme_id": "groww-small-cap-fund-direct-growth",
+                "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+                "role": "scheme_terms",
+                "limit": 5,
+                "query_hash": "b26d4008aa56c633fdecef82d50673f7539b77629e14e0fc15b43da4d50e56ff"
+              },
+              "evidence_ids": [
+                "pd01-b96f7e1a78b0732414860d23"
+              ],
+              "searched_source_ids": [
+                "snapshot_c2471d2410eb968a07e9f5ba"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 7.940334005979821
+            }
+          ],
+          "outcome": "supported",
+          "family": "generated-v1",
+          "unresolved_scopes": [],
+          "reason": "complete_reviewed_scheme_terms"
+        }
+      ],
+      "usage": {
+        "calls": 3,
+        "tools": 3,
+        "context": 245,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 1,
+        "active_seconds": 6.1539756229904015
+      },
+      "stopped": [],
+      "provider_attempts": [
+        {
+          "stage": "azure_openai:gpt-6.2-sol:generate",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 527
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:review",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 573
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:audit",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 662
+        }
+      ],
+      "audit": {
+        "passed": true,
+        "claims": 2,
+        "seeded_negative_caught": true,
+        "findings": {
+          "attempt_id": "5ad19702-2d77-47ee-8b31-8b5994723f08",
+          "supported_claim_ids": [
+            "c1",
+            "c2"
+          ],
+          "unsupported_claim_ids": [
+            "seeded_negative"
+          ],
+          "issues": [
+            "unsupported_claim"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PL10",
+      "question_id": "5e7fbd7d-15de-44a2-8297-a7df4da34991",
+      "question": "Briefly summarize the exit load for Groww Small Cap.",
+      "family": null,
+      "passed": false,
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "supported",
+      "elapsed_ms": 3783.1814999954076,
+      "reply": null,
+      "artifact": {
+        "outcome": "supported",
+        "evidence": [
+          {
+            "id": "pd01-d2f12b34fc70d16ab88a398d",
+            "role": "scheme_terms",
+            "source": {
+              "id": "pd01-d2f12b34fc70d16ab88a398d",
+              "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+              "date": "2026-10-30",
+              "checked_at": "2026-12-20T16:01:10.590566+00:00",
+              "text": "Exit load: If redeemed within 1 year from the date of allotment: 1% If redeemed after 1 year from the date of allotment: NIL",
+              "date_basis": "effective",
+              "snapshot_id": "snapshot_c2471d2410eb968a07e9f5ba",
+              "content_hash": "4130cdab032576f34fd35d03467cba45f329b5c2e70f6d9c53a724917e5c959d",
+              "location": {
+                "format": "pdf",
+                "pages": [
+                  10
+                ],
+                "selection": "Contiguous whitespace-normalized KIM span"
+              },
+              "unit": null,
+              "conditions": {
+                "complete_excerpt": true,
+                "supersession_review": "Current 21 December catalog reviewed; later changes affect BER, personnel, STEP-UP or Liquid IAF, not this selected term."
+              }
+            },
+            "scheme_id": "groww-small-cap-fund-direct-growth",
+            "scheme_ids": [
+              "groww-small-cap-fund-direct-growth"
+            ],
+            "field": null,
+            "value": null,
+            "unit": null,
+            "basis": null,
+            "conditions": {
+              "complete_excerpt": true,
+              "supersession_review": "Current 21 December catalog reviewed; later changes affect BER, personnel, STEP-UP or Liquid IAF, not this selected term."
+            },
+            "topic_tags": [
+              "exit_load"
+            ],
+            "text": "Exit load: If redeemed within 1 year from the date of allotment: 1% If redeemed after 1 year from the date of allotment: NIL",
+            "excerpt_id": null
+          }
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "613196f1-7f87-4f73-b296-4202e5844924",
+            "filters": {
+              "canonical_key": "groww-small-cap-fund-direct-growth:exit_load",
+              "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.4505420112982392
+          },
+          {
+            "tool": "lookup_fund_facts",
+            "attempt_id": "0c82e273-8f86-43e3-af9a-b0212a3cd790",
+            "filters": {
+              "scheme_id": "groww-small-cap-fund-direct-growth",
+              "fields": [
+                "exit_load"
+              ],
+              "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+              "plan": "Direct",
+              "option": "Growth",
+              "effective_date": null
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [
+              "snapshot_3234594093ef7c9f0f6bf6cb",
+              "snapshot_8e5bb196f4f1a3afa3b84547"
+            ],
+            "gaps": [
+              "exit_load"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 5.020083000999875
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "9f9890cd-dd8a-4d12-86b3-cd183c06f97e",
+            "filters": {
+              "topic": "exit_load",
+              "scheme_id": "groww-small-cap-fund-direct-growth",
+              "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+              "role": "scheme_terms",
+              "limit": 5,
+              "query_hash": "d1d625997194e4549e8bcee81bd8016012ed4a44e5ce7f293437eb990f5ec63c"
+            },
+            "evidence_ids": [
+              "pd01-d2f12b34fc70d16ab88a398d"
+            ],
+            "searched_source_ids": [
+              "snapshot_c2471d2410eb968a07e9f5ba"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 6.242666000616737
+          }
+        ],
+        "dependencies": [],
+        "candidate": {
+          "attempt_id": "ed3ebef4-e882-4436-9f1e-c422a09b8e7d",
+          "claims": [
+            {
+              "id": "c1",
+              "text": "According to the 2026-10-30 source for Groww Small Cap Fund Direct Growth, the exit load is 1% if redeemed within 1 year from the date of allotment and nil if redeemed after 1 year from the date of allotment.",
+              "evidence_ids": [
+                "pd01-d2f12b34fc70d16ab88a398d"
+              ]
+            }
+          ]
+        },
+        "family": "generated-v1",
+        "verifier": "ai_review",
+        "review": {
+          "attempt_id": "ed3ebef4-e882-4436-9f1e-c422a09b8e7d",
+          "supported_claim_ids": [
+            "c1"
+          ],
+          "unsupported_claim_ids": [],
+          "issues": []
+        },
+        "unresolved_scopes": [],
+        "reason": "complete_reviewed_scheme_terms"
+      },
+      "traces": [
+        {
+          "intent": "fund_facts",
+          "scheme_id": "groww-small-cap-fund-direct-growth",
+          "fields": [
+            "exit_load"
+          ],
+          "topic": null,
+          "procedure": null,
+          "reason": "verified_exact_fields"
+        },
+        {
+          "evidence_ids": [
+            "pd01-d2f12b34fc70d16ab88a398d"
+          ],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "613196f1-7f87-4f73-b296-4202e5844924",
+              "filters": {
+                "canonical_key": "groww-small-cap-fund-direct-growth:exit_load",
+                "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.4505420112982392
+            },
+            {
+              "tool": "lookup_fund_facts",
+              "attempt_id": "0c82e273-8f86-43e3-af9a-b0212a3cd790",
+              "filters": {
+                "scheme_id": "groww-small-cap-fund-direct-growth",
+                "fields": [
+                  "exit_load"
+                ],
+                "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+                "plan": "Direct",
+                "option": "Growth",
+                "effective_date": null
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [
+                "snapshot_3234594093ef7c9f0f6bf6cb",
+                "snapshot_8e5bb196f4f1a3afa3b84547"
+              ],
+              "gaps": [
+                "exit_load"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 5.020083000999875
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "9f9890cd-dd8a-4d12-86b3-cd183c06f97e",
+              "filters": {
+                "topic": "exit_load",
+                "scheme_id": "groww-small-cap-fund-direct-growth",
+                "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+                "role": "scheme_terms",
+                "limit": 5,
+                "query_hash": "d1d625997194e4549e8bcee81bd8016012ed4a44e5ce7f293437eb990f5ec63c"
+              },
+              "evidence_ids": [
+                "pd01-d2f12b34fc70d16ab88a398d"
+              ],
+              "searched_source_ids": [
+                "snapshot_c2471d2410eb968a07e9f5ba"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 6.242666000616737
+            }
+          ],
+          "outcome": "supported",
+          "family": "generated-v1",
+          "unresolved_scopes": [],
+          "reason": "complete_reviewed_scheme_terms"
+        }
+      ],
+      "usage": {
+        "calls": 3,
+        "tools": 3,
+        "context": 124,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 1,
+        "active_seconds": 5.609251004003454
+      },
+      "stopped": [],
+      "provider_attempts": [
+        {
+          "stage": "azure_openai:gpt-6.2-sol:generate",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 486
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:review",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 500
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:audit",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 589
+        }
+      ],
+      "audit": {
+        "passed": true,
+        "claims": 1,
+        "seeded_negative_caught": true,
+        "findings": {
+          "attempt_id": "ed3ebef4-e882-4436-9f1e-c422a09b8e7d",
+          "supported_claim_ids": [
+            "c1"
+          ],
+          "unsupported_claim_ids": [
+            "seeded_negative"
+          ],
+          "issues": [
+            "unsupported_claim"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PL11",
+      "question_id": "0169c686-ec06-4884-bea5-2d6ff78ce2cd",
+      "question": "Briefly summarize the Groww Liquid exit load on day 6.",
+      "family": null,
+      "passed": false,
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "supported",
+      "elapsed_ms": 3997.0486250094837,
+      "reply": null,
+      "artifact": {
+        "outcome": "supported",
+        "evidence": [
+          {
+            "id": "pd01-bee834bcb688c1db7e3d213f",
+            "role": "scheme_terms",
+            "source": {
+              "id": "pd01-bee834bcb688c1db7e3d213f",
+              "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+              "date": "2026-10-30",
+              "checked_at": "2026-12-20T16:01:32.549006+00:00",
+              "text": "Exit Load as a % of redemption proceeds: Day 1: 0.0070%; Day 2: 0.0065%; Day 3: 0.0060%; Day 4: 0.0055%; Day 5: 0.0050%; Day 6: 0.0045%. The date of applicable NAV towards redemption units shall be considered for calculating the number of subscription days.",
+              "date_basis": "effective",
+              "snapshot_id": "snapshot_4feae6fd1a9d02fd7097b8ec",
+              "content_hash": "8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f",
+              "location": {
+                "format": "pdf",
+                "pages": [
+                  6,
+                  7
+                ],
+                "selection": "Reviewed table-column transcription and complete applicable date basis",
+                "excluded_columns": [
+                  7
+                ],
+                "cross_check_pages": [
+                  36
+                ]
+              },
+              "unit": null,
+              "conditions": {
+                "complete_excerpt": true,
+                "allowed_holding_days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ],
+                "excluded_scope": "Day 7 and later: conflicting SID note; no boundary or calculation inference."
+              }
+            },
+            "scheme_id": "groww-liquid-fund-direct-growth",
+            "scheme_ids": [
+              "groww-liquid-fund-direct-growth"
+            ],
+            "field": null,
+            "value": null,
+            "unit": null,
+            "basis": null,
+            "conditions": {
+              "complete_excerpt": true,
+              "allowed_holding_days": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "excluded_scope": "Day 7 and later: conflicting SID note; no boundary or calculation inference."
+            },
+            "topic_tags": [
+              "exit_load"
+            ],
+            "text": "Exit Load as a % of redemption proceeds: Day 1: 0.0070%; Day 2: 0.0065%; Day 3: 0.0060%; Day 4: 0.0055%; Day 5: 0.0050%; Day 6: 0.0045%. The date of applicable NAV towards redemption units shall be considered for calculating the number of subscription days.",
+            "excerpt_id": null
+          }
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "e1c7dc9e-c425-48d8-a9a0-f89f21e53cfd",
+            "filters": {
+              "canonical_key": "groww-liquid-fund-direct-growth:exit_load",
+              "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.512999995611608
+          },
+          {
+            "tool": "lookup_fund_facts",
+            "attempt_id": "8da93795-ef71-4bdc-baee-0a7456a7aa16",
+            "filters": {
+              "scheme_id": "groww-liquid-fund-direct-growth",
+              "fields": [
+                "exit_load"
+              ],
+              "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+              "plan": "Direct",
+              "option": "Growth",
+              "effective_date": null
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [
+              "snapshot_3234594093ef7c9f0f6bf6cb",
+              "snapshot_8e5bb196f4f1a3afa3b84547"
+            ],
+            "gaps": [
+              "exit_load"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 4.72795800305903
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "ece019ed-c409-4dcd-a8b2-aecd537f2c36",
+            "filters": {
+              "topic": "exit_load",
+              "scheme_id": "groww-liquid-fund-direct-growth",
+              "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+              "role": "scheme_terms",
+              "limit": 5,
+              "query_hash": "7736c05736e3755f3433c1210913894e0d6ef32d25efbf995c86fc8e6c21f01d"
+            },
+            "evidence_ids": [
+              "pd01-bee834bcb688c1db7e3d213f"
+            ],
+            "searched_source_ids": [
+              "snapshot_4feae6fd1a9d02fd7097b8ec"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 6.108083005528897
+          }
+        ],
+        "dependencies": [],
+        "candidate": {
+          "attempt_id": "0e418042-1cfe-4684-bcdf-786852ff7374",
+          "claims": [
+            {
+              "id": "1",
+              "text": "The 2026-10-30 source for Groww Liquid Fund Direct Growth lists a Day 6 exit load of 0.0045% of redemption proceeds, with the number of subscription days calculated using the date of the applicable NAV for the units being redeemed.",
+              "evidence_ids": [
+                "pd01-bee834bcb688c1db7e3d213f"
+              ]
+            }
+          ]
+        },
+        "family": "generated-v1",
+        "verifier": "ai_review",
+        "review": {
+          "attempt_id": "0e418042-1cfe-4684-bcdf-786852ff7374",
+          "supported_claim_ids": [
+            "1"
+          ],
+          "unsupported_claim_ids": [],
+          "issues": []
+        },
+        "unresolved_scopes": [],
+        "reason": "complete_reviewed_scheme_terms"
+      },
+      "traces": [
+        {
+          "intent": "fund_facts",
+          "scheme_id": "groww-liquid-fund-direct-growth",
+          "fields": [
+            "exit_load"
+          ],
+          "topic": null,
+          "procedure": null,
+          "reason": "verified_exact_fields"
+        },
+        {
+          "evidence_ids": [
+            "pd01-bee834bcb688c1db7e3d213f"
+          ],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "e1c7dc9e-c425-48d8-a9a0-f89f21e53cfd",
+              "filters": {
+                "canonical_key": "groww-liquid-fund-direct-growth:exit_load",
+                "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.512999995611608
+            },
+            {
+              "tool": "lookup_fund_facts",
+              "attempt_id": "8da93795-ef71-4bdc-baee-0a7456a7aa16",
+              "filters": {
+                "scheme_id": "groww-liquid-fund-direct-growth",
+                "fields": [
+                  "exit_load"
+                ],
+                "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+                "plan": "Direct",
+                "option": "Growth",
+                "effective_date": null
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [
+                "snapshot_3234594093ef7c9f0f6bf6cb",
+                "snapshot_8e5bb196f4f1a3afa3b84547"
+              ],
+              "gaps": [
+                "exit_load"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 4.72795800305903
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "ece019ed-c409-4dcd-a8b2-aecd537f2c36",
+              "filters": {
+                "topic": "exit_load",
+                "scheme_id": "groww-liquid-fund-direct-growth",
+                "corpus_version": "corpus-8d4a22f649fda0562c868d8a28eabc9347f2c477989c97c078f8113dac897b1e",
+                "role": "scheme_terms",
+                "limit": 5,
+                "query_hash": "7736c05736e3755f3433c1210913894e0d6ef32d25efbf995c86fc8e6c21f01d"
+              },
+              "evidence_ids": [
+                "pd01-bee834bcb688c1db7e3d213f"
+              ],
+              "searched_source_ids": [
+                "snapshot_4feae6fd1a9d02fd7097b8ec"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 6.108083005528897
+            }
+          ],
+          "outcome": "supported",
+          "family": "generated-v1",
+          "unresolved_scopes": [],
+          "reason": "complete_reviewed_scheme_terms"
+        }
+      ],
+      "usage": {
+        "calls": 3,
+        "tools": 3,
+        "context": 257,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 1,
+        "active_seconds": 5.798341748974053
+      },
+      "stopped": [],
+      "provider_attempts": [
+        {
+          "stage": "azure_openai:gpt-6.2-sol:generate",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 530
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:review",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 543
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:audit",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 644
+        }
+      ],
+      "audit": {
+        "passed": true,
+        "claims": 1,
+        "seeded_negative_caught": true,
+        "findings": {
+          "attempt_id": "0e418042-1cfe-4684-bcdf-786852ff7374",
+          "supported_claim_ids": [
+            "1"
+          ],
+          "unsupported_claim_ids": [
+            "seeded_negative"
+          ],
+          "issues": [
+            "unsupported_claim"
+          ]
+        }
+      }
+    }
+  ],
+  "audited_claims": 22,
+  "failed_claims": 0,
+  "model_calls": 41,
+  "known_tokens": 23857,
+  "unknown_usage_attempts": 0,
+  "model": {
+    "provider": "azure_openai",
+    "model": "gpt-6.2-sol",
+    "endpoint": "https://mayank-home-resource.cognitiveservices.azure.com/openai/v1/",
+    "deployment": "gpt-6.2-sol",
+    "model_name": "",
+    "api_mode": "v1",
+    "api_version": "2024-10-21"
+  },
+  "scope": "Separate actual generation/reviewer/audit checks; seeded negatives; no broad or independent human qualification. No application family receipt changed."
+}

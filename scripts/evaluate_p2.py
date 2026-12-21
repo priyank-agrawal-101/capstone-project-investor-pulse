@@ -42,8 +42,11 @@ def isolate(store_path,directory):
     corpus.versions.import_prepared(ROOT/'data/preparation/p12-20261220-final',ROOT)
     # Later reviewed spans retain their own preparation receipts. Importing candidates
     # does not admit them; only the pinned active bundle's decisions are replayed below.
-    for name in ('p3-20261221-expense-context', 'p3-20261221-autopay-definition', 'p4-20261221-exit-load-definition'):
-        corpus.versions.import_prepared(ROOT/'data/preparation'/name,ROOT)
+    required={c['preparation_hash'] for c in bundle['candidates']}
+    for directory in sorted((ROOT/'data/preparation').iterdir()):
+        receipt=directory/'receipt.json'
+        if receipt.is_file() and digest(json.loads(receipt.read_text())) in required:
+            corpus.versions.import_prepared(directory,ROOT)
     for c in bundle['candidates']:
         if decisions.get(c['id'])!='approve' or c['id'] in retired:continue
         corpus.versions.decide(c['id'],CandidateDecision.model_validate(c['admission']))

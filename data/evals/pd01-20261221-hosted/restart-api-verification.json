@@ -1,0 +1,12 @@
+{
+  "candidate_id": "238a714ccf21ae5c11125d75d0c755be733e24c0e474e4bf0175ee26b8f41cdc",
+  "readiness": true,
+  "saved_api_questions": 25,
+  "saved_reply_and_evidence_preserved": 25,
+  "new_questions": 0,
+  "new_model_calls": 0,
+  "deployment": {
+    "id": "adf23812-64e5-4985-b5cf-97727c758039",
+    "status": "SUCCESS"
+  }
+}

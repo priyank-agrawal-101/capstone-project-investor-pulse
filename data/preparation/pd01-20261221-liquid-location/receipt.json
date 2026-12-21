@@ -1,0 +1,18 @@
+{
+  "schema_version": "p1.preparation.v1",
+  "extractor_version": "pd01-exact-spans-v1",
+  "normalizer_version": "pd01-location-revision-v1",
+  "output_hashes": {
+    "passages.json": "6d5dae3641974c997520bf3cf8c12da5276897a75f6b8e8cce112d3ecdf7b7be",
+    "sources.json": "5f33f184a9b3b5f46adaf191f1d9399411c4291c66181d3cca6def623e2656d4",
+    "identities.json": "f138719d1219d58019c2cbd41b9f9200bbc3fd68ec5362ee189539953be42574",
+    "quarantine.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "gaps.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "documents.json": "ddb83ec934542649969ebf89389229e0f976cd35ad5ef8341c0c4f13378bc43a",
+    "coverage.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "facts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "conflicts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "parent_preparation_sha256": "c61aaad5c86817ef8960c3370f5fbebc13abbf40bfc0935e48f90dbaa063c4c7",
+  "selection": "Correct supplementary repeated-ladder PDF references to pages 34\u201335; cited evidence pages 6\u20137 and exact first-six-day text unchanged. Prior candidate/decisions preserved."
+}

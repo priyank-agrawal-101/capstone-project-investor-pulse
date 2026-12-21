@@ -1,0 +1,50 @@
+{
+  "source": {
+    "source_id": "src_36942cbc0cf0",
+    "url": "https://groww.in/help/mutual-funds/sip/will-i-be-charged-for-cancelling-my-sip--37",
+    "checked_at": "2026-12-21T09:31:28.842103+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://groww.in/help/mutual-funds/sip/will-i-be-charged-for-cancelling-my-sip--37",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 111306,
+    "sha256": "5f0d8b1c8e69524a549066c030c20d25b9ca368fb7b8454ea1d879f19906efc6",
+    "elapsed_ms": 314,
+    "redirects": [],
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "support",
+    "extractor_version": "p1.acquire.v2",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "pd01-20261221-support:src_36942cbc0cf0",
+    "snapshot_path": "data/acquisition/pd01-20261221-support/snapshots/5f0d8b1c8e69524a549066c030c20d25b9ca368fb7b8454ea1d879f19906efc6.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "extraction_status": "structural_answer_extracted"
+  },
+  "record": {
+    "source_id": "src_36942cbc0cf0",
+    "url": "https://groww.in/help/mutual-funds/sip/will-i-be-charged-for-cancelling-my-sip--37",
+    "blocks": [
+      {
+        "text": "No, you will not be charged for cancelling an SIP",
+        "heading_ancestry": [
+          "Will I be charged for cancelling my SIP?"
+        ],
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "tables": [],
+        "links": []
+      }
+    ],
+    "reason": null,
+    "title": "Will I be charged for cancelling my SIP?",
+    "canonical_url": "https://groww.in/help/mutual-funds/sip/will-i-be-charged-for-cancelling-my-sip--37",
+    "publisher_date": null,
+    "active": true
+  }
+}

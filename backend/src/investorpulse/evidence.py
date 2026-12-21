@@ -3,6 +3,7 @@ from collections import Counter
 from datetime import datetime, timezone
 import json
 import math
+import re
 import time
 from typing import Protocol
 
@@ -91,6 +92,8 @@ class EvidenceTools:
         safe_input(request.query)
         start=time.perf_counter();attempt=self.budget.reserve_tool('search_official_passages')
         items,identities,index,_=self.view(request.corpus_version)
+        bundle=self.corpus.versions.bundle(request.corpus_version)
+        query_terms=tokens(request.query) if not bundle or bundle['receipt']['index_configuration'].get('tokenizer')=='support-aliases-v2' else re.findall(r'[a-z0-9]+',request.query.lower())
         if request.scheme_id and request.scheme_id not in identities:raise DomainError('INVALID_IDENTITY','Choose a verified scheme.')
         # A named scheme's conditions may only use scheme-specific terms.
         scoped=[e for e in items if e.role==request.role and request.topic in e.topic_tags and
@@ -98,7 +101,7 @@ class EvidenceTools:
         average=sum(sum(index[e.id].values()) for e in scoped)/max(1,len(scoped));scores=[]
         for e in scoped:
             counts=index[e.id];score=0.0
-            for term in set(tokens(request.query)):
+            for term in set(query_terms):
                 f=counts.get(term,0)
                 if not f:continue
                 df=sum(term in index[p.id] for p in scoped)

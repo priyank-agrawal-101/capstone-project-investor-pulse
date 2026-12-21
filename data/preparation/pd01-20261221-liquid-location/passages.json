@@ -1,0 +1,55 @@
+[
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_4feae6fd1a9d02fd7097b8ec",
+    "canonical_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-liquid-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "exit_load"
+    ],
+    "document_date": "2026-10-30",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:32.549006+00:00",
+    "admission": "pending",
+    "text": "Exit Load as a % of redemption proceeds: Day 1: 0.0070%; Day 2: 0.0065%; Day 3: 0.0060%; Day 4: 0.0055%; Day 5: 0.0050%; Day 6: 0.0045%. The date of applicable NAV towards redemption units shall be considered for calculating the number of subscription days.",
+    "heading_ancestry": [
+      "Groww Liquid Fund exit load days 1 to 6"
+    ],
+    "location": {
+      "format": "pdf",
+      "pages": [
+        6,
+        7
+      ],
+      "selection": "Reviewed table-column transcription and complete applicable date basis",
+      "excluded_columns": [
+        7
+      ],
+      "cross_check_pages": [
+        34,
+        35
+      ],
+      "supersedes": "pd01-bee834bcb688c1db7e3d213f"
+    },
+    "tables": [],
+    "links": [],
+    "conditions": {
+      "complete_excerpt": true,
+      "allowed_holding_days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "excluded_scope": "Day 7 and later: conflicting SID note; no boundary or calculation inference."
+    },
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-liquid-location-7c9aec74868d376c3543fa10"
+  }
+]

@@ -1,0 +1,2105 @@
+{
+  "review_type": "Implementation review of the full 30-scheme field roster; unresolved evidence remains a gap, not an investment-mode zero.",
+  "fields": [
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "exit_load",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "HDFC AMC document access failed; platform-only terms remain excluded."
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-d2f12b34fc70d16ab88a398d",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero."
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-b96f7e1a78b0732414860d23",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero."
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero."
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-369ece110a6a9311b41086da",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero."
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-df6e6d2b62149e22df9cfa9e",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-88532420d4ee4e5126c84037",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero."
+    },
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-15401deb5361bc576c4856fd",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero."
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-bee834bcb688c1db7e3d213f",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero."
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-e1bee906d81ba37fb5cca6e5",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero."
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-bb6d4b59d549f144dc1ec556",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero."
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-bea5e1e0b92cd87334fe4836",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero."
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-913fdf88e32f7eb3268aa93f",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero."
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-42ae759028105138d0de2ffc",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero."
+    },
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-a33e6660f22d3f33162cca5c",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero."
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-7f9505caf3eea507b8517682",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero."
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-ab944d98feac6b520de7e913",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "lock_in",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero."
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "minimum_application",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "Complete primary table/field mapping unavailable or unresolved; no platform/other-field substitution."
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "unresolved_primary_evidence",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans."
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    }
+  ]
+}

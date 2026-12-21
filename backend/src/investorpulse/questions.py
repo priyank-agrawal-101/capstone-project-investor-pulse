@@ -6,7 +6,7 @@ import uuid
 from datetime import datetime, timezone
 from .corpus import Corpus, normal
 from .domain import Ask, Clarification, Decision, DomainError, HumanReply, Question, QuestionStatus, Reply, now
-from .privacy import OUT_OF_SCOPE, procedure_excerpt, safe_input, validate_reply, validate_evidence_reply
+from .privacy import OUT_OF_SCOPE, policy_limited_input, procedure_excerpt, safe_input, validate_reply, validate_evidence_reply
 from .store import Store, digest
 
 
@@ -99,7 +99,7 @@ class Questions:
             job_id, fence = self._job_context.get()
             return self.workflow.run(q, job_id=job_id, fence=fence)
         q.corpus_version = self.corpus.versions.active_id()
-        if OUT_OF_SCOPE.search(q.text):
+        if policy_limited_input(q.text):
             q.status = QuestionStatus.LIMITED
             q.notice = "I can explain supported fund facts and general support procedures. Investment decisions, comparisons, calculations and account diagnosis are outside this app's scope."
             return q

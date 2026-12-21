@@ -6,9 +6,9 @@ This document owns operational deployment, state transfer, hosted verification a
 
 ## Deployment input and release scope
 
-Use the Git-compatible package **`.local/deployment/p44-20261221-hero-nav-final/context`**. Docker now generates `deploy/candidate.json` from the same checked Git inputs during its preparation stage; no generated manifest needs to be committed. The [active candidate manifest](../data/evals/p44-20261221-hero-nav/candidate.json) and [verification](../data/evals/p44-20261221-hero-nav/README.md) include the aligned hero, latest reviewed NAV example, shared starter buttons and preceding hosted exit-load routing correction. Preserve the earlier no-human and Git-build packages/evidence. Before any upload, compare the workspace/package hashes with the active manifest. If application code/data/configuration changes, freeze a new name and rerun affected checks.
+Use the reviewed PD01 package **`.local/pd01-rollout/source/.local/deployment/pd01-rollout-final/context`** for this rollout. [The deployed candidate](../data/evals/pd01-20261221-hosted/candidate.json) pins the published baseline plus the PD01 code/source overlays; unrelated local features were excluded. Docker generates the same candidate manifest from these public inputs. Preserve earlier hero/NAV, no-human and Git-build packages. Further changes require a new package identity and affected checks. This rollout used the explicitly authorized Railway/Vercel CLI paths; the same reviewed PD01 source is now included in the Git revision for subsequent Git builds.
 
-The release includes sourced investor answers and saved questions, the published Weekly Pulse dashboard, protected reviewer exceptions/edits/imports, and separately approved Docs append/Gmail draft actions. **Connect with Human and email sending are unavailable.** Gmail draft creation is not delivery. Only admitted source/response families may answer; deferred [PD01 source qualification](implementation-plan.md#postdeployment-fixes) remains outstanding.
+The release includes sourced investor answers and saved questions, the published Weekly Pulse dashboard, protected reviewer exceptions/edits/imports, and separately approved Docs append/Gmail draft actions. **Connect with Human and email sending are unavailable.** Gmail draft creation is not delivery. Only admitted source/response families may answer; remaining [PD01 primary-source gaps](implementation-plan.md#postdeployment-fixes) remain explicit.
 
 Use Railway for the Python API, managed loops and persistent stores; Vercel for the Next.js frontend/server proxy. The existing Workspace MCP service remains separate. Keep its Google authorization/operation ledger outside the capstone image.
 
@@ -38,7 +38,7 @@ Work locally until the user explicitly authorizes publication, as required by [A
    backend/.venv/bin/python scripts/prepare_deployment.py --output-name p44-followup --evidence data/evals/no-human-20261221-verified/verification.json
    ```
 
-   For a changed follow-up candidate, the output is `.local/deployment/p44-followup/context` plus a SHA-256 candidate manifest. It contains locked dependencies, backend code, matching frontend code/configuration, five public research files, four preparation receipts/outputs and their hash-verified official snapshots. It excludes private feedback, databases, `.env`, provider receipts, logs and evaluation sessions. Existing output names are rejected. Receipt hashes and code/data hashes are checked before packaging; startup verifies image code/data against the manifest.
+   For a changed follow-up candidate, the output is `.local/deployment/p44-followup/context` plus a SHA-256 candidate manifest. It contains locked dependencies, backend code, matching frontend code/configuration, five public research files, the selected preparation receipts/outputs and their hash-verified official snapshots. It excludes private feedback, databases, `.env`, provider receipts, logs and evaluation sessions. Existing output names are rejected. Receipt hashes and code/data hashes are checked before packaging; startup verifies image code/data against the manifest.
 3. Build the selected context using `backend/Dockerfile`; these commands target the current no-human candidate:
 
    ```sh
@@ -87,7 +87,7 @@ Use the package context as the service root. [railway.json](../railway.json) set
 | `INVESTORPULSE_CHECKPOINT_PATH` | `/data/investorpulse/checkpoints.sqlite` |
 | `INVESTORPULSE_QUOTA_PATH` | `/data/investorpulse/provider-usage.sqlite` |
 | `INVESTORPULSE_CANDIDATE_PATH` | `/app/deploy/candidate.json`, set by the image |
-| `INVESTORPULSE_EXTRA_PREPARATION_PATHS` | Three P3/P4 directories, set by the image; initial P1 preparation uses the application default |
+| `INVESTORPULSE_EXTRA_PREPARATION_PATHS` | P3/P4 and both PD01 preparation directories, set by the image; initial P1 preparation uses the application default |
 | `INVESTORPULSE_PROXY_TOKEN` | Strong server-only credential, identical to Vercel's proxy token |
 | Provider fields | Existing verified Azure/Groq configuration; follow [.env.example](../.env.example) and [efficiency budgets](app-efficiency.md#initial-execution-budgets) |
 | Capability/family receipts | Private files beside the app database, or explicit receipt paths; verify profile/source identities before enabling generated release |
@@ -192,3 +192,15 @@ Configure the existing Doc/tab and internal Gmail recipients on the capstone bac
 Disable the affected generated family or weekly schedule through existing policy/protected APIs; source retirement and artifact withdrawal use their existing versioned review paths. Keep live effects disabled during recovery. Stop new work and snapshot all stores before changing images. Roll back only to an image compatible with the current application schema (`user_version=5` for this candidate) and checkpoint libraries; unsupported versions fail startup. Do not restore an older database over a newer volume. Restore to a new directory, retain both histories, reconcile MCP effects and conservatively preserve spending reservations. Verify source withdrawal, ownership/publication state and duplicate prevention before reopening traffic.
 
 Publication approval is the final external step after the candidate, local evidence and operational configuration are reviewable. Full P4.4 completion additionally requires the actual Railway/Vercel journeys above; P4.5 consumes their measured evidence and final URLs.
+
+
+## Incremental PD01 rollout and activation
+
+For an existing volume, preserve its live state and apply exact source decisions through the protected corpus APIs; do not replace the database with a local evaluation store. This rollout held write locks across app/checkpoint/quota stores while taking coordinated SQLite backups, verified their hashes/integrity, and retained a private downloaded copy. No restore or new feedback import was performed.
+
+1. Freeze the authorized code/source scope and qualify the exact generated family on an isolated store. `evaluate_pd01.py --live --qualify --qualification-output NEW_PRIVATE_PATH` requires the full workload, fifteen supported audited claims, seeded-negative checks, automatic release and source withdrawal before writing a receipt. Preserve failed runs.
+2. Deploy the frozen image with generated release held off, keeping the existing volume and service secrets. Apply reviewed hash/role/date decisions, build and atomically activate the corpus through reviewer APIs.
+3. Upload the new family receipt to a private volume filename, verify its SHA and `family_qualified` against the deployed code/provider profile, then enable `INVESTORPULSE_GENERATED_FAMILY_QUALIFIED=1` and redeploy the existing image. Do not use `--from-source` when verifying that exact image.
+4. Verify actual generated replies, source/scope negatives, browser citations/ownership/reload and a further same-image restart. Compare original saved answers, feedback/pulse/explainer/effect state against the private backup; keep sensitive records out of public reports.
+
+[The measured rollout](../data/evals/pd01-20261221-hosted/README.md) owns evidence. Remote SSH uses the existing registered InvestorPulse key explicitly; automatic key selection can choose another project's key. No Google action or weekly publication is authorized by source-family activation.

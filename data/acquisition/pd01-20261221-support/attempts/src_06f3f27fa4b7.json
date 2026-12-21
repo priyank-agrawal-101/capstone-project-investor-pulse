@@ -1,0 +1,50 @@
+{
+  "source": {
+    "source_id": "src_06f3f27fa4b7",
+    "url": "https://groww.in/help/mutual-funds/mf-sip/how-to-change-sip-date-or-amount",
+    "checked_at": "2026-12-21T09:31:28.976301+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://groww.in/help/mutual-funds/mf-sip/how-to-change-sip-date-or-amount",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 117376,
+    "sha256": "9ea3503e84728800dd0fd4c9ea9c7bd96f04df76f969124bd6e7eaae24a14f24",
+    "elapsed_ms": 332,
+    "redirects": [],
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "support",
+    "extractor_version": "p1.acquire.v2",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "pd01-20261221-support:src_06f3f27fa4b7",
+    "snapshot_path": "data/acquisition/pd01-20261221-support/snapshots/9ea3503e84728800dd0fd4c9ea9c7bd96f04df76f969124bd6e7eaae24a14f24.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "extraction_status": "structural_answer_extracted"
+  },
+  "record": {
+    "source_id": "src_06f3f27fa4b7",
+    "url": "https://groww.in/help/mutual-funds/mf-sip/how-to-change-sip-date-or-amount",
+    "blocks": [
+      {
+        "text": "Changing your SIP date or amount is easy. Just follow these steps:\n1. Navigate to the 'Mutual Funds' section on your home screen.\n2. Select the SIPs tab at the top.\n3. Choose the SIP you wish to modify.\n4. Click 'Change Amount/Date'.\n5. Update the amount or date as needed, then click 'Save Changes'.\n6. Review your changes and click 'Confirm'.\nAlternatively, you can go to the 'SIPs' section under Mutual Funds and follow the same steps. Note: If your next instalment is within 2 working days, changes will apply only to future instalments. Click the button below to access the SIP section.",
+        "heading_ancestry": [
+          "How can I change my SIP date or amount?"
+        ],
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "tables": [],
+        "links": []
+      }
+    ],
+    "reason": null,
+    "title": "How can I change my SIP date or amount?",
+    "canonical_url": "https://groww.in/help/mutual-funds/mf-sip/how-to-change-sip-date-or-amount",
+    "publisher_date": null,
+    "active": true
+  }
+}

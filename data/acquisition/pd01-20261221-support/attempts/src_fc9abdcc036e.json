@@ -1,0 +1,50 @@
+{
+  "source": {
+    "source_id": "src_fc9abdcc036e",
+    "url": "https://groww.in/help/my-account/ma-bank-accounts/are-there-any-charges-for-mandates--18",
+    "checked_at": "2026-12-21T09:31:27.917221+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://groww.in/help/my-account/ma-bank-accounts/are-there-any-charges-for-mandates--18",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 112587,
+    "sha256": "ffd93c9234ccfdfe5b67336df1312aaeca4b12961f967b777c80c1104d76462e",
+    "elapsed_ms": 331,
+    "redirects": [],
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "support",
+    "extractor_version": "p1.acquire.v2",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "pd01-20261221-support:src_fc9abdcc036e",
+    "snapshot_path": "data/acquisition/pd01-20261221-support/snapshots/ffd93c9234ccfdfe5b67336df1312aaeca4b12961f967b777c80c1104d76462e.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "extraction_status": "structural_answer_extracted"
+  },
+  "record": {
+    "source_id": "src_fc9abdcc036e",
+    "url": "https://groww.in/help/my-account/ma-bank-accounts/are-there-any-charges-for-mandates--18",
+    "blocks": [
+      {
+        "text": "Groww does not charge any fees for setting up or maintenance of mandates. Banks, however, charge a penalty for failed transactions, and some banks also have nominal maintenance fees.",
+        "heading_ancestry": [
+          "Are there any charges for Mandates?"
+        ],
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "tables": [],
+        "links": []
+      }
+    ],
+    "reason": null,
+    "title": "Are there any charges for Mandates?",
+    "canonical_url": "https://groww.in/help/my-account/ma-bank-accounts/are-there-any-charges-for-mandates--18",
+    "publisher_date": null,
+    "active": true
+  }
+}

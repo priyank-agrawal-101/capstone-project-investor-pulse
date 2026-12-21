@@ -1,0 +1,51 @@
+{
+  "source": {
+    "source_id": "src_10dee4768f68",
+    "url": "https://groww.in/help/mutual-funds/mf-autopay/will-there-be-any-penalty-charges-if-my-sip-payment-via-upi-autopay-fails-due-to-insufficient-balance--22",
+    "checked_at": "2026-12-21T09:32:10.842284+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://groww.in/help/mutual-funds/mf-autopay/will-there-be-any-penalty-charges-if-my-sip-payment-via-upi-autopay-fails-due-to-insufficient-balance--22",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 114786,
+    "sha256": "a0b1ffd73d38b2eec098343c1c7fa77774a761b56e2ff3c2d8701a67f9552ece",
+    "elapsed_ms": 411,
+    "redirects": [],
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "support",
+    "extractor_version": "p1.acquire.v2",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "pd01-20261221-mf-support:src_10dee4768f68",
+    "snapshot_path": "data/acquisition/pd01-20261221-mf-support/snapshots/a0b1ffd73d38b2eec098343c1c7fa77774a761b56e2ff3c2d8701a67f9552ece.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "extraction_status": "structural_answer_extracted"
+  },
+  "record": {
+    "source_id": "src_10dee4768f68",
+    "url": "https://groww.in/help/mutual-funds/mf-autopay/will-there-be-any-penalty-charges-if-my-sip-payment-via-upi-autopay-fails-due-to-insufficient-balance--22",
+    "blocks": [
+      {
+        "text": "No, there are no penalty charges if your SIP payment via UPI AutoPay fails because of insufficient balance in your bank account. According to NPCI guidelines, banks cannot charge you for any failed UPI AutoPay mandate payments caused by insufficient funds.",
+        "heading_ancestry": [
+          "Will there be any penalty charges if my SIP payment via UPI AutoPay fails due to insufficient balance?"
+        ],
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "tables": [],
+        "links": []
+      }
+    ],
+    "reason": null,
+    "title": "Will there be any penalty charges if my SIP payment via UPI AutoPay fails due to insufficient balance?",
+    "canonical_url": "https://groww.in/help/payments-&-withdrawals/discoverable/will-there-be-any-penalty-charges-if-my-sip-payment-via-upi-autopay-fails-due-to-insufficient-balance--22",
+    "publisher_date": null,
+    "active": true,
+    "catalog_props": {}
+  }
+}

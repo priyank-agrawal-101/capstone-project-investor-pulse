@@ -1,0 +1,51 @@
+{
+  "source": {
+    "source_id": "src_21f2e7d6ddad",
+    "url": "https://groww.in/help/payments/withdrawal/what-does-instant-withdrawals-mean--89",
+    "checked_at": "2026-12-21T09:32:11.306166+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://groww.in/help/payments/withdrawal/what-does-instant-withdrawals-mean--89",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 115167,
+    "sha256": "4e5d095ed53ee7331d6407034ec36ddda38f9fcee41d8d93fbeffc13763f5442",
+    "elapsed_ms": 428,
+    "redirects": [],
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "support",
+    "extractor_version": "p1.acquire.v2",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "pd01-20261221-mf-support:src_21f2e7d6ddad",
+    "snapshot_path": "data/acquisition/pd01-20261221-mf-support/snapshots/4e5d095ed53ee7331d6407034ec36ddda38f9fcee41d8d93fbeffc13763f5442.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "extraction_status": "structural_answer_extracted"
+  },
+  "record": {
+    "source_id": "src_21f2e7d6ddad",
+    "url": "https://groww.in/help/payments/withdrawal/what-does-instant-withdrawals-mean--89",
+    "blocks": [
+      {
+        "text": "Instant withdrawals let you transfer money from your Groww Balance to your bank account right away, even if you've traded on the same day. Key Details:\n1. Immediate Processing: Requests up to 2 lakh, made between 9:30 AM and 6 PM on weekdays, are processed instantly.\n2. Regular Processing: Requests made outside these hours or over 2 lakh will follow the regular timeline.",
+        "heading_ancestry": [
+          "What are instant withdrawals?"
+        ],
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "tables": [],
+        "links": []
+      }
+    ],
+    "reason": null,
+    "title": "What are instant withdrawals?",
+    "canonical_url": "https://groww.in/help/payments-&-withdrawals/payments/what-does-instant-withdrawals-mean--89",
+    "publisher_date": null,
+    "active": true,
+    "catalog_props": {}
+  }
+}

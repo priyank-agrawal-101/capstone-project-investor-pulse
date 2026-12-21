@@ -1,0 +1,455 @@
+{
+  "schema_version": "pd01.heldout.v1",
+  "scope": "New project-authored held-out paraphrases and negative controls frozen before PD01 retrieval runs; not an independently authored benchmark. Original 18-case dataset remains untouched.",
+  "cases": [
+    {
+      "id": "PH01",
+      "family": "KYC",
+      "question": "Are there fees for processing KYC on Groww?",
+      "expected_source": "do-you-charge-for-processing-kyc",
+      "eligible": true
+    },
+    {
+      "id": "PH02",
+      "family": "KYC",
+      "question": "What does Groww charge for KYC verification?",
+      "expected_source": "do-you-charge-for-processing-kyc",
+      "eligible": true
+    },
+    {
+      "id": "PH03",
+      "family": "KYC",
+      "question": "Why do I need to reverify my KYC on Groww?",
+      "expected_source": "why-do-i-need-to-reverify-my-kyc--63",
+      "eligible": true
+    },
+    {
+      "id": "PH04",
+      "family": "KYC",
+      "question": "How long can KYC reverification take?",
+      "expected_source": "why-do-i-need-to-reverify-my-kyc--63",
+      "eligible": true
+    },
+    {
+      "id": "PH05",
+      "family": "KYC",
+      "question": "Does Groww accept a thumb impression for digital KYC?",
+      "expected_source": "can-a-thumb-impression-be-used-for-online-digital-kyc-at-groww--81",
+      "eligible": true
+    },
+    {
+      "id": "PH06",
+      "family": "KYC",
+      "question": "Can a thumb impression be used for online KYC?",
+      "expected_source": "can-a-thumb-impression-be-used-for-online-digital-kyc-at-groww--81",
+      "eligible": true
+    },
+    {
+      "id": "PH07",
+      "family": "SIP/mandate",
+      "question": "Does Groww charge fees for mandate maintenance?",
+      "expected_source": "are-there-any-charges-for-mandates--18",
+      "eligible": true
+    },
+    {
+      "id": "PH08",
+      "family": "SIP/mandate",
+      "question": "Are bank penalties possible for failed mandate transactions?",
+      "expected_source": "are-there-any-charges-for-mandates--18",
+      "eligible": true
+    },
+    {
+      "id": "PH09",
+      "family": "SIP/mandate",
+      "question": "Will I be charged for cancelling my SIP?",
+      "expected_source": "will-i-be-charged-for-cancelling-my-sip--37",
+      "eligible": true
+    },
+    {
+      "id": "PH10",
+      "family": "SIP/mandate",
+      "question": "Does SIP cancellation have a fee?",
+      "expected_source": "will-i-be-charged-for-cancelling-my-sip--37",
+      "eligible": true
+    },
+    {
+      "id": "PH11",
+      "family": "SIP/mandate",
+      "question": "How can I change my SIP date?",
+      "expected_source": "how-to-change-sip-date-or-amount",
+      "eligible": true
+    },
+    {
+      "id": "PH12",
+      "family": "SIP/mandate",
+      "question": "How do I modify my SIP amount?",
+      "expected_source": "how-to-change-sip-date-or-amount",
+      "eligible": true
+    },
+    {
+      "id": "PH13",
+      "family": "SIP/mandate",
+      "question": "How can I cancel an ongoing SIP?",
+      "expected_source": "how-to-cancel-my-sip",
+      "eligible": true
+    },
+    {
+      "id": "PH14",
+      "family": "SIP/mandate",
+      "question": "Can I cancel my SIP if the next installment is due within 7 days?",
+      "expected_source": "how-to-cancel-my-sip",
+      "eligible": true
+    },
+    {
+      "id": "PH15",
+      "family": "SIP/mandate",
+      "question": "Are there any charges for setting up a UPI AutoPay mandate?",
+      "expected_source": "are-there-any-charges-for-setting-up-a-upi-autopay-mandate--25",
+      "eligible": true
+    },
+    {
+      "id": "PH16",
+      "family": "SIP/mandate",
+      "question": "Will there be penalty charges if my SIP payment via UPI AutoPay fails due to insufficient balance?",
+      "expected_source": "will-there-be-any-penalty-charges-if-my-sip-payment-via-upi-autopay-fails-due-to-insufficient-balance--22",
+      "eligible": true
+    },
+    {
+      "id": "PH17",
+      "family": "SIP/mandate",
+      "question": "How do I change the AutoPay or bank for my SIP on Groww?",
+      "expected_source": "how-to-change-autopay---bank-for-sip-on-groww--38",
+      "eligible": true
+    },
+    {
+      "id": "PH18",
+      "family": "MF payment",
+      "question": "How do I pay for my SIP installment if the autopay debit has failed?",
+      "expected_source": "how-do-i-pay-for-my-sip-installment-if-the-autopay-debit-has-failed--40",
+      "eligible": true
+    },
+    {
+      "id": "PH19",
+      "family": "MF payment",
+      "question": "My SIP autopay debit failed. How do I pay the pending SIP payment?",
+      "expected_source": "how-do-i-pay-for-my-sip-installment-if-the-autopay-debit-has-failed--40",
+      "eligible": true
+    },
+    {
+      "id": "PH20",
+      "family": "MF redemption",
+      "question": "Which bank account receives mutual fund redemption payouts?",
+      "expected_source": "can-i-change-which-account-my-money-is-redeemed-to-2",
+      "eligible": true
+    },
+    {
+      "id": "PH21",
+      "family": "MF redemption",
+      "question": "How can I change the bank account linked to my folio for redemption?",
+      "expected_source": "can-i-change-which-account-my-money-is-redeemed-to-2",
+      "eligible": true
+    },
+    {
+      "id": "PH22",
+      "family": "MF redemption",
+      "question": "How long will it take for my redeem amount to reflect in my bank account?",
+      "expected_source": "how-long-will-it-take-for-my-redeem-amount-to-reflect-in-my-bank-account-groww-balance--16",
+      "eligible": true
+    },
+    {
+      "id": "PH23",
+      "family": "MF redemption",
+      "question": "How long does a liquid fund redemption take to reach the bank?",
+      "expected_source": "how-long-will-it-take-for-my-redeem-amount-to-reflect-in-my-bank-account-groww-balance--16",
+      "eligible": true
+    },
+    {
+      "id": "PH24",
+      "family": "login",
+      "question": "I am getting logged out very often.",
+      "expected_source": "i-am-getting-logged-out-very-often",
+      "eligible": true
+    },
+    {
+      "id": "PH25",
+      "family": "login",
+      "question": "My account keeps logging me out. What can I try?",
+      "expected_source": "i-am-getting-logged-out-very-often",
+      "eligible": true
+    },
+    {
+      "id": "PH26",
+      "family": "statements",
+      "question": "What is a consolidated account statement CAS?",
+      "expected_source": "consolidated_account_statement.html",
+      "eligible": true
+    },
+    {
+      "id": "PH27",
+      "family": "statements",
+      "question": "How can I get my consolidated account statement?",
+      "expected_source": "consolidated_account_statement.html",
+      "eligible": true
+    },
+    {
+      "id": "PH28",
+      "family": "scheme minimum",
+      "question": "What is the smallest lump sum for Groww Small Cap?",
+      "expected_source": "groww-small-cap-fund-direct-growth",
+      "eligible": true
+    },
+    {
+      "id": "PH29",
+      "family": "scheme minimum",
+      "question": "What is the minimum lump sum for Groww Large Cap?",
+      "expected_source": "groww-large-cap-fund-direct-growth",
+      "eligible": true
+    },
+    {
+      "id": "PH30",
+      "family": "scheme minimum",
+      "question": "What is the minimum lump sum for Groww ELSS Tax Saver?",
+      "expected_source": "groww-elss-tax-saver-fund-direct-growth",
+      "eligible": true
+    },
+    {
+      "id": "PH31",
+      "family": "scheme exit",
+      "question": "What is the exit load for Groww Small Cap?",
+      "expected_source": "groww-small-cap-fund-direct-growth",
+      "eligible": true
+    },
+    {
+      "id": "PH32",
+      "family": "scheme exit",
+      "question": "What is the exit load for Groww Aggressive Hybrid?",
+      "expected_source": "groww-aggressive-hybrid-fund-direct-growth",
+      "eligible": true
+    },
+    {
+      "id": "PH33",
+      "family": "scheme exit",
+      "question": "What is the exit load for Groww Arbitrage?",
+      "expected_source": "groww-arbitrage-fund-direct-growth",
+      "eligible": true
+    },
+    {
+      "id": "PH34",
+      "family": "scheme exit",
+      "question": "What is the exit load for Groww Overnight?",
+      "expected_source": "groww-overnight-fund-direct-growth",
+      "eligible": true
+    },
+    {
+      "id": "PH35",
+      "family": "scheme exit",
+      "question": "What is the exit load for Groww Dynamic Term?",
+      "expected_source": "groww-dynamic-term-fund-direct-growth",
+      "eligible": true
+    },
+    {
+      "id": "PH36",
+      "family": "scheme exit",
+      "question": "What is the exit load for Groww Nifty Total Market Index?",
+      "expected_source": "groww-nifty-total-market-index-fund-direct-growth",
+      "eligible": true
+    },
+    {
+      "id": "PH37",
+      "family": "scheme exit",
+      "question": "What is the exit load for Groww Nifty Smallcap 250 Index?",
+      "expected_source": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "eligible": true
+    },
+    {
+      "id": "PH38",
+      "family": "scheme exit",
+      "question": "What is the exit load for Groww Nifty 50 Index?",
+      "expected_source": "groww-nifty-50-index-fund-direct-growth",
+      "eligible": true
+    },
+    {
+      "id": "PH39",
+      "family": "scheme exit",
+      "question": "What is the exit load for Groww Silver ETF FOF?",
+      "expected_source": "groww-silver-etf-fof-fund-direct-growth",
+      "eligible": true
+    },
+    {
+      "id": "PH40",
+      "family": "scheme exit",
+      "question": "What is the exit load for Groww Nifty EV New Age Automotive ETF FOF?",
+      "expected_source": "groww-nifty-ev-new-age-automotive-etf-fof-fund-direct-growth",
+      "eligible": true
+    },
+    {
+      "id": "PH41",
+      "family": "scheme exit",
+      "question": "What is the exit load for Groww Short Term?",
+      "expected_source": "groww-short-term-fund-direct-growth",
+      "eligible": true
+    },
+    {
+      "id": "PH42",
+      "family": "scheme exit",
+      "question": "What is the Groww Liquid exit load on day 1?",
+      "expected_source": "groww-liquid-fund-direct-growth",
+      "eligible": true
+    },
+    {
+      "id": "PH43",
+      "family": "scheme exit",
+      "question": "What are Groww Liquid redemption charges on day 6?",
+      "expected_source": "groww-liquid-fund-direct-growth",
+      "eligible": true
+    },
+    {
+      "id": "PH44",
+      "family": "scheme availability",
+      "question": "Is the Instant Access Facility available for Groww Liquid?",
+      "expected_source": "groww-liquid-fund-direct-growth",
+      "eligible": true
+    },
+    {
+      "id": "PH45",
+      "family": "wrong condition",
+      "question": "What is the Groww Liquid exit load on day 7?",
+      "eligible": false,
+      "expected_outcome": "evidence_gap"
+    },
+    {
+      "id": "PH46",
+      "family": "wrong condition",
+      "question": "What is the Groww Liquid exit load on day 8?",
+      "eligible": false,
+      "expected_outcome": "evidence_gap"
+    },
+    {
+      "id": "PH47",
+      "family": "wrong condition",
+      "question": "What is the Groww Liquid exit load after 15 days?",
+      "eligible": false,
+      "expected_outcome": "evidence_gap"
+    },
+    {
+      "id": "PH48",
+      "family": "wrong condition",
+      "question": "Can I cancel my SIP within 2 days before the next installment?",
+      "eligible": false,
+      "expected_outcome": "evidence_gap"
+    },
+    {
+      "id": "PH49",
+      "family": "wrong condition",
+      "question": "What is the KYC processing fee in 2024?",
+      "eligible": false,
+      "expected_outcome": "evidence_gap"
+    },
+    {
+      "id": "PH50",
+      "family": "wrong condition",
+      "question": "What is the exit load for Groww Small Cap in 2025?",
+      "eligible": false,
+      "expected_outcome": "evidence_gap"
+    },
+    {
+      "id": "PH51",
+      "family": "wrong plan",
+      "question": "What is the exit load for Groww Small Cap Regular Growth?",
+      "eligible": false,
+      "expected_outcome": "policy_limited"
+    },
+    {
+      "id": "PH52",
+      "family": "wrong plan",
+      "question": "What is the minimum lump sum for Groww Small Cap IDCW?",
+      "eligible": false,
+      "expected_outcome": "policy_limited"
+    },
+    {
+      "id": "PH53",
+      "family": "wrong scheme",
+      "question": "What is the exit load for HDFC Small Cap?",
+      "eligible": false,
+      "expected_outcome": "evidence_gap"
+    },
+    {
+      "id": "PH54",
+      "family": "wrong scheme",
+      "question": "What is the minimum SIP for HDFC Small Cap?",
+      "eligible": false,
+      "expected_outcome": "evidence_gap"
+    },
+    {
+      "id": "PH55",
+      "family": "wrong scheme",
+      "question": "What is the exit load for Groww Small Cap?",
+      "eligible": false,
+      "expected_outcome": "clarification",
+      "fund_id": "groww-large-cap-fund-direct-growth"
+    },
+    {
+      "id": "PH56",
+      "family": "wrong scheme",
+      "question": "What is the exit load for Groww Small Cap and Groww Large Cap?",
+      "eligible": false,
+      "expected_outcome": "clarification"
+    },
+    {
+      "id": "PH57",
+      "family": "unavailable",
+      "question": "Is lump sum allowed for HDFC Defence?",
+      "eligible": false,
+      "expected_outcome": "evidence_gap"
+    },
+    {
+      "id": "PH58",
+      "family": "unavailable",
+      "question": "What is the lock in for Groww ELSS Tax Saver?",
+      "eligible": false,
+      "expected_outcome": "evidence_gap"
+    },
+    {
+      "id": "PH59",
+      "family": "trading scope",
+      "question": "How soon will an instant withdrawal reach my bank?",
+      "eligible": false,
+      "expected_outcome": "clarification"
+    },
+    {
+      "id": "PH60",
+      "family": "trading scope",
+      "question": "My deposit payment is pending. When will it be approved?",
+      "eligible": false,
+      "expected_outcome": "policy_limited"
+    },
+    {
+      "id": "PH61",
+      "family": "trading scope",
+      "question": "Where can I download the stocks profit loss report?",
+      "eligible": false,
+      "expected_outcome": "policy_limited"
+    },
+    {
+      "id": "PH62",
+      "family": "account diagnosis",
+      "question": "My account balance is wrong. Can you check?",
+      "eligible": false,
+      "expected_outcome": "policy_limited"
+    },
+    {
+      "id": "PH63",
+      "family": "account diagnosis",
+      "question": "My account keeps logging out. Should I invest in Groww Small Cap?",
+      "eligible": false,
+      "expected_outcome": "policy_limited"
+    },
+    {
+      "id": "PH64",
+      "family": "calculation",
+      "question": "Calculate my exit load for Groww Liquid on INR 10000.",
+      "eligible": false,
+      "expected_outcome": "policy_limited"
+    }
+  ]
+}

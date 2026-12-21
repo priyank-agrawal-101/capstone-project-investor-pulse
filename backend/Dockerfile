@@ -21,5 +21,5 @@ COPY --from=prepare /source/.local/deployment/image-build/context/backend/src /a
 COPY --from=prepare /source/.local/deployment/image-build/context/data /app/data
 COPY --from=prepare /source/.local/deployment/image-build/context/deploy/candidate.json /app/deploy/candidate.json
 ENV PYTHONPATH=/app/backend/src INVESTORPULSE_DB_PATH=/data/investorpulse/app.sqlite INVESTORPULSE_CHECKPOINT_PATH=/data/investorpulse/checkpoints.sqlite INVESTORPULSE_QUOTA_PATH=/data/investorpulse/provider-usage.sqlite INVESTORPULSE_CANDIDATE_PATH=/app/deploy/candidate.json
-ENV INVESTORPULSE_EXTRA_PREPARATION_PATHS=/app/data/preparation/p3-20261221-autopay-definition,/app/data/preparation/p3-20261221-expense-context,/app/data/preparation/p4-20261221-exit-load-definition
+ENV INVESTORPULSE_EXTRA_PREPARATION_PATHS=/app/data/preparation/p3-20261221-autopay-definition,/app/data/preparation/p3-20261221-expense-context,/app/data/preparation/p4-20261221-exit-load-definition,/app/data/preparation/pd01-20261221-reviewed,/app/data/preparation/pd01-20261221-liquid-location
 CMD ["python", "-m", "investorpulse.serve"]

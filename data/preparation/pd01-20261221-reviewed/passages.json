@@ -1,0 +1,1034 @@
+[
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "pd01-snapshot-b6eee09b67c3cf042a227f12",
+    "canonical_url": "https://groww.in/help/complete-setup/completesetupfaq/do-you-charge-for-processing-kyc",
+    "role": "support",
+    "scheme_ids": [],
+    "topic_tags": [
+      "KYC"
+    ],
+    "document_date": null,
+    "effective_dates": [],
+    "checked_at": "2026-12-21T09:31:27.458663+00:00",
+    "admission": "pending",
+    "text": "At Groww, we charge NO FEES to process your KYC , making it hassle-free to get started. You can begin your investment journey without worrying about any hidden fees or charges for KYC verification, ensuring a smooth and effortless process. We ensure complete transparency by providing easy access to any charges that apply, which you can view by clicking the 'Pricing' button below.",
+    "heading_ancestry": [
+      "Do you charge for processing KYC?"
+    ],
+    "location": {
+      "format": "html",
+      "section": 1,
+      "anchor": null
+    },
+    "tables": [],
+    "links": [],
+    "conditions": null,
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-03cf7c8030f3ac9260b3f0fb"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "pd01-snapshot-e155fbf5e6657f43ca581bab",
+    "canonical_url": "https://groww.in/help/most-visited-faqs/most-visited-faqs/why-do-i-need-to-reverify-my-kyc--63",
+    "role": "support",
+    "scheme_ids": [],
+    "topic_tags": [
+      "KYC"
+    ],
+    "document_date": null,
+    "effective_dates": [],
+    "checked_at": "2026-12-21T09:31:27.458882+00:00",
+    "admission": "pending",
+    "text": "Reverification of KYC is needed to comply with SEBI rules. Your KYC must be confirmed by a central agency (KRA) to buy new funds. If not confirmed, your orders may be rejected. Common Reasons for Unconfirmed KYC:\n1. Incomplete Aadhaar verification\n2. Unverified contact details\n3. Changes in personal information (e.g., Name, Date of Birth, Address)\nTo resolve this:\n1. Go to the homepage on your Groww app.\n2. Click on 'Verify Now' in the message board.\n3. Complete the KYC process again.\nNote: It may take 5-7 working days for the KYC to be confirmed.",
+    "heading_ancestry": [
+      "Why do I need to reverify my KYC?"
+    ],
+    "location": {
+      "format": "html",
+      "section": 1,
+      "anchor": null
+    },
+    "tables": [],
+    "links": [],
+    "conditions": null,
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-0fea6643c629568a0139e5b6"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "pd01-snapshot-4f32e6957ce839d7a9d1298a",
+    "canonical_url": "https://groww.in/help/my-account/ma-kyc/can-a-thumb-impression-be-used-for-online-digital-kyc-at-groww--81",
+    "role": "support",
+    "scheme_ids": [],
+    "topic_tags": [
+      "KYC"
+    ],
+    "document_date": null,
+    "effective_dates": [],
+    "checked_at": "2026-12-21T09:31:27.851035+00:00",
+    "admission": "pending",
+    "text": "Yes, Groww accepts a thumb impression. For any online KYC process, documents with a wet/cropped signature or eSign, including thumb impressions, can be accepted.",
+    "heading_ancestry": [
+      "Can a thumb impression be used for online/digital KYC at Groww?"
+    ],
+    "location": {
+      "format": "html",
+      "section": 1,
+      "anchor": null
+    },
+    "tables": [],
+    "links": [],
+    "conditions": null,
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-face59acb5546102946f8e74"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+    "canonical_url": "https://groww.in/help/my-account/ma-bank-accounts/are-there-any-charges-for-mandates--18",
+    "role": "support",
+    "scheme_ids": [],
+    "topic_tags": [
+      "SIP/AutoPay"
+    ],
+    "document_date": null,
+    "effective_dates": [],
+    "checked_at": "2026-12-21T09:31:27.917221+00:00",
+    "admission": "pending",
+    "text": "Groww does not charge any fees for setting up or maintenance of mandates. Banks, however, charge a penalty for failed transactions, and some banks also have nominal maintenance fees.",
+    "heading_ancestry": [
+      "Are there any charges for Mandates?"
+    ],
+    "location": {
+      "format": "html",
+      "section": 1,
+      "anchor": null
+    },
+    "tables": [],
+    "links": [],
+    "conditions": null,
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-e6ca8f0a187b2f83bb71f1af"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "pd01-snapshot-fa3be5d9b20cb84c70a435d5",
+    "canonical_url": "https://groww.in/help/my-account/ma-bank-accounts/can-i-change-which-account-my-money-is-redeemed-to-2",
+    "role": "support",
+    "scheme_ids": [],
+    "topic_tags": [
+      "MF redemption"
+    ],
+    "document_date": null,
+    "effective_dates": [],
+    "checked_at": "2026-12-21T09:31:28.269320+00:00",
+    "admission": "pending",
+    "text": "As per SEBI regulations, when you redeem your funds, the payout will be credited to the bank account linked with your folio. To change the bank details linked to your folio, please do so through the MF Central website. Here’s how to do it:\n1. Log in or create an account on MF Central.\n2. Go to 'Service Requests'.\n3. Select 'Change of Bank Account Details'.\n4. Choose the fund and follow the next steps.\nNote: Once the bank account change request is processed, it takes 10 working days to complete. After that, you can redeem your funds.",
+    "heading_ancestry": [
+      "Can I change which account my money is redeemed to?"
+    ],
+    "location": {
+      "format": "html",
+      "section": 1,
+      "anchor": null
+    },
+    "tables": [],
+    "links": [],
+    "conditions": null,
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-913b129a2f96fd0f8f343b85"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+    "canonical_url": "https://groww.in/help/mutual-funds/sip/will-i-be-charged-for-cancelling-my-sip--37",
+    "role": "support",
+    "scheme_ids": [],
+    "topic_tags": [
+      "SIP/AutoPay"
+    ],
+    "document_date": null,
+    "effective_dates": [],
+    "checked_at": "2026-12-21T09:31:28.842103+00:00",
+    "admission": "pending",
+    "text": "No, you will not be charged for cancelling an SIP",
+    "heading_ancestry": [
+      "Will I be charged for cancelling my SIP?"
+    ],
+    "location": {
+      "format": "html",
+      "section": 1,
+      "anchor": null
+    },
+    "tables": [],
+    "links": [],
+    "conditions": null,
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-a5aa58d6e30a5f7724c29de0"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+    "canonical_url": "https://groww.in/help/mutual-funds/mf-sip/how-to-change-sip-date-or-amount",
+    "role": "support",
+    "scheme_ids": [],
+    "topic_tags": [
+      "SIP/AutoPay"
+    ],
+    "document_date": null,
+    "effective_dates": [],
+    "checked_at": "2026-12-21T09:31:28.976301+00:00",
+    "admission": "pending",
+    "text": "Changing your SIP date or amount is easy. Just follow these steps:\n1. Navigate to the 'Mutual Funds' section on your home screen.\n2. Select the SIPs tab at the top.\n3. Choose the SIP you wish to modify.\n4. Click 'Change Amount/Date'.\n5. Update the amount or date as needed, then click 'Save Changes'.\n6. Review your changes and click 'Confirm'.\nAlternatively, you can go to the 'SIPs' section under Mutual Funds and follow the same steps. Note: If your next instalment is within 2 working days, changes will apply only to future instalments. Click the button below to access the SIP section.",
+    "heading_ancestry": [
+      "How can I change my SIP date or amount?"
+    ],
+    "location": {
+      "format": "html",
+      "section": 1,
+      "anchor": null
+    },
+    "tables": [],
+    "links": [],
+    "conditions": null,
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-fb4249dba997fab2e4cf2fe5"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "pd01-snapshot-3dae4c13f4c93fc339236500",
+    "canonical_url": "https://groww.in/help/my-account/ma-others/i-am-getting-logged-out-very-often",
+    "role": "support",
+    "scheme_ids": [],
+    "topic_tags": [
+      "login/security"
+    ],
+    "document_date": null,
+    "effective_dates": [],
+    "checked_at": "2026-12-21T09:31:29.336713+00:00",
+    "admission": "pending",
+    "text": "We understand that this issue can be frustrating. Here are a couple of steps you can try: 1. Reset your password or PIN: Simply go to your profile, tap on the settings icon, and select the 'Change password' or 'Change PIN' option. Follow the on-screen instructions to complete the process. 2. Log out of all devices: You can do this in the app's Settings under the profile section. This might help resolve the issue.",
+    "heading_ancestry": [
+      "I am getting logged out very often."
+    ],
+    "location": {
+      "format": "html",
+      "section": 1,
+      "anchor": null,
+      "start": 0,
+      "end": 417,
+      "selection": "Complete two troubleshooting steps; separate official ticket CTA excluded."
+    },
+    "tables": [],
+    "links": [],
+    "conditions": null,
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-51ee20316fdbe35b16b478b6"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+    "canonical_url": "https://groww.in/help/mutual-funds/mf-sip/how-to-cancel-my-sip",
+    "role": "support",
+    "scheme_ids": [],
+    "topic_tags": [
+      "SIP/AutoPay"
+    ],
+    "document_date": null,
+    "effective_dates": [],
+    "checked_at": "2026-12-21T09:32:10.841968+00:00",
+    "admission": "pending",
+    "text": "To cancel your ongoing SIP, follow these steps:\n1. On your home screen, navigate to the 'Mutual Funds' section.\n2. Select the ‘SIPs' tab at the top.\n3. Choose the SIP you want to cancel.\n4. Click on 'Cancel SIP' in the top right corner.\n5. Select your reason for cancellation.\n6. Confirm by clicking 'Cancel SIP' once more.\nNote:\n1. You cannot cancel your SIP if the next installment is due within the next 7 days. The installment must be paid before you can cancel it.\n2. Canceling the SIP will stop future installments, but your invested amount will remain as is until you redeem it.\n3. Once you place the request to cancel the SIP, it cannot be undone. You can create a new SIP in the same fund, and the amount will be added to the investment.\nClick the 'SIPs' button below to go directly to the SIP section.",
+    "heading_ancestry": [
+      "How can I cancel an ongoing SIP?"
+    ],
+    "location": {
+      "format": "html",
+      "section": 1,
+      "anchor": null
+    },
+    "tables": [],
+    "links": [],
+    "conditions": null,
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-5022678de42a612f2b718c7c"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+    "canonical_url": "https://groww.in/help/payments-&-withdrawals/discoverable/will-there-be-any-penalty-charges-if-my-sip-payment-via-upi-autopay-fails-due-to-insufficient-balance--22",
+    "role": "support",
+    "scheme_ids": [],
+    "topic_tags": [
+      "SIP/AutoPay"
+    ],
+    "document_date": null,
+    "effective_dates": [],
+    "checked_at": "2026-12-21T09:32:10.842284+00:00",
+    "admission": "pending",
+    "text": "No, there are no penalty charges if your SIP payment via UPI AutoPay fails because of insufficient balance in your bank account. According to NPCI guidelines, banks cannot charge you for any failed UPI AutoPay mandate payments caused by insufficient funds.",
+    "heading_ancestry": [
+      "Will there be any penalty charges if my SIP payment via UPI AutoPay fails due to insufficient balance?"
+    ],
+    "location": {
+      "format": "html",
+      "section": 1,
+      "anchor": null
+    },
+    "tables": [],
+    "links": [],
+    "conditions": null,
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-88cd5791719052ff7a1c5750"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "pd01-snapshot-78ec5524a074557e34ee779f",
+    "canonical_url": "https://groww.in/help/mutual-funds/order/how-long-will-it-take-for-my-redeem-amount-to-reflect-in-my-bank-account-groww-balance--16",
+    "role": "support",
+    "scheme_ids": [],
+    "topic_tags": [
+      "MF redemption"
+    ],
+    "document_date": null,
+    "effective_dates": [],
+    "checked_at": "2026-12-21T09:32:11.283706+00:00",
+    "admission": "pending",
+    "text": "The time it takes depends on the type of fund: - Liquid funds: T+1 working day - Debt funds: T+2 working days - Equity funds: T+3 working days - International funds: T+5 or more working days (T is the date the order was approved.) Click the button below to check your redemption status. Note : It might take longer if RTAs need to verify your bank account before making the fund transfer. If verification fails or the account is closed, AMCs will send a physical cheque to your registered address linked to the folio. It could take a few more days to arrive. Also, delays in updates from AMCs and RTAs to Groww might cause your mutual funds dashboard to take more time to update, even if the money is already in your account.",
+    "heading_ancestry": [
+      "How long will it take for my redeem amount to reflect in my bank account?"
+    ],
+    "location": {
+      "format": "html",
+      "section": 1,
+      "anchor": null
+    },
+    "tables": [],
+    "links": [],
+    "conditions": null,
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-caee030796cc502923862248"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "pd01-snapshot-105adea5630302a3dcce6c9e",
+    "canonical_url": "https://groww.in/help/mutual-funds/mf-sip/how-do-i-pay-for-my-sip-installment-if-the-autopay-debit-has-failed--40",
+    "role": "support",
+    "scheme_ids": [],
+    "topic_tags": [
+      "SIP/AutoPay"
+    ],
+    "document_date": null,
+    "effective_dates": [],
+    "checked_at": "2026-12-21T09:35:23.969959+00:00",
+    "admission": "pending",
+    "text": "If your automatic payment for your SIP investment doesn't go through, it could be because of two common reasons: not enough money in your account or your bank's payment system. To fix it: 1. Go to your dashboard. 2. Locate the pending SIP payment. 3. Click 'Pay' and choose your payment method.",
+    "heading_ancestry": [
+      "How do I pay for my SIP installment if the autopay debit has failed?"
+    ],
+    "location": {
+      "format": "html",
+      "section": 1,
+      "anchor": null
+    },
+    "tables": [],
+    "links": [],
+    "conditions": null,
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-7f6738a7fa5fb5bc828e76ca"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "pd01-snapshot-b1e910070ff2a6292ee7435c",
+    "canonical_url": "https://groww.in/help/payments-&-withdrawals/discoverable/are-there-any-charges-for-setting-up-a-upi-autopay-mandate--25",
+    "role": "support",
+    "scheme_ids": [],
+    "topic_tags": [
+      "SIP/AutoPay"
+    ],
+    "document_date": null,
+    "effective_dates": [],
+    "checked_at": "2026-12-21T09:35:23.970208+00:00",
+    "admission": "pending",
+    "text": "Setting up a UPI AutoPay mandate on the Groww app is free. Here's what you need to know:\n1. A small amount of ₹1 is deducted during the setup, but don't worry, it will be refunded by the Indian Clearing Corporation (Bombay Stock Exchange) within 3-5 business days.\n2. If your SIP payment fails due to insufficient balance in your account, there won't be any penalty or charges.\nIn short, you won't incur any charges during the setup or in the future for using the UPI AutoPay mandate on Groww.",
+    "heading_ancestry": [
+      "Are there any charges for setting up a UPI AutoPay mandate?"
+    ],
+    "location": {
+      "format": "html",
+      "section": 1,
+      "anchor": null
+    },
+    "tables": [],
+    "links": [],
+    "conditions": null,
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-1065de4b3d32419a08b3b77f"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "pd01-snapshot-0b9b624851f8ac4045ec3695",
+    "canonical_url": "https://groww.in/help/mutual-funds/mf-sip/how-to-change-autopay---bank-for-sip-on-groww--38",
+    "role": "support",
+    "scheme_ids": [],
+    "topic_tags": [
+      "SIP/AutoPay"
+    ],
+    "document_date": null,
+    "effective_dates": [],
+    "checked_at": "2026-12-21T09:35:24.374283+00:00",
+    "admission": "pending",
+    "text": "To change AutoPay or bank for your SIP: 1. Go to the SIPs section. 2. Select the SIP you want to update. 3. Click 'CHANGE AUTOPAY' and choose the new bank. Note: If you don’t have AutoPay set up for the new bank, set it up in the 'Bank and AutoPay' section first.",
+    "heading_ancestry": [
+      "How do I change the AutoPay or bank for my SIP on Groww?"
+    ],
+    "location": {
+      "format": "html",
+      "section": 1,
+      "anchor": null
+    },
+    "tables": [],
+    "links": [],
+    "conditions": null,
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-d378e519490de13c5d624d16"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "pd01-snapshot-2db5af04bfea5bc87db703a7",
+    "canonical_url": "https://investor.sebi.gov.in/consolidated_account_statement.html",
+    "role": "support",
+    "scheme_ids": [],
+    "topic_tags": [
+      "statements/CAS"
+    ],
+    "document_date": null,
+    "effective_dates": [],
+    "checked_at": "2026-12-21T09:35:24.696622+00:00",
+    "admission": "pending",
+    "text": "Consolidated Account Statement (CAS) is a single/ combined account statement which shows the details of transactions made by an investor during a month across all Mutual Funds and also other securities held in their demat account(s).\nIn order to get your CAS, you should update your PAN card number with your depository participant /stock broker.",
+    "heading_ancestry": [
+      ":: Topic of Interest | Consolidated Account Statement | SEBI Investor ::"
+    ],
+    "location": {
+      "format": "html",
+      "section": 1,
+      "anchor": null,
+      "selection": "Complete definition and prerequisite; video CTA excluded."
+    },
+    "tables": [],
+    "links": [],
+    "conditions": null,
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-25bc05cdd3d3d00567d9310f"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_c2471d2410eb968a07e9f5ba",
+    "canonical_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-small-cap-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "minimum_lumpsum"
+    ],
+    "document_date": "2026-10-30",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:10.590566+00:00",
+    "admission": "pending",
+    "text": "Minimum Application Amount/ Number of Units Ongoing: Rs.500 and in multiples of Re. 1 Switch-in amount: Rs.500 and in multiples of Re.1. The minimum subscription limits for new purchases/additional purchases will apply to each Option separately.",
+    "heading_ancestry": [
+      "groww-small-cap-fund-direct-growth minimum lumpsum"
+    ],
+    "location": {
+      "format": "pdf",
+      "pages": [
+        8
+      ],
+      "selection": "Contiguous whitespace-normalized KIM span"
+    },
+    "tables": [],
+    "links": [],
+    "conditions": {
+      "complete_excerpt": true,
+      "supersession_review": "Current 21 December catalog reviewed; later changes affect BER, personnel, STEP-UP or Liquid IAF, not this selected term."
+    },
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-b96f7e1a78b0732414860d23"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_c2471d2410eb968a07e9f5ba",
+    "canonical_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-small-cap-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "exit_load"
+    ],
+    "document_date": "2026-10-30",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:10.590566+00:00",
+    "admission": "pending",
+    "text": "Exit load: If redeemed within 1 year from the date of allotment: 1% If redeemed after 1 year from the date of allotment: NIL",
+    "heading_ancestry": [
+      "groww-small-cap-fund-direct-growth exit load"
+    ],
+    "location": {
+      "format": "pdf",
+      "pages": [
+        10
+      ],
+      "selection": "Contiguous whitespace-normalized KIM span"
+    },
+    "tables": [],
+    "links": [],
+    "conditions": {
+      "complete_excerpt": true,
+      "supersession_review": "Current 21 December catalog reviewed; later changes affect BER, personnel, STEP-UP or Liquid IAF, not this selected term."
+    },
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-d2f12b34fc70d16ab88a398d"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_4af1f7bbfaccc25f650d4d19",
+    "canonical_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Largecap%20Fund.pdf",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-large-cap-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "minimum_lumpsum"
+    ],
+    "document_date": "2026-10-30",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:16.748145+00:00",
+    "admission": "pending",
+    "text": "Minimum Application Amount/ Number of Units Ongoing: Rs.500 and in multiples of Re. 1 Switch-in amount: Rs.500 and in multiples of Re.1. The minimum subscription limits for new purchases/additional purchases will apply to each Option separately.",
+    "heading_ancestry": [
+      "groww-large-cap-fund-direct-growth minimum lumpsum"
+    ],
+    "location": {
+      "format": "pdf",
+      "pages": [
+        10
+      ],
+      "selection": "Contiguous whitespace-normalized KIM span"
+    },
+    "tables": [],
+    "links": [],
+    "conditions": {
+      "complete_excerpt": true,
+      "supersession_review": "Current 21 December catalog reviewed; later changes affect BER, personnel, STEP-UP or Liquid IAF, not this selected term."
+    },
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-369ece110a6a9311b41086da"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_93c5a7909bc3ea05703a3f6a",
+    "canonical_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20ELSS%20Tax%20Saver%20Fund.pdf",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-elss-tax-saver-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "minimum_lumpsum"
+    ],
+    "document_date": "2026-10-30",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:21.898276+00:00",
+    "admission": "pending",
+    "text": "Minimum Application Amount/ Number of Units Ongoing: Rs.500 and in multiples of Rs.500/- Switch-in amount: Rs.500 and in multiples of Rs.500/ - The minimum subscription limits for new purchases/additional purchases will apply to each Option separately.",
+    "heading_ancestry": [
+      "groww-elss-tax-saver-fund-direct-growth minimum lumpsum"
+    ],
+    "location": {
+      "format": "pdf",
+      "pages": [
+        8
+      ],
+      "selection": "Contiguous whitespace-normalized KIM span"
+    },
+    "tables": [],
+    "links": [],
+    "conditions": {
+      "complete_excerpt": true,
+      "supersession_review": "Current 21 December catalog reviewed; later changes affect BER, personnel, STEP-UP or Liquid IAF, not this selected term."
+    },
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-df6e6d2b62149e22df9cfa9e"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_e65180c2aafcd66cbe4aafc0",
+    "canonical_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Aggresive%20Hybrid%20Fund.pdf",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-aggressive-hybrid-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "exit_load"
+    ],
+    "document_date": "2026-10-29",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:25.298622+00:00",
+    "admission": "pending",
+    "text": "Exit Load: 1% if redeemed/ switched out within 7 Days from the date of allotment, Nil - if redeemed/ switched out after 7 Days from the date of allotment",
+    "heading_ancestry": [
+      "groww-aggressive-hybrid-fund-direct-growth exit load"
+    ],
+    "location": {
+      "format": "pdf",
+      "pages": [
+        13
+      ],
+      "selection": "Contiguous whitespace-normalized KIM span"
+    },
+    "tables": [],
+    "links": [],
+    "conditions": {
+      "complete_excerpt": true,
+      "supersession_review": "Current 21 December catalog reviewed; later changes affect BER, personnel, STEP-UP or Liquid IAF, not this selected term."
+    },
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-88532420d4ee4e5126c84037"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_8cea326f49f768b55849ae71",
+    "canonical_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Arbitrage%20Fund.pdf",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-arbitrage-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "exit_load"
+    ],
+    "document_date": "2026-10-29",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:28.348564+00:00",
+    "admission": "pending",
+    "text": "Exit load: if redeemed within 30 Days from the date of allotment – 0.25% if redeemed after 30 Days from the date of allotment - Nil",
+    "heading_ancestry": [
+      "groww-arbitrage-fund-direct-growth exit load"
+    ],
+    "location": {
+      "format": "pdf",
+      "pages": [
+        13
+      ],
+      "selection": "Contiguous whitespace-normalized KIM span"
+    },
+    "tables": [],
+    "links": [],
+    "conditions": {
+      "complete_excerpt": true,
+      "supersession_review": "Current 21 December catalog reviewed; later changes affect BER, personnel, STEP-UP or Liquid IAF, not this selected term."
+    },
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-15401deb5361bc576c4856fd"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_8baf7564982962a527348472",
+    "canonical_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Overnight%20Fund.pdf",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-overnight-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "exit_load"
+    ],
+    "document_date": "2026-10-30",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:34.481309+00:00",
+    "admission": "pending",
+    "text": "Exit Load: Nil",
+    "heading_ancestry": [
+      "groww-overnight-fund-direct-growth exit load"
+    ],
+    "location": {
+      "format": "pdf",
+      "pages": [
+        10
+      ],
+      "selection": "Contiguous whitespace-normalized KIM span"
+    },
+    "tables": [],
+    "links": [],
+    "conditions": {
+      "complete_excerpt": true,
+      "supersession_review": "Current 21 December catalog reviewed; later changes affect BER, personnel, STEP-UP or Liquid IAF, not this selected term."
+    },
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-e1bee906d81ba37fb5cca6e5"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_9c7e0a623d29659d8c7401e6",
+    "canonical_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Dynamic%20Term%20Fund.pdf",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-dynamic-term-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "exit_load"
+    ],
+    "document_date": "2026-10-30",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:41.529977+00:00",
+    "admission": "pending",
+    "text": "Exit Load: Nil",
+    "heading_ancestry": [
+      "groww-dynamic-term-fund-direct-growth exit load"
+    ],
+    "location": {
+      "format": "pdf",
+      "pages": [
+        12
+      ],
+      "selection": "Contiguous whitespace-normalized KIM span"
+    },
+    "tables": [],
+    "links": [],
+    "conditions": {
+      "complete_excerpt": true,
+      "supersession_review": "Current 21 December catalog reviewed; later changes affect BER, personnel, STEP-UP or Liquid IAF, not this selected term."
+    },
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-bea5e1e0b92cd87334fe4836"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_a7933ded6402aa04a7fe4c22",
+    "canonical_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-nifty-total-market-index-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "exit_load"
+    ],
+    "document_date": "2026-10-23",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:46.000725+00:00",
+    "admission": "pending",
+    "text": "Exit load: NIL",
+    "heading_ancestry": [
+      "groww-nifty-total-market-index-fund-direct-growth exit load"
+    ],
+    "location": {
+      "format": "pdf",
+      "pages": [
+        8
+      ],
+      "selection": "Contiguous whitespace-normalized KIM span"
+    },
+    "tables": [],
+    "links": [],
+    "conditions": {
+      "complete_excerpt": true,
+      "supersession_review": "Current 21 December catalog reviewed; later changes affect BER, personnel, STEP-UP or Liquid IAF, not this selected term."
+    },
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-913fdf88e32f7eb3268aa93f"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_01e8c99bfb0f70be6ec2844e",
+    "canonical_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-nifty-smallcap-250-index-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "exit_load"
+    ],
+    "document_date": "2026-10-23",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:50.738347+00:00",
+    "admission": "pending",
+    "text": "Exit load: NIL",
+    "heading_ancestry": [
+      "groww-nifty-smallcap-250-index-fund-direct-growth exit load"
+    ],
+    "location": {
+      "format": "pdf",
+      "pages": [
+        10
+      ],
+      "selection": "Contiguous whitespace-normalized KIM span"
+    },
+    "tables": [],
+    "links": [],
+    "conditions": {
+      "complete_excerpt": true,
+      "supersession_review": "Current 21 December catalog reviewed; later changes affect BER, personnel, STEP-UP or Liquid IAF, not this selected term."
+    },
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-42ae759028105138d0de2ffc"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_98bbdd1dcfd673c796cb8647",
+    "canonical_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%2050%20Index%20Fund.pdf",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-nifty-50-index-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "exit_load"
+    ],
+    "document_date": "2025-07-21",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:54.795852+00:00",
+    "admission": "pending",
+    "text": "Exit load: NIL",
+    "heading_ancestry": [
+      "groww-nifty-50-index-fund-direct-growth exit load"
+    ],
+    "location": {
+      "format": "pdf",
+      "pages": [
+        9
+      ],
+      "selection": "Contiguous whitespace-normalized KIM span"
+    },
+    "tables": [],
+    "links": [],
+    "conditions": {
+      "complete_excerpt": true,
+      "supersession_review": "Current 21 December catalog reviewed; later changes affect BER, personnel, STEP-UP or Liquid IAF, not this selected term."
+    },
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-a33e6660f22d3f33162cca5c"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_97a0de45bec79abe2a962bd1",
+    "canonical_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Silver%20ETF%20FOF.pdf",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-silver-etf-fof-direct-growth"
+    ],
+    "topic_tags": [
+      "exit_load"
+    ],
+    "document_date": "2026-10-23",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:58.055811+00:00",
+    "admission": "pending",
+    "text": "Exit load: If redeemed within 30 days from the date of allotment: 1%; If redeemed after 30 days from the date of allotment: NIL.",
+    "heading_ancestry": [
+      "groww-silver-etf-fof-direct-growth exit load"
+    ],
+    "location": {
+      "format": "pdf",
+      "pages": [
+        9
+      ],
+      "selection": "Contiguous whitespace-normalized KIM span"
+    },
+    "tables": [],
+    "links": [],
+    "conditions": {
+      "complete_excerpt": true,
+      "supersession_review": "Current 21 December catalog reviewed; later changes affect BER, personnel, STEP-UP or Liquid IAF, not this selected term."
+    },
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-7f9505caf3eea507b8517682"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_05fed6ae0b5da19dea98fa97",
+    "canonical_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth"
+    ],
+    "topic_tags": [
+      "exit_load"
+    ],
+    "document_date": "2026-10-23",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:02:01.329526+00:00",
+    "admission": "pending",
+    "text": "Exit Load: If redeemed within 30 days from the date of allotment: 1%; If redeemed after 30 days from the date of allotment: NIL.",
+    "heading_ancestry": [
+      "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth exit load"
+    ],
+    "location": {
+      "format": "pdf",
+      "pages": [
+        9
+      ],
+      "selection": "Contiguous whitespace-normalized KIM span"
+    },
+    "tables": [],
+    "links": [],
+    "conditions": {
+      "complete_excerpt": true,
+      "supersession_review": "Current 21 December catalog reviewed; later changes affect BER, personnel, STEP-UP or Liquid IAF, not this selected term."
+    },
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-ab944d98feac6b520de7e913"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_4feae6fd1a9d02fd7097b8ec",
+    "canonical_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-liquid-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "exit_load"
+    ],
+    "document_date": "2026-10-30",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:32.549006+00:00",
+    "admission": "pending",
+    "text": "Exit Load as a % of redemption proceeds: Day 1: 0.0070%; Day 2: 0.0065%; Day 3: 0.0060%; Day 4: 0.0055%; Day 5: 0.0050%; Day 6: 0.0045%. The date of applicable NAV towards redemption units shall be considered for calculating the number of subscription days.",
+    "heading_ancestry": [
+      "Groww Liquid Fund exit load days 1 to 6"
+    ],
+    "location": {
+      "format": "pdf",
+      "pages": [
+        6,
+        7
+      ],
+      "selection": "Reviewed table-column transcription and complete applicable date basis",
+      "excluded_columns": [
+        7
+      ],
+      "cross_check_pages": [
+        36
+      ]
+    },
+    "tables": [],
+    "links": [],
+    "conditions": {
+      "complete_excerpt": true,
+      "allowed_holding_days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "excluded_scope": "Day 7 and later: conflicting SID note; no boundary or calculation inference."
+    },
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-bee834bcb688c1db7e3d213f"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_19eec9d62179675709d1a767",
+    "canonical_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/Addendum/2026%20-%202027/40.%20Notice%20cum%20addendum-Temporary%20Suspension%20of%20IAF%20Facility%20under%20Groww%20Liquid%20Fund.pdf",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-liquid-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "instant_access"
+    ],
+    "document_date": "2026-12-03",
+    "effective_dates": [
+      "2026-12-03"
+    ],
+    "checked_at": "2026-12-20T16:02:09.071920+00:00",
+    "admission": "pending",
+    "text": "2. The suspension of the Instant Access Facility shall take effect from December 03, 2026. 3. Instant Access Facility (IAF) redemption requests received up to December 2, 2026 (or prior to on the Effective Date) will be processed as per existing terms. 4. During this suspension period, standard (non -IAF) redemption requests will continue to be permitted and processed in accordance with the terms and timelines outlined in the SID. 5. This suspension is temporary in nature and shall remain in force until further notice.",
+    "heading_ancestry": [
+      "Groww Liquid Instant Access Facility availability"
+    ],
+    "location": {
+      "format": "pdf",
+      "pages": [
+        1
+      ],
+      "start": 1465,
+      "end": 1990,
+      "selection": "Complete effective date, prior-request, standard-redemption and until-further-notice clauses"
+    },
+    "tables": [],
+    "links": [],
+    "conditions": {
+      "complete_excerpt": true
+    },
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-8588660e76f5c9da3e8e2947"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_19a15076829785e32065e2eb",
+    "canonical_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Short%20Term%20Fund.pdf",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-short-term-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "exit_load"
+    ],
+    "document_date": "2026-10-30",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:38.945141+00:00",
+    "admission": "pending",
+    "text": "Exit load: Nil",
+    "heading_ancestry": [
+      "Groww Short Term Fund exit load"
+    ],
+    "location": {
+      "format": "pdf",
+      "pages": [
+        17
+      ],
+      "selection": "Complete Load Structure cell"
+    },
+    "tables": [],
+    "links": [],
+    "conditions": {
+      "complete_excerpt": true
+    },
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "pd01-bb6d4b59d549f144dc1ec556"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "schema_version": "pd01.heldout-eligibility.v1",
+  "dataset_sha256": "47906a6f9d4a57268b387df847b55985eb5fa140ad4b9b6d79dbd07b702c8ea8",
+  "review_type": "Implementation review of expected identities; original new dataset and strict results stay preserved.",
+  "cases": [
+    {
+      "id": "PH39",
+      "expected_source": "groww-silver-etf-fof-direct-growth",
+      "reason": "The new dataset accidentally inserted fund into the roster ID; actual expected scheme is the verified Silver ETF FoF identity."
+    },
+    {
+      "id": "PH40",
+      "expected_source": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "reason": "The new dataset accidentally inserted fund into the roster ID; actual expected scheme is the verified Nifty EV/New Age Automotive ETF FoF identity."
+    }
+  ]
+}

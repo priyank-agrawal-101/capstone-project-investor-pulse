@@ -1,0 +1,17 @@
+{
+  "origin": "https://capstone-project-investor-pulse-production.up.railway.app",
+  "candidate_id": "238a714ccf21ae5c11125d75d0c755be733e24c0e474e4bf0175ee26b8f41cdc",
+  "previous_active": "corpus-16e63239b8980b8182d17dd6d43c919391eb6170bfc9f7467697647b26b06aee",
+  "activation": {
+    "active": "corpus-83dca9858ebe4d0a9c4b390ae418f1c7da103fe82a7a24028f9b24b1b51045f9",
+    "build_hash": "83dca9858ebe4d0a9c4b390ae418f1c7da103fe82a7a24028f9b24b1b51045f9"
+  },
+  "counts_by_role": {
+    "fact": 90,
+    "support": 17,
+    "education": 2,
+    "scheme_terms": 16
+  },
+  "review": "Explicitly user-authorized exact implementation-reviewed source decisions; existing state preserved.",
+  "external_effects": 0
+}

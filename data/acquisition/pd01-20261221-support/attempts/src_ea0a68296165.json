@@ -1,0 +1,50 @@
+{
+  "source": {
+    "source_id": "src_ea0a68296165",
+    "url": "https://groww.in/help/payments-&-withdrawals/payments/is-it-possible-to-cancel-an-instant-withdrawal--12",
+    "checked_at": "2026-12-21T09:31:28.293932+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://groww.in/help/payments-&-withdrawals/payments/is-it-possible-to-cancel-an-instant-withdrawal--12",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 112184,
+    "sha256": "9090aacb086065a5a8f0696618d394d8b472b46bdd778101b0d4e41facaf8b68",
+    "elapsed_ms": 523,
+    "redirects": [],
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "support",
+    "extractor_version": "p1.acquire.v2",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "pd01-20261221-support:src_ea0a68296165",
+    "snapshot_path": "data/acquisition/pd01-20261221-support/snapshots/9090aacb086065a5a8f0696618d394d8b472b46bdd778101b0d4e41facaf8b68.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "extraction_status": "structural_answer_extracted"
+  },
+  "record": {
+    "source_id": "src_ea0a68296165",
+    "url": "https://groww.in/help/payments-&-withdrawals/payments/is-it-possible-to-cancel-an-instant-withdrawal--12",
+    "blocks": [
+      {
+        "text": "No, once you've requested an instant withdrawal, it can't be cancelled.",
+        "heading_ancestry": [
+          "Is it possible to cancel an instant withdrawal?"
+        ],
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "tables": [],
+        "links": []
+      }
+    ],
+    "reason": null,
+    "title": "Is it possible to cancel an instant withdrawal?",
+    "canonical_url": "https://groww.in/help/payments-&-withdrawals/payments/is-it-possible-to-cancel-an-instant-withdrawal--12",
+    "publisher_date": null,
+    "active": true
+  }
+}

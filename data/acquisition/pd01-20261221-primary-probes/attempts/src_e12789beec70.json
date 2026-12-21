@@ -1,0 +1,21 @@
+{
+  "source": {
+    "source_id": "src_e12789beec70",
+    "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-small-cap-fund",
+    "checked_at": "2026-12-21T09:31:37.827588+00:00",
+    "status": "failed",
+    "error_type": "HTTPError",
+    "http_status": 403,
+    "elapsed_ms": 118,
+    "redirects": [],
+    "kind": "official_catalog",
+    "authority": "HDFC AMC",
+    "role": "discovery",
+    "extractor_version": "p1.acquire.v2",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "pd01-20261221-primary-probes:src_e12789beec70",
+    "extraction_status": "unavailable"
+  },
+  "record": null
+}

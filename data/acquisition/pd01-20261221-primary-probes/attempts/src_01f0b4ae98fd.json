@@ -1,0 +1,21 @@
+{
+  "source": {
+    "source_id": "src_01f0b4ae98fd",
+    "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-balanced-advantage-fund",
+    "checked_at": "2026-12-21T09:31:37.827313+00:00",
+    "status": "failed",
+    "error_type": "HTTPError",
+    "http_status": 403,
+    "elapsed_ms": 122,
+    "redirects": [],
+    "kind": "official_catalog",
+    "authority": "HDFC AMC",
+    "role": "discovery",
+    "extractor_version": "p1.acquire.v2",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "pd01-20261221-primary-probes:src_01f0b4ae98fd",
+    "extraction_status": "unavailable"
+  },
+  "record": null
+}

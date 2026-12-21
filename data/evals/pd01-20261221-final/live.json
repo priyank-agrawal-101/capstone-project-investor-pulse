@@ -1,0 +1,148 @@
+{
+  "status": "partial",
+  "results": [
+    {
+      "id": "PL11",
+      "question_id": "3da64f24-20d7-4b1b-9418-f8ce51a0893a",
+      "question": "Briefly summarize the Groww Liquid exit load on day 6.",
+      "family": null,
+      "passed": false,
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "service_failure",
+      "elapsed_ms": 2913.817917011329,
+      "reply": null,
+      "artifact": null,
+      "traces": [
+        {
+          "intent": "fund_facts",
+          "scheme_id": "groww-liquid-fund-direct-growth",
+          "fields": [
+            "exit_load"
+          ],
+          "topic": null,
+          "procedure": null,
+          "reason": "verified_exact_fields"
+        },
+        {
+          "evidence_ids": [
+            "pd01-liquid-location-7c9aec74868d376c3543fa10"
+          ],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "49c26cde-fa6b-4df7-aa18-e846dce3c54b",
+              "filters": {
+                "canonical_key": "groww-liquid-fund-direct-growth:exit_load",
+                "corpus_version": "corpus-24f68eeab90c813fc62ae956d4608389adec67ea546bcf0f7152682eddca7f5f",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.3285000022733584
+            },
+            {
+              "tool": "lookup_fund_facts",
+              "attempt_id": "8e5dfc45-2280-494f-82c6-137d5b0ca913",
+              "filters": {
+                "scheme_id": "groww-liquid-fund-direct-growth",
+                "fields": [
+                  "exit_load"
+                ],
+                "corpus_version": "corpus-24f68eeab90c813fc62ae956d4608389adec67ea546bcf0f7152682eddca7f5f",
+                "plan": "Direct",
+                "option": "Growth",
+                "effective_date": null
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [
+                "snapshot_3234594093ef7c9f0f6bf6cb",
+                "snapshot_8e5bb196f4f1a3afa3b84547"
+              ],
+              "gaps": [
+                "exit_load"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 4.59712500742171
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "51a4abf9-f3b9-4d0c-b834-08ab482d5908",
+              "filters": {
+                "topic": "exit_load",
+                "scheme_id": "groww-liquid-fund-direct-growth",
+                "corpus_version": "corpus-24f68eeab90c813fc62ae956d4608389adec67ea546bcf0f7152682eddca7f5f",
+                "role": "scheme_terms",
+                "limit": 5,
+                "query_hash": "7736c05736e3755f3433c1210913894e0d6ef32d25efbf995c86fc8e6c21f01d"
+              },
+              "evidence_ids": [
+                "pd01-liquid-location-7c9aec74868d376c3543fa10"
+              ],
+              "searched_source_ids": [
+                "snapshot_4feae6fd1a9d02fd7097b8ec"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 5.720624991226941
+            }
+          ],
+          "outcome": "supported",
+          "family": "generated-v1",
+          "unresolved_scopes": [],
+          "reason": "complete_reviewed_scheme_terms"
+        }
+      ],
+      "usage": {
+        "calls": 1,
+        "tools": 3,
+        "context": 257,
+        "repairs": 0,
+        "steps": 3,
+        "passages": 1,
+        "active_seconds": 2.90358504098549
+      },
+      "stopped": [
+        {
+          "code": "POLICY_LIMITATION",
+          "outcome": "service_failure",
+          "input_revision": 1
+        }
+      ],
+      "provider_attempts": [
+        {
+          "stage": "azure_openai:gpt-6.2-sol:generate",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 546
+        }
+      ],
+      "audit": {
+        "status": "not_executed"
+      }
+    }
+  ],
+  "audited_claims": 0,
+  "failed_claims": 1,
+  "selected_cases": [
+    "PL11"
+  ],
+  "family_claim_gate": false,
+  "model_calls": 1,
+  "known_tokens": 546,
+  "unknown_usage_attempts": 0,
+  "model": {
+    "provider": "azure_openai",
+    "model": "gpt-6.2-sol",
+    "endpoint": "https://mayank-home-resource.cognitiveservices.azure.com/openai/v1/",
+    "deployment": "gpt-6.2-sol",
+    "model_name": "",
+    "api_mode": "v1",
+    "api_version": "2024-10-21"
+  },
+  "scope": "Separate actual generation/reviewer/audit checks; seeded negatives; no broad or independent human qualification. No application family receipt changed."
+}

@@ -1,0 +1,55 @@
+{
+  "frontend": "https://capstone-investment-pulse.vercel.app",
+  "backend": "https://capstone-project-investor-pulse-production.up.railway.app",
+  "public_screens": [
+    {
+      "screen": "/",
+      "passed": true
+    },
+    {
+      "screen": "/chat",
+      "passed": true
+    },
+    {
+      "screen": "/learn",
+      "passed": true
+    },
+    {
+      "screen": "/pulse",
+      "passed": true
+    },
+    {
+      "screen": "/groww-support",
+      "passed": true
+    },
+    {
+      "screen": "/about",
+      "passed": true
+    }
+  ],
+  "reviewer_login_logout": true,
+  "submissions": 1,
+  "origin": "reviewer_validation",
+  "automatic_generated_reply": true,
+  "source_url": "https://groww.in/help/mutual-funds/mf-sip/how-to-cancel-my-sip",
+  "source_date": "2026-12-21",
+  "family": "generated-v1",
+  "usage": {
+    "calls": 3,
+    "tools": 2,
+    "context": 1308,
+    "repairs": 0,
+    "steps": 4,
+    "passages": 2,
+    "active_seconds": 9.306459423154593
+  },
+  "citation_displayed": true,
+  "reload_preserved": true,
+  "mobile_overflow": false,
+  "owner_denied": true,
+  "private_and_origin_denied": true,
+  "browser_errors": 0,
+  "question_id_hash": "3bfdf08863ddf27038741321015b553e47787860eb2d5577b7919c31dc939669",
+  "controlled_questions": 1,
+  "external_effects": 0
+}

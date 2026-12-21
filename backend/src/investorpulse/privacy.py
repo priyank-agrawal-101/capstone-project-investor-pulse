@@ -2,7 +2,7 @@ import re
 from urllib.parse import urlparse
 from .domain import DomainError, Source
 
-OFFICIAL_EVIDENCE_HOSTS = frozenset({"groww.in", "growwmf.in", "www.growwmf.in", "www.hdfcfund.com", "www.amfiindia.com", "portal.amfiindia.com", "www.sebi.gov.in", "investor.sebi.gov.in"})
+OFFICIAL_EVIDENCE_HOSTS = frozenset({"groww.in", "growwmf.in", "www.growwmf.in", "assets-netstorage.growwmf.in", "www.hdfcfund.com", "www.amfiindia.com", "portal.amfiindia.com", "www.sebi.gov.in", "investor.sebi.gov.in"})
 
 
 IDENTIFIERS = (
@@ -44,8 +44,17 @@ def safe_input(text: str) -> str:
     return value
 
 
+def policy_limited_input(text: str) -> bool:
+    # General logout troubleshooting needs no account data or diagnosis. Keep all
+    # other policy matches, including a second request in the same question.
+    value = text
+    value = re.sub(r'\bmy account\s+keeps?\s+logging(?:\s+me)?\s+out\b', 'the app keeps logging out', value, flags=re.I)
+    return bool(OUT_OF_SCOPE.search(value))
+
+
 def sentences(text: str) -> int:
-    return len([part for part in re.split(r"(?<=[.!?])\s+", text.strip()) if part])
+    countable=re.sub(r'\b(Rs|Re)\.\s*',r'\1 ',text,flags=re.I)
+    return len([part for part in re.split(r"(?<=[.!?])\s+", countable.strip()) if part])
 
 
 def procedure_excerpt(text: str) -> str:
@@ -59,7 +68,10 @@ def procedure_excerpt(text: str) -> str:
 
 def validate_reply(text: str, source: Source) -> str:
     value = safe_input(text)
-    if OUT_OF_SCOPE.search(value):
+    # Official instructions may name the password setting; credential values are
+    # still blocked by safe_input, and account diagnosis stays outside scope.
+    policy_text = re.sub(r'\b(?:reset your password|change password)\b', 'security setting', value, flags=re.I)
+    if OUT_OF_SCOPE.search(policy_text):
         raise DomainError("POLICY_LIMITATION", "The reply must contain supported facts only.")
     parsed = urlparse(source.url)
     host = parsed.hostname or ""
@@ -77,7 +89,7 @@ def validate_reply(text: str, source: Source) -> str:
         raise DomainError("GROUNDING_BLOCKED", "Every numeric value and condition must match the selected evidence.")
     for pattern in (r"(\d+(?:\.\d+)?)\s*(?:%|percent\b)",
                     r"(\d+)\s*(?:st|nd|rd|th)?\s*(days?|months?|years?)\b",
-                    r"(?:\bINR\s*|\bRs\.?\s*|₹\s*)(\d+(?:\.\d+)?)"):
+                    r"(?:\bINR\s*|\b(?:Rs|Re)\.?\s*|₹\s*)(\d+(?:\.\d+)?)"):
         if set(re.findall(pattern, value, re.I)) - set(re.findall(pattern, source.text, re.I)):
             raise DomainError("GROUNDING_BLOCKED", "Numeric units and conditions must match the selected source text.")
     return value

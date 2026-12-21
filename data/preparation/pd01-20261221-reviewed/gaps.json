@@ -1,0 +1,14 @@
+[
+  {
+    "scope": "HDFC scheme terms",
+    "reason": "Primary AMC reads failed; platform-only minima/exit loads remain excluded."
+  },
+  {
+    "scope": "Groww minima/SIP/lock-in/availability not selected",
+    "reason": "Incomplete table mapping, mode constraints or statutory lock-in not established by exact applicable spans; no zero inferred."
+  },
+  {
+    "scope": "Groww Liquid Day 7+",
+    "reason": "Overview ladder zero conflicts with later load prose; first six days only admitted."
+  }
+]

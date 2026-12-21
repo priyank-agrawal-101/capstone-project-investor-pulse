@@ -1,0 +1,50 @@
+{
+  "source": {
+    "source_id": "src_2b67aa906897",
+    "url": "https://groww.in/help/my-account/ma-kyc/do-you-charge-for-processing-kyc",
+    "checked_at": "2026-12-21T09:31:27.458663+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://groww.in/help/my-account/ma-kyc/do-you-charge-for-processing-kyc",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 114766,
+    "sha256": "b6eee09b67c3cf042a227f12773de58f83f6943254b344653447baf190352a23",
+    "elapsed_ms": 449,
+    "redirects": [],
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "support",
+    "extractor_version": "p1.acquire.v2",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "pd01-20261221-support:src_2b67aa906897",
+    "snapshot_path": "data/acquisition/pd01-20261221-support/snapshots/b6eee09b67c3cf042a227f12773de58f83f6943254b344653447baf190352a23.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "extraction_status": "structural_answer_extracted"
+  },
+  "record": {
+    "source_id": "src_2b67aa906897",
+    "url": "https://groww.in/help/my-account/ma-kyc/do-you-charge-for-processing-kyc",
+    "blocks": [
+      {
+        "text": "At Groww, we charge NO FEES to process your KYC , making it hassle-free to get started. You can begin your investment journey without worrying about any hidden fees or charges for KYC verification, ensuring a smooth and effortless process. We ensure complete transparency by providing easy access to any charges that apply, which you can view by clicking the 'Pricing' button below.",
+        "heading_ancestry": [
+          "Do you charge for processing KYC?"
+        ],
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "tables": [],
+        "links": []
+      }
+    ],
+    "reason": null,
+    "title": "Do you charge for processing KYC?",
+    "canonical_url": "https://groww.in/help/complete-setup/completesetupfaq/do-you-charge-for-processing-kyc",
+    "publisher_date": null,
+    "active": true
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "id": "PL09",
+  "question_id": "4c62f03e-bfca-49c7-9946-edc7e4cbb9b1",
+  "question": "Briefly summarize the minimum lump sum for Groww Small Cap.",
+  "family": null,
+  "passed": false,
+  "evidence_match": false,
+  "status": "needs_review",
+  "outcome": "supported",
+  "elapsed_ms": 5894.131709006615,
+  "reply": null,
+  "artifact": {
+    "outcome": "supported",
+    "evidence": [
+      {
+        "id": "pd01-b96f7e1a78b0732414860d23",
+        "role": "scheme_terms",
+        "source": {
+          "id": "pd01-b96f7e1a78b0732414860d23",
+          "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+          "date": "2026-10-30",
+          "checked_at": "2026-12-20T16:01:10.590566+00:00",
+          "text": "Minimum Application Amount/ Number of Units Ongoing: Rs.500 and in multiples of Re. 1 Switch-in amount: Rs.500 and in multiples of Re.1. The minimum subscription limits for new purchases/additional purchases will apply to each Option separately.",
+          "date_basis": "effective",
+          "snapshot_id": "snapshot_c2471d2410eb968a07e9f5ba",
+          "content_hash": "4130cdab032576f34fd35d03467cba45f329b5c2e70f6d9c53a724917e5c959d",
+          "location": {
+            "format": "pdf",
+            "pages": [
+              8
+            ],
+            "selection": "Contiguous whitespace-normalized KIM span"
+          },
+          "unit": null,
+          "conditions": {
+            "complete_excerpt": true,
+            "supersession_review": "Current 21 December catalog reviewed; later changes affect BER, personnel, STEP-UP or Liquid IAF, not this selected term."
+          }
+        },
+        "scheme_id": "groww-small-cap-fund-direct-growth",
+        "scheme_ids": [
+          "groww-small-cap-fund-direct-growth"
+        ],
+        "field": null,
+        "value": null,
+        "unit": null,
+        "basis": null,
+        "conditions": {
+          "complete_excerpt": true,
+          "supersession_review": "Current 21 December catalog reviewed; later changes affect BER, personnel, STEP-UP or Liquid IAF, not this selected term."
+        },
+        "topic_tags": [
+          "minimum_lumpsum"
+        ],
+        "text": "Minimum Application Amount/ Number of Units Ongoing: Rs.500 and in multiples of Re. 1 Switch-in amount: Rs.500 and in multiples of Re.1. The minimum subscription limits for new purchases/additional purchases will apply to each Option separately.",
+        "excerpt_id": null
+      }
+    ],
+    "traces": [
+      {
+        "tool": "get_approved_explainer",
+        "attempt_id": "4d5b925e-8bfe-41b8-8b9d-d956736b7d14",
+        "filters": {
+          "canonical_key": "groww-small-cap-fund-direct-growth:minimum_lumpsum",
+          "corpus_version": "corpus-57885a1728ecdcf308bd3e04f7f2f4413bae9217b388bf00ff0505b113bea0f2",
+          "policy_version": "reply-gate-v2"
+        },
+        "evidence_ids": [],
+        "searched_source_ids": [],
+        "gaps": [
+          "no_approved_excerpt"
+        ],
+        "outcome": "miss",
+        "elapsed_ms": 2.4490419891662896
+      },
+      {
+        "tool": "lookup_fund_facts",
+        "attempt_id": "7010b028-d126-4111-b4d6-9eb8695a3ac6",
+        "filters": {
+          "scheme_id": "groww-small-cap-fund-direct-growth",
+          "fields": [
+            "minimum_lumpsum"
+          ],
+          "corpus_version": "corpus-57885a1728ecdcf308bd3e04f7f2f4413bae9217b388bf00ff0505b113bea0f2",
+          "plan": "Direct",
+          "option": "Growth",
+          "effective_date": null
+        },
+        "evidence_ids": [],
+        "searched_source_ids": [
+          "snapshot_3234594093ef7c9f0f6bf6cb",
+          "snapshot_8e5bb196f4f1a3afa3b84547"
+        ],
+        "gaps": [
+          "minimum_lumpsum"
+        ],
+        "outcome": "miss",
+        "elapsed_ms": 8.220291987527162
+      },
+      {
+        "tool": "search_official_passages",
+        "attempt_id": "c236ba85-d2ec-4df2-8547-8320ddaaf3b7",
+        "filters": {
+          "topic": "minimum_lumpsum",
+          "scheme_id": "groww-small-cap-fund-direct-growth",
+          "corpus_version": "corpus-57885a1728ecdcf308bd3e04f7f2f4413bae9217b388bf00ff0505b113bea0f2",
+          "role": "scheme_terms",
+          "limit": 5,
+          "query_hash": "b26d4008aa56c633fdecef82d50673f7539b77629e14e0fc15b43da4d50e56ff"
+        },
+        "evidence_ids": [
+          "pd01-b96f7e1a78b0732414860d23"
+        ],
+        "searched_source_ids": [
+          "snapshot_c2471d2410eb968a07e9f5ba"
+        ],
+        "gaps": [],
+        "outcome": "hit",
+        "elapsed_ms": 8.114416996249929
+      }
+    ],
+    "dependencies": [],
+    "candidate": {
+      "attempt_id": "f3ad49fa-f6f7-4dcf-9a7d-dea0d993ceed",
+      "claims": [
+        {
+          "id": "claim-1",
+          "text": "The 2026-10-30 source lists an ongoing minimum lump-sum application of Rs. 500 for Groww Small Cap Fund Direct Growth, with amounts above that in multiples of Re. 1.",
+          "evidence_ids": [
+            "pd01-b96f7e1a78b0732414860d23"
+          ]
+        },
+        {
+          "id": "claim-2",
+          "text": "The same source lists a switch-in minimum of Rs. 500, with amounts above that in multiples of Re. 1.",
+          "evidence_ids": [
+            "pd01-b96f7e1a78b0732414860d23"
+          ]
+        },
+        {
+          "id": "claim-3",
+          "text": "The minimum subscription limits apply separately to each option for new and additional purchases.",
+          "evidence_ids": [
+            "pd01-b96f7e1a78b0732414860d23"
+          ]
+        }
+      ]
+    },
+    "family": "generated-v1",
+    "verifier": "ai_review",
+    "review": {
+      "attempt_id": "f3ad49fa-f6f7-4dcf-9a7d-dea0d993ceed",
+      "supported_claim_ids": [
+        "claim-1",
+        "claim-2",
+        "claim-3"
+      ],
+      "unsupported_claim_ids": [],
+      "issues": []
+    },
+    "unresolved_scopes": [],
+    "reason": "complete_reviewed_scheme_terms"
+  },
+  "traces": [
+    {
+      "intent": "fund_facts",
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "fields": [
+        "minimum_lumpsum"
+      ],
+      "topic": null,
+      "procedure": null,
+      "reason": "verified_exact_fields"
+    },
+    {
+      "evidence_ids": [
+        "pd01-b96f7e1a78b0732414860d23"
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "4d5b925e-8bfe-41b8-8b9d-d956736b7d14",
+          "filters": {
+            "canonical_key": "groww-small-cap-fund-direct-growth:minimum_lumpsum",
+            "corpus_version": "corpus-57885a1728ecdcf308bd3e04f7f2f4413bae9217b388bf00ff0505b113bea0f2",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 2.4490419891662896
+        },
+        {
+          "tool": "lookup_fund_facts",
+          "attempt_id": "7010b028-d126-4111-b4d6-9eb8695a3ac6",
+          "filters": {
+            "scheme_id": "groww-small-cap-fund-direct-growth",
+            "fields": [
+              "minimum_lumpsum"
+            ],
+            "corpus_version": "corpus-57885a1728ecdcf308bd3e04f7f2f4413bae9217b388bf00ff0505b113bea0f2",
+            "plan": "Direct",
+            "option": "Growth",
+            "effective_date": null
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [
+            "snapshot_3234594093ef7c9f0f6bf6cb",
+            "snapshot_8e5bb196f4f1a3afa3b84547"
+          ],
+          "gaps": [
+            "minimum_lumpsum"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 8.220291987527162
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "c236ba85-d2ec-4df2-8547-8320ddaaf3b7",
+          "filters": {
+            "topic": "minimum_lumpsum",
+            "scheme_id": "groww-small-cap-fund-direct-growth",
+            "corpus_version": "corpus-57885a1728ecdcf308bd3e04f7f2f4413bae9217b388bf00ff0505b113bea0f2",
+            "role": "scheme_terms",
+            "limit": 5,
+            "query_hash": "b26d4008aa56c633fdecef82d50673f7539b77629e14e0fc15b43da4d50e56ff"
+          },
+          "evidence_ids": [
+            "pd01-b96f7e1a78b0732414860d23"
+          ],
+          "searched_source_ids": [
+            "snapshot_c2471d2410eb968a07e9f5ba"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 8.114416996249929
+        }
+      ],
+      "outcome": "supported",
+      "family": "generated-v1",
+      "unresolved_scopes": [],
+      "reason": "complete_reviewed_scheme_terms"
+    }
+  ],
+  "usage": {
+    "calls": 3,
+    "tools": 3,
+    "context": 245,
+    "repairs": 0,
+    "steps": 4,
+    "passages": 1,
+    "active_seconds": 7.500438332994236
+  },
+  "stopped": [],
+  "provider_attempts": [
+    {
+      "stage": "azure_openai:gpt-6.2-sol:generate",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 639
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:review",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 636
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:audit",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 725
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "claims": 3,
+    "seeded_negative_caught": true,
+    "findings": {
+      "attempt_id": "f3ad49fa-f6f7-4dcf-9a7d-dea0d993ceed",
+      "supported_claim_ids": [
+        "claim-1",
+        "claim-2",
+        "claim-3"
+      ],
+      "unsupported_claim_ids": [
+        "seeded_negative"
+      ],
+      "issues": [
+        "unsupported_claim"
+      ]
+    }
+  }
+}

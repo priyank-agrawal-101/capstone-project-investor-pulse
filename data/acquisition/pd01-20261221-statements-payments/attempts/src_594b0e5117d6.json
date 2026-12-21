@@ -1,0 +1,51 @@
+{
+  "source": {
+    "source_id": "src_594b0e5117d6",
+    "url": "https://groww.in/help/mutual-funds/mf-sip/how-do-i-pay-for-my-sip-installment-if-the-autopay-debit-has-failed--40",
+    "checked_at": "2026-12-21T09:35:23.969959+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://groww.in/help/mutual-funds/mf-sip/how-do-i-pay-for-my-sip-installment-if-the-autopay-debit-has-failed--40",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 114838,
+    "sha256": "105adea5630302a3dcce6c9ed8446cfaa7b41cb746135d4db598993ac25d6064",
+    "elapsed_ms": 692,
+    "redirects": [],
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "support",
+    "extractor_version": "p1.acquire.v2",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "pd01-20261221-statements-payments:src_594b0e5117d6",
+    "snapshot_path": "data/acquisition/pd01-20261221-statements-payments/snapshots/105adea5630302a3dcce6c9ed8446cfaa7b41cb746135d4db598993ac25d6064.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "extraction_status": "structural_answer_extracted"
+  },
+  "record": {
+    "source_id": "src_594b0e5117d6",
+    "url": "https://groww.in/help/mutual-funds/mf-sip/how-do-i-pay-for-my-sip-installment-if-the-autopay-debit-has-failed--40",
+    "blocks": [
+      {
+        "text": "If your automatic payment for your SIP investment doesn't go through, it could be because of two common reasons: not enough money in your account or your bank's payment system. To fix it: 1. Go to your dashboard. 2. Locate the pending SIP payment. 3. Click 'Pay' and choose your payment method.",
+        "heading_ancestry": [
+          "How do I pay for my SIP installment if the autopay debit has failed?"
+        ],
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "tables": [],
+        "links": []
+      }
+    ],
+    "reason": null,
+    "title": "How do I pay for my SIP installment if the autopay debit has failed?",
+    "canonical_url": "https://groww.in/help/mutual-funds/mf-sip/how-do-i-pay-for-my-sip-installment-if-the-autopay-debit-has-failed--40",
+    "publisher_date": null,
+    "active": true,
+    "questions": []
+  }
+}

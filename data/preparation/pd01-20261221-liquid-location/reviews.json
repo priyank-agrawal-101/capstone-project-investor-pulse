@@ -1,0 +1,13 @@
+[
+  {
+    "id": "pd01-liquid-location-7c9aec74868d376c3543fa10",
+    "text_sha256": "98ddfe33ff9b6651bd00e8c39333c1d2a9181aa2720bf48fbb0746a67bb96e4b",
+    "source_sha256": "8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f",
+    "role": "scheme_terms",
+    "currency": "dated",
+    "supersession_reviewed": true,
+    "reviewer": "implementation_review",
+    "reason": "Corrected supplementary PDF cross-check pages; exact table text and citation pages 6\u20137 unchanged. Original candidate remains excluded in the admission history.",
+    "supersedes": "pd01-bee834bcb688c1db7e3d213f"
+  }
+]

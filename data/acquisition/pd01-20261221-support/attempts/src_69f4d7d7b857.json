@@ -1,0 +1,50 @@
+{
+  "source": {
+    "source_id": "src_69f4d7d7b857",
+    "url": "https://groww.in/help/payments-&-withdrawals/payments/my-payment-status-is-showing-as-pending-how-long-will-it-take-to-be-approved-2",
+    "checked_at": "2026-12-21T09:31:29.667376+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://groww.in/help/payments-&-withdrawals/payments/my-payment-status-is-showing-as-pending-how-long-will-it-take-to-be-approved-2",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 116357,
+    "sha256": "10cb036cad0de368eb1876f53a934b175a660ca98a827e2d031f53396dbe57ef",
+    "elapsed_ms": 358,
+    "redirects": [],
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "support",
+    "extractor_version": "p1.acquire.v2",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "pd01-20261221-support:src_69f4d7d7b857",
+    "snapshot_path": "data/acquisition/pd01-20261221-support/snapshots/10cb036cad0de368eb1876f53a934b175a660ca98a827e2d031f53396dbe57ef.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "extraction_status": "structural_answer_extracted"
+  },
+  "record": {
+    "source_id": "src_69f4d7d7b857",
+    "url": "https://groww.in/help/payments-&-withdrawals/payments/my-payment-status-is-showing-as-pending-how-long-will-it-take-to-be-approved-2",
+    "blocks": [
+      {
+        "text": "Deposit Methods:\n1. UPI, Net-Banking, or RTGS-IMPS: Deposits made through these methods show up instantly in your Groww Balance for trading.\n2. NEFT Deposits: These can take up to 1 business day to appear in your Groww Balance.\nIn Case of Delays:\n1. If a transaction gets stuck, Groww monitors it and will request a refund from your bank if needed. You can also contact your bank with the Groww transaction reference number to check the status.",
+        "heading_ancestry": [
+          "My deposit payment status is showing as pending. How long will it take to be approved?"
+        ],
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "tables": [],
+        "links": []
+      }
+    ],
+    "reason": null,
+    "title": "My deposit payment status is showing as pending. How long will it take to be approved?",
+    "canonical_url": "https://groww.in/help/payments-&-withdrawals/payments/my-payment-status-is-showing-as-pending-how-long-will-it-take-to-be-approved-2",
+    "publisher_date": null,
+    "active": true
+  }
+}

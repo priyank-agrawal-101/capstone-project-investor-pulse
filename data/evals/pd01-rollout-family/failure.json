@@ -1,0 +1,6 @@
+{
+  "status": "harness_failed",
+  "observed_audits_passed": 11,
+  "qualification_written": false,
+  "reason": "Retirement control used an unsupported reason literal after live audits; fixed to the existing superseded enum. Full claim/artifact receipt was not written and no qualification was inferred."
+}

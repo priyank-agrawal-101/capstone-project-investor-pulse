@@ -1,0 +1,18 @@
+{
+  "schema_version": "p1.preparation.v1",
+  "extractor_version": "pd01-exact-spans-v1",
+  "normalizer_version": "pd01-reviewed-scope-v1",
+  "parent_preparation_sha256": "cfccc0c1f85c86f00b2d0028000bcc225e7cadeb7bc5e1bb93002fd87423b34a",
+  "output_hashes": {
+    "passages.json": "b93e34459dc320e714f42807af67fe2336654a420bf487fdf0ac55331971489b",
+    "sources.json": "63dfac2eee201c27ce3f85a96ea7249b419028590e8d084cb02bad4e68c35d4b",
+    "identities.json": "88e9b8d154c4d0d02f577f98d2b422eee8aea8ae6f47dbf70ccbbdfe78bf5652",
+    "quarantine.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "gaps.json": "9da110ba30602a597c69a9e486ba21ce6ae09804bdefb92d5b8bf5130a50b2b3",
+    "documents.json": "88ce3b5a20185f7a5c62fda1cbf206c422b71ff3aba84788a3ae2dff1bbf32d5",
+    "coverage.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "facts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "conflicts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "scope": "New exact implementation-reviewed spans; original candidate exclusions, dates, source bytes and Day 7 conflict remain preserved."
+}

@@ -1,0 +1,50 @@
+{
+  "source": {
+    "source_id": "src_a2dedc163664",
+    "url": "https://groww.in/help/my-account/ma-kyc/can-a-thumb-impression-be-used-for-online-digital-kyc-at-groww--81",
+    "checked_at": "2026-12-21T09:31:27.851035+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://groww.in/help/my-account/ma-kyc/can-a-thumb-impression-be-used-for-online-digital-kyc-at-groww--81",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 111866,
+    "sha256": "4f32e6957ce839d7a9d1298afc3707ca703d578a2df2169c2bb66357adc7a8e7",
+    "elapsed_ms": 429,
+    "redirects": [],
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "support",
+    "extractor_version": "p1.acquire.v2",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "pd01-20261221-support:src_a2dedc163664",
+    "snapshot_path": "data/acquisition/pd01-20261221-support/snapshots/4f32e6957ce839d7a9d1298afc3707ca703d578a2df2169c2bb66357adc7a8e7.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "extraction_status": "structural_answer_extracted"
+  },
+  "record": {
+    "source_id": "src_a2dedc163664",
+    "url": "https://groww.in/help/my-account/ma-kyc/can-a-thumb-impression-be-used-for-online-digital-kyc-at-groww--81",
+    "blocks": [
+      {
+        "text": "Yes, Groww accepts a thumb impression. For any online KYC process, documents with a wet/cropped signature or eSign, including thumb impressions, can be accepted.",
+        "heading_ancestry": [
+          "Can a thumb impression be used for online/digital KYC at Groww?"
+        ],
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "tables": [],
+        "links": []
+      }
+    ],
+    "reason": null,
+    "title": "Can a thumb impression be used for online/digital KYC at Groww?",
+    "canonical_url": "https://groww.in/help/my-account/ma-kyc/can-a-thumb-impression-be-used-for-online-digital-kyc-at-groww--81",
+    "publisher_date": null,
+    "active": true
+  }
+}

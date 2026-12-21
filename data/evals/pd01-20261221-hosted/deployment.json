@@ -1,0 +1,41 @@
+{
+  "candidate_id": "238a714ccf21ae5c11125d75d0c755be733e24c0e474e4bf0175ee26b8f41cdc",
+  "base_revision": "6b315383fafc6d1e6d8fde8f0feb0f2c34322889",
+  "pd01_overlays": [
+    "backend/src/investorpulse/corpus_versions.py",
+    "backend/src/investorpulse/evidence.py",
+    "backend/src/investorpulse/privacy.py",
+    "backend/src/investorpulse/questions.py",
+    "backend/src/investorpulse/rag.py",
+    "backend/src/investorpulse/retrieval_terms.py",
+    "backend/Dockerfile",
+    "deploy/assets.json",
+    ".dockerignore"
+  ],
+  "railway": {
+    "origin": "https://capstone-project-investor-pulse-production.up.railway.app",
+    "deployments": [
+      {
+        "id": "adf23812-64e5-4985-b5cf-97727c758039",
+        "status": "SUCCESS"
+      },
+      {
+        "id": "c3b27b57-4a62-45ce-8da5-d126cf598765",
+        "status": "REMOVED"
+      },
+      {
+        "id": "5a5e7c19-4236-47a8-9813-7d020fe3929c",
+        "status": "REMOVED"
+      }
+    ]
+  },
+  "vercel": {
+    "origin": "https://capstone-investment-pulse.vercel.app",
+    "deployment_id": "dpl_8Zs6qi5RvV7Nj5tEAT8NZ6uwh4VJ",
+    "status": "READY"
+  },
+  "deployment_mode": "Explicit reviewed-context CLI rollout; Git synchronization was not performed. Unrelated workspace features excluded.",
+  "backup": "Coordinated integrity-checked SQLite snapshot retained privately on Railway and downloaded to ignored local backup storage.",
+  "qualification_sources": 10,
+  "external_effects": 0
+}

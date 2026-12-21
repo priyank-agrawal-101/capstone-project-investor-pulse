@@ -1,0 +1,50 @@
+{
+  "source": {
+    "source_id": "src_b910d488949c",
+    "url": "https://groww.in/help/payments-&-withdrawals/payments/how-long-does-it-take-for-an-instant-withdrawal--39",
+    "checked_at": "2026-12-21T09:31:28.650271+00:00",
+    "status": "fetched",
+    "http_status": 200,
+    "resolved_url": "https://groww.in/help/payments-&-withdrawals/payments/how-long-does-it-take-for-an-instant-withdrawal--39",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "bytes": 112609,
+    "sha256": "1fd11d13ac40cd2d1d1d1f7d1d12e5dcec1c4eb4691f70bf1fe10cc0367193e5",
+    "elapsed_ms": 301,
+    "redirects": [],
+    "kind": "help_article",
+    "authority": "Groww official platform",
+    "role": "support",
+    "extractor_version": "p1.acquire.v2",
+    "admission": "pending",
+    "scope_review": "pending",
+    "attempt_id": "pd01-20261221-support:src_b910d488949c",
+    "snapshot_path": "data/acquisition/pd01-20261221-support/snapshots/1fd11d13ac40cd2d1d1d1f7d1d12e5dcec1c4eb4691f70bf1fe10cc0367193e5.bin",
+    "snapshot_state": "immutable_unreviewed_official_candidate",
+    "extraction_status": "structural_answer_extracted"
+  },
+  "record": {
+    "source_id": "src_b910d488949c",
+    "url": "https://groww.in/help/payments-&-withdrawals/payments/how-long-does-it-take-for-an-instant-withdrawal--39",
+    "blocks": [
+      {
+        "text": "Instant withdrawals are usually sent to your account within 5 minutes. However, the exact time can vary depending on your bank.",
+        "heading_ancestry": [
+          "How long does it take for an instant withdrawal?"
+        ],
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "tables": [],
+        "links": []
+      }
+    ],
+    "reason": null,
+    "title": "How long does it take for an instant withdrawal?",
+    "canonical_url": "https://groww.in/help/payments-&-withdrawals/payments/how-long-does-it-take-for-an-instant-withdrawal--39",
+    "publisher_date": null,
+    "active": true
+  }
+}

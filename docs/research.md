@@ -175,3 +175,15 @@ backend/.venv/bin/python scripts/admit_p1_corpus.py --output-name p13-next --sto
 ```
 
 This command performs exact-content implementation review and local activation, using the pinned 30-scheme AMFI NAV/BER/TER proofs and one complete UPI AutoPay procedure. It excludes every other candidate from its subset, requires the expected 90 facts and one procedure, and records coverage gaps. It preserves previously admitted legacy entries and prior corpus builds. A separate temporary store exercises labelled deterministic acceptance questions; the application store receives no acceptance questions or feedback. Use a new output name; the command performs no generation, acquisition, Google effect or deployment.
+
+
+## PD01 — exact source coverage and scope boundaries
+
+[The verified local admission](../data/admission/pd01-20261221-verified/README.md) extends the existing corpus with 31 exact passages: 15 general support spans and 16 AMC term/facility spans. Earlier decisions, source snapshots and dependency-withdrawal history remain preserved. [Full field dispositions](../data/admission/pd01-20261221-verified/scheme-field-dispositions.json) cover the 30-scheme roster; unresolved values and unavailable modes are never rendered as zero.
+
+- KYC, mandate charges, SIP fee/change/cancellation, folio-linked redemption, safe logout troubleshooting and CAS guidance retain complete qualifications. The UPI AutoPay failure exemption is distinct from generic bank mandate penalties. Undated Help answers use capture dates and make no account-specific promises.
+- Exact KIM minimums retain multiples, switch-in and per-option conditions; exit-load spans retain within/after wording. AMC document assets on `assets-netstorage.growwmf.in` require provenance from the official download catalog as well as hash/date/content review. HDFC AMC access failures remain preserved; platform values cannot establish missing AMC terms.
+- Groww Liquid SID pages 6–7 support only the first six holding days and the applicable-NAV date basis. Its Day 7 zero conflicts with later prose on pages 34–35 and remains excluded. The separate 3 December amendment suspends IAF until further notice while retaining standard redemption. A supplementary page-reference correction used a new candidate and excluded its prior revision.
+- Trading-balance instant withdrawal, trading deposits and stocks/F&O P&L are not promoted into MF answers. Unspecified instant withdrawal requires product clarification. CAS guidance is separate from the still-unverified MF tax-report download location.
+
+Replay local admission with a new output name: `backend/.venv/bin/python scripts/admit_pd01.py --output-name pd01-next`. [Evaluation](evaluation.md#pd01-source-coverage-and-broader-answer-validation) owns actual scores and remaining gaps; [the used-source manifest](source-manifest/README.md#pd01-verified-local-used-sources) owns qualified URL use.

@@ -1,0 +1,34 @@
+[
+  {
+    "source_id": "src_60412ce58d83",
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+    "resolved_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+    "canonical_url": null,
+    "authority": "Groww AMC",
+    "kind": "scheme_document",
+    "content_type": "application/pdf",
+    "checked_at": "2026-12-20T16:01:32.549006+00:00",
+    "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f.pdf",
+    "sha256": "8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "redirects": [],
+    "last_modified": "Wed, 02 Dec 2026 07:50:48 GMT",
+    "attempt_id": "p1-20261220-pdf-validation:src_60412ce58d83",
+    "snapshot_id": "snapshot_4feae6fd1a9d02fd7097b8ec",
+    "admission": "pending",
+    "extractor_version": "p1.extract.v1",
+    "normalizer_version": "p1.normalize.v1",
+    "date_basis": "source dates remain independent of fetch/catalog modification times",
+    "citation_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+    "document_dates": {
+      "document_date": "2026-10-30",
+      "document_date_candidates": [
+        "2026-10-30"
+      ],
+      "effective_dates": [],
+      "historical_effective_date_mentions": [
+        "2021-09-24"
+      ]
+    }
+  }
+]

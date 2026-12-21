@@ -27,6 +27,7 @@
 !data/preparation/p4-20261221-exit-load-definition/
 !data/preparation/pd01-20261221-liquid-location/
 !data/preparation/pd01-20261221-reviewed/
+!data/preparation/pd02-20261221-groww-terms-final/
 !data/acquisition/p1-20261220-amfi-downloads/snapshots/
 !data/acquisition/p1-20261220-amfi-investor/snapshots/
 !data/acquisition/p1-20261220-amfi-scheme-catalog/snapshots/
@@ -238,6 +239,16 @@
 !data/preparation/pd01-20261221-reviewed/quarantine.json
 !data/preparation/pd01-20261221-reviewed/receipt.json
 !data/preparation/pd01-20261221-reviewed/sources.json
+!data/preparation/pd02-20261221-groww-terms-final/conflicts.json
+!data/preparation/pd02-20261221-groww-terms-final/coverage.json
+!data/preparation/pd02-20261221-groww-terms-final/documents.json
+!data/preparation/pd02-20261221-groww-terms-final/facts.json
+!data/preparation/pd02-20261221-groww-terms-final/gaps.json
+!data/preparation/pd02-20261221-groww-terms-final/identities.json
+!data/preparation/pd02-20261221-groww-terms-final/passages.json
+!data/preparation/pd02-20261221-groww-terms-final/quarantine.json
+!data/preparation/pd02-20261221-groww-terms-final/receipt.json
+!data/preparation/pd02-20261221-groww-terms-final/sources.json
 !data/research/fund-expenses.json
 !data/research/funds.json
 !data/research/help-articles-final.json

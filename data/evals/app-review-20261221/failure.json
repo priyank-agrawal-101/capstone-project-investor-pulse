@@ -1,0 +1,5 @@
+{
+  "status": "harness_failed",
+  "exception_type": "AttributeError",
+  "cause": "Initial review used app.state.review_staging instead of app.state.staging; no product change"
+}

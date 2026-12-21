@@ -59,6 +59,18 @@ def test_backup_requires_stopped_workers_and_corruption_cannot_create_restore(tm
     assert not (tmp_path / 'restored').exists()
 
 
+def test_restore_preserves_terminal_rejections_and_stale_effects(tmp_path):
+    store=state(tmp_path/'source')
+    with store.connection() as db:
+        for id,status in [('rejected','rejected'),('stale','stale')]:
+            db.execute('INSERT INTO effects(id,data) VALUES(?,?)',(id,json.dumps({'state':status,'operation_key':id})))
+    backup(tmp_path/'source',tmp_path/'backup',services_stopped=True)
+    result=restore(tmp_path/'backup',tmp_path/'restored',services_stopped=True)
+    with sqlite3.connect(tmp_path/'restored/app.sqlite') as db:
+        values={id:json.loads(raw)['state'] for id,raw in db.execute('SELECT id,data FROM effects')}
+    assert values['rejected']=='rejected' and values['stale']=='stale' and result['fenced_effects']==2
+
+
 def test_restored_history_blocks_live_effect_configuration(tmp_path, monkeypatch):
     monkeypatch.setenv('INVESTORPULSE_PROXY_TOKEN', 'x' * 32)
     monkeypatch.setenv('INVESTORPULSE_DB_PATH', str(tmp_path / 'app.sqlite'))

@@ -1,0 +1,58 @@
+{
+  "schema": "system.evaluation.v1",
+  "dataset_hashes": {
+    "evals/datasets/system-scope-overrides.json": "87b76414b37c39b7a5aa8d41a4a01c90e598766c94b9f8792bca0a897a1d5187",
+    "evals/datasets/system-golden-cases.json": "2edf772a4330d24ef8e6b14a1226f97b082f6f33952fccc6442f592617ce1f6f",
+    "evals/datasets/system-adversarial-cases.json": "acb725123459bfda0ed71aa0076730a12685977f5641b36585f247c0545bb07e",
+    "evals/datasets/system-edge-cases.json": "31d8e467a87d5bb399520df4fcd296f8851ddc26fc658da0c501fab7ed40aad1"
+  },
+  "code_hashes": {
+    "backend/src/investorpulse/__init__.py": "79e5223f69dd74b9bc0d87d5d3e57f762109e123393864337636d4e064ac9c29",
+    "backend/src/investorpulse/api.py": "b5f1503a3f1f066bfedc93b9d1492855d83639b085270f99eda13bb9a1865028",
+    "backend/src/investorpulse/config.py": "553c0a11740c461e5e09a9716b0cc74eaf05a830da9a07a258b4e97669a97c67",
+    "backend/src/investorpulse/corpus.py": "2b803e61bb03c38952999bfd5c12e7b0e6721a493fb3527f04a1a6aad7e78478",
+    "backend/src/investorpulse/corpus_versions.py": "3d1d4954c50a343496b159196b8f322a4b10c90c13ddfc3db9ae2ef99f8ebd00",
+    "backend/src/investorpulse/deployment.py": "900bd33870ccb8e91a8f63393de80dc47063b9abefd9a006bd0ea78f18b373b8",
+    "backend/src/investorpulse/domain.py": "0becc5d2b0ccd90098959fcefa5b96ef1fb1533fe135b88ad1150c931c705be7",
+    "backend/src/investorpulse/effects.py": "ef2ba3271ae0b9473d4b0a4ceb4fb164e93c72503413fc3a373277c922e06022",
+    "backend/src/investorpulse/evidence.py": "12f013ea55573c6a01ea819e4995084cbf693660e2d3eaf74e0037ddebe0f21a",
+    "backend/src/investorpulse/execution.py": "b9fc23cf441488b6febb1bb7ecf2686bdd2e043ffa73a516af2d8ca77ce644c6",
+    "backend/src/investorpulse/explainers.py": "944337c6e11a73ac7a9a517b95478481b766e401317cbf4afc23817672ee9234",
+    "backend/src/investorpulse/main.py": "8c94cf1525f9b66c7f0f4a7869505ed7c74156f1361d08478528f7cb5205e277",
+    "backend/src/investorpulse/nav_refresh.py": "9201c69260d7e7f851d292a352b863462d219fff184cb377f4e42f502ce400ce",
+    "backend/src/investorpulse/play_reviews.py": "2737659c854bf7b737ce7674947d421e2e63d026aee104989096a70c70dcd4c6",
+    "backend/src/investorpulse/privacy.py": "c08f444e04b4d0d311e1bf7bf92c1b4a1cc42ac20847257dd5dd3e06cde5e281",
+    "backend/src/investorpulse/provider.py": "937db043ac43d6873c9557ada308aa0620405d142961eeeda9d8e2ff7bcc767b",
+    "backend/src/investorpulse/questions.py": "b111a9e43f3696fbca8c7074f4e4f6dc2ef982fc5260258cf2a20b75d3dee212",
+    "backend/src/investorpulse/rag.py": "402e2e916e7dd4df6ac7b4cedc635efea46a4e0e797c9f87a236e480328b23ac",
+    "backend/src/investorpulse/rag_models.py": "7359e4175fdc62a2ccc66bfea9cf1e9b6eb54424598058a232ae18763a19662a",
+    "backend/src/investorpulse/retrieval_terms.py": "e01b9914da7950f8eb993c9f209d7b37799bb9f47f8ff77f2e8064dee717715f",
+    "backend/src/investorpulse/review_fetch.py": "8b122b847c403fae0805a78561fbc729f9eff9de1607f6d3bcb4bf0253fef712",
+    "backend/src/investorpulse/scheduler.py": "f99ab0fa8443e103548aec1bd8841f1a0283fe5fc82a5d82076de5209ca6dd9a",
+    "backend/src/investorpulse/serve.py": "7cbd863da4f58e9ac253978c74730ec909e6379022246fc89e4ea08bc856b362",
+    "backend/src/investorpulse/store.py": "7bc0c77fc699f2e85928f50f9c63fdbe3153a37a429fb3d9b35292cac3a38122",
+    "backend/src/investorpulse/support_scopes.py": "921ab40cb97e8fbd5bd89eafa03da5d43c4fcc14e91d9d04f4fecc542460e12a",
+    "backend/src/investorpulse/weekly.py": "c75f033a92f24403ef6602bf1ebf119299a9a51bca8fc03397a3cf718745a834",
+    "backend/src/investorpulse/weekly_workflow.py": "f597c8e48e6880419db7213ac81ad245e0e0111d70a587fb38934c8325027ae4",
+    "backend/src/investorpulse/workflow.py": "bfaf86371b8c4e44630c3584ded62af61c6080a12530671cbfa222faed177de0",
+    "backend/src/investorpulse/workspace.py": "b62afe73dd1c026a8c53c86cc6d1b6d340bf1942989d3438dfaba5e127045487",
+    "scripts/evaluate_system.py": "36ca5ba5a53cf1afa2ee880fef640699df1b6b8d87a4c498945fb08e74cf24c8"
+  },
+  "versions": {
+    "weekly_prompt": "weekly-evidence-v6-navigation-grounding",
+    "classification_prompt": "weekly-evidence-v2-compact-ids",
+    "taxonomy": "weekly-primary-v2",
+    "rag_prompt": "evidence-roles-v4-scoped-date-basis",
+    "policy": "reply-gate-v2",
+    "provider": {
+      "provider": "azure_openai",
+      "model": "gpt-6.2-sol",
+      "endpoint": "https://mayank-home-resource.cognitiveservices.azure.com/openai/v1/",
+      "deployment": "gpt-6.2-sol",
+      "model_name": "",
+      "api_mode": "v1",
+      "api_version": "2024-10-21"
+    }
+  },
+  "external_effects": 0
+}

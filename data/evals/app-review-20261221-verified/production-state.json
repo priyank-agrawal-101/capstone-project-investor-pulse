@@ -1,0 +1,14 @@
+{
+  "health": {
+    "status": 200,
+    "data": {
+      "status": "ok",
+      "model_drafting": true,
+      "mcp_live": false,
+      "candidate_id": "238a714ccf21ae5c11125d75d0c755be733e24c0e474e4bf0175ee26b8f41cdc"
+    }
+  },
+  "scheduler": {
+    "status": 404
+  }
+}

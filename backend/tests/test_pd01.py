@@ -11,7 +11,7 @@ from admit_p1_corpus import reviewed_subset
 from admit_pd01 import admit
 from evaluate_p2 import run_question
 from investorpulse.corpus import Corpus
-from investorpulse.domain import Ask, CorpusActivation, DomainError, EvidenceRetirement, Source
+from investorpulse.domain import Ask, CandidateDecision, CorpusActivation, DomainError, EvidenceRetirement, Source
 from investorpulse.privacy import validate_evidence_reply
 from investorpulse.provider import ModelGateway, ProviderConfig
 from investorpulse.questions import Questions
@@ -77,6 +77,14 @@ def test_rupee_abbreviations_keep_real_sentence_cap_and_numeric_grounding():
         validate_evidence_reply(text+' Third sentence. Fourth sentence.',[source])
 
 
+def test_holding_period_unit_case_is_equivalent_but_duration_is_not():
+    source=Source(id='labelled-day-unit',url='https://groww.in/help/labelled-day-unit',date='2026-12-21',checked_at='2026-12-21',
+                  text='Exit: 1% within 7 Days from allotment; Nil after 7 Days.')
+    assert validate_evidence_reply('Exit is 1% within 7 days from allotment; Nil after 7 days.',[source])
+    with pytest.raises(DomainError,match='GROUNDING_BLOCKED'):
+        validate_evidence_reply('Exit is 1% within 7 months from allotment.',[source])
+
+
 def test_bank_caveat_and_upi_failure_exception_use_distinct_applicable_sources(pd01):
     _,questions,_=pd01
     general,_=run_question(questions,'Does Groww charge for setting up or maintenance of mandates?')
@@ -136,3 +144,56 @@ def test_previous_index_versions_keep_their_original_query_tokenizer(pd01):
     tools=EvidenceTools(corpus,Budget(corpus.store,q.id,Limits()))
     result=tools.search_official_passages(PassageRequest(topic='SIP/AutoPay',query='charges',corpus_version=identity,limit=2))
     assert result.evidence
+
+
+@pytest.fixture
+def pd02_terms(pd01):
+    corpus, questions, workflow = pd01
+    directory = ROOT/'data/preparation/pd02-20261221-groww-terms-final'
+    corpus.versions.import_prepared(directory, ROOT)
+    for review in json.loads((directory/'reviews.json').read_text()):
+        preview = corpus.versions.preview(review['id'])
+        corpus.versions.decide(review['id'], CandidateDecision(candidate_hash=preview['candidate_hash'],decision='approve',
+            role='scheme_terms',currency='dated',supersession_reviewed=True,reviewed=True,reviewer='implementation_review'))
+    build=corpus.versions.build();corpus.versions.activate(build['id'],CorpusActivation(build_hash=build['build_hash'],expected_active=corpus.versions.active_id()))
+    return corpus, questions, workflow
+
+
+@pytest.mark.parametrize('scheme', [i['scheme_id'] for i in json.loads((ROOT/'data/preparation/pd02-20261221-groww-terms/identities.json').read_text())])
+def test_reviewed_groww_purchase_columns_answer_each_verified_scheme(pd02_terms, scheme):
+    corpus,questions,_=pd02_terms
+    title=corpus.versions.bundle()['identities'][scheme]['name']
+    q,_=run_question(questions,'What is the minimum lump sum for '+title+'?')
+    assert q.reply and '500' in q.reply.text and q.reply.source.date_basis=='document'
+
+
+@pytest.mark.parametrize('frequency', ['daily','weekly','monthly','quarterly'])
+def test_sip_frequency_routing_keeps_amounts_multiples_and_instalments(pd02_terms, frequency):
+    _,questions,_=pd02_terms
+    q,_=run_question(questions,'What is the minimum '+frequency+' SIP for Groww ELSS Tax Saver Direct Growth?')
+    assert q.reply and 'Rs.500' in q.reply.text and '180, 24, 12 and 4' in q.reply.text
+
+
+@pytest.mark.parametrize('question', ['What is the minimum lump sum for Groww Overnight Regular Growth?',
+    'What is the minimum lump sum for Groww Overnight in 2030?', 'Is there a 3 month lock in for Groww ELSS Tax Saver?',
+    'Calculate the investment amount for Groww Small Cap.', 'What is the minimum SIP for HDFC Small Cap?',
+    'What is the minimum application for an additional purchase of Groww Multicap?',
+    'What is the minimum application for a switch into Groww Overnight?'])
+def test_new_term_coverage_keeps_wrong_plan_date_period_and_excluded_evidence_withheld(pd02_terms, question):
+    _,questions,_=pd02_terms
+    q,_=run_question(questions,question)
+    assert q.reply is None
+
+
+def test_new_primary_exit_loads_keep_boundary_and_lock_in_conditions(pd02_terms):
+    _,questions,_=pd02_terms
+    large,_=run_question(questions,'What is the exit load for Groww Large Cap?')
+    elss,_=run_question(questions,'What is the exit load for Groww ELSS Tax Saver?')
+    assert large.reply and '7 Days' in large.reply.text and '1%' in large.reply.text
+    assert elss.reply and 'Nil' in elss.reply.text and '3 years' in elss.reply.text
+
+
+def test_application_amount_uses_the_verified_quantity_field_without_assuming_another_purchase_mode(pd02_terms):
+    _,questions,_=pd02_terms
+    q,_=run_question(questions,'What is the minimum application amount for Groww Nifty 50 Index Fund Direct Growth?')
+    assert q.reply and '500' in q.reply.text and q.reply.source.date_basis=='document'

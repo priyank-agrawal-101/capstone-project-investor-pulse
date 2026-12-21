@@ -1,0 +1,37 @@
+{
+  "backend": {
+    "passed": 206,
+    "failed": 0
+  },
+  "research": {
+    "passed": 38,
+    "failed": 0,
+    "runner": "root Python3.9 unittest"
+  },
+  "frontend": {
+    "typecheck": "passed",
+    "production_build": "passed",
+    "production_browser": {
+      "passed": 35,
+      "skipped": 1,
+      "failed": 0
+    },
+    "initial_dev_browser": {
+      "passed": 33,
+      "skipped": 1,
+      "failed": 2,
+      "reason": "Strict-mode duplicate reads consume one-shot fixture responses; both pass on production build"
+    }
+  },
+  "initial_environment_attempts": [
+    "Root venv has no pytest; research tests use unittest",
+    "Backend venv lacks research-only bs4; corrected to root research environment"
+  ],
+  "dependencies": {
+    "google_play_scraper_in_backend_lock": false
+  },
+  "full_release_acceptance": "incomplete",
+  "production_mutations": 0,
+  "google_effects": 0,
+  "scheduler_implemented_not_fixed": true
+}

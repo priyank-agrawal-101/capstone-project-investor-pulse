@@ -1,0 +1,81 @@
+{
+  "status": "passed",
+  "mode": "Actual isolated Railway service/volume; immutable production backup restored into unused paths, never over production history",
+  "backup_archive_sha256": "09dc77c6b8f88db3659cca1b8d0f457291a2fbdd6622ad58516d169e9b1f080e",
+  "restore": {
+    "epoch": "53697346-f259-4c01-88fa-31727118944a",
+    "fenced_effects": 0,
+    "effects_blocked": true,
+    "instruction": "Reconcile the separate MCP history and all post-backup effects before removing this marker."
+  },
+  "state": {
+    "counts": {
+      "questions": 76,
+      "reviews": 830,
+      "pulses": 3,
+      "approved_explainers": 2,
+      "effects": 3
+    },
+    "effects": [
+      "rejected",
+      "confirmed",
+      "confirmed"
+    ],
+    "schema": 5,
+    "active": "corpus-83dca9858ebe4d0a9c4b390ae418f1c7da103fe82a7a24028f9b24b1b51045f9"
+  },
+  "image_sequence": [
+    {
+      "candidate_id": "48f2edcc341991af2eddf9f34be72f29ad72e357866d7a82b9c8b21d29487bb9",
+      "saved_reply_preserved": true,
+      "effects_blocked": true
+    },
+    {
+      "candidate_id": "0d17c8fe6f6572fa4e1ffe89c933350cd3e530350ab133f851111d3653ea21fc",
+      "saved_reply_preserved": true,
+      "effects_blocked": true
+    },
+    {
+      "candidate_id": "48f2edcc341991af2eddf9f34be72f29ad72e357866d7a82b9c8b21d29487bb9",
+      "saved_reply_preserved": true,
+      "effects_blocked": true
+    }
+  ],
+  "deployments": [
+    {
+      "id": "3f6a9d4b-295a-4c5e-81a3-87d8255cde88",
+      "status": "SUCCESS",
+      "image_digest": "sha256:fc896cbea156efda15160b1c835b1d76b183573dd2b9e69c63c6710fb0f80873"
+    },
+    {
+      "id": "09661689-90b3-4310-a0de-0c0d42f79f3d",
+      "status": "REMOVED",
+      "image_digest": "sha256:8e1c4f232e7c11b66190047970a8efffddb941a7888f1d4e45b680bf9b174160"
+    },
+    {
+      "id": "a8c0b00b-790b-4eca-b2fe-fa8849a56555",
+      "status": "REMOVED",
+      "image_digest": "sha256:fc896cbea156efda15160b1c835b1d76b183573dd2b9e69c63c6710fb0f80873"
+    }
+  ],
+  "rollback_code": "0337fa0 plus five recorded source/schema compatibility patches",
+  "compatibility": {
+    "base_revision": "0337fa00db6de3a322a114cf8310b58f000c8b1b",
+    "patches": {
+      "backend/src/investorpulse/domain.py": "94728918bbdf5ad3e15753bb0b8814dc64b1efcaaacfdb83bba57fac2fa600ad",
+      "backend/src/investorpulse/corpus_versions.py": "6fa7fb5fa615e0abfe0ed25d848c81df6bcb93e8ebb6d46b2a3e4aaabe5a81e7",
+      "backend/src/investorpulse/privacy.py": "1ddaa4067cb16972c673d6b4defa0d5d2b771f41c55a7c1e4520f12b63af41ee",
+      "frontend/src/contracts/api.d.ts": "f6e4127d3dc1a763379202b7624cc36a182c66d8210d2a9810d62bd809280777",
+      "frontend/src/components/ui.tsx": "6c2cd69e89fdbd33de90abe2f9a51e47cebe08b8f202404eb9363a9f738f505b"
+    },
+    "scope": "Read compatible source dates/import receipts/schedule; source-unit case parity; model/effect/scheduler writes disabled for qualification"
+  },
+  "terminal_effects_preserved": [
+    "rejected",
+    "confirmed",
+    "confirmed"
+  ],
+  "new_model_calls": 0,
+  "new_external_effects": 0,
+  "production_overwritten": false
+}

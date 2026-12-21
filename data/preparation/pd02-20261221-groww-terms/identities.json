@@ -1,0 +1,345 @@
+[
+  {
+    "scheme_id": "groww-small-cap-fund-direct-growth",
+    "amc": "Groww",
+    "scheme_code": "154063",
+    "isin": "INF666M01NJ8",
+    "plan": "Direct",
+    "option": "Growth",
+    "name": "Groww Small Cap Fund Direct Growth",
+    "aliases": [
+      "Groww Small Cap Fund Direct Growth"
+    ],
+    "urls": [
+      "https://groww.in/mutual-funds/groww-small-cap-fund-direct-growth",
+      "https://growwmf.in/mutual-funds/groww-small-cap-fund-direct-growth",
+      "https://www.growwmf.in/mutual-funds/groww-small-cap-fund-direct-growth"
+    ],
+    "proof_source_ids": [
+      "src_44afc59c7ba8",
+      "src_47280f3c127f"
+    ],
+    "verification": "unique_code_isin_plan",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-multicap-fund-direct-growth",
+    "amc": "Groww",
+    "scheme_code": "153034",
+    "isin": "INF666M01JD9",
+    "plan": "Direct",
+    "option": "Growth",
+    "name": "Groww Multicap Fund Direct Growth",
+    "aliases": [
+      "Groww Multicap Fund Direct Growth"
+    ],
+    "urls": [
+      "https://groww.in/mutual-funds/groww-multicap-fund-direct-growth",
+      "https://growwmf.in/mutual-funds/groww-multicap-fund-direct-growth",
+      "https://www.growwmf.in/mutual-funds/groww-multicap-fund-direct-growth"
+    ],
+    "proof_source_ids": [
+      "src_234b4a07f4a6",
+      "src_10a343e9614b"
+    ],
+    "verification": "unique_code_isin_plan",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-large-cap-fund-direct-growth",
+    "amc": "Groww",
+    "scheme_code": "119133",
+    "isin": "INF666M01600",
+    "plan": "Direct",
+    "option": "Growth",
+    "name": "Groww Large Cap Fund Direct Growth",
+    "aliases": [
+      "Groww Large Cap Fund Direct Growth"
+    ],
+    "urls": [
+      "https://groww.in/mutual-funds/groww-large-cap-fund-direct-growth",
+      "https://growwmf.in/mutual-funds/groww-large-cap-fund-direct-growth",
+      "https://www.growwmf.in/mutual-funds/groww-large-cap-fund-direct-growth"
+    ],
+    "proof_source_ids": [
+      "src_291164cabebd",
+      "src_9802352ea293"
+    ],
+    "verification": "unique_code_isin_plan",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+    "amc": "Groww",
+    "scheme_code": "141808",
+    "isin": "INF666M01DK7",
+    "plan": "Direct",
+    "option": "Growth",
+    "name": "Groww ELSS Tax Saver Fund Direct Growth",
+    "aliases": [
+      "Groww ELSS Tax Saver Fund Direct Growth"
+    ],
+    "urls": [
+      "https://groww.in/mutual-funds/groww-elss-tax-saver-fund-direct-growth",
+      "https://growwmf.in/mutual-funds/groww-elss-tax-saver-fund-direct-growth",
+      "https://www.growwmf.in/mutual-funds/groww-elss-tax-saver-fund-direct-growth"
+    ],
+    "proof_source_ids": [
+      "src_9d663fa95f68",
+      "src_bf7edbe50933"
+    ],
+    "verification": "unique_code_isin_plan",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+    "amc": "Groww",
+    "scheme_code": "145599",
+    "isin": "INF666M01FA3",
+    "plan": "Direct",
+    "option": "Growth",
+    "name": "Groww Aggressive Hybrid Fund Direct Growth",
+    "aliases": [
+      "Groww Aggressive Hybrid Fund Direct Growth"
+    ],
+    "urls": [
+      "https://groww.in/mutual-funds/groww-aggressive-hybrid-fund-direct-growth",
+      "https://growwmf.in/mutual-funds/groww-aggressive-hybrid-fund-direct-growth",
+      "https://www.growwmf.in/mutual-funds/groww-aggressive-hybrid-fund-direct-growth"
+    ],
+    "proof_source_ids": [
+      "src_d4b8591b9afa",
+      "src_6408d10de8e8"
+    ],
+    "verification": "unique_code_isin_plan",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-arbitrage-fund-direct-growth",
+    "amc": "Groww",
+    "scheme_code": "154320",
+    "isin": "INF666M01ON8",
+    "plan": "Direct",
+    "option": "Growth",
+    "name": "Groww Arbitrage Fund Direct Growth",
+    "aliases": [
+      "Groww Arbitrage Fund Direct Growth"
+    ],
+    "urls": [
+      "https://groww.in/mutual-funds/groww-arbitrage-fund-direct-growth"
+    ],
+    "proof_source_ids": [
+      "src_2e181cbedf2b"
+    ],
+    "verification": "unique_code_isin_plan",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-liquid-fund-direct-growth",
+    "amc": "Groww",
+    "scheme_code": "119135",
+    "isin": "INF666M01451",
+    "plan": "Direct",
+    "option": "Growth",
+    "name": "Groww Liquid Fund Direct Growth",
+    "aliases": [
+      "Groww Liquid Fund Direct Growth"
+    ],
+    "urls": [
+      "https://groww.in/mutual-funds/groww-liquid-fund-direct-growth",
+      "https://growwmf.in/mutual-funds/groww-liquid-fund-direct-growth",
+      "https://www.growwmf.in/mutual-funds/groww-liquid-fund-direct-growth"
+    ],
+    "proof_source_ids": [
+      "src_a6f3f0f9591d",
+      "src_f50b8886b014"
+    ],
+    "verification": "unique_code_isin_plan",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-overnight-fund-direct-growth",
+    "amc": "Groww",
+    "scheme_code": "147450",
+    "isin": "INF666M01GL8",
+    "plan": "Direct",
+    "option": "Growth",
+    "name": "Groww Overnight Fund Direct Growth",
+    "aliases": [
+      "Groww Overnight Fund Direct Growth"
+    ],
+    "urls": [
+      "https://groww.in/mutual-funds/groww-overnight-fund-direct-growth",
+      "https://growwmf.in/mutual-funds/groww-overnight-fund-direct-growth",
+      "https://www.growwmf.in/mutual-funds/groww-overnight-fund-direct-growth"
+    ],
+    "proof_source_ids": [
+      "src_ae2f7980fe6b",
+      "src_a92b1c71d247"
+    ],
+    "verification": "unique_code_isin_plan",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-short-term-fund-direct-growth",
+    "amc": "Groww",
+    "scheme_code": "123704",
+    "isin": "INF666M01AC0",
+    "plan": "Direct",
+    "option": "Growth",
+    "name": "Groww Short Term Fund Direct Growth",
+    "aliases": [
+      "Groww Short Term Fund Direct Growth"
+    ],
+    "urls": [
+      "https://groww.in/mutual-funds/groww-short-duration-fund-direct-growth",
+      "https://groww.in/mutual-funds/groww-short-term-fund-direct-growth",
+      "https://growwmf.in/mutual-funds/groww-short-term-fund-direct-growth",
+      "https://www.growwmf.in/mutual-funds/groww-short-term-fund-direct-growth"
+    ],
+    "proof_source_ids": [
+      "src_975ccd484571",
+      "src_b36e0ae91b43"
+    ],
+    "verification": "unique_code_isin_plan",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-dynamic-term-fund-direct-growth",
+    "amc": "Groww",
+    "scheme_code": "145589",
+    "isin": "INF666M01EK5",
+    "plan": "Direct",
+    "option": "Growth",
+    "name": "Groww Dynamic Term Fund Direct Growth",
+    "aliases": [
+      "Groww Dynamic Term Fund Direct Growth"
+    ],
+    "urls": [
+      "https://groww.in/mutual-funds/groww-dynamic-bond-fund-direct-growth",
+      "https://groww.in/mutual-funds/groww-dynamic-term-fund-direct-growth",
+      "https://growwmf.in/mutual-funds/groww-dynamic-term-fund-direct-growth",
+      "https://www.growwmf.in/mutual-funds/groww-dynamic-term-fund-direct-growth"
+    ],
+    "proof_source_ids": [
+      "src_1291202dd1f2",
+      "src_3918eeda57dd"
+    ],
+    "verification": "unique_code_isin_plan",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+    "amc": "Groww",
+    "scheme_code": "152092",
+    "isin": "INF666M01HM4",
+    "plan": "Direct",
+    "option": "Growth",
+    "name": "Groww Nifty Total Market Index Fund Direct Growth",
+    "aliases": [
+      "Groww Nifty Total Market Index Fund Direct Growth"
+    ],
+    "urls": [
+      "https://groww.in/mutual-funds/groww-nifty-total-market-index-fund-direct-growth",
+      "https://growwmf.in/mutual-funds/groww-nifty-total-market-index-fund-direct-growth",
+      "https://www.growwmf.in/mutual-funds/groww-nifty-total-market-index-fund-direct-growth"
+    ],
+    "proof_source_ids": [
+      "src_f95a93451396",
+      "src_2592fdec1964"
+    ],
+    "verification": "unique_code_isin_plan",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+    "amc": "Groww",
+    "scheme_code": "152431",
+    "isin": "INF666M01HY9",
+    "plan": "Direct",
+    "option": "Growth",
+    "name": "Groww Nifty Smallcap 250 Index Fund Direct Growth",
+    "aliases": [
+      "Groww Nifty Smallcap 250 Index Fund Direct Growth"
+    ],
+    "urls": [
+      "https://groww.in/mutual-funds/groww-nifty-smallcap-250-index-fund-direct-growth",
+      "https://growwmf.in/mutual-funds/groww-nifty-smallcap-250-index-fund-direct-growth",
+      "https://www.growwmf.in/mutual-funds/groww-nifty-smallcap-250-index-fund-direct-growth"
+    ],
+    "proof_source_ids": [
+      "src_acffec31b5ee",
+      "src_5a35f49aea1b"
+    ],
+    "verification": "unique_code_isin_plan",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+    "amc": "Groww",
+    "scheme_code": "153704",
+    "isin": "INF666M01KT3",
+    "plan": "Direct",
+    "option": "Growth",
+    "name": "Groww Nifty 50 Index Fund Direct Growth",
+    "aliases": [
+      "Groww Nifty 50 Index Fund Direct Growth"
+    ],
+    "urls": [
+      "https://groww.in/mutual-funds/groww-nifty-50-index-fund-direct-growth"
+    ],
+    "proof_source_ids": [
+      "src_ebec03890126"
+    ],
+    "verification": "unique_code_isin_plan",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-silver-etf-fof-direct-growth",
+    "amc": "Groww",
+    "scheme_code": "153525",
+    "isin": "INF666M01KQ9",
+    "plan": "Direct",
+    "option": "Growth",
+    "name": "Groww Silver ETF FoF Direct Growth",
+    "aliases": [
+      "Groww Silver ETF FOF Direct Growth",
+      "Groww Silver ETF FoF Direct Growth"
+    ],
+    "urls": [
+      "https://groww.in/mutual-funds/groww-silver-etf-fof-direct-growth",
+      "https://growwmf.in/mutual-funds/groww-silver-etf-fof-direct-growth",
+      "https://www.growwmf.in/mutual-funds/groww-silver-etf-fof-direct-growth"
+    ],
+    "proof_source_ids": [
+      "src_6bcf06bf5341",
+      "src_50480c276103"
+    ],
+    "verification": "unique_code_isin_plan",
+    "admission": "pending"
+  },
+  {
+    "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+    "amc": "Groww",
+    "scheme_code": "152770",
+    "isin": "INF666M01IL4",
+    "plan": "Direct",
+    "option": "Growth",
+    "name": "Groww Nifty EV & New Age Automotive ETF FoF Direct Growth",
+    "aliases": [
+      "Groww Nifty EV & New Age Automotive ETF FOF - Direct Plan - Growth",
+      "Groww Nifty EV & New Age Automotive ETF FoF Direct Growth"
+    ],
+    "urls": [
+      "https://groww.in/mutual-funds/groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "https://growwmf.in/mutual-funds/groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "https://www.growwmf.in/mutual-funds/groww-nifty-ev-new-age-automotive-etf-fof-direct-growth"
+    ],
+    "proof_source_ids": [
+      "src_e79703fd4c63",
+      "src_bc2211367daa"
+    ],
+    "verification": "unique_code_isin_plan",
+    "admission": "pending"
+  }
+]

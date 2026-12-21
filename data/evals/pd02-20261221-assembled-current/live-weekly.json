@@ -1,0 +1,57 @@
+{
+  "id": "8e4f7a0b93c2235aa1713b41637313c8456a6bbc1cbecbccdbe4c64ddad23f6f",
+  "mode": "live provider; actual cleared feedback in isolated private store",
+  "status": "passed",
+  "pulse_findings": [],
+  "explainer_findings": [],
+  "usage": {
+    "calls": 4,
+    "tools": 5,
+    "context": 7566,
+    "repairs": 1,
+    "steps": 24,
+    "passages": 4,
+    "active_seconds": 14.724295542982873
+  },
+  "elapsed_ms": 14735.99,
+  "batch_count": 21,
+  "cache_hits": 830,
+  "classification_failures": 0,
+  "diagnostics": [
+    {
+      "kind": "weekly_synthesis_review",
+      "attempt": 0,
+      "candidate_hash": "ab8fd3b20a8716bb2acd99d8e601a389ef0f0a7a5ad8f8910543eedf792d0cdd",
+      "issues": [
+        "unsupported_claim",
+        "missing_material_condition"
+      ],
+      "linked_review_counts": {
+        "App experience": 1,
+        "Payments & SIPs": 1,
+        "KYC & onboarding": 1
+      }
+    },
+    {
+      "kind": "weekly_synthesis_review",
+      "attempt": 1,
+      "candidate_hash": "6df27343fec27c24bcc0329d0652677a4aabe85c517bfbc52f8ad7ab77527f8c",
+      "issues": [],
+      "linked_review_counts": {
+        "App experience": 1,
+        "Payments & SIPs": 1,
+        "KYC & onboarding": 1
+      }
+    }
+  ],
+  "published": false,
+  "original_live_store_mutated": false,
+  "independent_human_semantic_score": null,
+  "private_candidate_location": "Ignored .local/evals/pd02-20261221-assembled-current/weekly/; no pending action text exported",
+  "total": 830,
+  "quotes": 3,
+  "words": 179,
+  "pulse_hash": "9ef8f1e9afb71b64decfb1dadb4dad86c6cc0faf42665e77b94bbf52e3af2865",
+  "partial": false,
+  "status_in_store": "draft"
+}

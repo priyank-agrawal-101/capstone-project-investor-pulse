@@ -6,6 +6,130 @@ This is the canonical **Markdown evals report** required by the [submission deli
 
 ## Submitted evals report
 
+Reconciled 21 December 2026 after scheduler corrections, reviewed Groww terms and the real Monday cycle. The tested application scope passes the checks below. HDFC primary evidence is excluded by user instruction. Full submission still requires PPT, five-minute video and final same-release link verification. Original failures and raw benchmark scores remain preserved.
+
+### Evaluated release and data
+
+The [production app](https://capstone-investment-pulse.vercel.app) and [backend](https://capstone-project-investor-pulse-production.up.railway.app/healthz) run candidate `48f2edcc341991af2eddf9f34be72f29ad72e357866d7a82b9c8b21d29487bb9`. [Admission](../data/evals/pd02-20261221-hosted-verified/source-admission.json) records 90 AMFI facts across 30 Direct Growth schemes, 17 support, two education and 36 scheme-term passages. Twenty exact reviewed projections add Groww application/SIP minima and two exit-load scopes. Dates, units, multiples and conditions remain intact; document dates are labelled separately from financial effective dates.
+
+The original 830 cleared reviews remain private. The user approved an exact new 729-row file and quote reuse, then separately approved [publication](../data/evals/pd02-20261221-hosted-verified/weekly-publication.json) of its version-1 pulse. There are two public weeks; new drafts preserve previous publications. [Corrected BER/TER reactivation](../data/evals/pd02-20261221-hosted-verified/expense-reactivation.json) restores zero-call approved reuse after the old package became stale from a date-basis correction. Google effects remain disabled; earlier two confirmed action receipts are history of their exact approved targets, not new writes.
+
+### Datasets, methods and measured results
+
+| Check | Actual result | Evidence and limits |
+| --- | --- | --- |
+| Golden / adversarial / edge | 12/12, 12/12, 16/18; two external cases skipped | [Software](../data/evals/pd02-20261221-submission-app/software.json); 40 references overlap backend tests |
+| Backend / research | 263 backend tests pass; 38 research tests pass | Full isolated regression; no live-score inference from fixtures |
+| Frontend | Typecheck and production build pass; 37 browser cases pass, one optional live-corpus case skipped | Route fixtures cover import review, full-file reading, pause/refusal and IST boundaries; actual hosting checked separately |
+| Frozen retrieval | **12/18 raw; 12/14 original eligible; 12/12 currently applicable** | [Receipt](../data/evals/pd02-20261221-qualified-v4/receipt.json), [dispositions](../data/evals/pd02-20261221-source-dispositions/README.md); four trading expectations outside accepted MF scope, two user-excluded HDFC primary cases. Raw cases unchanged |
+| Held-out development cases | **61/64 strict; 64/64 separately reviewed labels** | Same receipt; old two source-ID corrections plus PH58 now has reviewed ELSS lock evidence. Project-authored labels, not independent human accuracy |
+| Used official sources | **38 distinct URLs** selected locally | [Manifest](source-manifest/README.md#pd02-verified-used-sources); hosted 145-candidate corpus has exact snapshot-hash parity. Catalog entries do not count; not 38 hosted answer URLs |
+| Live generated family | **16/16 supported and automatically released; 30 audited claims supported; 16 seeded negatives caught; withdrawal withheld** | [Live qualification](../data/evals/pd02-20261221-qualified-v4/live.json); 56 physical calls, 32,890 reported tokens, zero unknown usage. Exact code/profile/source hashes, separate AI audit requests |
+| Actual isolated connected journey | Five accepted questions add five jobs/signals; edit/reject/approve, privacy refusal, owner denial and public/private reads pass; zero model calls | [State diffs](../data/evals/pd02-20261221-submission-app/actual-journey.json); old expense package correctly withheld before exact reactivation, AutoPay reuse retained |
+| Fresh synthesis on original cleared feedback | Passed; 830 cached classifications, three quotes, 179 words, four calls and one repair; unpublished | [Weekly receipt](../data/evals/pd02-20261221-submission-app/live-weekly.json). Earlier failures remain; this result is separate from the new week |
+| Real Monday cycle | 729 classified reviews, 19 batches, zero failed batches; 136 words, three quotes; 21 calls, zero repairs | [Cycle](../data/evals/pd02-20261221-hosted-verified/monday-cycle.json). Completed source pagination, 73 privacy exclusions; later exact user-approved publication. No recurrence signal, so no invented new explainer |
+| Hosted generated display | One actual hero submission, citation/document date, saved reload, owner/private/origin denials and 320px layout pass | [Browser receipt](../data/evals/pd02-20261221-browser-recheck/receipt.json); first transient read failure preserved separately |
+| Broader hosted questions | 12/18 raw source matches; 4/4 controls; 2/3 generated probes initially | [Original hosted run](../data/evals/pd02-20261221-hosted-verified/api-verification-current.json); redemption failed safely and its [targeted recheck](../data/evals/pd02-20261221-hosted-redemption-recheck/api-results-current.json) passed 1/1. Do not erase or combine the initial failure |
+| Scheduler adverse/recovery checks | Stale-base, lease/attempt fencing, pause, exhausted status, older-key recovery, privacy/quotes, atomic decisions and UTC/IST boundaries pass | [Original failed review](../data/evals/app-review-20261221-verified/README.md) preserved; corrected cases in `backend/tests/test_scheduler_guards.py` and staged-import browser tests |
+| Real NAV tick | Feed checked 30 schemes, zero newer values; existing facts retained, retry explicit | [Scheduled receipt](../data/evals/pd02-20261221-hosted-verified/nav_refresh-scheduled.json). No actual newer-value activation claim; positive advancement/crash cases use labelled fakes |
+| Hosted restore and image rollback | Current → compatible prior → current images preserve corpus, saved reply and terminal effect states | [Recovery](../data/evals/pd02-20261221-recovery/receipt.json); private immutable backup restored into unused paths on a temporary service/volume. Production history untouched; effects blocked |
+
+### Individual AI roles and assembled-system checks
+
+| Role | Measured result | Limit |
+| --- | --- | --- |
+| Orchestrator | Sixteen supported live cases plus scoped routing/identity/control regressions | No standalone independent routing-accuracy score |
+| Agentic RAG | Raw 12/18 retrieval, strict 61/64 held-out; 38 used URLs; exact current generated family and approved reuse | Dated source scope and justified evidence gaps; no representative-traffic precision/recall |
+| Reviewer | 30/30 generated claims supported; 16/16 seeded negatives caught; code independently owns hard release checks | AI requests are separate, not independent human labels; one initial hosted provider/workflow failure remains recorded |
+| Weekly specialist | Fresh original-feedback synthesis passes after repair; new Monday cycle passes without repair and is separately approved/published | Counts recomputed in code; no independent-human theme-agreement or broad usefulness score |
+| Assembled app | 40 applicable system cases, stored-state journey, real display/publication and isolated hosted recovery pass | External integration fixtures remain skips; historical exact Google qualification is read separately |
+
+| Assignment check | Evidence and verdict |
+| --- | --- |
+| Feasibility | Passed for the tested admitted scope: sourced answers, honest limitations, durable records, approved reuse, real weekly import/synthesis/publication and compatible recovery |
+| Correctness of edits | Passed isolated target/version diffs and corrected concurrent import/decision tests; exact weekly and knowledge approvals remain separate from external actions |
+| Grounding/compliance | Passed hard source/privacy/shape/ownership controls and the [fifteen-claim sample](../data/evals/pd02-20261221-submission-report/claim-audit.json), spanning official responses and cleared weekly counts/quotes |
+
+[Fully reconciled metrics](../data/evals/pd02-20261221-submission-report/metrics.json) retain denominators and provenance. The fifteen claims select twelve exact fund/count/quote checks plus three already separately audited generated claims; overlapping samples are not added into a new accuracy score. Azure OpenAI `gpt-6.2-sol` uses the v1 gateway. Groq fallback is disabled and unqualified; no price, savings or overall reliability claim is made.
+
+### Remaining acceptance limits and submission work
+
+- Observe a real newer-date NAV activation; holidays/equal dates correctly retain existing facts. Fake-source advancement does not establish live advancement.
+- Saved dated Groww terms remain usable within their exact scope. Fresh catalogs returned HTTP 403; conflicting Multicap duration, Liquid Day 7+, other unknown lock-ins/mode availability and MF-specific tax-report location remain explicit justified gaps. HDFC primary acquisition is excluded by the user, not a pending crawler task.
+- Railway legacy configuration migration is prepared with an explicitly preserved `/data` volume; final migration/restart and Git same-release receipts are recorded after operational completion.
+- Finish PPT, five-minute video and the final six-link check after technical acceptance. Connect with Human is user-deferred; Gmail sending and unapproved Google actions are outside this release.
+
+The Markdown report has the required datasets/methods, actual role/model/system results, three checks, state diffs, fifteen claims and limitations. This format compliance is separate from completion of all six submission artifacts. Reproduce with new names using `scripts/evaluate_pd01.py`, `scripts/evaluate_system.py` and the hosted runner; provider calls require explicit live switches. Keep original snapshots, failures and unknown outcomes.
+
+## Historical scheduler review — before corrections
+
+Reconciled locally · 21 December 2026, after PD01 deployment and the scheduler review. **Full Release 1 acceptance is incomplete.** Core regression checks pass, but the new local scheduler has reproduced privacy/approval/recovery defects and the fresh live weekly synthesis failed. This verdict supersedes the pre-PD01 summary preserved below.
+
+### Current release and measured scope
+
+| Item | Current identity / result |
+| --- | --- |
+| Published baseline | Git [`0337fa00db6de3a322a114cf8310b58f000c8b1b`](https://github.com/priyank-agrawal-101/capstone-project-investor-pulse/tree/0337fa00db6de3a322a114cf8310b58f000c8b1b), including reviewed PD01 code, sources and earlier evaluation evidence |
+| Deployed candidate | `238a714ccf21ae5c11125d75d0c755be733e24c0e474e4bf0175ee26b8f41cdc`; [fresh health/read checks](../data/evals/app-review-20261221-verified/production-state.json) and [hosted verification](../data/evals/app-review-20261221-hosted/verification.json) match |
+| App | [Production frontend](https://capstone-investment-pulse.vercel.app) / [backend health](https://capstone-project-investor-pulse-production.up.railway.app/healthz) |
+| Deployed official corpus | 90 NAV/BER/TER facts across 30 Direct Growth schemes, 17 support, two education and 16 scheme-term passages; [exact activation receipt](../data/evals/pd01-20261221-hosted/source-admission.json) |
+| Local overlay | Scheduler, NAV refresh and staged review imports; not deployed. Authenticated production scheduler route returns 404. This review and report reconciliation are also local changes |
+| Weekly/knowledge | Previously cleared 830 reviews, one published partial pulse and two approved version-3 explainers retained; no new publication or Google effect in this review |
+
+The [review manifest](../data/evals/app-review-20261221-verified/manifest.json) pins current source/dataset/evidence hashes. The [detailed retest](../data/evals/app-review-20261221-verified/README.md) separates local software, actual isolated state, live providers, hosted reads and scheduler fixtures. Historical successful weekly/provider/effect runs remain evidence of their own artifacts; they do not override a new failed run.
+
+### Datasets, methods and actual results
+
+| Check | Actual result | Evidence / limits |
+| --- | --- | --- |
+| Golden / adversarial / edge | 12/12, 12/12, 16/18; two external cases skipped | [Software receipt](../data/evals/app-review-20261221-verified/software.json); original frozen datasets and scope overlay preserved; 40 passing references overlap backend tests |
+| Full local backend | 206 passed, zero failures | Same receipt; includes 18 existing scheduler tests, which miss the new review probes |
+| Exact deployed-source regression | 188 passed in the separately recorded Git/PD01 qualification | [Deployment evidence](../data/evals/pd01-20261221-hosted/README.md); not the scheduler overlay's 206-test result |
+| Research / frontend | 38 research tests; typecheck/build pass; production browser 35 passed, one optional live-corpus test skipped | [Validation](../data/evals/app-review-20261221-verified/validation.json); browser tests use labelled route fixtures. Initial dev run: 33 passed/two failed/one skipped; duplicate dev reads consumed one-shot failure fixtures, both pass in production |
+| Fresh actual hosted checks | 11/11 passed | [Hosted receipt](../data/evals/app-review-20261221-hosted/verification.json); six public screens, mobile, access/session and reviewer login/logout; no new question, import or Google write; full hosted gate false |
+| Frozen retrieval | 12/18 strict; 12/14 eligible | [Fresh retrieval](../data/evals/app-review-20261221-retrieval/receipt.json); original misses and separate eligibility retained; a source-coverage score, not general answer accuracy |
+| New held-out cases | 62/64 strict; 64/64 with separate expected-source-ID corrections | Same receipt; project-authored and used during development, not independent human labels |
+| Used official sources | 35 distinct URLs selected in local answer/retrieval probes | [Source manifest](source-manifest/README.md#pd01-verified-local-used-sources); previous actual hosted answer run used 14 distinct URLs; catalog entries do not count |
+| Fresh live response audit | 11 supported candidates, 26/26 claims supported; 11/11 seeded negatives caught | [Live receipt](../data/evals/app-review-20261221-live/live.json); 41 physical model calls, 24,550 known tokens, zero unknown-usage attempts; automatic release disabled in this isolated audit. Generic source-match fields are unscored for this live workload without expected-source labels |
+| Deployed automatic generation | Earlier current-family qualification: 25 audited claims, 11 automatic releases, 11 seeded negatives caught; three actual hosted generated answers plus browser display/reload and same-image restart passed | [Exact deployed-family qualification](../data/evals/pd01-rollout-family-verified/README.md) / [hosted run](../data/evals/pd01-20261221-hosted/README.md); retained evidence, not new submissions in this review |
+| Actual isolated connected journey | Five accepted questions add five jobs/signals/publications; typed facts, approved reuse, denied private reads, privacy refusal and edit/reject/approve isolation pass; zero new model calls | [State diffs](../data/evals/app-review-20261221-verified/actual-journey.json); actual admitted/cleared state copied to isolated stores; original store unchanged |
+| Fresh live weekly synthesis | Failed: `SYNTHESIS_BLOCKED`, two calls and one repair; zero failed classification batches, 830 cache hits; candidate unpublished | [Weekly receipt](../data/evals/app-review-20261221-verified/live-weekly.json) / [diagnostics](../data/evals/app-review-20261221-verified/weekly-diagnostics.json); both attempts used `return/returns`, triggering the financial-term guard; no semantic-review call reached |
+| Scheduler review | Eight reproduced unmet contracts, plus a UTC/IST review-boundary defect | [Review probes](../data/evals/app-review-20261221-verified/scheduler-review.json) / [timezone](../data/evals/app-review-20261221-verified/source-timezone-review.json); not production incidents; official AMFI header/14,540-code parser read passed separately |
+
+### Individual-agent/model evaluation
+
+| Role | Actual measured evidence | Limit |
+| --- | --- | --- |
+| Orchestrator | Eleven fresh supported workflow candidates across KYC, SIP/mandates, redemption and scheme terms, plus scoped routing/clarification fixtures | No standalone independently labelled routing-accuracy score |
+| Agentic RAG | 12/18 frozen source coverage, 62/64 strict held-out outcomes; 35 used official URLs; fresh actual typed/approved-reuse journey passes | Inaccessible primary evidence remains explicit; no independent retrieval precision/recall or representative traffic score |
+| Reviewer | Fresh separate live audit supports 26/26 generated claims and catches 11/11 seeded unsupported claims; prior exact-family automatic releases retained | Separate AI requests, not independent human annotation; generated audit kept automatic release disabled |
+| Weekly specialist | Previously approved 830-assignment pulse/count/quote evidence retained; fresh synthesis succeeds in **0/1** run after one bounded repair, two calls; 830 cached classifications and zero failed batches | No fresh human classification-agreement score; prior successful synthesis does not replace this failure |
+| Assembled application | 40 applicable system dataset cases pass/two external skips; five-question state journey and 11 hosted checks pass | New scheduler/import gates fail; full-app acceptance is not a pass |
+
+Azure OpenAI deployment `gpt-6.2-sol` with the v1 gateway was used for the fresh live calls; exact profile/code/source hashes are in the receipts. Groq hosted fallback remains unqualified/disabled. Counts, scope, authorization, source release and budgets remain code-owned. No cost-saving or reliability claim follows from this small workload.
+
+### Three required assembled-system checks
+
+| Assignment check | Current evidence and verdict |
+| --- | --- |
+| Feasibility | **Partial.** Core accepted questions, truthful limitations, stored outputs and previously approved weekly evidence pass. Fresh weekly synthesis fails safely before publication; scheduler recovery is incomplete |
+| Correctness of edits | **Partial.** Fresh answer edit/reject/approve state diffs preserve other targets and reject stale versions. The new staged-import rejection race still imports a rejected file. Prior separately approved Docs/Gmail readback/replay evidence is retained; no new external effect |
+| Grounding/compliance | **Partial.** [Fifteen supported claims across both loops](../data/evals/app-review-20261221-verified/claim-audit.json), current adversarial controls and fresh response audits pass. A sensitive synthetic review identifier persists in the new staging CSV, and uploaded quote eligibility bypasses the approval opt-in |
+
+The fifteen-claim sample contains twelve fresh exact fund/count/cleared-quote checks and three claims selected from the new 26-claim separate AI audit. Each retains its source/date/location or private anonymous review reference, artifact identity, applicability and reviewer provenance. These overlapping samples are not added into a new accuracy denominator. Earlier independent Google action qualification and human context decisions remain linked in the historical sections.
+
+### Pending project and submission work
+
+1. Fix the scheduler's stale-base activation, quote opt-in, identifier privacy, approval/rejection race, lease fencing, pause enforcement, exhausted status and older-key recovery; normalize review timestamps, pin the backend dependency, expose partial-fetch coverage and allow review of the full exact staged file. Then qualify a real NAV tick, approved weekly import/Monday pulse and restart on the intended deployment.
+2. Resolve fresh weekly synthesis reliability without weakening source/privacy checks. Keep the failed candidate and earlier successes separate. Complete HDFC primary terms/minimums and unresolved lock-in/mode/tax-report/Liquid Day 7+ evidence dispositions under [PD01](implementation-plan.md#pd01--close-official-source-coverage-and-validate-broader-answers).
+3. Finish compatible backup restoration/image rollback and broader hosted reviewer/recovery state diffs. The current same-image restart evidence is not a restore/rollback qualification.
+4. The repository, deployed app, Markdown evals report and 35-source manifest exist. **PPT, five-minute demo video and final six-link same-release verification remain pending.** Publish this reconciled report/new evidence on the selected submission revision after authorized review; these local changes have not been pushed.
+5. Reconcile the older assembled runner's hardcoded pre-PD01 limitations and old live receipt assumptions before using its final gate as a current submission verdict. R13 Connect with Human remains user-deferred; Gmail sending and Docs create/replace are outside the agreed Release 1 scope.
+
+The Markdown report meets the required structure: datasets/methods, actual role/model/system results, the three checks, state diffs, a fifteen-claim audit and limitations. **That format compliance does not establish full project or submission completion.** Reproduction commands and source locations are in the [review package](../data/evals/app-review-20261221-verified/README.md); use new output names. Initial environment/harness/dev-browser failures remain preserved in private diagnostics, with safe summaries in the manifest.
+
+## Historical submitted report — before PD01 and scheduler retest
+
 Finalized locally · 21 December 2026. **The tested application scope passes its recorded checks; full Release 1 acceptance remains incomplete.** Broader official-source coverage, scheduled hosted recovery/rollback and final submission artifacts remain open. Report finalization does not mark these requirements passed.
 
 ### Evaluated release and evidence identity

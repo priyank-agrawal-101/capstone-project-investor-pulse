@@ -450,6 +450,143 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/internal/review-imports/staged": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Staged Imports */
+        get: operations["staged_imports_internal_review_imports_staged_get"];
+        put?: never;
+        /** Stage Upload */
+        post: operations["stage_upload_internal_review_imports_staged_post"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/internal/review-imports/staged/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Staged Import */
+        get: operations["staged_import_internal_review_imports_staged__id__get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/internal/review-imports/staged/{id}/file": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Staged File */
+        get: operations["staged_file_internal_review_imports_staged__id__file_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/internal/review-imports/staged/{id}/approve": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Approve Staged */
+        post: operations["approve_staged_internal_review_imports_staged__id__approve_post"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/internal/review-imports/staged/{id}/reject": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Reject Staged */
+        post: operations["reject_staged_internal_review_imports_staged__id__reject_post"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/internal/schedules": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Schedules */
+        get: operations["schedules_internal_schedules_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/internal/schedules/{kind}/run": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Run Schedule */
+        post: operations["run_schedule_internal_schedules__kind__run_post"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/internal/schedules/{kind}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Set Schedule */
+        post: operations["set_schedule_internal_schedules__kind__post"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/internal/weekly-runs": {
         parameters: {
             query?: never;
@@ -762,6 +899,22 @@ export interface components {
             /** Reviewed */
             reviewed: boolean;
         };
+        /** ApproveStaged */
+        ApproveStaged: {
+            /** Expected Sha256 */
+            expected_sha256: string;
+            /** Expected Count */
+            expected_count: number;
+            /** Privacy Reviewed */
+            privacy_reviewed: boolean;
+            /** Reuse Reviewed */
+            reuse_reviewed: boolean;
+            /**
+             * Allow Quotes
+             * @default false
+             */
+            allow_quotes: boolean;
+        };
         /** Ask */
         Ask: {
             /** Text */
@@ -802,7 +955,7 @@ export interface components {
              * @default shared
              * @enum {string}
              */
-            reviewer: "shared" | "implementation_review";
+            reviewer: "shared" | "implementation_review" | "scheduled_nav_policy";
         };
         /** Clarification */
         Clarification: {
@@ -1019,6 +1172,8 @@ export interface components {
              * @default 0
              */
             rows: number;
+            /** Source Complete */
+            source_complete?: boolean | null;
         };
         /** ImportReviews */
         ImportReviews: {
@@ -1043,6 +1198,8 @@ export interface components {
             source_count?: number | null;
             /** Week */
             week?: string | null;
+            /** Source Complete */
+            source_complete?: boolean | null;
         };
         /** Knowledge */
         Knowledge: {
@@ -1355,6 +1512,11 @@ export interface components {
              */
             evidence_suitable: boolean;
         };
+        /** ScheduleSwitch */
+        ScheduleSwitch: {
+            /** Enabled */
+            enabled: boolean;
+        };
         /** Source */
         Source: {
             /** Id */
@@ -1372,7 +1534,7 @@ export interface components {
              * @default effective
              * @enum {string}
              */
-            date_basis: "effective" | "snapshot";
+            date_basis: "effective" | "document" | "snapshot";
             /** Snapshot Id */
             snapshot_id?: string | null;
             /** Content Hash */
@@ -1387,6 +1549,18 @@ export interface components {
             conditions?: {
                 [key: string]: unknown;
             } | unknown[] | string | null;
+        };
+        /** StageUpload */
+        StageUpload: {
+            /** Csv */
+            csv: string;
+            /** Week */
+            week: string;
+            /**
+             * Source Ref
+             * @default reviewer-upload
+             */
+            source_ref: string;
         };
         /** Theme */
         Theme: {
@@ -1451,6 +1625,11 @@ export interface components {
              * @enum {string}
              */
             mode: "baseline" | "model";
+            /**
+             * Use Weekly Imports
+             * @default false
+             */
+            use_weekly_imports: boolean;
         };
     };
     responses: never;
@@ -2478,6 +2657,327 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["ImportReceipt"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    staged_imports_internal_review_imports_staged_get: {
+        parameters: {
+            query?: never;
+            header?: {
+                authorization?: string;
+                "x-owner"?: string;
+                "x-role"?: string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": unknown;
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    stage_upload_internal_review_imports_staged_post: {
+        parameters: {
+            query?: never;
+            header?: {
+                authorization?: string;
+                "x-owner"?: string;
+                "x-role"?: string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["StageUpload"];
+            };
+        };
+        responses: {
+            /** @description Successful Response */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": unknown;
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    staged_import_internal_review_imports_staged__id__get: {
+        parameters: {
+            query?: never;
+            header?: {
+                authorization?: string;
+                "x-owner"?: string;
+                "x-role"?: string;
+            };
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": unknown;
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    staged_file_internal_review_imports_staged__id__file_get: {
+        parameters: {
+            query?: never;
+            header?: {
+                authorization?: string;
+                "x-owner"?: string;
+                "x-role"?: string;
+            };
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": unknown;
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    approve_staged_internal_review_imports_staged__id__approve_post: {
+        parameters: {
+            query?: never;
+            header?: {
+                authorization?: string;
+                "x-owner"?: string;
+                "x-role"?: string;
+            };
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ApproveStaged"];
+            };
+        };
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ImportReceipt"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    reject_staged_internal_review_imports_staged__id__reject_post: {
+        parameters: {
+            query?: never;
+            header?: {
+                authorization?: string;
+                "x-owner"?: string;
+                "x-role"?: string;
+            };
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": unknown;
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    schedules_internal_schedules_get: {
+        parameters: {
+            query?: never;
+            header?: {
+                authorization?: string;
+                "x-owner"?: string;
+                "x-role"?: string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": unknown;
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    run_schedule_internal_schedules__kind__run_post: {
+        parameters: {
+            query?: never;
+            header?: {
+                authorization?: string;
+                "x-owner"?: string;
+                "x-role"?: string;
+            };
+            path: {
+                kind: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": unknown;
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    set_schedule_internal_schedules__kind__post: {
+        parameters: {
+            query?: never;
+            header?: {
+                authorization?: string;
+                "x-owner"?: string;
+                "x-role"?: string;
+            };
+            path: {
+                kind: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ScheduleSwitch"];
+            };
+        };
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": unknown;
                 };
             };
             /** @description Validation Error */

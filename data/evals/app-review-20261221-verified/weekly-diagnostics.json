@@ -1,0 +1,85 @@
+{
+  "private_text_exported": false,
+  "attempts": [
+    {
+      "attempt": 0,
+      "expected_themes": [
+        "App experience",
+        "Payments & SIPs",
+        "KYC & onboarding"
+      ],
+      "returned_themes": [
+        "App experience",
+        "Payments & SIPs",
+        "KYC & onboarding"
+      ],
+      "theme_set_matches": true,
+      "content_flags": [
+        {
+          "out_of_scope": false,
+          "sensitive": false,
+          "numbers_or_financial_terms": true,
+          "starts_inspection_verb": true,
+          "word_count": 19,
+          "evidence_ids_count": 1
+        },
+        {
+          "out_of_scope": false,
+          "sensitive": false,
+          "numbers_or_financial_terms": false,
+          "starts_inspection_verb": true,
+          "word_count": 6,
+          "evidence_ids_count": 1
+        },
+        {
+          "out_of_scope": false,
+          "sensitive": false,
+          "numbers_or_financial_terms": false,
+          "starts_inspection_verb": true,
+          "word_count": 13,
+          "evidence_ids_count": 1
+        }
+      ]
+    },
+    {
+      "attempt": 1,
+      "expected_themes": [
+        "App experience",
+        "Payments & SIPs",
+        "KYC & onboarding"
+      ],
+      "returned_themes": [
+        "App experience",
+        "Payments & SIPs",
+        "KYC & onboarding"
+      ],
+      "theme_set_matches": true,
+      "content_flags": [
+        {
+          "out_of_scope": false,
+          "sensitive": false,
+          "numbers_or_financial_terms": true,
+          "starts_inspection_verb": true,
+          "word_count": 16,
+          "evidence_ids_count": 1
+        },
+        {
+          "out_of_scope": false,
+          "sensitive": false,
+          "numbers_or_financial_terms": false,
+          "starts_inspection_verb": true,
+          "word_count": 15,
+          "evidence_ids_count": 1
+        },
+        {
+          "out_of_scope": false,
+          "sensitive": false,
+          "numbers_or_financial_terms": false,
+          "starts_inspection_verb": true,
+          "word_count": 13,
+          "evidence_ids_count": 1
+        }
+      ]
+    }
+  ]
+}

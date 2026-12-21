@@ -1,0 +1,19 @@
+{
+  "id": "840679ac-e8e9-4906-b9ce-7e5f22e2217b",
+  "week": "2026-12-14",
+  "sha256": "571ae5c1f17df846e3c3e932c606d67f13b2076e5311ab748c403c54f95a7ffb",
+  "rows": 729,
+  "coverage": {
+    "complete": true,
+    "stop_reason": "week_boundary",
+    "pages": 5,
+    "source_rows": 729,
+    "privacy_excluded": 73
+  },
+  "state": "pending",
+  "approved": false,
+  "quotes_enabled": false,
+  "private_file": ".local/pd02-ops/staged-2026-12-14.csv",
+  "new_imports": 0,
+  "new_pulses": 0
+}

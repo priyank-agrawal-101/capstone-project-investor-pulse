@@ -86,3 +86,5 @@ These are configurable starting limits, not measured speed promises.
 Record per run: queue/retrieval/provider/review/total time; calls per stage; actual input/output/cache tokens; cache/explainer reuse; failures; data/model/prompt versions. Provider cost uses actual usage and dated prices.
 
 Keep before/after scores and sample sizes in Evaluation. Do not remove validation, skip required work, or present a partial answer as an optimization. Documentation history records the decision; this file owns the resulting engineering rule.
+
+Scheduled due-key selection, NAV admission and review staging make zero model calls. Bounded network/subprocess reads finish within the claim lease; weekly AI starts only after an exact approved import and retains its existing parent budget.

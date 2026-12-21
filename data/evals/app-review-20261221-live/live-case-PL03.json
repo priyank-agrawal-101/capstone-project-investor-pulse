@@ -1,0 +1,263 @@
+{
+  "id": "PL03",
+  "question_id": "6913de67-1c88-442c-9782-fffdfbbd335e",
+  "question": "Briefly summarize how to change my SIP date or amount.",
+  "family": null,
+  "passed": false,
+  "evidence_match": false,
+  "status": "needs_review",
+  "outcome": "supported",
+  "elapsed_ms": 6982.337416993687,
+  "reply": null,
+  "artifact": {
+    "outcome": "supported",
+    "evidence": [
+      {
+        "id": "pd01-fb4249dba997fab2e4cf2fe5",
+        "role": "support",
+        "source": {
+          "id": "pd01-fb4249dba997fab2e4cf2fe5",
+          "url": "https://groww.in/help/mutual-funds/mf-sip/how-to-change-sip-date-or-amount",
+          "date": "2026-12-21",
+          "checked_at": "2026-12-21T09:31:28.976301+00:00",
+          "text": "Changing your SIP date or amount is easy. Just follow these steps:\n1. Navigate to the 'Mutual Funds' section on your home screen.\n2. Select the SIPs tab at the top.\n3. Choose the SIP you wish to modify.\n4. Click 'Change Amount/Date'.\n5. Update the amount or date as needed, then click 'Save Changes'.\n6. Review your changes and click 'Confirm'.\nAlternatively, you can go to the 'SIPs' section under Mutual Funds and follow the same steps. Note: If your next instalment is within 2 working days, changes will apply only to future instalments. Click the button below to access the SIP section.",
+          "date_basis": "snapshot",
+          "snapshot_id": "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+          "content_hash": "9ea3503e84728800dd0fd4c9ea9c7bd96f04df76f969124bd6e7eaae24a14f24",
+          "location": {
+            "format": "html",
+            "section": 1,
+            "anchor": null
+          },
+          "unit": null,
+          "conditions": null
+        },
+        "scheme_id": null,
+        "scheme_ids": [],
+        "field": null,
+        "value": null,
+        "unit": null,
+        "basis": null,
+        "conditions": null,
+        "topic_tags": [
+          "SIP/AutoPay"
+        ],
+        "text": "Changing your SIP date or amount is easy. Just follow these steps:\n1. Navigate to the 'Mutual Funds' section on your home screen.\n2. Select the SIPs tab at the top.\n3. Choose the SIP you wish to modify.\n4. Click 'Change Amount/Date'.\n5. Update the amount or date as needed, then click 'Save Changes'.\n6. Review your changes and click 'Confirm'.\nAlternatively, you can go to the 'SIPs' section under Mutual Funds and follow the same steps. Note: If your next instalment is within 2 working days, changes will apply only to future instalments. Click the button below to access the SIP section.",
+        "excerpt_id": null
+      }
+    ],
+    "traces": [
+      {
+        "tool": "get_approved_explainer",
+        "attempt_id": "59726e06-ec11-4378-8293-57bbd4b62ab2",
+        "filters": {
+          "canonical_key": "support:briefly summarize how to change my sip date or amount",
+          "corpus_version": "corpus-1e1a33e3b4f0f7fffa3df50e2f0d1dc2d9a79387dc91e3eb9ac85b79afe84467",
+          "policy_version": "reply-gate-v2"
+        },
+        "evidence_ids": [],
+        "searched_source_ids": [],
+        "gaps": [
+          "no_approved_excerpt"
+        ],
+        "outcome": "miss",
+        "elapsed_ms": 2.3212079831864685
+      },
+      {
+        "tool": "search_official_passages",
+        "attempt_id": "c536b220-4d19-484e-bff5-1b89a6fd8ebf",
+        "filters": {
+          "topic": "SIP/AutoPay",
+          "scheme_id": null,
+          "corpus_version": "corpus-1e1a33e3b4f0f7fffa3df50e2f0d1dc2d9a79387dc91e3eb9ac85b79afe84467",
+          "role": "support",
+          "limit": 2,
+          "query_hash": "466673d80d1ca79c7b6513541d908a7c2e2311c38e2c4420c5b9429b8aca6af6"
+        },
+        "evidence_ids": [
+          "pd01-fb4249dba997fab2e4cf2fe5",
+          "pd01-5022678de42a612f2b718c7c"
+        ],
+        "searched_source_ids": [
+          "pd01-snapshot-0b9b624851f8ac4045ec3695",
+          "pd01-snapshot-105adea5630302a3dcce6c9e",
+          "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+          "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+          "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+          "pd01-snapshot-b1e910070ff2a6292ee7435c",
+          "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+          "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+          "snapshot_eb919dfc84d164d988e43547",
+          "snapshot_f33e028c038e3b67cdf4658d"
+        ],
+        "gaps": [],
+        "outcome": "hit",
+        "elapsed_ms": 15.596000012010336
+      }
+    ],
+    "dependencies": [],
+    "candidate": {
+      "attempt_id": "ea9f3d8c-25c6-474d-9604-260f51526a2c",
+      "claims": [
+        {
+          "id": "1",
+          "text": "The 2026-12-21 instructions say to open Mutual Funds on your home screen, select the SIPs tab at the top (or open SIPs under Mutual Funds), choose the SIP, and click \u2018Change Amount/Date\u2019.",
+          "evidence_ids": [
+            "pd01-fb4249dba997fab2e4cf2fe5"
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Update the amount or date, click \u2018Save Changes\u2019, review the changes, and click \u2018Confirm\u2019.",
+          "evidence_ids": [
+            "pd01-fb4249dba997fab2e4cf2fe5"
+          ]
+        },
+        {
+          "id": "3",
+          "text": "If your next instalment is within 2 working days, the changes apply only to future instalments.",
+          "evidence_ids": [
+            "pd01-fb4249dba997fab2e4cf2fe5"
+          ]
+        }
+      ]
+    },
+    "family": "generated-v1",
+    "verifier": "ai_review",
+    "review": {
+      "attempt_id": "ea9f3d8c-25c6-474d-9604-260f51526a2c",
+      "supported_claim_ids": [
+        "1",
+        "2",
+        "3"
+      ],
+      "unsupported_claim_ids": [],
+      "issues": []
+    },
+    "unresolved_scopes": [],
+    "reason": "complete_applicable_passage"
+  },
+  "traces": [
+    {
+      "intent": "support",
+      "scheme_id": null,
+      "fields": [],
+      "topic": "SIP/AutoPay",
+      "procedure": "briefly summarize how to change my sip date or amount",
+      "reason": "supported_topic_scope"
+    },
+    {
+      "evidence_ids": [
+        "pd01-fb4249dba997fab2e4cf2fe5"
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "59726e06-ec11-4378-8293-57bbd4b62ab2",
+          "filters": {
+            "canonical_key": "support:briefly summarize how to change my sip date or amount",
+            "corpus_version": "corpus-1e1a33e3b4f0f7fffa3df50e2f0d1dc2d9a79387dc91e3eb9ac85b79afe84467",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 2.3212079831864685
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "c536b220-4d19-484e-bff5-1b89a6fd8ebf",
+          "filters": {
+            "topic": "SIP/AutoPay",
+            "scheme_id": null,
+            "corpus_version": "corpus-1e1a33e3b4f0f7fffa3df50e2f0d1dc2d9a79387dc91e3eb9ac85b79afe84467",
+            "role": "support",
+            "limit": 2,
+            "query_hash": "466673d80d1ca79c7b6513541d908a7c2e2311c38e2c4420c5b9429b8aca6af6"
+          },
+          "evidence_ids": [
+            "pd01-fb4249dba997fab2e4cf2fe5",
+            "pd01-5022678de42a612f2b718c7c"
+          ],
+          "searched_source_ids": [
+            "pd01-snapshot-0b9b624851f8ac4045ec3695",
+            "pd01-snapshot-105adea5630302a3dcce6c9e",
+            "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+            "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+            "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+            "pd01-snapshot-b1e910070ff2a6292ee7435c",
+            "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+            "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+            "snapshot_eb919dfc84d164d988e43547",
+            "snapshot_f33e028c038e3b67cdf4658d"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 15.596000012010336
+        }
+      ],
+      "outcome": "supported",
+      "family": "generated-v1",
+      "unresolved_scopes": [],
+      "reason": "complete_applicable_passage"
+    }
+  ],
+  "usage": {
+    "calls": 4,
+    "tools": 2,
+    "context": 1404,
+    "repairs": 0,
+    "steps": 4,
+    "passages": 2,
+    "active_seconds": 8.560309251042781
+  },
+  "stopped": [],
+  "provider_attempts": [
+    {
+      "stage": "azure_openai:gpt-6.2-sol:plan",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 305
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:generate",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 729
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:review",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 736
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:audit",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 787
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "claims": 3,
+    "seeded_negative_caught": true,
+    "findings": {
+      "attempt_id": "ea9f3d8c-25c6-474d-9604-260f51526a2c",
+      "supported_claim_ids": [
+        "1",
+        "2",
+        "3"
+      ],
+      "unsupported_claim_ids": [
+        "seeded_negative"
+      ],
+      "issues": [
+        "unsupported_claim"
+      ]
+    }
+  }
+}

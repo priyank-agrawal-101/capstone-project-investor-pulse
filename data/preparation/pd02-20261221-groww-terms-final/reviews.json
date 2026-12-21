@@ -1,0 +1,220 @@
+[
+  {
+    "id": "pd02-3937bd9153fb5bda1dc7b565",
+    "text_sha256": "877f6a359ca30c3f4f5d018b60612236c1b5d15d686fb27635a97a9ddb03325f",
+    "source_sha256": "4130cdab032576f34fd35d03467cba45f329b5c2e70f6d9c53a724917e5c959d",
+    "role": "scheme_terms",
+    "currency": "dated",
+    "supersession_reviewed": true,
+    "reviewer": "implementation_review",
+    "reason": "Exact PDF page/cell projection with preserved scheme, units, multiples and conditions; applicable saved addenda reviewed separately.",
+    "supersedes": "pd02-e46e745d1c47f4ff45efe955"
+  },
+  {
+    "id": "pd02-91dddda5e445b0cf072f0961",
+    "text_sha256": "be1b0bd42a3a71cf5642c03623b22b39b1d509071dc6d0c2cd2a4d0fcbe63d6a",
+    "source_sha256": "58be6146a08ff584df7aa8a1ef29758b2eb1ad549140f073793495aafbfe54ab",
+    "role": "scheme_terms",
+    "currency": "dated",
+    "supersession_reviewed": true,
+    "reviewer": "implementation_review",
+    "reason": "Exact PDF page/cell projection with preserved scheme, units, multiples and conditions; applicable saved addenda reviewed separately.",
+    "supersedes": "pd02-08cf46f4277b3c2c636e20de"
+  },
+  {
+    "id": "pd02-d52691f7458d93c16b5d77e6",
+    "text_sha256": "877f6a359ca30c3f4f5d018b60612236c1b5d15d686fb27635a97a9ddb03325f",
+    "source_sha256": "12dc42b0380c19ffb84558bf3b3976e1ed4b3198276820acb435ad8803432ca7",
+    "role": "scheme_terms",
+    "currency": "dated",
+    "supersession_reviewed": true,
+    "reviewer": "implementation_review",
+    "reason": "Exact PDF page/cell projection with preserved scheme, units, multiples and conditions; applicable saved addenda reviewed separately.",
+    "supersedes": "pd02-50e11b2c970e308aca2bff89"
+  },
+  {
+    "id": "pd02-3aa54b86571edab4fa709657",
+    "text_sha256": "ca50fd8fd54cbf5c58ac1e345b8d0b6336c33c9bf5dd1d281997e533edc9645d",
+    "source_sha256": "4a6f0779fc1e7a62b9e0492dfaf9af311c0ff159f272eb82e3d83bbb400559bf",
+    "role": "scheme_terms",
+    "currency": "dated",
+    "supersession_reviewed": true,
+    "reviewer": "implementation_review",
+    "reason": "Exact PDF page/cell projection with preserved scheme, units, multiples and conditions; applicable saved addenda reviewed separately.",
+    "supersedes": "pd02-4926c1847dc6578b12f8a2a3"
+  },
+  {
+    "id": "pd02-fe244a2a2815ba9200afd671",
+    "text_sha256": "be1b0bd42a3a71cf5642c03623b22b39b1d509071dc6d0c2cd2a4d0fcbe63d6a",
+    "source_sha256": "bd58abf2dc8464f6771ab5be62909562c67fe4f81cb9756507cd0f9381882157",
+    "role": "scheme_terms",
+    "currency": "dated",
+    "supersession_reviewed": true,
+    "reviewer": "implementation_review",
+    "reason": "Exact PDF page/cell projection with preserved scheme, units, multiples and conditions; applicable saved addenda reviewed separately.",
+    "supersedes": "pd02-005bd506afb82a0ced5701fc"
+  },
+  {
+    "id": "pd02-2f1f9c597334ec48fe1d0972",
+    "text_sha256": "e05f7adeb79384780a15f66f6326ba602a52f02311547d8235cf838986b74bf8",
+    "source_sha256": "585336f8ee1f6c8ad1c4449dfca4b64d79bd4df70b8a2dbc97b91781cac23b0c",
+    "role": "scheme_terms",
+    "currency": "dated",
+    "supersession_reviewed": true,
+    "reviewer": "implementation_review",
+    "reason": "Exact PDF page/cell projection with preserved scheme, units, multiples and conditions; applicable saved addenda reviewed separately.",
+    "supersedes": "pd02-c5100db45f6991c723b34bbf"
+  },
+  {
+    "id": "pd02-686639c2681f784058e75c43",
+    "text_sha256": "be1b0bd42a3a71cf5642c03623b22b39b1d509071dc6d0c2cd2a4d0fcbe63d6a",
+    "source_sha256": "cfe210b62a78b4387cc8314298739bd5b9d748d2a1f79f52bd9d33e6433015ee",
+    "role": "scheme_terms",
+    "currency": "dated",
+    "supersession_reviewed": true,
+    "reviewer": "implementation_review",
+    "reason": "Exact PDF page/cell projection with preserved scheme, units, multiples and conditions; applicable saved addenda reviewed separately.",
+    "supersedes": "pd02-de2edc92c16a0c57cc46df4a"
+  },
+  {
+    "id": "pd02-2dc163bb7e5cc4f0575761e4",
+    "text_sha256": "be1b0bd42a3a71cf5642c03623b22b39b1d509071dc6d0c2cd2a4d0fcbe63d6a",
+    "source_sha256": "57a8d1bf9b51276831119072e65865f40289d239970beb13781feed1d547b1d1",
+    "role": "scheme_terms",
+    "currency": "dated",
+    "supersession_reviewed": true,
+    "reviewer": "implementation_review",
+    "reason": "Exact PDF page/cell projection with preserved scheme, units, multiples and conditions; applicable saved addenda reviewed separately.",
+    "supersedes": "pd02-c23c4423431d6602611ea34c"
+  },
+  {
+    "id": "pd02-2185760186058c7071b19198",
+    "text_sha256": "be1b0bd42a3a71cf5642c03623b22b39b1d509071dc6d0c2cd2a4d0fcbe63d6a",
+    "source_sha256": "69619e0905d8d0daeb6b6de8b678226b0a419011f65efd0b7d630fd3fba82bb8",
+    "role": "scheme_terms",
+    "currency": "dated",
+    "supersession_reviewed": true,
+    "reviewer": "implementation_review",
+    "reason": "Exact PDF page/cell projection with preserved scheme, units, multiples and conditions; applicable saved addenda reviewed separately.",
+    "supersedes": "pd02-227ef11428890a5907d5d51e"
+  },
+  {
+    "id": "pd02-f148b4c7026741ead261df83",
+    "text_sha256": "be1b0bd42a3a71cf5642c03623b22b39b1d509071dc6d0c2cd2a4d0fcbe63d6a",
+    "source_sha256": "90cb04c8603d5ae20d2ebce5caf113f2522f32114aec728d0eaf5ac8c4ee28a4",
+    "role": "scheme_terms",
+    "currency": "dated",
+    "supersession_reviewed": true,
+    "reviewer": "implementation_review",
+    "reason": "Exact PDF page/cell projection with preserved scheme, units, multiples and conditions; applicable saved addenda reviewed separately.",
+    "supersedes": "pd02-69eecc9919ff09639169b7a2"
+  },
+  {
+    "id": "pd02-7405d8d9d717c4a0b0133ead",
+    "text_sha256": "be1b0bd42a3a71cf5642c03623b22b39b1d509071dc6d0c2cd2a4d0fcbe63d6a",
+    "source_sha256": "88d8474ad437e2583bdb853e7b0813e0c6999330e674e8a4668ff118b717988b",
+    "role": "scheme_terms",
+    "currency": "dated",
+    "supersession_reviewed": true,
+    "reviewer": "implementation_review",
+    "reason": "Exact PDF page/cell projection with preserved scheme, units, multiples and conditions; applicable saved addenda reviewed separately.",
+    "supersedes": "pd02-348a86f42ea881d7d65e7053"
+  },
+  {
+    "id": "pd02-525216dae9df802f6f247752",
+    "text_sha256": "be1b0bd42a3a71cf5642c03623b22b39b1d509071dc6d0c2cd2a4d0fcbe63d6a",
+    "source_sha256": "593d8662a525c8bd2e6af1776755924c151af043225df55456be00b3bdd49299",
+    "role": "scheme_terms",
+    "currency": "dated",
+    "supersession_reviewed": true,
+    "reviewer": "implementation_review",
+    "reason": "Exact PDF page/cell projection with preserved scheme, units, multiples and conditions; applicable saved addenda reviewed separately.",
+    "supersedes": "pd02-b75491b89b8c7b49471fb9e7"
+  },
+  {
+    "id": "pd02-a51ed2076506ebf6949f2938",
+    "text_sha256": "be1b0bd42a3a71cf5642c03623b22b39b1d509071dc6d0c2cd2a4d0fcbe63d6a",
+    "source_sha256": "b6a178f31086655145c80751733e1728e72c88f683ae83156205f1653fc02f84",
+    "role": "scheme_terms",
+    "currency": "dated",
+    "supersession_reviewed": true,
+    "reviewer": "implementation_review",
+    "reason": "Exact PDF page/cell projection with preserved scheme, units, multiples and conditions; applicable saved addenda reviewed separately.",
+    "supersedes": "pd02-f23e623e72931204d114f44a"
+  },
+  {
+    "id": "pd02-81072886ed69f1d7e9745f72",
+    "text_sha256": "71ea765a7dbd438ff294c9f184d16a3ce9d1755ae576faec54d0dfd635e39881",
+    "source_sha256": "e8becc770b384974aa121dee106a6180261ea10beb55dc1a00188328d39aaa09",
+    "role": "scheme_terms",
+    "currency": "dated",
+    "supersession_reviewed": true,
+    "reviewer": "implementation_review",
+    "reason": "Exact PDF page/cell projection with preserved scheme, units, multiples and conditions; applicable saved addenda reviewed separately.",
+    "supersedes": "pd02-acf4f156778a7a53e43cc7c7"
+  },
+  {
+    "id": "pd02-9952ac95973d84394d24d112",
+    "text_sha256": "71ea765a7dbd438ff294c9f184d16a3ce9d1755ae576faec54d0dfd635e39881",
+    "source_sha256": "f8d4d39fbe43a82481bf0e8b6480f41a0d0135d9aed3cbcba1691f3d2da937ed",
+    "role": "scheme_terms",
+    "currency": "dated",
+    "supersession_reviewed": true,
+    "reviewer": "implementation_review",
+    "reason": "Exact PDF page/cell projection with preserved scheme, units, multiples and conditions; applicable saved addenda reviewed separately.",
+    "supersedes": "pd02-8e8c66105348cff4e0ed17e1"
+  },
+  {
+    "id": "pd02-d7512689d4477cb81d9ea33c",
+    "text_sha256": "cd732eb15d68c7e9083ed141c76bb52d7eaed9367b68312bb54e46eeab092a28",
+    "source_sha256": "4130cdab032576f34fd35d03467cba45f329b5c2e70f6d9c53a724917e5c959d",
+    "role": "scheme_terms",
+    "currency": "dated",
+    "supersession_reviewed": true,
+    "reviewer": "implementation_review",
+    "reason": "Exact PDF page/cell projection with preserved scheme, units, multiples and conditions; applicable saved addenda reviewed separately.",
+    "supersedes": "pd02-ed8e5eb847d173ae85660587"
+  },
+  {
+    "id": "pd02-80b9789991644cf2d354131c",
+    "text_sha256": "3b77cb8f01d16238894aa9e3e58a6d664e9c471d4dc6725b08a2eaa8bf776af0",
+    "source_sha256": "4130cdab032576f34fd35d03467cba45f329b5c2e70f6d9c53a724917e5c959d",
+    "role": "scheme_terms",
+    "currency": "dated",
+    "supersession_reviewed": true,
+    "reviewer": "implementation_review",
+    "reason": "Exact PDF page/cell projection with preserved scheme, units, multiples and conditions; applicable saved addenda reviewed separately.",
+    "supersedes": "pd02-222a127ed85a3b92139b63ef"
+  },
+  {
+    "id": "pd02-e462d756a7d8445fa7236c06",
+    "text_sha256": "c8dbe61f5c183f6702ffaa740f40f8ed7e7892a10a6f948afc5af49740b5ccd3",
+    "source_sha256": "4a6f0779fc1e7a62b9e0492dfaf9af311c0ff159f272eb82e3d83bbb400559bf",
+    "role": "scheme_terms",
+    "currency": "dated",
+    "supersession_reviewed": true,
+    "reviewer": "implementation_review",
+    "reason": "Exact PDF page/cell projection with preserved scheme, units, multiples and conditions; applicable saved addenda reviewed separately.",
+    "supersedes": "pd02-b0772a956af969198dc671a8"
+  },
+  {
+    "id": "pd02-0c86b49f0255ae195489e0a4",
+    "text_sha256": "44185995a5aa5a432c0294f35e89a254842e4fb85bed8f89990881ade1e5a8fe",
+    "source_sha256": "12dc42b0380c19ffb84558bf3b3976e1ed4b3198276820acb435ad8803432ca7",
+    "role": "scheme_terms",
+    "currency": "dated",
+    "supersession_reviewed": true,
+    "reviewer": "implementation_review",
+    "reason": "Exact PDF page/cell projection with preserved scheme, units, multiples and conditions; applicable saved addenda reviewed separately."
+  },
+  {
+    "id": "pd02-3cc46c3c26adbb957a7717d0",
+    "text_sha256": "bab52837679dc79d38e49abcd0b607e16062b023a7a59ebbedf6a2c208959ac6",
+    "source_sha256": "4a6f0779fc1e7a62b9e0492dfaf9af311c0ff159f272eb82e3d83bbb400559bf",
+    "role": "scheme_terms",
+    "currency": "dated",
+    "supersession_reviewed": true,
+    "reviewer": "implementation_review",
+    "reason": "Exact PDF page/cell projection with preserved scheme, units, multiples and conditions; applicable saved addenda reviewed separately."
+  }
+]

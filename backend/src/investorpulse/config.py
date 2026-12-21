@@ -27,6 +27,8 @@ class Settings:
     workspace: WorkspaceConfig = WorkspaceConfig()
     preparations: tuple[Path, ...] = ()
     candidate_id: str | None = None
+    nav_refresh: bool = False
+    review_fetch: bool = False
 
     @classmethod
     def load(cls) -> 'Settings':
@@ -66,4 +68,5 @@ class Settings:
             Path(os.environ.get('INVESTORPULSE_PREPARATION_PATH',str(root/'data/preparation/p12-20261220-final'))),
             Path(os.environ.get('INVESTORPULSE_CHECKPOINT_PATH',str(database.with_name('checkpoints.sqlite')))),provider,
             Path(os.environ.get('INVESTORPULSE_QUOTA_PATH',str(database.with_name('provider-usage.sqlite')))),fallback,disabled,WorkspaceConfig.load(os.environ),
-            tuple(Path(p) for p in os.environ.get('INVESTORPULSE_EXTRA_PREPARATION_PATHS', '').split(',') if p), candidate_id)
+            tuple(Path(p) for p in os.environ.get('INVESTORPULSE_EXTRA_PREPARATION_PATHS', '').split(',') if p), candidate_id,
+            os.environ.get('INVESTORPULSE_NAV_REFRESH')=='1', os.environ.get('INVESTORPULSE_REVIEW_FETCH')=='1')

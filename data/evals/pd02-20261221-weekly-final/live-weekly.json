@@ -1,0 +1,43 @@
+{
+  "id": "d4ddf6036965cc4c1f93a4495a7668e7542a027c7681b331f2347d14431220ec",
+  "mode": "live provider; actual cleared feedback in isolated private store",
+  "status": "passed",
+  "pulse_findings": [],
+  "explainer_findings": [],
+  "usage": {
+    "calls": 2,
+    "tools": 4,
+    "context": 7629,
+    "repairs": 0,
+    "steps": 24,
+    "passages": 6,
+    "active_seconds": 5.739337829960277
+  },
+  "elapsed_ms": 5750.34,
+  "batch_count": 21,
+  "cache_hits": 830,
+  "classification_failures": 0,
+  "diagnostics": [
+    {
+      "kind": "weekly_synthesis_review",
+      "attempt": 0,
+      "candidate_hash": "2dd8c178ce2c7e8d868738414ecc6a07ddecea9d355e3159bd28d0d0e0a04868",
+      "issues": [],
+      "linked_review_counts": {
+        "App experience": 1,
+        "Payments & SIPs": 1,
+        "KYC & onboarding": 1
+      }
+    }
+  ],
+  "published": false,
+  "original_live_store_mutated": false,
+  "independent_human_semantic_score": null,
+  "private_candidate_location": "Ignored .local/evals/pd02-20261221-weekly-final/weekly/; no pending action text exported",
+  "total": 830,
+  "quotes": 3,
+  "words": 181,
+  "pulse_hash": "ba35aff7b5d8ebcae2d3d3f0616abc4699c62696ba7e889b23fa5ee487cd4c8a",
+  "partial": false,
+  "status_in_store": "draft"
+}

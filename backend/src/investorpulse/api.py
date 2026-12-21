@@ -23,6 +23,14 @@ from .execution import QuotaLedger
 from .domain import CandidateDecision, CorpusActivation, EvidenceRetirement
 from .effects import Effects, Effect, PrepareEffect, EffectDecision
 from .workspace import WorkspaceClient
+from .domain import Contract
+from .nav_refresh import AmfiNavFeed, NavRefreshJob
+from .review_fetch import ApproveStaged, GooglePlayReviews, ReviewFetchJob, ReviewStaging, StageUpload
+from .scheduler import Scheduler
+
+
+class ScheduleSwitch(Contract):
+    enabled: bool
 
 
 class BodyTooLarge(Exception):
@@ -62,6 +70,11 @@ def create_app(settings: Settings, *, worker: bool = True) -> FastAPI:
     weekly_workflow = WeeklyWorkflow(weekly, corpus, gateway, workflow.checkpoint, workflow.ledger)
     workspace = WorkspaceClient(settings.workspace)
     effects = Effects(store,weekly,weekly_workflow.explainers,workspace,settings.workspace)
+    staging = ReviewStaging(store, weekly)
+    jobs = []
+    if settings.nav_refresh: jobs.append(NavRefreshJob(store, corpus.versions, AmfiNavFeed(), settings.database.parent))
+    if settings.review_fetch: jobs.append(ReviewFetchJob(staging, GooglePlayReviews()))
+    scheduler = Scheduler(store, jobs)
 
     async def run_worker():
         while True:
@@ -78,6 +91,7 @@ def create_app(settings: Settings, *, worker: bool = True) -> FastAPI:
     async def run_weekly_worker():
         while True:
             try:
+                await asyncio.to_thread(scheduler.tick)
                 await asyncio.to_thread(weekly_workflow.recover_due)
                 worked = await asyncio.to_thread(weekly_workflow.work_once)
                 app.state.weekly_ready = True
@@ -113,6 +127,7 @@ def create_app(settings: Settings, *, worker: bool = True) -> FastAPI:
     app.add_middleware(BodyLimit)
     app.state.questions, app.state.corpus, app.state.weekly, app.state.store = questions, corpus, weekly, store
     app.state.weekly_workflow = weekly_workflow
+    app.state.scheduler, app.state.staging = scheduler, staging
     app.state.effects = effects
     app.state.worker_ready = not worker
     app.state.weekly_ready = not worker
@@ -273,6 +288,47 @@ def create_app(settings: Settings, *, worker: bool = True) -> FastAPI:
     @app.post("/internal/review-imports", response_model=ImportReceipt)
     def import_reviews(request: ImportReviews, auth=Depends(reviewer)):
         return weekly.import_reviews(request)
+
+    @app.get("/internal/review-imports/staged")
+    def staged_imports(auth=Depends(reviewer)):
+        return staging.listing()
+
+    @app.post("/internal/review-imports/staged", status_code=201)
+    def stage_upload(request: StageUpload, auth=Depends(reviewer)):
+        return staging.stage_upload(request)
+
+    @app.get("/internal/review-imports/staged/{id}")
+    def staged_import(id: str, auth=Depends(reviewer)):
+        return staging.get(id)
+
+    @app.get('/internal/review-imports/staged/{id}/file')
+    def staged_file(id: str, auth=Depends(reviewer)):
+        return staging.file(id)
+
+    @app.post("/internal/review-imports/staged/{id}/approve", response_model=ImportReceipt)
+    def approve_staged(id: str, request: ApproveStaged, auth=Depends(reviewer)):
+        return staging.approve(id, request)
+
+    @app.post("/internal/review-imports/staged/{id}/reject")
+    def reject_staged(id: str, auth=Depends(reviewer)):
+        return staging.reject(id)
+
+    @app.get("/internal/schedules")
+    def schedules(auth=Depends(reviewer)):
+        # Reads only stored state; it never fetches, imports or generates.
+        with store.connection() as db:
+            waiting = [r["due_key"] for r in db.execute("SELECT due_key FROM scheduled_jobs WHERE kind='weekly_pulse' AND state='waiting_import' ORDER BY due_key")]
+            row = db.execute("SELECT data FROM weekly_schedule WHERE id=1").fetchone()
+        return {"schedules": scheduler.status(),
+                "weekly_pulse": {"schedule": json.loads(row[0]) if row else None, "waiting_for_import": waiting, "pending_staged_imports": staging.pending()}}
+
+    @app.post("/internal/schedules/{kind}/run")
+    def run_schedule(kind: str, auth=Depends(reviewer)):
+        return scheduler.run_now(kind)
+
+    @app.post("/internal/schedules/{kind}")
+    def set_schedule(kind: str, request: ScheduleSwitch, auth=Depends(reviewer)):
+        return scheduler.set_enabled(kind, request.enabled)
 
     @app.post("/internal/weekly-runs", response_model=WeeklyRun, status_code=202)
     def generate(request: GeneratePulse, auth=Depends(reviewer)):

@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "counts": {
+    "questions": 1,
+    "jobs": 1,
+    "question_signals": 1,
+    "publications": 1
+  },
+  "frontend": "https://capstone-investment-pulse.vercel.app",
+  "backend": "https://capstone-project-investor-pulse-production.up.railway.app",
+  "public_screens": [
+    {
+      "screen": "/",
+      "passed": true
+    },
+    {
+      "screen": "/chat",
+      "passed": true
+    },
+    {
+      "screen": "/learn",
+      "passed": true
+    },
+    {
+      "screen": "/pulse",
+      "passed": true
+    },
+    {
+      "screen": "/groww-support",
+      "passed": true
+    },
+    {
+      "screen": "/about",
+      "passed": true
+    }
+  ],
+  "reviewer_login_logout": true,
+  "submissions": 1,
+  "origin": "reviewer_validation",
+  "automatic_generated_reply": true,
+  "source_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+  "source_date": "2026-10-30",
+  "family": "generated-v1",
+  "usage": {
+    "calls": 2,
+    "tools": 3,
+    "context": 447,
+    "repairs": 0,
+    "steps": 4,
+    "passages": 2,
+    "active_seconds": 5.292193487286568
+  },
+  "citation_displayed": true,
+  "reload_preserved": true,
+  "mobile_overflow": false,
+  "owner_denied": true,
+  "private_and_origin_denied": true,
+  "browser_errors": 0,
+  "question_id_hash": "2eb8dec0c8da058d9e311664185280bb6d68c1e7837030f5545dbd2f8168fc95",
+  "controlled_questions": 1,
+  "external_effects": 0
+}

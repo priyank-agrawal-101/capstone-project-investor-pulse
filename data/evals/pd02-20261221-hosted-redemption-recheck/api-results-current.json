@@ -1,0 +1,46 @@
+[
+  {
+    "id": "HG02R",
+    "question": "Briefly summarize how long a redemption takes to reflect in my bank account.",
+    "passed": true,
+    "evidence_match": false,
+    "status": "answered",
+    "outcome": "supported",
+    "family": "generated-v1",
+    "reply": {
+      "text": "The 2026-12-21 snapshot gives bank credit timelines of T+1 working day for liquid funds, T+2 working days for debt funds, T+3 working days for equity funds, and T+5 or more working days for international funds, where T is the date the order was approved. Bank credit may take longer if RTAs need to verify your bank account before transferring funds; if verification fails or the account is closed, AMCs will send a physical cheque to the registered address linked to the folio, which could take a few more days to arrive. Delayed updates from AMCs and RTAs to Groww may leave your mutual funds dashboard out of date even after the money reaches your bank account.",
+      "source": {
+        "id": "pd01-caee030796cc502923862248",
+        "url": "https://groww.in/help/mutual-funds/order/how-long-will-it-take-for-my-redeem-amount-to-reflect-in-my-bank-account-groww-balance--16",
+        "date": "2026-12-21",
+        "checked_at": "2026-12-21T09:32:11.283706+00:00",
+        "text": "The time it takes depends on the type of fund: - Liquid funds: T+1 working day - Debt funds: T+2 working days - Equity funds: T+3 working days - International funds: T+5 or more working days (T is the date the order was approved.) Click the button below to check your redemption status. Note : It might take longer if RTAs need to verify your bank account before making the fund transfer. If verification fails or the account is closed, AMCs will send a physical cheque to your registered address linked to the folio. It could take a few more days to arrive. Also, delays in updates from AMCs and RTAs to Groww might cause your mutual funds dashboard to take more time to update, even if the money is already in your account.",
+        "date_basis": "snapshot",
+        "snapshot_id": "pd01-snapshot-78ec5524a074557e34ee779f",
+        "content_hash": "78ec5524a074557e34ee779fb50c2c619cea61e4759f3476c84d7ef4b83dc177",
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "unit": null,
+        "conditions": null
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "usage": {
+      "calls": 3,
+      "tools": 2,
+      "context": 1265,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 2,
+      "active_seconds": 7.95259915292263
+    },
+    "elapsed_ms": 12560,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  }
+]

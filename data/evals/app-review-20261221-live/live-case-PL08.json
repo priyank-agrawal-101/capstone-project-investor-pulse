@@ -1,0 +1,247 @@
+{
+  "id": "PL08",
+  "question_id": "38e7ec7a-6707-44f3-8565-bbd8b6bf3f6f",
+  "question": "Briefly summarize how long a redemption takes to reflect in my bank account.",
+  "family": null,
+  "passed": false,
+  "evidence_match": false,
+  "status": "needs_review",
+  "outcome": "supported",
+  "elapsed_ms": 7602.005915978225,
+  "reply": null,
+  "artifact": {
+    "outcome": "supported",
+    "evidence": [
+      {
+        "id": "pd01-caee030796cc502923862248",
+        "role": "support",
+        "source": {
+          "id": "pd01-caee030796cc502923862248",
+          "url": "https://groww.in/help/mutual-funds/order/how-long-will-it-take-for-my-redeem-amount-to-reflect-in-my-bank-account-groww-balance--16",
+          "date": "2026-12-21",
+          "checked_at": "2026-12-21T09:32:11.283706+00:00",
+          "text": "The time it takes depends on the type of fund: - Liquid funds: T+1 working day - Debt funds: T+2 working days - Equity funds: T+3 working days - International funds: T+5 or more working days (T is the date the order was approved.) Click the button below to check your redemption status. Note : It might take longer if RTAs need to verify your bank account before making the fund transfer. If verification fails or the account is closed, AMCs will send a physical cheque to your registered address linked to the folio. It could take a few more days to arrive. Also, delays in updates from AMCs and RTAs to Groww might cause your mutual funds dashboard to take more time to update, even if the money is already in your account.",
+          "date_basis": "snapshot",
+          "snapshot_id": "pd01-snapshot-78ec5524a074557e34ee779f",
+          "content_hash": "78ec5524a074557e34ee779fb50c2c619cea61e4759f3476c84d7ef4b83dc177",
+          "location": {
+            "format": "html",
+            "section": 1,
+            "anchor": null
+          },
+          "unit": null,
+          "conditions": null
+        },
+        "scheme_id": null,
+        "scheme_ids": [],
+        "field": null,
+        "value": null,
+        "unit": null,
+        "basis": null,
+        "conditions": null,
+        "topic_tags": [
+          "MF redemption"
+        ],
+        "text": "The time it takes depends on the type of fund: - Liquid funds: T+1 working day - Debt funds: T+2 working days - Equity funds: T+3 working days - International funds: T+5 or more working days (T is the date the order was approved.) Click the button below to check your redemption status. Note : It might take longer if RTAs need to verify your bank account before making the fund transfer. If verification fails or the account is closed, AMCs will send a physical cheque to your registered address linked to the folio. It could take a few more days to arrive. Also, delays in updates from AMCs and RTAs to Groww might cause your mutual funds dashboard to take more time to update, even if the money is already in your account.",
+        "excerpt_id": null
+      }
+    ],
+    "traces": [
+      {
+        "tool": "get_approved_explainer",
+        "attempt_id": "8c8160c6-2872-417a-b7c1-b39e202122a6",
+        "filters": {
+          "canonical_key": "support:briefly summarize how long a redemption takes to reflect in my bank account",
+          "corpus_version": "corpus-1e1a33e3b4f0f7fffa3df50e2f0d1dc2d9a79387dc91e3eb9ac85b79afe84467",
+          "policy_version": "reply-gate-v2"
+        },
+        "evidence_ids": [],
+        "searched_source_ids": [],
+        "gaps": [
+          "no_approved_excerpt"
+        ],
+        "outcome": "miss",
+        "elapsed_ms": 1.6357080021407455
+      },
+      {
+        "tool": "search_official_passages",
+        "attempt_id": "23ea6649-d6e1-412e-94b0-4323ffbc6221",
+        "filters": {
+          "topic": "MF redemption",
+          "scheme_id": null,
+          "corpus_version": "corpus-1e1a33e3b4f0f7fffa3df50e2f0d1dc2d9a79387dc91e3eb9ac85b79afe84467",
+          "role": "support",
+          "limit": 2,
+          "query_hash": "9eccbf2d539bd5d3999b44fab336646a449a0d271880589357e94262e590aed1"
+        },
+        "evidence_ids": [
+          "pd01-913b129a2f96fd0f8f343b85",
+          "pd01-caee030796cc502923862248"
+        ],
+        "searched_source_ids": [
+          "pd01-snapshot-78ec5524a074557e34ee779f",
+          "pd01-snapshot-fa3be5d9b20cb84c70a435d5"
+        ],
+        "gaps": [],
+        "outcome": "hit",
+        "elapsed_ms": 7.9927920014597476
+      }
+    ],
+    "dependencies": [],
+    "candidate": {
+      "attempt_id": "f296fae3-66f3-4810-beea-d13c0207f64a",
+      "claims": [
+        {
+          "id": "c1",
+          "text": "The 2026-12-21 source lists redemption timelines of T+1 working day for liquid funds, T+2 working days for debt funds, T+3 working days for equity funds, and T+5 or more working days for international funds, where T is the order approval date.",
+          "evidence_ids": [
+            "pd01-caee030796cc502923862248"
+          ]
+        },
+        {
+          "id": "c2",
+          "text": "RTA bank verification can delay transfers; if it fails or the account is closed, the AMC sends a physical cheque to the folio\u2019s registered address, which may take a few more days to arrive.",
+          "evidence_ids": [
+            "pd01-caee030796cc502923862248"
+          ]
+        },
+        {
+          "id": "c3",
+          "text": "Delayed AMC or RTA updates to Groww can leave its mutual funds dashboard lagging even after the money reaches your bank account.",
+          "evidence_ids": [
+            "pd01-caee030796cc502923862248"
+          ]
+        }
+      ]
+    },
+    "family": "generated-v1",
+    "verifier": "ai_review",
+    "review": {
+      "attempt_id": "f296fae3-66f3-4810-beea-d13c0207f64a",
+      "supported_claim_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "unsupported_claim_ids": [],
+      "issues": []
+    },
+    "unresolved_scopes": [],
+    "reason": "complete_applicable_passage"
+  },
+  "traces": [
+    {
+      "intent": "support",
+      "scheme_id": null,
+      "fields": [],
+      "topic": "MF redemption",
+      "procedure": "briefly summarize how long a redemption takes to reflect in my bank account",
+      "reason": "supported_topic_scope"
+    },
+    {
+      "evidence_ids": [
+        "pd01-caee030796cc502923862248"
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "8c8160c6-2872-417a-b7c1-b39e202122a6",
+          "filters": {
+            "canonical_key": "support:briefly summarize how long a redemption takes to reflect in my bank account",
+            "corpus_version": "corpus-1e1a33e3b4f0f7fffa3df50e2f0d1dc2d9a79387dc91e3eb9ac85b79afe84467",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 1.6357080021407455
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "23ea6649-d6e1-412e-94b0-4323ffbc6221",
+          "filters": {
+            "topic": "MF redemption",
+            "scheme_id": null,
+            "corpus_version": "corpus-1e1a33e3b4f0f7fffa3df50e2f0d1dc2d9a79387dc91e3eb9ac85b79afe84467",
+            "role": "support",
+            "limit": 2,
+            "query_hash": "9eccbf2d539bd5d3999b44fab336646a449a0d271880589357e94262e590aed1"
+          },
+          "evidence_ids": [
+            "pd01-913b129a2f96fd0f8f343b85",
+            "pd01-caee030796cc502923862248"
+          ],
+          "searched_source_ids": [
+            "pd01-snapshot-78ec5524a074557e34ee779f",
+            "pd01-snapshot-fa3be5d9b20cb84c70a435d5"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 7.9927920014597476
+        }
+      ],
+      "outcome": "supported",
+      "family": "generated-v1",
+      "unresolved_scopes": [],
+      "reason": "complete_applicable_passage"
+    }
+  ],
+  "usage": {
+    "calls": 4,
+    "tools": 2,
+    "context": 1265,
+    "repairs": 0,
+    "steps": 4,
+    "passages": 2,
+    "active_seconds": 9.165942918101791
+  },
+  "stopped": [],
+  "provider_attempts": [
+    {
+      "stage": "azure_openai:gpt-6.2-sol:plan",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 316
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:generate",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 754
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:review",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 751
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:audit",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 796
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "claims": 3,
+    "seeded_negative_caught": true,
+    "findings": {
+      "attempt_id": "f296fae3-66f3-4810-beea-d13c0207f64a",
+      "supported_claim_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "unsupported_claim_ids": [
+        "seeded_negative"
+      ],
+      "issues": [
+        "unsupported_claim"
+      ]
+    }
+  }
+}

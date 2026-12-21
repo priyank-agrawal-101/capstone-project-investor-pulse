@@ -1,0 +1,15 @@
+{
+  "id": "318198c1221e950ca5596406f70c1e15532c96bacac2339707884e581597d0ac",
+  "version": 4,
+  "artifact_hash": "c6be4680cbfd34dab6c93459f47471f85d5b0c248d091435a447c73a62b0ef75",
+  "status": "active",
+  "exact_user_approval": true,
+  "corrected_document_date": true,
+  "later_reuse": {
+    "family": "approved-reuse-v1",
+    "calls": 0,
+    "evidence_records": 2,
+    "source_urls": 1
+  },
+  "external_effects": 0
+}

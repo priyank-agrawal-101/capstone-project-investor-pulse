@@ -1,0 +1,7 @@
+{
+  "command_inputs": {
+    "evals/datasets/pd02-live-extension-reviewed.json": "915dcad389dfc72d278ce11637a74f79d5f902865f4403bee18f8112d403411c",
+    "evals/datasets/pd02-heldout-eligibility.json": "470de5d50b975fbace9505949b5d3229552ce0d90697241f968d64736236a631"
+  },
+  "review": "Companion pins actual explicitly selected inputs; original receipt preserved."
+}

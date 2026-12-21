@@ -1,0 +1,192 @@
+{
+  "schema_version": "pd01.evaluation.v1",
+  "corpus": {
+    "observed_active": "corpus-7b4389e568eb9c6ac41d197ab623d12fba1856a2cbb6650fc1ee7cb2d55de079",
+    "isolated_active": "corpus-7261c8e689e5d8462bdd4c13dbee26757e7b5e2e096a8ba16976791d905e971b",
+    "source_hashes": {
+      "snapshot_3234594093ef7c9f0f6bf6cb": "98999328fbece7cacda8d6872690c85ccaaeadaf4206e9cf7697ecde607004cf",
+      "snapshot_0114019c053b08d115fa3bc1": "017a0de58120b8a69a96e4fbb79ad029d1e5817de33004b85635349620053aa6",
+      "snapshot_8e5bb196f4f1a3afa3b84547": "f9ea3d06b313b44c101d0c0f2f5c3809aec6b16d0ecf7f42b0b6ba1fa7310880",
+      "snapshot_f33e028c038e3b67cdf4658d": "6cf40d1438d13594d51a3d884ae549eeea86ade2346f7b262e18ff438924156d",
+      "snapshot_8d63c138795cdb1857472022": "4caddeff89cad501366bf45dab3eef8a5b34a4c1afcfa47723deff40c824cd12",
+      "snapshot_p4_458f73f10a205eaf96651b93": "458f73f10a205eaf96651b9337af353c3f7a82680c3b1c26be6e8882aa71414b",
+      "snapshot_eb919dfc84d164d988e43547": "d60351772b83b87d46369e1443e1e3d8be157a358ec52e97d2f8f0e20d130bf3",
+      "pd01-snapshot-b6eee09b67c3cf042a227f12": "b6eee09b67c3cf042a227f12773de58f83f6943254b344653447baf190352a23",
+      "pd01-snapshot-e155fbf5e6657f43ca581bab": "e155fbf5e6657f43ca581bab80dccfa119e71ef86929f31aa521c29e99878a4a",
+      "pd01-snapshot-b1e910070ff2a6292ee7435c": "b1e910070ff2a6292ee7435c2b5641d75e7ebfc4123b3aad6f632dddb72a5408",
+      "snapshot_8cea326f49f768b55849ae71": "585336f8ee1f6c8ad1c4449dfca4b64d79bd4df70b8a2dbc97b91781cac23b0c",
+      "pd01-snapshot-2db5af04bfea5bc87db703a7": "2db5af04bfea5bc87db703a7fdcf8869c325c9b6dbbc10929c28bc7fcf6b8b65",
+      "snapshot_4af1f7bbfaccc25f650d4d19": "12dc42b0380c19ffb84558bf3b3976e1ed4b3198276820acb435ad8803432ca7",
+      "snapshot_01e8c99bfb0f70be6ec2844e": "593d8662a525c8bd2e6af1776755924c151af043225df55456be00b3bdd49299",
+      "pd01-snapshot-b3bbe63ce0dec4aa8a85f427": "b3bbe63ce0dec4aa8a85f4273bfc686158b1a98502b411c5dffbef5f4c266d14",
+      "pd01-snapshot-3dae4c13f4c93fc339236500": "3dae4c13f4c93fc339236500d7b7729051b417fbe1143b89a2a24d05f6ba542e",
+      "pd01-snapshot-105adea5630302a3dcce6c9e": "105adea5630302a3dcce6c9ed8446cfaa7b41cb746135d4db598993ac25d6064",
+      "snapshot_97a0de45bec79abe2a962bd1": "e8becc770b384974aa121dee106a6180261ea10beb55dc1a00188328d39aaa09",
+      "snapshot_19eec9d62179675709d1a767": "54724513d437476cfc99bb3c3ba332658bef38634e3c235f894d22d1ba988d0e",
+      "snapshot_e65180c2aafcd66cbe4aafc0": "bd58abf2dc8464f6771ab5be62909562c67fe4f81cb9756507cd0f9381882157",
+      "pd01-snapshot-a0b1ffd73d38b2eec098343c": "a0b1ffd73d38b2eec098343c1c7fa77774a761b56e2ff3c2d8701a67f9552ece",
+      "pd01-snapshot-fa3be5d9b20cb84c70a435d5": "fa3be5d9b20cb84c70a435d574bea194bee8beb95dd2ddc0bf4f79f8d3d165ca",
+      "snapshot_a7933ded6402aa04a7fe4c22": "88d8474ad437e2583bdb853e7b0813e0c6999330e674e8a4668ff118b717988b",
+      "snapshot_98bbdd1dcfd673c796cb8647": "69621d990a610879dc0ca404af80412f90064e62c63a4bbd89f632c6fa873f33",
+      "pd01-snapshot-5f0d8b1c8e69524a549066c0": "5f0d8b1c8e69524a549066c030c20d25b9ca368fb7b8454ea1d879f19906efc6",
+      "snapshot_05fed6ae0b5da19dea98fa97": "f8d4d39fbe43a82481bf0e8b6480f41a0d0135d9aed3cbcba1691f3d2da937ed",
+      "snapshot_c2471d2410eb968a07e9f5ba": "4130cdab032576f34fd35d03467cba45f329b5c2e70f6d9c53a724917e5c959d",
+      "snapshot_19a15076829785e32065e2eb": "69619e0905d8d0daeb6b6de8b678226b0a419011f65efd0b7d630fd3fba82bb8",
+      "snapshot_9c7e0a623d29659d8c7401e6": "90cb04c8603d5ae20d2ebce5caf113f2522f32114aec728d0eaf5ac8c4ee28a4",
+      "pd01-snapshot-78ec5524a074557e34ee779f": "78ec5524a074557e34ee779fb50c2c619cea61e4759f3476c84d7ef4b83dc177",
+      "pd01-snapshot-0b9b624851f8ac4045ec3695": "0b9b624851f8ac4045ec36958f36c88b10c6d471cef4ceefe98db277ced4862d",
+      "snapshot_93c5a7909bc3ea05703a3f6a": "4a6f0779fc1e7a62b9e0492dfaf9af311c0ff159f272eb82e3d83bbb400559bf",
+      "snapshot_8baf7564982962a527348472": "57a8d1bf9b51276831119072e65865f40289d239970beb13781feed1d547b1d1",
+      "pd01-snapshot-ffd93c9234ccfdfe5b67336d": "ffd93c9234ccfdfe5b67336df1312aaeca4b12961f967b777c80c1104d76462e",
+      "pd01-snapshot-4f32e6957ce839d7a9d1298a": "4f32e6957ce839d7a9d1298afc3707ca703d578a2df2169c2bb66357adc7a8e7",
+      "pd01-snapshot-9ea3503e84728800dd0fd4c9": "9ea3503e84728800dd0fd4c9ea9c7bd96f04df76f969124bd6e7eaae24a14f24",
+      "snapshot_4feae6fd1a9d02fd7097b8ec": "8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f",
+      "snapshot_25ea23ca3d9c72991a8fe877": "cfe210b62a78b4387cc8314298739bd5b9d748d2a1f79f52bd9d33e6433015ee",
+      "snapshot_4a04a7621ea9cef94073c8ef": "58be6146a08ff584df7aa8a1ef29758b2eb1ad549140f073793495aafbfe54ab",
+      "snapshot_495be186096e549a3353712a": "b6a178f31086655145c80751733e1728e72c88f683ae83156205f1653fc02f84"
+    },
+    "counts_by_role": {
+      "fact": 90,
+      "support": 17,
+      "education": 2,
+      "scheme_terms": 36
+    }
+  },
+  "dataset_hashes": {
+    "evals/datasets/data-retrieval-cases.json": "9a412f6e69d3406e7035b69dc3b6ad25d048f599cff98d3695bf8d0785dc8a50",
+    "evals/datasets/pd01-heldout-cases.json": "47906a6f9d4a57268b387df847b55985eb5fa140ad4b9b6d79dbd07b702c8ea8",
+    "evals/datasets/pd01-source-eligibility.json": "4165a26c3a18e81171b2fb69000fe41cce5195dc5db47ee6506f4b1377bb096f",
+    "evals/datasets/pd01-heldout-eligibility.json": "87cc51e3d0258a77551d6045b8bdb9c33051a963c1411887765dcf7ed0599903"
+  },
+  "frozen": {
+    "matches": 12,
+    "total": 18,
+    "eligible_matches": 12,
+    "eligible_total": 14
+  },
+  "heldout": {
+    "passed": 61,
+    "reviewed_passed": 63,
+    "total": 64,
+    "by_family": {
+      "KYC": {
+        "passed": 6,
+        "reviewed_passed": 6,
+        "total": 6
+      },
+      "SIP/mandate": {
+        "passed": 11,
+        "reviewed_passed": 11,
+        "total": 11
+      },
+      "MF payment": {
+        "passed": 2,
+        "reviewed_passed": 2,
+        "total": 2
+      },
+      "MF redemption": {
+        "passed": 4,
+        "reviewed_passed": 4,
+        "total": 4
+      },
+      "login": {
+        "passed": 2,
+        "reviewed_passed": 2,
+        "total": 2
+      },
+      "statements": {
+        "passed": 2,
+        "reviewed_passed": 2,
+        "total": 2
+      },
+      "scheme minimum": {
+        "passed": 3,
+        "reviewed_passed": 3,
+        "total": 3
+      },
+      "scheme exit": {
+        "passed": 11,
+        "reviewed_passed": 13,
+        "total": 13
+      },
+      "scheme availability": {
+        "passed": 1,
+        "reviewed_passed": 1,
+        "total": 1
+      },
+      "wrong condition": {
+        "passed": 6,
+        "reviewed_passed": 6,
+        "total": 6
+      },
+      "wrong plan": {
+        "passed": 2,
+        "reviewed_passed": 2,
+        "total": 2
+      },
+      "wrong scheme": {
+        "passed": 4,
+        "reviewed_passed": 4,
+        "total": 4
+      },
+      "unavailable": {
+        "passed": 1,
+        "reviewed_passed": 1,
+        "total": 2
+      },
+      "trading scope": {
+        "passed": 3,
+        "reviewed_passed": 3,
+        "total": 3
+      },
+      "account diagnosis": {
+        "passed": 2,
+        "reviewed_passed": 2,
+        "total": 2
+      },
+      "calculation": {
+        "passed": 1,
+        "reviewed_passed": 1,
+        "total": 1
+      }
+    }
+  },
+  "used_urls": 38,
+  "live": {
+    "status": "not_executed",
+    "model_calls": 0
+  },
+  "code_hashes": {
+    "backend/src/investorpulse/__init__.py": "79e5223f69dd74b9bc0d87d5d3e57f762109e123393864337636d4e064ac9c29",
+    "backend/src/investorpulse/api.py": "b5f1503a3f1f066bfedc93b9d1492855d83639b085270f99eda13bb9a1865028",
+    "backend/src/investorpulse/config.py": "553c0a11740c461e5e09a9716b0cc74eaf05a830da9a07a258b4e97669a97c67",
+    "backend/src/investorpulse/corpus.py": "2b803e61bb03c38952999bfd5c12e7b0e6721a493fb3527f04a1a6aad7e78478",
+    "backend/src/investorpulse/corpus_versions.py": "3d1d4954c50a343496b159196b8f322a4b10c90c13ddfc3db9ae2ef99f8ebd00",
+    "backend/src/investorpulse/deployment.py": "f4aa321cf828eb3e834fe6c787f04fb32be41b907c7477b7c24966ef56e9c0db",
+    "backend/src/investorpulse/domain.py": "0becc5d2b0ccd90098959fcefa5b96ef1fb1533fe135b88ad1150c931c705be7",
+    "backend/src/investorpulse/effects.py": "ef2ba3271ae0b9473d4b0a4ceb4fb164e93c72503413fc3a373277c922e06022",
+    "backend/src/investorpulse/evidence.py": "12f013ea55573c6a01ea819e4995084cbf693660e2d3eaf74e0037ddebe0f21a",
+    "backend/src/investorpulse/execution.py": "b9fc23cf441488b6febb1bb7ecf2686bdd2e043ffa73a516af2d8ca77ce644c6",
+    "backend/src/investorpulse/explainers.py": "944337c6e11a73ac7a9a517b95478481b766e401317cbf4afc23817672ee9234",
+    "backend/src/investorpulse/main.py": "8c94cf1525f9b66c7f0f4a7869505ed7c74156f1361d08478528f7cb5205e277",
+    "backend/src/investorpulse/nav_refresh.py": "9201c69260d7e7f851d292a352b863462d219fff184cb377f4e42f502ce400ce",
+    "backend/src/investorpulse/play_reviews.py": "2737659c854bf7b737ce7674947d421e2e63d026aee104989096a70c70dcd4c6",
+    "backend/src/investorpulse/privacy.py": "b4da9179000dfe18ad4d4baf0320dbd2fd749afe2c9dcd2094e7448ba3677730",
+    "backend/src/investorpulse/provider.py": "257e5951897d040c5d8d6039b6ea92aedabb52ccce58d4fb48adee355c1f0c37",
+    "backend/src/investorpulse/questions.py": "b111a9e43f3696fbca8c7074f4e4f6dc2ef982fc5260258cf2a20b75d3dee212",
+    "backend/src/investorpulse/rag.py": "14fc248e5899518bd54907809dcbac195732d80ff592b0dbf4cc038d928d1097",
+    "backend/src/investorpulse/rag_models.py": "7359e4175fdc62a2ccc66bfea9cf1e9b6eb54424598058a232ae18763a19662a",
+    "backend/src/investorpulse/retrieval_terms.py": "e01b9914da7950f8eb993c9f209d7b37799bb9f47f8ff77f2e8064dee717715f",
+    "backend/src/investorpulse/review_fetch.py": "8b122b847c403fae0805a78561fbc729f9eff9de1607f6d3bcb4bf0253fef712",
+    "backend/src/investorpulse/scheduler.py": "f99ab0fa8443e103548aec1bd8841f1a0283fe5fc82a5d82076de5209ca6dd9a",
+    "backend/src/investorpulse/serve.py": "7cbd863da4f58e9ac253978c74730ec909e6379022246fc89e4ea08bc856b362",
+    "backend/src/investorpulse/store.py": "7bc0c77fc699f2e85928f50f9c63fdbe3153a37a429fb3d9b35292cac3a38122",
+    "backend/src/investorpulse/support_scopes.py": "921ab40cb97e8fbd5bd89eafa03da5d43c4fcc14e91d9d04f4fecc542460e12a",
+    "backend/src/investorpulse/weekly.py": "c75f033a92f24403ef6602bf1ebf119299a9a51bca8fc03397a3cf718745a834",
+    "backend/src/investorpulse/weekly_workflow.py": "f597c8e48e6880419db7213ac81ad245e0e0111d70a587fb38934c8325027ae4",
+    "backend/src/investorpulse/workflow.py": "bfaf86371b8c4e44630c3584ded62af61c6080a12530671cbfa222faed177de0",
+    "backend/src/investorpulse/workspace.py": "b62afe73dd1c026a8c53c86cc6d1b6d340bf1942989d3438dfaba5e127045487"
+  },
+  "privacy": "Only pinned public corpus is copied; isolated labelled questions; no private feedback, user questions or provider keys exported.",
+  "external_writes": 0
+}

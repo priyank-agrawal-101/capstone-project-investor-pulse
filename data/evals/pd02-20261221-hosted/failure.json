@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "stage": "source_candidate_preview",
+  "http_status": 404,
+  "cause": "Existing production preparation-path variable overrides the Docker default; new exact sources were not imported.",
+  "correction": "Append reviewed preparation to existing runtime variable and restart; new named verification run."
+}

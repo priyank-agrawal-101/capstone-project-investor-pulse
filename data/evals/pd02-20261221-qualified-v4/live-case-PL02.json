@@ -1,0 +1,245 @@
+{
+  "id": "PL02",
+  "question_id": "0120e65b-d796-488f-8cc6-5082b3e2270d",
+  "question": "Briefly summarize the charges for setting up or maintenance of mandates on Groww.",
+  "family": null,
+  "passed": null,
+  "evidence_match": null,
+  "status": "needs_review",
+  "outcome": "supported",
+  "elapsed_ms": 5742.245708010159,
+  "reply": null,
+  "artifact": {
+    "outcome": "supported",
+    "evidence": [
+      {
+        "id": "pd01-e6ca8f0a187b2f83bb71f1af",
+        "role": "support",
+        "source": {
+          "id": "pd01-e6ca8f0a187b2f83bb71f1af",
+          "url": "https://groww.in/help/my-account/ma-bank-accounts/are-there-any-charges-for-mandates--18",
+          "date": "2026-12-21",
+          "checked_at": "2026-12-21T09:31:27.917221+00:00",
+          "text": "Groww does not charge any fees for setting up or maintenance of mandates. Banks, however, charge a penalty for failed transactions, and some banks also have nominal maintenance fees.",
+          "date_basis": "snapshot",
+          "snapshot_id": "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+          "content_hash": "ffd93c9234ccfdfe5b67336df1312aaeca4b12961f967b777c80c1104d76462e",
+          "location": {
+            "format": "html",
+            "section": 1,
+            "anchor": null
+          },
+          "unit": null,
+          "conditions": null
+        },
+        "scheme_id": null,
+        "scheme_ids": [],
+        "field": null,
+        "value": null,
+        "unit": null,
+        "basis": null,
+        "conditions": null,
+        "topic_tags": [
+          "SIP/AutoPay"
+        ],
+        "text": "Groww does not charge any fees for setting up or maintenance of mandates. Banks, however, charge a penalty for failed transactions, and some banks also have nominal maintenance fees.",
+        "excerpt_id": null
+      }
+    ],
+    "traces": [
+      {
+        "tool": "get_approved_explainer",
+        "attempt_id": "b19d391d-83aa-4d3c-b9d1-0155988b31dd",
+        "filters": {
+          "canonical_key": "support:briefly summarize the charges for setting up or maintenance of mandates on groww",
+          "corpus_version": "corpus-cdb2819a0c72bd5e31d2a1248e5e013aed85d29aaa959efc1c2e1f2786450242",
+          "policy_version": "reply-gate-v2"
+        },
+        "evidence_ids": [],
+        "searched_source_ids": [],
+        "gaps": [
+          "no_approved_excerpt"
+        ],
+        "outcome": "miss",
+        "elapsed_ms": 2.4213330179918557
+      },
+      {
+        "tool": "search_official_passages",
+        "attempt_id": "641eccf0-99b0-4387-8042-96241188e615",
+        "filters": {
+          "topic": "SIP/AutoPay",
+          "scheme_id": null,
+          "corpus_version": "corpus-cdb2819a0c72bd5e31d2a1248e5e013aed85d29aaa959efc1c2e1f2786450242",
+          "role": "support",
+          "limit": 2,
+          "query_hash": "a3b424e4028adf1d8245026af5f1c7328510edf8d462fa45af05e64457331b24"
+        },
+        "evidence_ids": [
+          "pd01-e6ca8f0a187b2f83bb71f1af",
+          "pd01-1065de4b3d32419a08b3b77f"
+        ],
+        "searched_source_ids": [
+          "pd01-snapshot-0b9b624851f8ac4045ec3695",
+          "pd01-snapshot-105adea5630302a3dcce6c9e",
+          "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+          "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+          "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+          "pd01-snapshot-b1e910070ff2a6292ee7435c",
+          "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+          "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+          "snapshot_eb919dfc84d164d988e43547",
+          "snapshot_f33e028c038e3b67cdf4658d"
+        ],
+        "gaps": [],
+        "outcome": "hit",
+        "elapsed_ms": 16.72408398007974
+      }
+    ],
+    "dependencies": [],
+    "candidate": {
+      "attempt_id": "ddc6fd7f-8499-47ee-ab8e-afba080005be",
+      "claims": [
+        {
+          "id": "c1",
+          "text": "As of the 2026-12-21 snapshot, Groww charged no fees for setting up or maintaining mandates, but banks charged penalties for failed transactions, and some banks also charged nominal maintenance fees.",
+          "evidence_ids": [
+            "pd01-e6ca8f0a187b2f83bb71f1af"
+          ]
+        }
+      ]
+    },
+    "family": "generated-v1",
+    "verifier": "ai_review",
+    "review": {
+      "attempt_id": "ddc6fd7f-8499-47ee-ab8e-afba080005be",
+      "supported_claim_ids": [
+        "c1"
+      ],
+      "unsupported_claim_ids": [],
+      "issues": []
+    },
+    "unresolved_scopes": [],
+    "reason": "complete_applicable_passage"
+  },
+  "traces": [
+    {
+      "intent": "support",
+      "scheme_id": null,
+      "fields": [],
+      "topic": "SIP/AutoPay",
+      "procedure": "briefly summarize the charges for setting up or maintenance of mandates on groww",
+      "reason": "supported_topic_scope"
+    },
+    {
+      "evidence_ids": [
+        "pd01-e6ca8f0a187b2f83bb71f1af"
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "b19d391d-83aa-4d3c-b9d1-0155988b31dd",
+          "filters": {
+            "canonical_key": "support:briefly summarize the charges for setting up or maintenance of mandates on groww",
+            "corpus_version": "corpus-cdb2819a0c72bd5e31d2a1248e5e013aed85d29aaa959efc1c2e1f2786450242",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 2.4213330179918557
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "641eccf0-99b0-4387-8042-96241188e615",
+          "filters": {
+            "topic": "SIP/AutoPay",
+            "scheme_id": null,
+            "corpus_version": "corpus-cdb2819a0c72bd5e31d2a1248e5e013aed85d29aaa959efc1c2e1f2786450242",
+            "role": "support",
+            "limit": 2,
+            "query_hash": "a3b424e4028adf1d8245026af5f1c7328510edf8d462fa45af05e64457331b24"
+          },
+          "evidence_ids": [
+            "pd01-e6ca8f0a187b2f83bb71f1af",
+            "pd01-1065de4b3d32419a08b3b77f"
+          ],
+          "searched_source_ids": [
+            "pd01-snapshot-0b9b624851f8ac4045ec3695",
+            "pd01-snapshot-105adea5630302a3dcce6c9e",
+            "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+            "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+            "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+            "pd01-snapshot-b1e910070ff2a6292ee7435c",
+            "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+            "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+            "snapshot_eb919dfc84d164d988e43547",
+            "snapshot_f33e028c038e3b67cdf4658d"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 16.72408398007974
+        }
+      ],
+      "outcome": "supported",
+      "family": "generated-v1",
+      "unresolved_scopes": [],
+      "reason": "complete_applicable_passage"
+    }
+  ],
+  "usage": {
+    "calls": 4,
+    "tools": 2,
+    "context": 677,
+    "repairs": 0,
+    "steps": 4,
+    "passages": 2,
+    "active_seconds": 10.529332539997995
+  },
+  "stopped": [],
+  "provider_attempts": [
+    {
+      "stage": "azure_openai:gpt-6.2-sol:plan",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 299
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:generate",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 497
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:review",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 486
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:audit",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 532
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "claims": 1,
+    "seeded_negative_caught": true,
+    "findings": {
+      "attempt_id": "ddc6fd7f-8499-47ee-ab8e-afba080005be",
+      "supported_claim_ids": [
+        "c1"
+      ],
+      "unsupported_claim_ids": [
+        "seeded_negative"
+      ],
+      "issues": [
+        "unsupported_claim"
+      ]
+    }
+  }
+}

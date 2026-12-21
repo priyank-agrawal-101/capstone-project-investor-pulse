@@ -1,0 +1,194 @@
+{
+  "before": {
+    "schedules": [
+      {
+        "kind": "nav_refresh",
+        "enabled": false,
+        "next_due": "2026-12-22T08:00:00+05:30",
+        "health": {
+          "admitted_nav_date": "2026-12-20",
+          "oldest_admitted_nav_date": "2026-12-18",
+          "schemes": 30,
+          "stale": false,
+          "stale_schemes": 0
+        },
+        "recent": [
+          {
+            "due_key": "2026-12-21",
+            "state": "retry",
+            "attempts": 1,
+            "error": null,
+            "result": {
+              "schemes": 30,
+              "advanced": 0,
+              "not_newer": [
+                "groww-aggressive-hybrid-fund-direct-growth",
+                "groww-arbitrage-fund-direct-growth",
+                "groww-dynamic-term-fund-direct-growth",
+                "groww-elss-tax-saver-fund-direct-growth",
+                "groww-large-cap-fund-direct-growth",
+                "groww-liquid-fund-direct-growth",
+                "groww-multicap-fund-direct-growth",
+                "groww-nifty-50-index-fund-direct-growth",
+                "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+                "groww-nifty-smallcap-250-index-fund-direct-growth",
+                "groww-nifty-total-market-index-fund-direct-growth",
+                "groww-overnight-fund-direct-growth",
+                "groww-short-term-fund-direct-growth",
+                "groww-silver-etf-fof-direct-growth",
+                "groww-small-cap-fund-direct-growth",
+                "hdfc-balanced-advantage-fund-direct-growth",
+                "hdfc-defence-fund-direct-growth",
+                "hdfc-equity-fund-direct-growth",
+                "hdfc-focused-fund-direct-growth",
+                "hdfc-innovation-fund-direct-growth",
+                "hdfc-large-cap-fund-direct-growth",
+                "hdfc-liquid-fund-direct-growth",
+                "hdfc-manufacturing-fund-direct-growth",
+                "hdfc-mid-cap-fund-direct-growth",
+                "hdfc-multi-cap-fund-direct-growth",
+                "hdfc-nifty-50-index-fund-direct-growth",
+                "hdfc-pharma-and-healthcare-fund-direct-growth",
+                "hdfc-silver-etf-fof-direct-growth",
+                "hdfc-small-cap-fund-direct-growth",
+                "hdfc-transportation-and-logistics-fund-direct-growth"
+              ],
+              "gaps": {},
+              "build": null
+            },
+            "updated_at": "2026-12-21T13:56:55.461368+00:00"
+          }
+        ]
+      },
+      {
+        "kind": "review_fetch",
+        "enabled": false,
+        "next_due": "2026-12-28T06:00:00+05:30",
+        "health": {
+          "pending_staged": 0
+        },
+        "recent": []
+      }
+    ],
+    "weekly_pulse": {
+      "schedule": {
+        "enabled": false,
+        "first_week": "2026-12-07",
+        "import_ids": [
+          "a7c74f08-03c3-400a-bb5c-ae96db72aa7c"
+        ],
+        "mode": "baseline"
+      },
+      "waiting_for_import": [],
+      "pending_staged_imports": 0
+    }
+  },
+  "after": {
+    "schedules": [
+      {
+        "kind": "nav_refresh",
+        "enabled": false,
+        "next_due": "2026-12-22T08:00:00+05:30",
+        "health": {
+          "admitted_nav_date": "2026-12-20",
+          "oldest_admitted_nav_date": "2026-12-18",
+          "schemes": 30,
+          "stale": false,
+          "stale_schemes": 0
+        },
+        "recent": [
+          {
+            "due_key": "2026-12-21",
+            "state": "retry",
+            "attempts": 1,
+            "error": null,
+            "result": {
+              "schemes": 30,
+              "advanced": 0,
+              "not_newer": [
+                "groww-aggressive-hybrid-fund-direct-growth",
+                "groww-arbitrage-fund-direct-growth",
+                "groww-dynamic-term-fund-direct-growth",
+                "groww-elss-tax-saver-fund-direct-growth",
+                "groww-large-cap-fund-direct-growth",
+                "groww-liquid-fund-direct-growth",
+                "groww-multicap-fund-direct-growth",
+                "groww-nifty-50-index-fund-direct-growth",
+                "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+                "groww-nifty-smallcap-250-index-fund-direct-growth",
+                "groww-nifty-total-market-index-fund-direct-growth",
+                "groww-overnight-fund-direct-growth",
+                "groww-short-term-fund-direct-growth",
+                "groww-silver-etf-fof-direct-growth",
+                "groww-small-cap-fund-direct-growth",
+                "hdfc-balanced-advantage-fund-direct-growth",
+                "hdfc-defence-fund-direct-growth",
+                "hdfc-equity-fund-direct-growth",
+                "hdfc-focused-fund-direct-growth",
+                "hdfc-innovation-fund-direct-growth",
+                "hdfc-large-cap-fund-direct-growth",
+                "hdfc-liquid-fund-direct-growth",
+                "hdfc-manufacturing-fund-direct-growth",
+                "hdfc-mid-cap-fund-direct-growth",
+                "hdfc-multi-cap-fund-direct-growth",
+                "hdfc-nifty-50-index-fund-direct-growth",
+                "hdfc-pharma-and-healthcare-fund-direct-growth",
+                "hdfc-silver-etf-fof-direct-growth",
+                "hdfc-small-cap-fund-direct-growth",
+                "hdfc-transportation-and-logistics-fund-direct-growth"
+              ],
+              "gaps": {},
+              "build": null
+            },
+            "updated_at": "2026-12-21T13:56:55.461368+00:00"
+          }
+        ]
+      },
+      {
+        "kind": "review_fetch",
+        "enabled": true,
+        "next_due": "2026-12-28T06:00:00+05:30",
+        "health": {
+          "pending_staged": 1
+        },
+        "recent": [
+          {
+            "due_key": "2026-12-14",
+            "state": "done",
+            "attempts": 1,
+            "error": null,
+            "result": {
+              "staged_id": "840679ac-e8e9-4906-b9ce-7e5f22e2217b",
+              "rows": 729,
+              "excluded": 0,
+              "duplicate": false,
+              "coverage": {
+                "complete": true,
+                "stop_reason": "week_boundary",
+                "pages": 5,
+                "source_rows": 729,
+                "privacy_excluded": 73
+              }
+            },
+            "updated_at": "2026-12-21T13:56:59.180833+00:00"
+          }
+        ]
+      }
+    ],
+    "weekly_pulse": {
+      "schedule": {
+        "enabled": false,
+        "first_week": "2026-12-07",
+        "import_ids": [
+          "a7c74f08-03c3-400a-bb5c-ae96db72aa7c"
+        ],
+        "mode": "baseline"
+      },
+      "waiting_for_import": [],
+      "pending_staged_imports": 1
+    }
+  },
+  "paused_after_qualification": true,
+  "model_calls": 0,
+  "external_effects": 0
+}

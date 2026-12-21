@@ -400,3 +400,24 @@ The user deferred the remaining source-coverage pass until after deployment. Thi
 7. Expand and reconcile meaningful official sources actually used toward the required 30+ URLs. Keep optional resources separate; inventory entries alone do not count as qualified usage.
 
 **Exit:** agreed fields/topics have admitted evidence or a justified scope/availability disposition, broader answer/retrieval results are reported by family, and the used-source manifest matches the verified release. The original problem-statement completion gaps remain explicit until this work and its relevant validation pass.
+
+### PD02 — Qualify scheduler and staged weekly imports
+
+The [scheduler review](../data/evals/app-review-20261221-verified/README.md) identifies the concrete correction package; retain that failed review as history; corrections are qualified separately in the current evaluation.
+
+1. Preserve the original corpus base through NAV fetch/admission and reject concurrent activation conflicts; fence job effects and completion against lease/attempt replacement.
+2. Apply R04 to all staged fields before storage, keep quotes off until exact opt-in, and make approval/rejection/import atomic and recoverable under R08.
+3. Enforce pause on the server, retain exhausted incomplete work accurately, and recover persisted older due keys with a bounded backlog. Normalize source UTC/IST dates and expose per-scheme staleness and fetch completeness.
+4. Pin the backend review-fetch dependency, confirm intended source use, expose the full exact staged file for review, and update owning architecture/security/deployment contracts after corrections.
+5. Resolve the fresh live weekly synthesis failure without weakening hard checks. Retain failed candidates and distinguish cached classification, new generation, review and publication.
+6. Rerun isolated adverse/restart/concurrency probes, then qualify a real NAV tick and a completed Monday fetch → exact import approval → pulse review cycle on the intended deployment; record state diffs, no implicit publication/effects and compatible recovery.
+
+**Exit:** privacy, quote/decision isolation, stale-base/lease fencing and bounded recovery pass; required source/dependency and actual hosted cycle/restart evidence exist. Scheduler acceptance does not authorize a weekly publication or Google effect, and does not complete the separate restore/rollback and submission-artifact gates.
+
+### PD01/PD02 acceptance evidence and final sequence
+
+The user excludes HDFC primary crawling. [PD02 dispositions](../data/evals/pd02-20261221-source-dispositions/README.md) close the reviewed Groww minima/SIP/exit package and retain justified conflicts/unknowns. Raw frozen/held-out scores stay unchanged; exact source routing and current generated-family qualification are recorded independently.
+
+Scheduler adverse/privacy/decision tests, real complete-week fetch and exact approved import, Monday synthesis/publication and compatible hosted restoration/image rollback now have [current evidence](evaluation.md#submitted-evals-report). The live NAV feed had no newer values: observe a later actual advance rather than calling a fixture a live activation. Google effects remain separately gated.
+
+Finish Git synchronization, volume-preserving Railway IaC cutover and same-release restart checks. Then complete PPT, five-minute video and the six submission links; do not reopen HDFC primary acquisition. README owns current state and Evaluation owns measured scores.

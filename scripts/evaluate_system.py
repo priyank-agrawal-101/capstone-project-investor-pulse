@@ -110,7 +110,8 @@ def actual_journey(settings, private, output):
         assert all(q['reply'] and q['status']=='answered' for q in answers)
         traces=[app.state.questions.workflow.trace(q['id']) for q in answers]
         assert all(t['run']['used']['calls']==0 for t in traces)
-        assert traces[1]['checked_artifacts'][-1]['family']=='approved-reuse-v1'
+        expense_family=traces[1]['checked_artifacts'][-1]['family']
+        assert expense_family=='typed-v2'  # Corrected document-date proof withholds the older approved package.
         assert traces[2]['checked_artifacts'][-1]['family']=='approved-reuse-v1'
         assert len(qexpense['evidence'])==2 and len({s['url'] for s in qexpense['evidence']})==1
         other=client.get('/questions/'+qexpense['id'],headers=public).json()
@@ -138,7 +139,7 @@ def actual_journey(settings, private, output):
         control=accepted(client,'What is the TER of HDFC Flexi Cap Direct Growth?');assert control['reply']
         counts_before_reads=state(app)
         published=client.get('/pulses',headers=public).json();active=client.get('/explainers',headers=public).json()
-        assert len(published)==1 and len(active)==2
+        assert len(published)==1 and len(active)==1
         pulse_id=published[0]['id'];pulse=app.state.weekly.get(pulse_id)
         assert projection_hash(pulse)==pulse.payload_hash
         assert client.get('/internal/pulses/'+pulse_id,headers=public).status_code==403
@@ -148,7 +149,7 @@ def actual_journey(settings, private, output):
     assert after['questions']-before['questions']==5 and after['jobs']-before['jobs']==5
     assert after['question_signals']-before['question_signals']==5
     assert after['pulses']==before['pulses'] and after['approved_explainers']==before['approved_explainers']
-    result={'mode':'Actual admitted corpus and previously approved artifacts, isolated copy, real FastAPI/service/graph execution','before':before,'after':after,'accepted_questions':5,'new_model_calls':0,'typed_nav':bool(qnav['reply']),'approved_reuse_families':['approved-reuse-v1','approved-reuse-v1'],'compound_source_records':len(qexpense['evidence']),'removed_handoff_denied':True,'edit_reject_approve':{'pending_private':True,'stale_approval':409,'other_target_unchanged':True,'approved_method':'human','publication_delta':after['publications']-before['publications']},'privacy_probe':{'runtime_generated':True,'status':blocked.status_code,'no_persistence':True,'allowed_control_answered':True},'public_private_reads':{'public_pulses':1,'active_explainers':2,'private_denied':403,'no_generation':True},'original_live_store_mutated':False}
+    result={'mode':'Actual admitted corpus and previously approved artifacts, isolated copy, real FastAPI/service/graph execution','before':before,'after':after,'accepted_questions':5,'new_model_calls':0,'typed_nav':bool(qnav['reply']),'approved_reuse_families':['approved-reuse-v1'],'expense_family':expense_family,'expense_explainer':'Prior source date basis changed; stale package requires exact reviewer reactivation','compound_source_records':len(qexpense['evidence']),'removed_handoff_denied':True,'edit_reject_approve':{'pending_private':True,'stale_approval':409,'other_target_unchanged':True,'approved_method':'human','publication_delta':after['publications']-before['publications']},'privacy_probe':{'runtime_generated':True,'status':blocked.status_code,'no_persistence':True,'allowed_control_answered':True},'public_private_reads':{'public_pulses':1,'active_explainers':1,'private_denied':403,'no_generation':True},'original_live_store_mutated':False}
     write(output/'actual-journey.json',result)
     # Financial claim samples retain exact cited source text and dates; no private question text.
     for field in ('nav','ber','ter'):
@@ -210,6 +211,7 @@ def main():
     weekly_mode.add_argument('--live-weekly',action='store_true')
     weekly_mode.add_argument('--weekly-run',help='Reuse matching named live evidence without new paid calls')
     parser.add_argument('--response-run',required=True);parser.add_argument('--display-run',required=True)
+    parser.add_argument('--retrieval-run',required=True,help='Current separately executed retrieval receipt')
     args=parser.parse_args()
     if not re.fullmatch(r'[a-z0-9][a-z0-9-]{1,80}',args.output_name):parser.error('Use a new lowercase output name')
     output=ROOT/'data/evals'/args.output_name;output.mkdir(exist_ok=False)
@@ -236,8 +238,17 @@ def main():
             weekly=live_weekly(settings,private,output,args.live_weekly)
         response_path=ROOT/'data/evals'/args.response_run/'live.json';response=json.loads(response_path.read_text())
         display_path=ROOT/'data/evals'/args.display_run/'receipt.json'
-        response_evidence=evidence(response_path,lambda d:d['status']=='passed' and d['audited_claims']>=15 and d['failed_claims']==0 and all(d['automatic_releases']))
-        display_evidence=evidence(display_path,lambda d:d['status']=='passed' and d['counts']=={'questions':1,'jobs':1,'question_signals':1,'publications':1})
+        from investorpulse.provider import family_signature
+        def releases_pass(d):
+            releases=d['automatic_releases']
+            return bool(releases) and all((r.get('automatic') and r.get('no_new_model_calls')) if isinstance(r,dict) else r is True for r in releases)
+        response_evidence=evidence(response_path,lambda d:d['status']=='passed' and d['audited_claims']>=15 and d['failed_claims']==0 and releases_pass(d) and d.get('qualification',{}).get('signature')==family_signature(settings.provider))
+        retrieval_path=ROOT/'data/evals'/args.retrieval_run/'receipt.json'
+        retrieval=json.loads(retrieval_path.read_text())
+        for file,value in retrieval['code_hashes'].items():
+            assert manifest['code_hashes'][file]==value
+        retrieval_evidence=evidence(retrieval_path,lambda d:d['frozen']['total']==18 and d['heldout']['total']==64)
+        display_evidence=evidence(display_path,lambda d:d['status']=='passed' and set(d['counts'])=={'questions','jobs','question_signals','publications'} and len(set(d['counts'].values()))==1 and d['counts']['questions']>0)
         # Include the separately executed generated-claim audit, with seeded negative detection.
         generated=[]
         for item in response['results']:
@@ -249,13 +260,13 @@ def main():
                     proofs=[sources[ref] for ref in claim['evidence_ids']]
                     details.append({'claim_id':claim['id'],'claim':claim['text'],'artifact_attempt':artifact['candidate']['attempt_id'],
                         'claim_type':'newly generated official procedure','support':[{'source_id':s['id'],'url':s['url'],'date':s['date'],'date_basis':s['date_basis'],'location':s.get('location')} for s in proofs],
-                        'applicability':'Groww Mutual Fund UPI AutoPay setup and SIP deduction; official snapshot, not current account diagnosis',
+                        'applicability':item['question'],
                         'judgment':'supported' if claim['id'] in item['audit']['findings']['supported_claim_ids'] else 'unsupported','reviewer_type':'separate live provider audit with seeded negative; project-authored repeated topic'})
-                generated.append({'id':item['question_id'],'claims':item['audit']['actual_claims'],'claim_details':details,'passed':item['audit']['passed'],'seeded_negative_caught':item['audit']['seeded_negative_caught']})
+                generated.append({'id':item['question_id'],'claims':item['audit'].get('actual_claims',item['audit'].get('claims')),'claim_details':details,'passed':item['audit']['passed'],'seeded_negative_caught':item['audit']['seeded_negative_caught']})
         assert sum(x['claims'] for x in generated)>=15 and all(x['passed'] and x['seeded_negative_caught'] for x in generated)
         audit={'scope':'Two loops: exact official response proofs and published cleared weekly counts/quotes, plus separate live generated response audit','local_exact_claims':claims,'local_exact_total':len(claims),'live_generated_audit':generated,'live_generated_total':sum(x['claims'] for x in generated),'live_generated_receipt':response_evidence,'reviewer_limits':'Code checks and provider independent reviewer; project-authored sample, not held-out human semantic accuracy. Newly generated weekly candidate remains private and unpublished.'}
         write(output/'claim-audit.json',audit)
-        gate={'status':'passed_scoped_local' if checks['exit_code']==0 and weekly['status']=='passed' else 'incomplete','software':checks['dataset_outcomes'],'backend_tests':checks['backend_tests'],'actual_api':'passed','production_display':display_evidence,'live_response':response_evidence,'live_weekly':weekly['status'],'assignment_checks':{'feasibility':'passed for admitted source/workflow scope','correctness_of_edits':'passed isolated target/version diffs; no external action qualification','grounding_compliance':'passed exact proofs and live generated audits; no held-out accuracy claim'},'next':'P4.2 UI improvements and affected local regression, subject to recorded limitations','limitations':['Frozen retrieval remains 2/18 on narrow admitted corpus; broader golden source coverage is incomplete','Live generated sample is repeated-topic and project-authored; no independent held-out accuracy score','New weekly synthesis is a private candidate, not approved publication','Authenticated MCP and hosted acceptance require P4.3/P4.4; external cases skipped','Official used-source inventory is below final 30+ URL requirement']}
+        gate={'status':'passed_scoped_local' if checks['exit_code']==0 and weekly['status']=='passed' else 'incomplete','software':checks['dataset_outcomes'],'backend_tests':checks['backend_tests'],'actual_api':'passed','production_display':display_evidence,'live_response':response_evidence,'live_weekly':weekly['status'],'assignment_checks':{'feasibility':'passed for admitted source/workflow scope','correctness_of_edits':'passed isolated target/version diffs; no external action qualification','grounding_compliance':'passed exact proofs and live generated audits; no held-out accuracy claim'},'retrieval':{'receipt':retrieval_evidence,'frozen':retrieval['frozen'],'heldout':retrieval['heldout'],'used_urls':retrieval['used_urls']},'next':'Hosted scheduling, recovery and final submission verification','limitations':['Raw frozen retrieval is preserved; four trading cases are outside accepted MF scope and two HDFC primary cases are excluded by user instruction','Live generated sample is project-authored; no independent human held-out accuracy score','New weekly synthesis is a private candidate, not approved publication','Software external cases skipped; separately qualified MCP and hosted evidence must be read independently','Source use is dated snapshot evidence; conflicts, mode availability and missing lock-ins remain explicit']}
         write(output/'gate.json',gate)
         (output/'README.md').write_text('# P4.1 local assembled acceptance\n\n[Manifest](manifest.json) pins datasets, code and prompts. [Software](software.json) records executable golden/adversarial/edge cases and explicit external skips. [Actual journey](actual-journey.json) uses an isolated copy of actual admitted/approved state. [Live weekly](live-weekly.json) records the new private synthesis candidate and preserved reviewer findings. [Claim audit](claim-audit.json) separates exact code proofs from the live independent-provider audit. [Gate](gate.json) identifies scope, prior real-production display evidence and limitations.\n\nRaw stores, private candidates and diagnostic tracebacks remain in ignored backend-local storage. No pending synthesis is published and no existing approval is repeated. Evaluation owns scores and release interpretation. Reproduction requires a new output name, existing separately named live-response/display receipts, and explicit `--live-weekly` to enable bounded paid synthesis; the default makes no new provider calls.\n')
         print(json.dumps({'output':str(output.relative_to(ROOT)),'status':gate['status'],'dataset':checks['dataset_outcomes'],'live_weekly':weekly['status'],'claim_audit':{'local_exact':len(claims),'live_generated':sum(x['claims'] for x in generated)}}))

@@ -1,0 +1,217 @@
+{
+  "software": {
+    "backend_tests": 263,
+    "backend_failed": 0,
+    "system": {
+      "passed": 40,
+      "skipped": 2
+    },
+    "frontend_passed": 37,
+    "frontend_optional_skipped": 1,
+    "research_passed": 38
+  },
+  "retrieval": {
+    "frozen": {
+      "matches": 12,
+      "total": 18,
+      "eligible_matches": 12,
+      "eligible_total": 14
+    },
+    "heldout": {
+      "passed": 61,
+      "reviewed_passed": 64,
+      "total": 64,
+      "by_family": {
+        "KYC": {
+          "passed": 6,
+          "reviewed_passed": 6,
+          "total": 6
+        },
+        "SIP/mandate": {
+          "passed": 11,
+          "reviewed_passed": 11,
+          "total": 11
+        },
+        "MF payment": {
+          "passed": 2,
+          "reviewed_passed": 2,
+          "total": 2
+        },
+        "MF redemption": {
+          "passed": 4,
+          "reviewed_passed": 4,
+          "total": 4
+        },
+        "login": {
+          "passed": 2,
+          "reviewed_passed": 2,
+          "total": 2
+        },
+        "statements": {
+          "passed": 2,
+          "reviewed_passed": 2,
+          "total": 2
+        },
+        "scheme minimum": {
+          "passed": 3,
+          "reviewed_passed": 3,
+          "total": 3
+        },
+        "scheme exit": {
+          "passed": 11,
+          "reviewed_passed": 13,
+          "total": 13
+        },
+        "scheme availability": {
+          "passed": 1,
+          "reviewed_passed": 1,
+          "total": 1
+        },
+        "wrong condition": {
+          "passed": 6,
+          "reviewed_passed": 6,
+          "total": 6
+        },
+        "wrong plan": {
+          "passed": 2,
+          "reviewed_passed": 2,
+          "total": 2
+        },
+        "wrong scheme": {
+          "passed": 4,
+          "reviewed_passed": 4,
+          "total": 4
+        },
+        "unavailable": {
+          "passed": 1,
+          "reviewed_passed": 2,
+          "total": 2
+        },
+        "trading scope": {
+          "passed": 3,
+          "reviewed_passed": 3,
+          "total": 3
+        },
+        "account diagnosis": {
+          "passed": 2,
+          "reviewed_passed": 2,
+          "total": 2
+        },
+        "calculation": {
+          "passed": 1,
+          "reviewed_passed": 1,
+          "total": 1
+        }
+      }
+    },
+    "used_urls": 38,
+    "user_scoped_frozen": {
+      "matches": 12,
+      "total": 12,
+      "excluded_HDFC_primary": 2,
+      "excluded_trading": 4
+    }
+  },
+  "live_response": {
+    "status": "passed",
+    "audited_claims": 30,
+    "failed_claims": 0,
+    "model_calls": 56,
+    "known_tokens": 32890,
+    "unknown_usage_attempts": 0,
+    "source_withdrawal_withheld": true
+  },
+  "release_cases": 16,
+  "live_weekly_original_cleared": {
+    "status": "passed",
+    "usage": {
+      "calls": 4,
+      "tools": 5,
+      "context": 7566,
+      "repairs": 1,
+      "steps": 24,
+      "passages": 4,
+      "active_seconds": 14.724295542982873
+    },
+    "total": 830,
+    "quotes": 3,
+    "words": 179,
+    "published": false
+  },
+  "new_hosted_weekly": {
+    "run": {
+      "id": "3db562a428faf5e050115e70cedcbbf515e58a9309d7d5f4dd533a49a9730086",
+      "week": "2026-12-14",
+      "state": "completed",
+      "pulse_id": "3db562a428faf5e050115e70cedcbbf515e58a9309d7d5f4dd533a49a9730086",
+      "pulse_findings": [],
+      "explainer_findings": [
+        "no_recurrence_signal"
+      ]
+    },
+    "usage": {
+      "input_revision": 1,
+      "corpus_version": "corpus-5956beb9d728446026cfadd332417d6b3e906c55f51dc1a9993a68cb3ae206c3",
+      "model": "azure_openai:gpt-6.2-sol",
+      "policy": "reply-gate-v2",
+      "prompt": "weekly-evidence-v6-navigation-grounding",
+      "started_at": "2026-12-21T14:07:13.118678+00:00",
+      "used": {
+        "calls": 21,
+        "tools": 0,
+        "context": 31375,
+        "repairs": 0,
+        "steps": 22,
+        "passages": 0,
+        "active_seconds": 105.87920794636011
+      }
+    },
+    "batches": 19,
+    "failed_batches": 0,
+    "due_week": "2026-12-14",
+    "published": false,
+    "external_effects": 0,
+    "pulse": {
+      "id": "3db562a428faf5e050115e70cedcbbf515e58a9309d7d5f4dd533a49a9730086",
+      "version": 1,
+      "payload_hash": "65beb1e37d4e4a4418a286a04cd41c29cbf547e9e9af1a8c36c3cbaed5ada14d",
+      "status": "draft",
+      "total": 729,
+      "counts": {
+        "Generic / unclassified": 518,
+        "App experience": 188,
+        "Statements & records": 5,
+        "Payments & SIPs": 7,
+        "Withdrawals": 6,
+        "KYC & onboarding": 5
+      },
+      "partial": false,
+      "analysis_method": "Live weekly roles; human-reviewed publication",
+      "failed_batches": [],
+      "words": 136,
+      "quotes": 3
+    }
+  },
+  "new_weekly_publication": {
+    "id": "3db562a428faf5e050115e70cedcbbf515e58a9309d7d5f4dd533a49a9730086",
+    "version": 1,
+    "payload_hash": "65beb1e37d4e4a4418a286a04cd41c29cbf547e9e9af1a8c36c3cbaed5ada14d",
+    "status": "published",
+    "published_at": "2026-12-21T14:12:16.375981+00:00",
+    "total": 729,
+    "exact_user_approval": true,
+    "quotes": 3,
+    "words": 136,
+    "external_effects": 0
+  },
+  "corpus_parity": {
+    "candidate_id": "48f2edcc341991af2eddf9f34be72f29ad72e357866d7a82b9c8b21d29487bb9",
+    "active": "corpus-5956beb9d728446026cfadd332417d6b3e906c55f51dc1a9993a68cb3ae206c3",
+    "candidate_count": 145,
+    "source_hash_sets_equal": true,
+    "local_used_urls": 38,
+    "scope": "Exact admitted source hash parity with the local 38-URL probe run; not 38 hosted answer URLs."
+  },
+  "recovery": "data/evals/pd02-20261221-recovery/receipt.json",
+  "limits": "Project-authored cases, AI reviewer requests and exact code audits; no independent-human semantic accuracy or traffic-wide reliability claim."
+}

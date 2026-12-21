@@ -1,0 +1,11 @@
+{
+  "status": "failed",
+  "stage": "hero-generated-question",
+  "error_type": "Error",
+  "stack_line": [
+    [
+      "18",
+      "54"
+    ]
+  ]
+}

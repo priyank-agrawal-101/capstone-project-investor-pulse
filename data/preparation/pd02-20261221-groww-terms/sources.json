@@ -1,0 +1,482 @@
+[
+  {
+    "source_id": "src_ce6e701c590d",
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+    "resolved_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+    "canonical_url": null,
+    "authority": "Groww AMC",
+    "kind": "scheme_document",
+    "content_type": "application/pdf",
+    "checked_at": "2026-12-20T16:01:50.738347+00:00",
+    "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/593d8662a525c8bd2e6af1776755924c151af043225df55456be00b3bdd49299.pdf",
+    "sha256": "593d8662a525c8bd2e6af1776755924c151af043225df55456be00b3bdd49299",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "redirects": [],
+    "last_modified": "Mon, 02 Nov 2026 05:05:19 GMT",
+    "attempt_id": "p1-20261220-pdf-validation:src_ce6e701c590d",
+    "snapshot_id": "snapshot_01e8c99bfb0f70be6ec2844e",
+    "admission": "pending",
+    "extractor_version": "p1.extract.v1",
+    "normalizer_version": "p1.normalize.v1",
+    "date_basis": "source dates remain independent of fetch/catalog modification times",
+    "citation_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Smallcap250%20Index%20Fund.pdf",
+    "document_dates": {
+      "document_date": "2026-10-23",
+      "document_date_candidates": [
+        "2026-10-23"
+      ],
+      "effective_dates": [],
+      "historical_effective_date_mentions": [
+        "2012-12-01"
+      ]
+    }
+  },
+  {
+    "source_id": "src_71eebadca61e",
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+    "resolved_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+    "canonical_url": null,
+    "authority": "Groww AMC",
+    "kind": "scheme_document",
+    "content_type": "application/pdf",
+    "checked_at": "2026-12-20T16:02:01.329526+00:00",
+    "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/f8d4d39fbe43a82481bf0e8b6480f41a0d0135d9aed3cbcba1691f3d2da937ed.pdf",
+    "sha256": "f8d4d39fbe43a82481bf0e8b6480f41a0d0135d9aed3cbcba1691f3d2da937ed",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "redirects": [],
+    "last_modified": "Mon, 02 Nov 2026 05:01:36 GMT",
+    "attempt_id": "p1-20261220-pdf-validation:src_71eebadca61e",
+    "snapshot_id": "snapshot_05fed6ae0b5da19dea98fa97",
+    "admission": "pending",
+    "extractor_version": "p1.extract.v1",
+    "normalizer_version": "p1.normalize.v1",
+    "date_basis": "source dates remain independent of fetch/catalog modification times",
+    "citation_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Nifty%20EV%20&%20New%20Age%20Automotive%20ETF%20FOF.pdf",
+    "document_dates": {
+      "document_date": "2026-10-23",
+      "document_date_candidates": [
+        "2026-10-23"
+      ],
+      "effective_dates": [],
+      "historical_effective_date_mentions": [
+        "2012-12-01"
+      ]
+    }
+  },
+  {
+    "source_id": "src_810e5a0301af",
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Short%20Term%20Fund.pdf",
+    "resolved_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Short%20Term%20Fund.pdf",
+    "canonical_url": null,
+    "authority": "Groww AMC",
+    "kind": "scheme_document",
+    "content_type": "application/pdf",
+    "checked_at": "2026-12-20T16:01:38.945141+00:00",
+    "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/69619e0905d8d0daeb6b6de8b678226b0a419011f65efd0b7d630fd3fba82bb8.pdf",
+    "sha256": "69619e0905d8d0daeb6b6de8b678226b0a419011f65efd0b7d630fd3fba82bb8",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "redirects": [],
+    "last_modified": "Mon, 02 Nov 2026 04:58:06 GMT",
+    "attempt_id": "p1-20261220-pdf-validation:src_810e5a0301af",
+    "snapshot_id": "snapshot_19a15076829785e32065e2eb",
+    "admission": "pending",
+    "extractor_version": "p1.extract.v1",
+    "normalizer_version": "p1.normalize.v1",
+    "date_basis": "source dates remain independent of fetch/catalog modification times",
+    "citation_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Short%20Term%20Fund.pdf",
+    "document_dates": {
+      "document_date": "2026-10-30",
+      "document_date_candidates": [
+        "2026-10-30"
+      ],
+      "effective_dates": [],
+      "historical_effective_date_mentions": [
+        "2012-12-01"
+      ]
+    }
+  },
+  {
+    "source_id": "src_fe5770182512",
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Liquid%20Fund.pdf",
+    "resolved_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Liquid%20Fund.pdf",
+    "canonical_url": null,
+    "authority": "Groww AMC",
+    "kind": "scheme_document",
+    "content_type": "application/pdf",
+    "checked_at": "2026-12-20T16:01:31.811864+00:00",
+    "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/cfe210b62a78b4387cc8314298739bd5b9d748d2a1f79f52bd9d33e6433015ee.pdf",
+    "sha256": "cfe210b62a78b4387cc8314298739bd5b9d748d2a1f79f52bd9d33e6433015ee",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "redirects": [],
+    "last_modified": "Mon, 02 Nov 2026 04:57:58 GMT",
+    "attempt_id": "p1-20261220-pdf-validation:src_fe5770182512",
+    "snapshot_id": "snapshot_25ea23ca3d9c72991a8fe877",
+    "admission": "pending",
+    "extractor_version": "p1.extract.v1",
+    "normalizer_version": "p1.normalize.v1",
+    "date_basis": "source dates remain independent of fetch/catalog modification times",
+    "citation_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Liquid%20Fund.pdf",
+    "document_dates": {
+      "document_date": "2026-10-30",
+      "document_date_candidates": [
+        "2026-10-30"
+      ],
+      "effective_dates": [],
+      "historical_effective_date_mentions": [
+        "2012-12-01"
+      ]
+    }
+  },
+  {
+    "source_id": "src_023cf385b335",
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%2050%20Index%20Fund.pdf",
+    "resolved_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%2050%20Index%20Fund.pdf",
+    "canonical_url": null,
+    "authority": "Groww AMC",
+    "kind": "scheme_document",
+    "content_type": "application/pdf",
+    "checked_at": "2026-12-20T16:01:57.884291+00:00",
+    "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/b6a178f31086655145c80751733e1728e72c88f683ae83156205f1653fc02f84.pdf",
+    "sha256": "b6a178f31086655145c80751733e1728e72c88f683ae83156205f1653fc02f84",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "redirects": [],
+    "last_modified": "Mon, 02 Nov 2026 04:27:51 GMT",
+    "attempt_id": "p1-20261220-pdf-validation:src_023cf385b335",
+    "snapshot_id": "snapshot_495be186096e549a3353712a",
+    "admission": "pending",
+    "extractor_version": "p1.extract.v1",
+    "normalizer_version": "p1.normalize.v1",
+    "date_basis": "source dates remain independent of fetch/catalog modification times",
+    "citation_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%2050%20Index%20Fund.pdf",
+    "document_dates": {
+      "document_date": "2026-10-23",
+      "document_date_candidates": [
+        "2026-10-23"
+      ],
+      "effective_dates": [],
+      "historical_effective_date_mentions": [
+        "2021-09-24"
+      ]
+    }
+  },
+  {
+    "source_id": "src_6e79fc8999dc",
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM%20-%20Groww%20Multicap%20Fund.pdf",
+    "resolved_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM%20-%20Groww%20Multicap%20Fund.pdf",
+    "canonical_url": null,
+    "authority": "Groww AMC",
+    "kind": "scheme_document",
+    "content_type": "application/pdf",
+    "checked_at": "2026-12-20T16:01:14.578285+00:00",
+    "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/58be6146a08ff584df7aa8a1ef29758b2eb1ad549140f073793495aafbfe54ab.pdf",
+    "sha256": "58be6146a08ff584df7aa8a1ef29758b2eb1ad549140f073793495aafbfe54ab",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "redirects": [],
+    "last_modified": "Mon, 02 Nov 2026 04:59:20 GMT",
+    "attempt_id": "p1-20261220-pdf-validation:src_6e79fc8999dc",
+    "snapshot_id": "snapshot_4a04a7621ea9cef94073c8ef",
+    "admission": "pending",
+    "extractor_version": "p1.extract.v1",
+    "normalizer_version": "p1.normalize.v1",
+    "date_basis": "source dates remain independent of fetch/catalog modification times",
+    "citation_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM%20-%20Groww%20Multicap%20Fund.pdf",
+    "document_dates": {
+      "document_date": "2026-10-30",
+      "document_date_candidates": [
+        "2026-10-30"
+      ],
+      "effective_dates": [],
+      "historical_effective_date_mentions": [
+        "2012-12-01"
+      ]
+    }
+  },
+  {
+    "source_id": "src_d2a5fa686ba8",
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Largecap%20Fund.pdf",
+    "resolved_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Largecap%20Fund.pdf",
+    "canonical_url": null,
+    "authority": "Groww AMC",
+    "kind": "scheme_document",
+    "content_type": "application/pdf",
+    "checked_at": "2026-12-20T16:01:16.748145+00:00",
+    "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/12dc42b0380c19ffb84558bf3b3976e1ed4b3198276820acb435ad8803432ca7.pdf",
+    "sha256": "12dc42b0380c19ffb84558bf3b3976e1ed4b3198276820acb435ad8803432ca7",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "redirects": [],
+    "last_modified": "Mon, 02 Nov 2026 04:59:20 GMT",
+    "attempt_id": "p1-20261220-pdf-validation:src_d2a5fa686ba8",
+    "snapshot_id": "snapshot_4af1f7bbfaccc25f650d4d19",
+    "admission": "pending",
+    "extractor_version": "p1.extract.v1",
+    "normalizer_version": "p1.normalize.v1",
+    "date_basis": "source dates remain independent of fetch/catalog modification times",
+    "citation_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Largecap%20Fund.pdf",
+    "document_dates": {
+      "document_date": "2026-10-30",
+      "document_date_candidates": [
+        "2026-10-30"
+      ],
+      "effective_dates": [],
+      "historical_effective_date_mentions": [
+        "2012-12-01"
+      ]
+    }
+  },
+  {
+    "source_id": "src_b7b44239105e",
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Overnight%20Fund.pdf",
+    "resolved_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Overnight%20Fund.pdf",
+    "canonical_url": null,
+    "authority": "Groww AMC",
+    "kind": "scheme_document",
+    "content_type": "application/pdf",
+    "checked_at": "2026-12-20T16:01:34.481309+00:00",
+    "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/57a8d1bf9b51276831119072e65865f40289d239970beb13781feed1d547b1d1.pdf",
+    "sha256": "57a8d1bf9b51276831119072e65865f40289d239970beb13781feed1d547b1d1",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "redirects": [],
+    "last_modified": "Mon, 02 Nov 2026 04:57:58 GMT",
+    "attempt_id": "p1-20261220-pdf-validation:src_b7b44239105e",
+    "snapshot_id": "snapshot_8baf7564982962a527348472",
+    "admission": "pending",
+    "extractor_version": "p1.extract.v1",
+    "normalizer_version": "p1.normalize.v1",
+    "date_basis": "source dates remain independent of fetch/catalog modification times",
+    "citation_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Overnight%20Fund.pdf",
+    "document_dates": {
+      "document_date": "2026-10-30",
+      "document_date_candidates": [
+        "2026-10-30"
+      ],
+      "effective_dates": [],
+      "historical_effective_date_mentions": [
+        "2012-12-01"
+      ]
+    }
+  },
+  {
+    "source_id": "src_3701073e50b8",
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Arbitrage%20Fund.pdf",
+    "resolved_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Arbitrage%20Fund.pdf",
+    "canonical_url": null,
+    "authority": "Groww AMC",
+    "kind": "scheme_document",
+    "content_type": "application/pdf",
+    "checked_at": "2026-12-20T16:01:28.348564+00:00",
+    "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/585336f8ee1f6c8ad1c4449dfca4b64d79bd4df70b8a2dbc97b91781cac23b0c.pdf",
+    "sha256": "585336f8ee1f6c8ad1c4449dfca4b64d79bd4df70b8a2dbc97b91781cac23b0c",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "redirects": [],
+    "last_modified": "Mon, 02 Nov 2026 05:03:07 GMT",
+    "attempt_id": "p1-20261220-pdf-validation:src_3701073e50b8",
+    "snapshot_id": "snapshot_8cea326f49f768b55849ae71",
+    "admission": "pending",
+    "extractor_version": "p1.extract.v1",
+    "normalizer_version": "p1.normalize.v1",
+    "date_basis": "source dates remain independent of fetch/catalog modification times",
+    "citation_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Arbitrage%20Fund.pdf",
+    "document_dates": {
+      "document_date": "2026-10-29",
+      "document_date_candidates": [
+        "2026-10-29"
+      ],
+      "effective_dates": [],
+      "historical_effective_date_mentions": [
+        "2012-12-01"
+      ]
+    }
+  },
+  {
+    "source_id": "src_1e1e480fa6dc",
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20ELSS%20Tax%20Saver%20Fund.pdf",
+    "resolved_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20ELSS%20Tax%20Saver%20Fund.pdf",
+    "canonical_url": null,
+    "authority": "Groww AMC",
+    "kind": "scheme_document",
+    "content_type": "application/pdf",
+    "checked_at": "2026-12-20T16:01:21.898276+00:00",
+    "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4a6f0779fc1e7a62b9e0492dfaf9af311c0ff159f272eb82e3d83bbb400559bf.pdf",
+    "sha256": "4a6f0779fc1e7a62b9e0492dfaf9af311c0ff159f272eb82e3d83bbb400559bf",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "redirects": [],
+    "last_modified": "Mon, 02 Nov 2026 04:59:20 GMT",
+    "attempt_id": "p1-20261220-pdf-validation:src_1e1e480fa6dc",
+    "snapshot_id": "snapshot_93c5a7909bc3ea05703a3f6a",
+    "admission": "pending",
+    "extractor_version": "p1.extract.v1",
+    "normalizer_version": "p1.normalize.v1",
+    "date_basis": "source dates remain independent of fetch/catalog modification times",
+    "citation_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20ELSS%20Tax%20Saver%20Fund.pdf",
+    "document_dates": {
+      "document_date": "2026-10-30",
+      "document_date_candidates": [
+        "2026-10-30"
+      ],
+      "effective_dates": [],
+      "historical_effective_date_mentions": [
+        "2012-12-01"
+      ]
+    }
+  },
+  {
+    "source_id": "src_d3c433df60d1",
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Silver%20ETF%20FOF.pdf",
+    "resolved_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Silver%20ETF%20FOF.pdf",
+    "canonical_url": null,
+    "authority": "Groww AMC",
+    "kind": "scheme_document",
+    "content_type": "application/pdf",
+    "checked_at": "2026-12-20T16:01:58.055811+00:00",
+    "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/e8becc770b384974aa121dee106a6180261ea10beb55dc1a00188328d39aaa09.pdf",
+    "sha256": "e8becc770b384974aa121dee106a6180261ea10beb55dc1a00188328d39aaa09",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "redirects": [],
+    "last_modified": "Mon, 02 Nov 2026 05:01:47 GMT",
+    "attempt_id": "p1-20261220-pdf-validation:src_d3c433df60d1",
+    "snapshot_id": "snapshot_97a0de45bec79abe2a962bd1",
+    "admission": "pending",
+    "extractor_version": "p1.extract.v1",
+    "normalizer_version": "p1.normalize.v1",
+    "date_basis": "source dates remain independent of fetch/catalog modification times",
+    "citation_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Fund%20of%20Funds%20(FoF)/KIM_Groww%20Silver%20ETF%20FOF.pdf",
+    "document_dates": {
+      "document_date": "2026-10-23",
+      "document_date_candidates": [
+        "2026-10-23"
+      ],
+      "effective_dates": [],
+      "historical_effective_date_mentions": [
+        "2012-12-01"
+      ]
+    }
+  },
+  {
+    "source_id": "src_219e445eb229",
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Dynamic%20Term%20Fund.pdf",
+    "resolved_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Dynamic%20Term%20Fund.pdf",
+    "canonical_url": null,
+    "authority": "Groww AMC",
+    "kind": "scheme_document",
+    "content_type": "application/pdf",
+    "checked_at": "2026-12-20T16:01:41.529977+00:00",
+    "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/90cb04c8603d5ae20d2ebce5caf113f2522f32114aec728d0eaf5ac8c4ee28a4.pdf",
+    "sha256": "90cb04c8603d5ae20d2ebce5caf113f2522f32114aec728d0eaf5ac8c4ee28a4",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "redirects": [],
+    "last_modified": "Mon, 02 Nov 2026 04:57:58 GMT",
+    "attempt_id": "p1-20261220-pdf-validation:src_219e445eb229",
+    "snapshot_id": "snapshot_9c7e0a623d29659d8c7401e6",
+    "admission": "pending",
+    "extractor_version": "p1.extract.v1",
+    "normalizer_version": "p1.normalize.v1",
+    "date_basis": "source dates remain independent of fetch/catalog modification times",
+    "citation_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Debt%20Funds/KIM_Groww%20Dynamic%20Term%20Fund.pdf",
+    "document_dates": {
+      "document_date": "2026-10-30",
+      "document_date_candidates": [
+        "2026-10-30"
+      ],
+      "effective_dates": [],
+      "historical_effective_date_mentions": [
+        "2012-12-01"
+      ]
+    }
+  },
+  {
+    "source_id": "src_8f2524f395ec",
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+    "resolved_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+    "canonical_url": null,
+    "authority": "Groww AMC",
+    "kind": "scheme_document",
+    "content_type": "application/pdf",
+    "checked_at": "2026-12-20T16:01:46.000725+00:00",
+    "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/88d8474ad437e2583bdb853e7b0813e0c6999330e674e8a4668ff118b717988b.pdf",
+    "sha256": "88d8474ad437e2583bdb853e7b0813e0c6999330e674e8a4668ff118b717988b",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "redirects": [],
+    "last_modified": "Mon, 02 Nov 2026 05:05:19 GMT",
+    "attempt_id": "p1-20261220-pdf-validation:src_8f2524f395ec",
+    "snapshot_id": "snapshot_a7933ded6402aa04a7fe4c22",
+    "admission": "pending",
+    "extractor_version": "p1.extract.v1",
+    "normalizer_version": "p1.normalize.v1",
+    "date_basis": "source dates remain independent of fetch/catalog modification times",
+    "citation_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Index%20Funds/KIM_Groww%20Nifty%20Total%20Market%20Index%20Fund.pdf",
+    "document_dates": {
+      "document_date": "2026-10-23",
+      "document_date_candidates": [
+        "2026-10-23"
+      ],
+      "effective_dates": [],
+      "historical_effective_date_mentions": [
+        "2012-12-01"
+      ]
+    }
+  },
+  {
+    "source_id": "src_4a49914d5e86",
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+    "resolved_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+    "canonical_url": null,
+    "authority": "Groww AMC",
+    "kind": "scheme_document",
+    "content_type": "application/pdf",
+    "checked_at": "2026-12-20T16:01:10.590566+00:00",
+    "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/4130cdab032576f34fd35d03467cba45f329b5c2e70f6d9c53a724917e5c959d.pdf",
+    "sha256": "4130cdab032576f34fd35d03467cba45f329b5c2e70f6d9c53a724917e5c959d",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "redirects": [],
+    "last_modified": "Mon, 02 Nov 2026 04:59:19 GMT",
+    "attempt_id": "p1-20261220-pdf-validation:src_4a49914d5e86",
+    "snapshot_id": "snapshot_c2471d2410eb968a07e9f5ba",
+    "admission": "pending",
+    "extractor_version": "p1.extract.v1",
+    "normalizer_version": "p1.normalize.v1",
+    "date_basis": "source dates remain independent of fetch/catalog modification times",
+    "citation_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+    "document_dates": {
+      "document_date": "2026-10-30",
+      "document_date_candidates": [
+        "2026-10-30"
+      ],
+      "effective_dates": [],
+      "historical_effective_date_mentions": [
+        "2012-12-01"
+      ]
+    }
+  },
+  {
+    "source_id": "src_f39b3f60e77f",
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Aggresive%20Hybrid%20Fund.pdf",
+    "resolved_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Aggresive%20Hybrid%20Fund.pdf",
+    "canonical_url": null,
+    "authority": "Groww AMC",
+    "kind": "scheme_document",
+    "content_type": "application/pdf",
+    "checked_at": "2026-12-20T16:01:25.298622+00:00",
+    "snapshot_path": "data/acquisition/p1-20261220-documents/snapshots/bd58abf2dc8464f6771ab5be62909562c67fe4f81cb9756507cd0f9381882157.pdf",
+    "sha256": "bd58abf2dc8464f6771ab5be62909562c67fe4f81cb9756507cd0f9381882157",
+    "discovered_from": "https://www.growwmf.in/downloads",
+    "redirects": [],
+    "last_modified": "Mon, 02 Nov 2026 05:03:07 GMT",
+    "attempt_id": "p1-20261220-pdf-validation:src_f39b3f60e77f",
+    "snapshot_id": "snapshot_e65180c2aafcd66cbe4aafc0",
+    "admission": "pending",
+    "extractor_version": "p1.extract.v1",
+    "normalizer_version": "p1.normalize.v1",
+    "date_basis": "source dates remain independent of fetch/catalog modification times",
+    "citation_url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Hybrid%20Funds/KIM_Groww%20Aggresive%20Hybrid%20Fund.pdf",
+    "document_dates": {
+      "document_date": "2026-10-29",
+      "document_date_candidates": [
+        "2026-10-29"
+      ],
+      "effective_dates": [],
+      "historical_effective_date_mentions": [
+        "2012-12-01"
+      ]
+    }
+  }
+]

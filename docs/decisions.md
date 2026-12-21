@@ -50,3 +50,11 @@ Source counts and scores are not repeated here. Names belong in Positioning; sta
 - Deployed a tested package from the published baseline plus PD01 overlays. Unrelated local features and private stores stayed outside platform uploads; Git publication remains separate.
 - Bound generated activation to exact current code/provider/source hashes after live audit, automatic release and withdrawal controls. The initial withdrawal-harness enum failure did not produce a qualification.
 - Preserved existing volume state and verified saved replies after restart. Browser-harness failures remain separate from actual application results; no new Google action or weekly publication occurred. [Measured evidence](evaluation.md#pd01-deployed-qualification-and-recovery--21-december-2026).
+
+## R24 — Scheduled ingestion and dated document proofs (21 December 2026)
+
+Use the existing deterministic worker loop for daily AMFI NAV and weekly review staging. No scheduler model or external cron credential is added. NAV auto-admission is restricted to exact roster/plan/ISIN/date/value checks; activation and retirement are fenced and atomic. Each NAV advance withdraws replies dependent on the retired fact under the existing source-change contract. Other fields remain reviewer-owned.
+
+Review source use and exact-file approval remain separate: fetching creates a private, privacy-filtered staged file, never an approved import. Full-file SHA/count and explicit source-use review are required; public quotes default off. Partial adapter coverage is propagated, not represented as complete store feedback. The unofficial adapter runs in a bounded isolated child with verified TLS and no provider credentials.
+
+Label AMC document dates as document dates. Preserve old approvals and let corrected source eligibility withhold stale packages; do not silently rewrite or reapprove them. The user excludes HDFC primary-document work because the site blocks AI crawlers. AMFI HDFC facts remain in scope; unavailable or conflicting Groww terms stay honest gaps. PPT/video follow technical acceptance.

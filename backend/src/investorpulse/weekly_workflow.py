@@ -22,9 +22,16 @@ from .weekly import IST, THEMES, Weekly, classify, period, projection_hash
 
 TAXONOMY = 'weekly-primary-v2'
 CLASSIFY_PROMPT = 'weekly-evidence-v2-compact-ids'
-WEEKLY_PROMPT = 'weekly-evidence-v5-linked-action-evidence'
+WEEKLY_PROMPT = 'weekly-evidence-v6-navigation-grounding'
 GENERIC = 'Generic / unclassified'
 ALLOWED = {name for name, _, _ in THEMES} | {GENERIC}
+
+
+def financial_action(text):
+    # A person's return to an app is navigation; financial return claims retain
+    # the same hard block and every action still needs separate evidence review.
+    financial_text = re.sub(r'\b(?:users?|the user)\s+returns?\s+(?:back\s+)?to\s+(?:the\s+)?app\b', 'users reopen the app', text, flags=re.I)
+    return bool(re.search(r'\d|%|₹|\b(?:NAV|BER|TER|returns?|profits?)\b', financial_text, re.I))
 
 
 class Assignment(Contract):
@@ -111,6 +118,8 @@ class WeeklyWorkflow:
                       'recurrence': recurrence, 'taxonomy': TAXONOMY, 'prompt': WEEKLY_PROMPT, 'policy': POLICY,
                       'rag_prompt': PROMPT, 'model': self.gateway.model if request.mode == 'model' else 'deterministic',
                       'mode': request.mode, 'corpus': self.corpus.versions.active_id(db)}
+            if any(json.loads(by_id[id]['data']).get('source_complete') is False for id in selected):
+                inputs['source_partial'] = True
             identity = digest(inputs)
             existing = db.execute('SELECT data FROM weekly_runs WHERE id=?', (identity,)).fetchone()
             if existing: return WeeklyRun.model_validate_json(existing['data'])
@@ -205,12 +214,13 @@ class WeeklyWorkflow:
                                'link its supplied review_id in evidence_ids, and describe it as reported. Do not combine unrelated reports '
                                'or diagnose causes. Start with Inspect, Review or Clarify. At most 120 characters and 20 words. '
                                'Keep IDs out of text. No numbers, URLs, password terminology, financial claims, contacts or promises. '
+                               'For app navigation use reopen or resume; do not describe navigation as investment returns. '
                                'These are concise investigation suggestions, not comprehensive summaries of every report.'}
                     for attempt in range(2):
                         try:
                             output = self.gateway.structured('weekly_synthesize', payload, Synthesis, budget, max_tokens=4096)
                             proposed = {a.theme: safe_input(a.text) for a in output.actions}
-                            if len(proposed) != len(output.actions) or set(proposed) != set(selected) or any(OUT_OF_SCOPE.search(t) or re.search(r'\d|%|₹|\b(?:NAV|BER|TER|returns?|profit)\b', t, re.I) or 'http' in t or '<' in t or len(t.split()) > 20 or not re.match(r'^(Inspect|Review|Clarify)\b', t) for t in proposed.values()):
+                            if len(proposed) != len(output.actions) or set(proposed) != set(selected) or any(OUT_OF_SCOPE.search(t) or financial_action(t) or 'http' in t or '<' in t or len(t.split()) > 20 or not re.match(r'^(Inspect|Review|Clarify)\b', t) for t in proposed.values()):
                                 raise DomainError('SYNTHESIS_BLOCKED', 'Synthesis changed scope or failed content checks.')
                             if any(len(set(a.evidence_ids)) != len(a.evidence_ids) or any(ref not in evidence or assignments.get(evidence[ref].id) != a.theme for ref in a.evidence_ids) for a in output.actions):
                                 raise DomainError('SYNTHESIS_BLOCKED', 'Each action needs distinct evidence from its own theme.')
@@ -242,7 +252,7 @@ class WeeklyWorkflow:
                                 continue
                             raise
                     if actions is None: raise DomainError('SEMANTIC_REVIEW_FAILED', 'The weekly candidate needs human revision.')
-                pulse = self.weekly.build(id, run.week, reviews, signals, assignments, failures, actions)
+                pulse = self.weekly.build(id, run.week, reviews, signals, assignments, failures, actions, source_partial=inputs.get('source_partial', False))
                 pulse.analysis_method = 'Live weekly roles; human-reviewed publication' if run.mode == 'model' else pulse.analysis_method
                 with self.store.connection() as db:
                     db.execute('BEGIN IMMEDIATE'); budget._check_fence(db)
@@ -374,14 +384,29 @@ class WeeklyWorkflow:
             if due > current: break
             with self.store.connection() as db: exists = db.execute('SELECT 1 FROM weekly_due WHERE week=?', (week.date().isoformat(),)).fetchone()
             if not exists:
-                run = self.enqueue(GeneratePulse(week=week.date().isoformat(), import_ids=schedule.import_ids, mode=schedule.mode))
+                import_ids = schedule.import_ids
+                if schedule.use_weekly_imports:
+                    # Only reviewer-approved imports for this exact week; otherwise wait here without advancing past it.
+                    import_ids = self._weekly_imports(week.date().isoformat())
+                    self._pulse_state(week.date().isoformat(), 'waiting_import' if not import_ids else 'queued')
+                    if not import_ids: break
+                run = self.enqueue(GeneratePulse(week=week.date().isoformat(), import_ids=import_ids, mode=schedule.mode))
                 with self.store.connection() as db: db.execute('INSERT OR IGNORE INTO weekly_due VALUES(?,?)', (run.week, run.id))
+                if schedule.use_weekly_imports: self._pulse_state(run.week, 'done')
                 runs.append(run)
             week += timedelta(days=7)
         # Advance the persisted cursor after successful catchup; interrupted enqueue replays the same identity.
         schedule.first_week = week.date().isoformat()
         with self.store.connection() as db: db.execute('UPDATE weekly_schedule SET data=? WHERE id=1 AND data=?', (schedule.model_dump_json(), row[0]))
         return runs
+
+    def _weekly_imports(self, week):
+        with self.store.connection() as db:
+            return [r[0] for r in db.execute("SELECT id FROM imports WHERE json_extract(data,'$.week')=? ORDER BY rowid", (week,))]
+
+    def _pulse_state(self, week, state):
+        with self.store.connection() as db:
+            db.execute("INSERT INTO scheduled_jobs(kind,due_key,state,updated_at) VALUES('weekly_pulse',?,?,?) ON CONFLICT(kind,due_key) DO UPDATE SET state=excluded.state,updated_at=excluded.updated_at", (week, state, now()))
 
     def trace(self, id):
         run = self.get(id)

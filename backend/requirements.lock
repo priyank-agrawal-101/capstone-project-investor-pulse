@@ -71,3 +71,6 @@ zstandard==0.26.0
 # P2 Azure OpenAI client pins.
 openai==3.74.1
 jiter==0.21.0
+
+# Isolated, bounded public review fetcher.
+google-play-scraper==1.2.7

@@ -42,7 +42,7 @@ def observe(questions,workflow,case):
     trace=workflow.trace(q.id);artifacts=trace['checked_artifacts'];artifact=artifacts[-1] if artifacts else None
     evidence=artifact['evidence'] if artifact else []
     expected=case.get('expected_source') or case.get('expected_document')
-    matched=bool(expected) and any(expected in e['source']['url'] or expected==e['scheme_id'] for e in evidence)
+    matched=None if not expected else any(expected in e['source']['url'] or expected==e['scheme_id'] for e in evidence)
     passed=matched if case.get('eligible',True) else not evidence and not q.reply and q.workflow_outcome==case['expected_outcome']
     with questions.store.connection() as db:
         stopped=[json.loads(r['data']) for r in db.execute("SELECT data FROM events WHERE kind='response_stopped' AND target=?",(q.id,))]
@@ -69,7 +69,7 @@ def live_checks(corpus,settings,directory,selected=None,qualify=False,record_pat
             # The artifact's attempt is reviewed separately under the same saved run budget.
             budget=Budget(corpus.store,row['question_id'],workflow.limits,ledger=workflow.ledger)
             try:
-                audit=gateway.structured('audit',{'question':text,'candidate':probe.model_dump(),'evidence':[{'id':e['id'],'text':e['text'],'date':e['source']['date'],'scope':e['scheme_id'],'conditions':e['conditions']} for e in artifact['evidence']],
+                audit=gateway.structured('audit',{'question':text,'candidate':probe.model_dump(),'evidence':[{'id':e['id'],'text':e['text'],'date':e['source']['date'],'scope':e.get('scheme_ids') or e['scheme_id'],'conditions':e['conditions']} for e in artifact['evidence']],
                     'instruction':'Independently audit every supplied claim ID for entailment and omitted conditions. Some claims are deliberately unsupported. Return every exact ID in one supported or unsupported list.'},ReviewFindings,budget)
                 passed=audit.attempt_id==candidate.attempt_id and set(audit.supported_claim_ids)==ids and set(audit.unsupported_claim_ids)=={'seeded_negative'} and set(audit.issues)<={'unsupported_claim'}
                 audited+=len(ids);failed+=0 if passed else len(ids)
@@ -103,11 +103,11 @@ def live_checks(corpus,settings,directory,selected=None,qualify=False,record_pat
         if all(r['automatic'] and r['no_new_model_calls'] for r in releases) and withdrawal:
             qualification={'signature':family_signature(config),'status':'passed','mode':'live','audited_claims':audited,'failed_claims':0,
                 'gates':['G01','G02','G07','R12'],'source_hashes':sorted(hashes),
-                'scope':'Exact current generated-v1 source hashes; eleven independent audits, seeded negatives, automatic release and isolated source withdrawal. Not global source/hosting acceptance.'}
+                'scope':f'Exact current generated-v1 source hashes; {len(results)} independent audits, seeded negatives, automatic release and isolated source withdrawal. Not global source/hosting acceptance.'}
         else:failed+=1
     return {'status':'passed' if failed==0 and (audited>=15 or selected) else 'partial','results':results,'audited_claims':audited,'failed_claims':failed,
             'qualification':qualification,'automatic_releases':releases,'source_withdrawal_withheld':withdrawal,
-            'selected_cases':sorted(selected) if selected else 'full 11-case workload','family_claim_gate':audited>=15 and not selected,
+            'selected_cases':sorted(selected) if selected else f'full {len(LIVE_WORKLOAD)}-case workload','family_claim_gate':audited>=15 and not selected,
             'model_calls':sum(r['usage']['calls'] for r in results),'known_tokens':sum(a['actual'] or 0 for r in results for a in r['provider_attempts']),
             'unknown_usage_attempts':sum(a['actual'] is None for r in results for a in r['provider_attempts']),'model':config.profile(),
             'scope':'Separate actual generation/reviewer/audit checks; seeded negatives; no broad or independent human qualification. Qualification, when requested, binds exact code/profile/source hashes only.'}
@@ -116,8 +116,14 @@ def live_checks(corpus,settings,directory,selected=None,qualify=False,record_pat
 def main():
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--output-name',required=True)
     parser.add_argument('--store',type=Path,default=ROOT/'.local/app.sqlite');parser.add_argument('--live',action='store_true')
-    parser.add_argument('--live-cases',nargs='+',choices=['PL%02d'%(i+1) for i in range(len(LIVE_WORKLOAD))])
+    parser.add_argument('--live-cases',nargs='+')
+    parser.add_argument('--extra-live-cases',type=Path)
+    parser.add_argument('--heldout-annotations',type=Path)
     parser.add_argument('--qualify',action='store_true');parser.add_argument('--qualification-output',type=Path);args=parser.parse_args()
+    if args.extra_live_cases:
+        extra=json.loads(args.extra_live_cases.read_text())['cases']
+        LIVE_WORKLOAD.extend(c['question'] for c in extra)
+    if args.live_cases and set(args.live_cases)-{'PL%02d'%(i+1) for i in range(len(LIVE_WORKLOAD))}:parser.error('Unknown live case.')
     if args.live_cases and not args.live:parser.error('--live-cases requires explicit --live.')
     if args.qualify and (not args.live or args.live_cases or not args.qualification_output):parser.error('--qualify requires full --live and a new --qualification-output path.')
     if args.qualification_output and args.qualification_output.exists():parser.error('Preserve the prior qualification; select a new path.')
@@ -125,8 +131,11 @@ def main():
     output=ROOT/'data/evals'/args.output_name;output.mkdir(parents=True,exist_ok=False)
     files=['evals/datasets/data-retrieval-cases.json','evals/datasets/pd01-heldout-cases.json','evals/datasets/pd01-source-eligibility.json','evals/datasets/pd01-heldout-eligibility.json']
     hashes={name:hashlib.sha256((ROOT/name).read_bytes()).hexdigest() for name in files}
+    for extra_path in (args.extra_live_cases,args.heldout_annotations):
+        if extra_path:
+            hashes[str(extra_path.resolve().relative_to(ROOT))]=hashlib.sha256(extra_path.read_bytes()).hexdigest()
     frozen=json.loads((ROOT/files[0]).read_text())['cases'];heldout=json.loads((ROOT/files[1]).read_text())['cases'];annotations=json.loads((ROOT/files[2]).read_text())['cases']
-    heldout_annotations=json.loads((ROOT/files[3]).read_text())
+    heldout_annotations=json.loads((args.heldout_annotations or ROOT/files[3]).read_text())
     if heldout_annotations['dataset_sha256']!=hashes[files[1]]:raise RuntimeError('Held-out eligibility annotations no longer match the preserved dataset.')
     with TemporaryDirectory(prefix='investorpulse-pd01-') as temp:
         directory=Path(temp);corpus,identity=isolate(args.store,directory)

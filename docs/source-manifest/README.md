@@ -6,6 +6,12 @@ The candidate corpus contains **155 distinct official citation URLs**. The machi
 
 [Machine-readable inventory](../../data/source-manifest.json) retains successful, failed, and partial access attempts. [Research](../research.md) explains eligibility and unresolved gaps.
 
+## PD02 verified used sources
+
+The current [38-URL used-source view](../../data/evals/pd02-20261221-qualified-v4/used-sources.json) records actual local retrieval/answer selection, dates, roles, source hashes and case provenance. The required 30+ distinct official URLs are present. [Hosted corpus parity](../../data/evals/pd02-20261221-hosted-verified/corpus-parity.json) verifies that the deployed 145-candidate corpus has the same admitted snapshot hash set; this is not a claim that 38 URLs were used by hosted questions.
+
+[Field dispositions](../../data/evals/pd02-20261221-source-dispositions/README.md) retain HDFC primary-document exclusions requested by the user, exact reviewed Groww minima/SIP/exit terms and unresolved conflicts. AMFI HDFC NAV/BER/TER remain admitted. Fresh Groww catalogs returned HTTP 403; use is labelled with saved document dates, never current availability. The original 155-URL inventory and 35-URL PD01 run remain dated history.
+
 ## Submission inventory
 
 For the [required source-manifest README](../product-brief.md#release-1-submission-deliverables), reconcile this inventory with the sources actually used by the final submitted app, admitted knowledge and evaluated artifacts:
@@ -15,7 +21,7 @@ For the [required source-manifest README](../product-brief.md#release-1-submissi
 - Count canonical official URLs once; aliases, fragments, repeated passages and AMFI export requests do not create additional citation sources.
 - Keep optional learning/contact resources distinct from financial claim evidence, and keep private review text/context out of the public manifest.
 
-Generate the final used-source view in this README when the release is verified. The current candidate inventory and original acquisition evidence remain preserved; they do not by themselves prove final use.
+The [PD01 verified used-source view](#pd01-verified-local-used-sources) below records actual local source selection with dates/roles/provenance. [Current evaluation](../evaluation.md#submitted-evals-report) keeps local and hosted use separate. The candidate inventory and original acquisition evidence remain preserved; they do not by themselves prove use.
 
 ## Fund snapshots
 

@@ -1,0 +1,26 @@
+{
+  "schema": "pd02.live-extension.v1",
+  "label_reviewer_type": "Project-authored exact-source probes, not independent human labels",
+  "cases": [
+    {
+      "id": "PG01",
+      "question": "Briefly summarize the minimum application amount for Groww Nifty 50 Index Fund Direct Growth."
+    },
+    {
+      "id": "PG02",
+      "question": "Briefly summarize the minimum monthly SIP for Groww Liquid Direct Growth."
+    },
+    {
+      "id": "PG03",
+      "question": "Briefly summarize the minimum monthly SIP for Groww ELSS Tax Saver Direct Growth."
+    },
+    {
+      "id": "PG04",
+      "question": "Briefly summarize the exit load for Groww Large Cap Direct Growth."
+    },
+    {
+      "id": "PG05",
+      "question": "Briefly summarize the exit load for Groww ELSS Tax Saver Direct Growth."
+    }
+  ]
+}

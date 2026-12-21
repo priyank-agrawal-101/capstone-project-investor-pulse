@@ -115,6 +115,8 @@ class CorpusVersions:
     @staticmethod
     def validate(candidate: dict, request: CandidateDecision):
         record, source = candidate["record"], candidate["snapshot"]
+        if request.reviewer == 'scheduled_nav_policy' and (candidate['role'] != 'fact' or record.get('field') != 'nav' or request.currency != 'dated'):
+            raise DomainError('INVALID_SCOPE', 'The scheduled policy can review only dated NAV facts.')
         if not request.reviewed or request.role != candidate["role"]:
             raise DomainError("REVIEW_REQUIRED", "Review the exact content and intended source role.")
         if request.decision == "exclude":
@@ -152,9 +154,11 @@ class CorpusVersions:
             if record["field"] in {"nav", "ber", "ter"} and request.currency != "dated":
                 raise DomainError("SOURCE_STALE", "NAV and expenses require a verified disclosure date.")
 
-    def decide(self, id: str, request: CandidateDecision) -> dict:
+    def decide(self, id: str, request: CandidateDecision, *, guard=None) -> dict:
         with self.store.connection() as db:
             db.execute("BEGIN IMMEDIATE")
+            if guard:
+                guard(db)
             row = db.execute("SELECT * FROM corpus_candidates WHERE id=?", (id,)).fetchone()
             if not row or row["hash"] != request.candidate_hash:
                 raise DomainError("VERSION_CONFLICT", "Inspect the current candidate/hash.", 409)
@@ -210,7 +214,7 @@ class CorpusVersions:
             text = r["text"]
         return Source(id=candidate["id"], url=s.get("citation_url") or r.get("canonical_url") or s["url"],
                       date=effective or r["checked_at"][:10], checked_at=r["checked_at"], text=text,
-                      date_basis="effective" if effective else "snapshot", snapshot_id=s["snapshot_id"], content_hash=s["sha256"],
+                      date_basis="effective" if r.get('effective_date') else "document" if r.get('document_date') else "snapshot", snapshot_id=s["snapshot_id"], content_hash=s["sha256"],
                       location=r["location"], unit=r.get("unit"), conditions=r.get("conditions"))
 
     def build(self) -> dict:
@@ -326,9 +330,11 @@ class CorpusVersions:
                 if pending.source.id not in refs or refs[pending.source.id] != pending.source:
                     db.execute("UPDATE questions SET pending=NULL WHERE id=?", (q.id,))
 
-    def activate(self, id: str, request: CorpusActivation) -> dict:
+    def activate(self, id: str, request: CorpusActivation, *, guard=None, superseded=()) -> dict:
         with self.store.connection() as db:
             db.execute("BEGIN IMMEDIATE")
+            if guard:
+                guard(db)
             row = db.execute("SELECT hash FROM corpus_builds WHERE id=?", (id,)).fetchone()
             if not row or row["hash"] != request.build_hash or self.active_id(db) != request.expected_active:
                 raise DomainError("VERSION_CONFLICT", "Reload the build and active version before switching.", 409)
@@ -343,13 +349,24 @@ class CorpusVersions:
                 if not snapshot or json.loads(snapshot["data"]) != c["snapshot"]:
                     raise DomainError("BROKEN_REFERENCE", "Immutable snapshot reference changed.", 409)
             db.execute("UPDATE corpus_state SET active=? WHERE id=1", (id,))
+            for old, retirement in superseded:
+                candidate = db.execute('SELECT hash,data FROM corpus_candidates WHERE id=?', (old,)).fetchone()
+                record = json.loads(candidate['data'])['record'] if candidate else {}
+                replacement = next((c for c in bundle['candidates'] if c['role'] == 'fact' and c['record']['field'] == 'nav' and c['record']['scheme_id'] == record.get('scheme_id')), None)
+                if not candidate or candidate['hash'] != retirement.candidate_hash or record.get('field') != 'nav' or retirement.reason != 'superseded' or not replacement or replacement['id'] == old or replacement['record']['effective_date'] <= record['effective_date']:
+                    raise DomainError('INVALID_SCOPE', 'Atomic retirement needs the exact superseded NAV and a newer replacement.', 409)
+                db.execute('INSERT OR IGNORE INTO retired_evidence VALUES(?,?)', (old, retirement.model_dump_json()))
+                db.execute("UPDATE corpus_candidates SET decision='exclude' WHERE id=?", (old,))
+                self.store.event(db, 'evidence_retired', old, {'candidate_hash': retirement.candidate_hash, 'reason': retirement.reason})
             self._invalidate(db, bundle)
             self.store.event(db, "corpus_activated", id, {"build_hash": row["hash"], "prior_version": request.expected_active})
         return {"active": id, "build_hash": request.build_hash}
 
-    def retire(self, id: str, request: EvidenceRetirement) -> dict:
+    def retire(self, id: str, request: EvidenceRetirement, *, guard=None) -> dict:
         with self.store.connection() as db:
             db.execute("BEGIN IMMEDIATE")
+            if guard:
+                guard(db)
             row = db.execute("SELECT hash FROM corpus_candidates WHERE id=?", (id,)).fetchone()
             if not row or row["hash"] != request.candidate_hash:
                 raise DomainError("VERSION_CONFLICT", "Inspect the exact evidence before retirement.", 409)

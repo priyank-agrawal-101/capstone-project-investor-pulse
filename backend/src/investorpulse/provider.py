@@ -190,7 +190,9 @@ def family_signature(config: ProviderConfig) -> dict:
     from .store import digest
     root=Path(__file__).parent
     return {**config.profile(),'fallback':config.fallback_profile,'policy':POLICY,'prompt':PROMPT,'family':'generated-v1',
-            'code_hash':digest({name:hashlib.sha256((root/name).read_bytes()).hexdigest() for name in ('provider.py','rag.py','evidence.py','privacy.py','workflow.py','execution.py','rag_models.py')})}
+            'code_hash':digest({name:hashlib.sha256((root/name).read_bytes()).hexdigest() for name in (
+                'provider.py','rag.py','evidence.py','privacy.py','workflow.py','execution.py','rag_models.py',
+                'domain.py','corpus.py','corpus_versions.py','retrieval_terms.py','support_scopes.py')})}
 
 
 def family_qualified(config: ProviderConfig,path) -> bool:

@@ -349,6 +349,26 @@ flowchart TD
 - Reusing a full explainer does not waive reply shape/citation rules. If recomposition introduces new claims or wording, follow the generated-text semantic-review path.
 - Reviewed typed facts can use a tested deterministic renderer. Existing approved explainer pages remain immediately readable.
 
+### Scheduled source refresh and review staging
+
+The existing single-service weekly loop calls the deterministic due-key scheduler; it makes no model calls. `INVESTORPULSE_NAV_REFRESH` and `INVESTORPULSE_REVIEW_FETCH` register jobs, while persisted reviewer switches pause execution. Claims carry attempt and lease fences into every mutation and completion. Expired claims cannot activate a corpus or stage an import. Recovery considers bounded older unfinished keys as well as the current key; exhausted incomplete work is failed, never done.
+
+- NAV runs at 08:00 IST with bounded AMFI reads. Code checks the roster, Direct Growth identity/ISIN, positive value, source date and suspicious movement. Missing or late schemes retain prior facts and report individual freshness. The captured active pointer is checked after the read and again during activation. Replacement and retirement are atomic; interrupted scheduler-owned candidates are reconciled without changing unrelated decisions. `scheduled_nav_policy` can approve only dated NAV facts. BER/TER and scheme terms still require exact review.
+- Review fetching runs Monday 06:00 IST for the completed week. A bounded subprocess isolates the unofficial adapter, restores verified TLS and projects only date/rating/text/opaque ID. UTC timestamps normalize to IST. Pagination and privacy exclusions are recorded; incomplete source coverage remains explicit throughout import and pulse synthesis.
+- Fetched/manual rows remain private staging. Validation, sensitive-identifier filtering and quote opt-out happen before persistence. A reviewer reads the entire exact CSV and approves its SHA-256/count and intended source use. Approval, import and decision/event storage share one transaction. Quote reuse needs a separate explicit opt-in; rejection and concurrent decisions cannot leave an imported rejected file.
+- `WeeklySchedule.use_weekly_imports` requires a receipt for the exact due week. Missing approval waits; it does not synthesize from another week. Approval permits private generation only, with independent pulse/explainer publication and external-action gates unchanged.
+
+| Protected API | Contract |
+| --- | --- |
+| `GET /internal/schedules` | Read persisted status, next due, per-scheme NAV freshness and import waits; no execution |
+| `POST /internal/schedules/{kind}` | Persist enable/pause switch |
+| `POST /internal/schedules/{kind}/run` | Bounded claim; refuses paused or already-running jobs |
+| `GET/POST /internal/review-imports/staged` | Private list/manual staging |
+| `GET /internal/review-imports/staged/{id}` and `/file` | Coverage/sample and full exact sanitized CSV/hash/count |
+| `POST /internal/review-imports/staged/{id}/approve` or `/reject` | Exact atomic decision; no public publication |
+
+Official document dates are labelled `document`, disclosed fact dates `effective`, and retrieval dates `snapshot`. A corrected proof can invalidate an older approved package even when its text is unchanged; exact reviewer reactivation is required. Live generated qualification binds the source hashes, provider profile, prompt/policy and all participating routing/proof/schema code.
+
 ### Refresh, cache, and rollback
 
 - Refresh creates a candidate snapshot; it does not mutate evidence referenced by an approved artifact.
@@ -907,7 +927,7 @@ stateDiagram-v2
 - Unknown provider usage receives a conservative reservation, not zero. A crash can repeat a paid model attempt; do not claim exactly-once paid generation.
 - Keep short SQL transactions, WAL/busy timeout/foreign keys, parameterized queries, and no network calls while holding a transaction.
 - A graceful shutdown stops new claims, lets bounded work settle, and leaves recoverable leases/intents.
-- Backup with SQLite's supported backup mechanism and coordinated worker pause; do not copy a live database while ignoring its WAL. The offline recovery CLI restores all three stores into a new directory, preserves confirmed effect history, fences every other saved effect and writes a recovery epoch. Configuration refuses live effects while that marker exists; post-backup MCP effects require independent reconciliation.
+- Backup with SQLite's supported backup mechanism and coordinated worker pause; do not copy a live database while ignoring its WAL. The offline recovery CLI restores all three stores into a new directory, preserves confirmed/rejected/stale effect history, fences unfinished saved effects and writes a recovery epoch. Configuration refuses live effects while that marker exists; post-backup MCP effects require independent reconciliation.
 - Keep ownership/version/effect records through migrations. Restore/retention choices must not erase duplicate-prevention history silently.
 
 ## 12. Modular code and operations

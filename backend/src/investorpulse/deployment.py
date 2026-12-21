@@ -91,7 +91,7 @@ def restore(source: Path, target: Path, *, services_stopped: bool) -> dict:
         if exists:
             for id, raw in db.execute('SELECT id,data FROM effects').fetchall():
                 effect = json.loads(raw)
-                if effect['state'] != 'confirmed':
+                if effect['state'] not in {'confirmed', 'rejected', 'stale'}:
                     effect['state'] = 'reconciliation_required'
                     effect['outcome'] = {'code': 'RESTORED_HISTORY_REQUIRES_RECONCILIATION'}
                     db.execute('UPDATE effects SET data=?,lease_until=0,fence=fence+1 WHERE id=?', (json.dumps(effect), id))

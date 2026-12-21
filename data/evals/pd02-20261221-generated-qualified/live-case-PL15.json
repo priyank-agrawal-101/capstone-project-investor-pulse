@@ -1,0 +1,124 @@
+{
+  "id": "PL15",
+  "question_id": "d9f1743e-a0fa-4e43-bb5a-7f3f91f03650",
+  "question": "Briefly summarize the exit load for Groww Large Cap Direct Growth.",
+  "family": null,
+  "passed": null,
+  "evidence_match": null,
+  "status": "needs_review",
+  "outcome": "service_failure",
+  "elapsed_ms": 2258.496541995555,
+  "reply": null,
+  "artifact": null,
+  "traces": [
+    {
+      "intent": "fund_facts",
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "fields": [
+        "exit_load"
+      ],
+      "topic": null,
+      "procedure": null,
+      "reason": "verified_exact_fields"
+    },
+    {
+      "evidence_ids": [
+        "pd02-0c86b49f0255ae195489e0a4"
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "96b44a71-0d8e-4c30-b1d2-bcd7399cd688",
+          "filters": {
+            "canonical_key": "groww-large-cap-fund-direct-growth:exit_load",
+            "corpus_version": "corpus-24848ce2652183098aa2e616dd649b6eae766ce45f5050185fc092ab9576ea58",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 2.2909590043127537
+        },
+        {
+          "tool": "lookup_fund_facts",
+          "attempt_id": "5c37c8cb-bceb-4dab-b75f-cb04c7ef0048",
+          "filters": {
+            "scheme_id": "groww-large-cap-fund-direct-growth",
+            "fields": [
+              "exit_load"
+            ],
+            "corpus_version": "corpus-24848ce2652183098aa2e616dd649b6eae766ce45f5050185fc092ab9576ea58",
+            "plan": "Direct",
+            "option": "Growth",
+            "effective_date": null
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [
+            "snapshot_3234594093ef7c9f0f6bf6cb",
+            "snapshot_8e5bb196f4f1a3afa3b84547"
+          ],
+          "gaps": [
+            "exit_load"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 8.433582988800481
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "0f747e20-7659-4b86-b114-6ddb40d47bae",
+          "filters": {
+            "topic": "exit_load",
+            "scheme_id": "groww-large-cap-fund-direct-growth",
+            "corpus_version": "corpus-24848ce2652183098aa2e616dd649b6eae766ce45f5050185fc092ab9576ea58",
+            "role": "scheme_terms",
+            "limit": 5,
+            "query_hash": "fa60fe93e0c018fa059400e88d18dc13622d9a6cf5a2e242353df35e68f8d378"
+          },
+          "evidence_ids": [
+            "pd02-0c86b49f0255ae195489e0a4"
+          ],
+          "searched_source_ids": [
+            "snapshot_4af1f7bbfaccc25f650d4d19"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 8.336208004038781
+        }
+      ],
+      "outcome": "supported",
+      "family": "generated-v1",
+      "unresolved_scopes": [],
+      "reason": "complete_reviewed_scheme_terms"
+    }
+  ],
+  "usage": {
+    "calls": 1,
+    "tools": 3,
+    "context": 145,
+    "repairs": 0,
+    "steps": 3,
+    "passages": 1,
+    "active_seconds": 2.245795124938013
+  },
+  "stopped": [
+    {
+      "code": "GROUNDING_BLOCKED",
+      "outcome": "service_failure",
+      "input_revision": 1
+    }
+  ],
+  "provider_attempts": [
+    {
+      "stage": "azure_openai:gpt-6.2-sol:generate",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 521
+    }
+  ],
+  "audit": {
+    "status": "not_executed"
+  }
+}

@@ -1,0 +1,754 @@
+[
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_c2471d2410eb968a07e9f5ba",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-small-cap-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "text": "Ongoing: Rs.500 and in multiples of Re. 1. Switch-in amount: Rs.500 and in multiples of Re.1. The minimum subscription limits for new purchases/additional purchases will apply to each Option separately.",
+    "heading_ancestry": [
+      "Groww scheme terms",
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "location": {
+      "format": "pdf",
+      "pdf_pages": [
+        8,
+        9
+      ],
+      "table": "Minimum Application Amount",
+      "column": "Purchase/ongoing and relevant switch qualifications",
+      "normalization": "Reviewed column projection; no redemption/additional-purchase substitution"
+    },
+    "document_date": "2026-10-30",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:10.590566+00:00",
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "conditions": {
+      "complete_excerpt": true
+    },
+    "passage_id": "pd02-3937bd9153fb5bda1dc7b565"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_4a04a7621ea9cef94073c8ef",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-multicap-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "text": "Purchase: Rs.500 and in multiples of Re.1 thereafter.",
+    "heading_ancestry": [
+      "Groww scheme terms",
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "location": {
+      "format": "pdf",
+      "pdf_pages": [
+        7,
+        8
+      ],
+      "table": "Minimum Application Amount",
+      "column": "Purchase/ongoing and relevant switch qualifications",
+      "normalization": "Reviewed column projection; no redemption/additional-purchase substitution"
+    },
+    "document_date": "2026-10-30",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:14.578285+00:00",
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "conditions": {
+      "complete_excerpt": true
+    },
+    "passage_id": "pd02-91dddda5e445b0cf072f0961"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_4af1f7bbfaccc25f650d4d19",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-large-cap-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "text": "Ongoing: Rs.500 and in multiples of Re. 1. Switch-in amount: Rs.500 and in multiples of Re.1. The minimum subscription limits for new purchases/additional purchases will apply to each Option separately.",
+    "heading_ancestry": [
+      "Groww scheme terms",
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "location": {
+      "format": "pdf",
+      "pdf_pages": [
+        10,
+        11
+      ],
+      "table": "Minimum Application Amount",
+      "column": "Purchase/ongoing and relevant switch qualifications",
+      "normalization": "Reviewed column projection; no redemption/additional-purchase substitution"
+    },
+    "document_date": "2026-10-30",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:16.748145+00:00",
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "conditions": {
+      "complete_excerpt": true
+    },
+    "passage_id": "pd02-d52691f7458d93c16b5d77e6"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_93c5a7909bc3ea05703a3f6a",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-elss-tax-saver-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "text": "Ongoing: Rs.500 and in multiples of Rs.500/-. Switch-in amount: Rs.500 and in multiples of Rs.500/-. The minimum subscription limits for new purchases/additional purchases will apply to each Option separately.",
+    "heading_ancestry": [
+      "Groww scheme terms",
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "location": {
+      "format": "pdf",
+      "pdf_pages": [
+        8,
+        9
+      ],
+      "table": "Minimum Application Amount",
+      "column": "Purchase/ongoing and relevant switch qualifications",
+      "normalization": "Reviewed column projection; no redemption/additional-purchase substitution"
+    },
+    "document_date": "2026-10-30",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:21.898276+00:00",
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "conditions": {
+      "complete_excerpt": true
+    },
+    "passage_id": "pd02-3aa54b86571edab4fa709657"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_e65180c2aafcd66cbe4aafc0",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-aggressive-hybrid-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "text": "Purchase: Rs.500 and in multiples of Re.1 thereafter.",
+    "heading_ancestry": [
+      "Groww scheme terms",
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "location": {
+      "format": "pdf",
+      "pdf_pages": [
+        11,
+        12
+      ],
+      "table": "Minimum Application Amount",
+      "column": "Purchase/ongoing and relevant switch qualifications",
+      "normalization": "Reviewed column projection; no redemption/additional-purchase substitution"
+    },
+    "document_date": "2026-10-29",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:25.298622+00:00",
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "conditions": {
+      "complete_excerpt": true
+    },
+    "passage_id": "pd02-fe244a2a2815ba9200afd671"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_8cea326f49f768b55849ae71",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-arbitrage-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "text": "Lumpsum Purchase: Rs.500 and in multiples of Re.1. Minimum application amounts do not apply to mandatory investments under clause 7.14 of the Master Circular of Mutual Fund, as amended from time to time.",
+    "heading_ancestry": [
+      "Groww scheme terms",
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "location": {
+      "format": "pdf",
+      "pdf_pages": [
+        10,
+        11
+      ],
+      "table": "Minimum Application Amount",
+      "column": "Purchase/ongoing and relevant switch qualifications",
+      "normalization": "Reviewed column projection; no redemption/additional-purchase substitution"
+    },
+    "document_date": "2026-10-29",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:28.348564+00:00",
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "conditions": {
+      "complete_excerpt": true
+    },
+    "passage_id": "pd02-2f1f9c597334ec48fe1d0972"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_25ea23ca3d9c72991a8fe877",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-liquid-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "text": "Purchase: Rs.500 and in multiples of Re.1 thereafter.",
+    "heading_ancestry": [
+      "Groww scheme terms",
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "location": {
+      "format": "pdf",
+      "pdf_pages": [
+        11,
+        12
+      ],
+      "table": "Minimum Application Amount",
+      "column": "Purchase/ongoing and relevant switch qualifications",
+      "normalization": "Reviewed column projection; no redemption/additional-purchase substitution"
+    },
+    "document_date": "2026-10-30",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:31.811864+00:00",
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "conditions": {
+      "complete_excerpt": true
+    },
+    "passage_id": "pd02-686639c2681f784058e75c43"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_8baf7564982962a527348472",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-overnight-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "text": "Purchase: Rs.500 and in multiples of Re.1 thereafter.",
+    "heading_ancestry": [
+      "Groww scheme terms",
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "location": {
+      "format": "pdf",
+      "pdf_pages": [
+        8,
+        9
+      ],
+      "table": "Minimum Application Amount",
+      "column": "Purchase/ongoing and relevant switch qualifications",
+      "normalization": "Reviewed column projection; no redemption/additional-purchase substitution"
+    },
+    "document_date": "2026-10-30",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:34.481309+00:00",
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "conditions": {
+      "complete_excerpt": true
+    },
+    "passage_id": "pd02-2dc163bb7e5cc4f0575761e4"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_19a15076829785e32065e2eb",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-short-term-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "text": "Purchase: Rs.500 and in multiples of Re.1 thereafter.",
+    "heading_ancestry": [
+      "Groww scheme terms",
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "location": {
+      "format": "pdf",
+      "pdf_pages": [
+        15,
+        16
+      ],
+      "table": "Minimum Application Amount",
+      "column": "Purchase/ongoing and relevant switch qualifications",
+      "normalization": "Reviewed column projection; no redemption/additional-purchase substitution"
+    },
+    "document_date": "2026-10-30",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:38.945141+00:00",
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "conditions": {
+      "complete_excerpt": true
+    },
+    "passage_id": "pd02-2185760186058c7071b19198"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_9c7e0a623d29659d8c7401e6",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-dynamic-term-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "text": "Purchase: Rs.500 and in multiples of Re.1 thereafter.",
+    "heading_ancestry": [
+      "Groww scheme terms",
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "location": {
+      "format": "pdf",
+      "pdf_pages": [
+        11,
+        12
+      ],
+      "table": "Minimum Application Amount",
+      "column": "Purchase/ongoing and relevant switch qualifications",
+      "normalization": "Reviewed column projection; no redemption/additional-purchase substitution"
+    },
+    "document_date": "2026-10-30",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:41.529977+00:00",
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "conditions": {
+      "complete_excerpt": true
+    },
+    "passage_id": "pd02-f148b4c7026741ead261df83"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_a7933ded6402aa04a7fe4c22",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-nifty-total-market-index-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "text": "Purchase: Rs.500 and in multiples of Re.1 thereafter.",
+    "heading_ancestry": [
+      "Groww scheme terms",
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "location": {
+      "format": "pdf",
+      "pdf_pages": [
+        6,
+        7
+      ],
+      "table": "Minimum Application Amount",
+      "column": "Purchase/ongoing and relevant switch qualifications",
+      "normalization": "Reviewed column projection; no redemption/additional-purchase substitution"
+    },
+    "document_date": "2026-10-23",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:46.000725+00:00",
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "conditions": {
+      "complete_excerpt": true
+    },
+    "passage_id": "pd02-7405d8d9d717c4a0b0133ead"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_01e8c99bfb0f70be6ec2844e",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-nifty-smallcap-250-index-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "text": "Purchase: Rs.500 and in multiples of Re.1 thereafter.",
+    "heading_ancestry": [
+      "Groww scheme terms",
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "location": {
+      "format": "pdf",
+      "pdf_pages": [
+        7,
+        8
+      ],
+      "table": "Minimum Application Amount",
+      "column": "Purchase/ongoing and relevant switch qualifications",
+      "normalization": "Reviewed column projection; no redemption/additional-purchase substitution"
+    },
+    "document_date": "2026-10-23",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:50.738347+00:00",
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "conditions": {
+      "complete_excerpt": true
+    },
+    "passage_id": "pd02-525216dae9df802f6f247752"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_495be186096e549a3353712a",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-nifty-50-index-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "text": "Purchase: Rs.500 and in multiples of Re.1 thereafter.",
+    "heading_ancestry": [
+      "Groww scheme terms",
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "location": {
+      "format": "pdf",
+      "pdf_pages": [
+        5,
+        6
+      ],
+      "table": "Minimum Application Amount",
+      "column": "Purchase/ongoing and relevant switch qualifications",
+      "normalization": "Reviewed column projection; no redemption/additional-purchase substitution"
+    },
+    "document_date": "2026-10-23",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:57.884291+00:00",
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "conditions": {
+      "complete_excerpt": true
+    },
+    "passage_id": "pd02-a51ed2076506ebf6949f2938"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_97a0de45bec79abe2a962bd1",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-silver-etf-fof-direct-growth"
+    ],
+    "topic_tags": [
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "text": "Purchase: Rs.500 and in multiples of Re.1 for purchases and Re.0.01 for switches.",
+    "heading_ancestry": [
+      "Groww scheme terms",
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "location": {
+      "format": "pdf",
+      "pdf_pages": [
+        7,
+        8
+      ],
+      "table": "Minimum Application Amount",
+      "column": "Purchase/ongoing and relevant switch qualifications",
+      "normalization": "Reviewed column projection; no redemption/additional-purchase substitution"
+    },
+    "document_date": "2026-10-23",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:58.055811+00:00",
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "conditions": {
+      "complete_excerpt": true
+    },
+    "passage_id": "pd02-81072886ed69f1d7e9745f72"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_05fed6ae0b5da19dea98fa97",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth"
+    ],
+    "topic_tags": [
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "text": "Purchase: Rs.500 and in multiples of Re.1 for purchases and Re.0.01 for switches.",
+    "heading_ancestry": [
+      "Groww scheme terms",
+      "minimum_lumpsum",
+      "minimum_application"
+    ],
+    "location": {
+      "format": "pdf",
+      "pdf_pages": [
+        7,
+        8
+      ],
+      "table": "Minimum Application Amount",
+      "column": "Purchase/ongoing and relevant switch qualifications",
+      "normalization": "Reviewed column projection; no redemption/additional-purchase substitution"
+    },
+    "document_date": "2026-10-23",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:02:01.329526+00:00",
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "conditions": {
+      "complete_excerpt": true
+    },
+    "passage_id": "pd02-9952ac95973d84394d24d112"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_c2471d2410eb968a07e9f5ba",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-small-cap-fund-direct-growth",
+      "groww-multicap-fund-direct-growth",
+      "groww-large-cap-fund-direct-growth",
+      "groww-aggressive-hybrid-fund-direct-growth",
+      "groww-arbitrage-fund-direct-growth",
+      "groww-liquid-fund-direct-growth",
+      "groww-overnight-fund-direct-growth",
+      "groww-short-term-fund-direct-growth",
+      "groww-dynamic-term-fund-direct-growth",
+      "groww-nifty-total-market-index-fund-direct-growth",
+      "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "groww-nifty-50-index-fund-direct-growth",
+      "groww-silver-etf-fof-direct-growth",
+      "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth"
+    ],
+    "topic_tags": [
+      "minimum_sip",
+      "sip_allowed"
+    ],
+    "text": "All Scheme SIP: Daily Rs.100 in multiples of Re.1, 180 instalments; Weekly Rs.100 in multiples of Re.1, 24 instalments; Monthly Rs.500 in multiples of Re.1, 12 instalments; Quarterly Rs.500 in multiples of Re.1, 4 instalments. SIP dates: daily, monthly and quarterly any date from 1 to 28, default 15; weekly 1, 8, 15 and 22.",
+    "heading_ancestry": [
+      "Groww scheme terms",
+      "minimum_sip",
+      "sip_allowed"
+    ],
+    "location": {
+      "format": "pdf",
+      "pdf_pages": [
+        27
+      ],
+      "table": "SIP instalment options",
+      "columns": [
+        "Daily",
+        "Weekly",
+        "Monthly",
+        "Quarterly"
+      ],
+      "normalization": "Visually reviewed cells; dates, multiples and minimum instalments retained"
+    },
+    "document_date": "2026-10-30",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:10.590566+00:00",
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "conditions": {
+      "complete_excerpt": true
+    },
+    "passage_id": "pd02-d7512689d4477cb81d9ea33c"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_c2471d2410eb968a07e9f5ba",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-elss-tax-saver-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "minimum_sip",
+      "sip_allowed"
+    ],
+    "text": "Groww ELSS Tax Saver Fund SIP: Rs.500 in multiples of Rs.500 for daily, weekly, monthly and quarterly; minimum instalments respectively 180, 24, 12 and 4. SIP dates: daily, monthly and quarterly any date from 1 to 28, default 15; weekly 1, 8, 15 and 22.",
+    "heading_ancestry": [
+      "Groww scheme terms",
+      "minimum_sip",
+      "sip_allowed"
+    ],
+    "location": {
+      "format": "pdf",
+      "pdf_pages": [
+        27
+      ],
+      "table": "SIP instalment options",
+      "columns": [
+        "Daily",
+        "Weekly",
+        "Monthly",
+        "Quarterly"
+      ],
+      "normalization": "Visually reviewed cells; dates, multiples and minimum instalments retained"
+    },
+    "document_date": "2026-10-30",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:10.590566+00:00",
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "conditions": {
+      "complete_excerpt": true
+    },
+    "passage_id": "pd02-80b9789991644cf2d354131c"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_93c5a7909bc3ea05703a3f6a",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-elss-tax-saver-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "lock_in"
+    ],
+    "text": "STP and SWP for Groww ELSS Tax Saver Fund will be applicable after 3 years of lock-in period.",
+    "heading_ancestry": [
+      "Groww scheme terms",
+      "lock_in"
+    ],
+    "location": {
+      "format": "pdf",
+      "pdf_pages": [
+        29
+      ],
+      "section": "STP/SWP terms, item 8"
+    },
+    "document_date": "2026-10-30",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:21.898276+00:00",
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "conditions": {
+      "complete_excerpt": true,
+      "scope": "STP/SWP; per-allotment redemption rules not asserted"
+    },
+    "passage_id": "pd02-e462d756a7d8445fa7236c06"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_4af1f7bbfaccc25f650d4d19",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-large-cap-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "exit_load"
+    ],
+    "text": "Exit: 1% if redeemed/switched out within 7 Days from the date of allotment. Nil if redeemed/switched out after 7 Days from the date of allotment.",
+    "heading_ancestry": [
+      "Groww scheme terms",
+      "exit_load"
+    ],
+    "location": {
+      "format": "pdf",
+      "pdf_pages": [
+        12
+      ],
+      "section": "Load Structure",
+      "corroborating_sid": "snapshot_58b8699855934ec0f1261324, page 6"
+    },
+    "document_date": "2026-10-30",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:16.748145+00:00",
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "conditions": {
+      "complete_excerpt": true,
+      "corroboration": "Dated KIM and SID agree; no numeric fee calculation"
+    },
+    "passage_id": "pd02-0c86b49f0255ae195489e0a4"
+  },
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_93c5a7909bc3ea05703a3f6a",
+    "role": "scheme_terms",
+    "scheme_ids": [
+      "groww-elss-tax-saver-fund-direct-growth"
+    ],
+    "topic_tags": [
+      "exit_load"
+    ],
+    "text": "Exit load: Nil. STP and SWP for Groww ELSS Tax Saver Fund will be applicable after 3 years of lock-in period.",
+    "heading_ancestry": [
+      "Groww scheme terms",
+      "exit_load"
+    ],
+    "location": {
+      "format": "pdf",
+      "pdf_pages": [
+        10,
+        29
+      ],
+      "section": "Load Structure and STP/SWP item 8",
+      "corroborating_sid": "snapshot_ceb905be5f47891f2cb0df1a, page 7"
+    },
+    "document_date": "2026-10-30",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:21.898276+00:00",
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "conditions": {
+      "complete_excerpt": true,
+      "scope": "Nil exit load does not remove lock-in restrictions"
+    },
+    "passage_id": "pd02-3cc46c3c26adbb957a7717d0"
+  }
+]

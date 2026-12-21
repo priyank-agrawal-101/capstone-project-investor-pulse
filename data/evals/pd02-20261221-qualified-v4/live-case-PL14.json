@@ -1,0 +1,285 @@
+{
+  "id": "PL14",
+  "question_id": "dd0df3e4-0494-4436-8990-002642643d3e",
+  "question": "Briefly summarize the minimum monthly SIP for Groww ELSS Tax Saver Direct Growth.",
+  "family": null,
+  "passed": null,
+  "evidence_match": null,
+  "status": "needs_review",
+  "outcome": "supported",
+  "elapsed_ms": 5997.428041999228,
+  "reply": null,
+  "artifact": {
+    "outcome": "supported",
+    "evidence": [
+      {
+        "id": "pd02-80b9789991644cf2d354131c",
+        "role": "scheme_terms",
+        "source": {
+          "id": "pd02-80b9789991644cf2d354131c",
+          "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+          "date": "2026-10-30",
+          "checked_at": "2026-12-20T16:01:10.590566+00:00",
+          "text": "Groww ELSS Tax Saver Fund SIP: Rs.500 in multiples of Rs.500 for daily, weekly, monthly and quarterly; minimum instalments respectively 180, 24, 12 and 4. SIP dates: daily, monthly and quarterly any date from 1 to 28, default 15; weekly 1, 8, 15 and 22.",
+          "date_basis": "document",
+          "snapshot_id": "snapshot_c2471d2410eb968a07e9f5ba",
+          "content_hash": "4130cdab032576f34fd35d03467cba45f329b5c2e70f6d9c53a724917e5c959d",
+          "location": {
+            "format": "pdf",
+            "pdf_pages": [
+              27
+            ],
+            "table": "SIP instalment options",
+            "columns": [
+              "Daily",
+              "Weekly",
+              "Monthly",
+              "Quarterly"
+            ],
+            "normalization": "Visually reviewed cells; dates, multiples and minimum instalments retained"
+          },
+          "unit": null,
+          "conditions": {
+            "complete_excerpt": true
+          }
+        },
+        "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+        "scheme_ids": [
+          "groww-elss-tax-saver-fund-direct-growth"
+        ],
+        "field": null,
+        "value": null,
+        "unit": null,
+        "basis": null,
+        "conditions": {
+          "complete_excerpt": true
+        },
+        "topic_tags": [
+          "minimum_sip",
+          "sip_allowed"
+        ],
+        "text": "Groww ELSS Tax Saver Fund SIP: Rs.500 in multiples of Rs.500 for daily, weekly, monthly and quarterly; minimum instalments respectively 180, 24, 12 and 4. SIP dates: daily, monthly and quarterly any date from 1 to 28, default 15; weekly 1, 8, 15 and 22.",
+        "excerpt_id": null
+      }
+    ],
+    "traces": [
+      {
+        "tool": "get_approved_explainer",
+        "attempt_id": "4881dcb4-1fb8-45d4-bc7d-11123a0afa18",
+        "filters": {
+          "canonical_key": "groww-elss-tax-saver-fund-direct-growth:minimum_sip",
+          "corpus_version": "corpus-cdb2819a0c72bd5e31d2a1248e5e013aed85d29aaa959efc1c2e1f2786450242",
+          "policy_version": "reply-gate-v2"
+        },
+        "evidence_ids": [],
+        "searched_source_ids": [],
+        "gaps": [
+          "no_approved_excerpt"
+        ],
+        "outcome": "miss",
+        "elapsed_ms": 2.3360000050161034
+      },
+      {
+        "tool": "lookup_fund_facts",
+        "attempt_id": "aa80043a-71dc-4df5-a770-b0c0935c55ed",
+        "filters": {
+          "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+          "fields": [
+            "minimum_sip"
+          ],
+          "corpus_version": "corpus-cdb2819a0c72bd5e31d2a1248e5e013aed85d29aaa959efc1c2e1f2786450242",
+          "plan": "Direct",
+          "option": "Growth",
+          "effective_date": null
+        },
+        "evidence_ids": [],
+        "searched_source_ids": [
+          "snapshot_3234594093ef7c9f0f6bf6cb",
+          "snapshot_8e5bb196f4f1a3afa3b84547"
+        ],
+        "gaps": [
+          "minimum_sip"
+        ],
+        "outcome": "miss",
+        "elapsed_ms": 8.314166974741966
+      },
+      {
+        "tool": "search_official_passages",
+        "attempt_id": "770f5cb5-f37f-44ca-8448-1eaa30014394",
+        "filters": {
+          "topic": "minimum_sip",
+          "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+          "corpus_version": "corpus-cdb2819a0c72bd5e31d2a1248e5e013aed85d29aaa959efc1c2e1f2786450242",
+          "role": "scheme_terms",
+          "limit": 5,
+          "query_hash": "2f6f3acc4ed28ec3810db068b7e9a936f71fa2b835af87ff571c28eaf6de541d"
+        },
+        "evidence_ids": [
+          "pd02-80b9789991644cf2d354131c"
+        ],
+        "searched_source_ids": [
+          "snapshot_c2471d2410eb968a07e9f5ba"
+        ],
+        "gaps": [],
+        "outcome": "hit",
+        "elapsed_ms": 8.303792012156919
+      }
+    ],
+    "dependencies": [],
+    "candidate": {
+      "attempt_id": "4e202faa-52f7-4f39-b448-5634fcfa52cb",
+      "claims": [
+        {
+          "id": "1",
+          "text": "The 2026-10-30 document lists the minimum monthly SIP as Rs.500, in multiples of Rs.500, with at least 12 instalments and a SIP date from 1 to 28 (default 15).",
+          "evidence_ids": [
+            "pd02-80b9789991644cf2d354131c"
+          ]
+        }
+      ]
+    },
+    "family": "generated-v1",
+    "verifier": "ai_review",
+    "review": {
+      "attempt_id": "4e202faa-52f7-4f39-b448-5634fcfa52cb",
+      "supported_claim_ids": [
+        "1"
+      ],
+      "unsupported_claim_ids": [],
+      "issues": []
+    },
+    "unresolved_scopes": [],
+    "reason": "complete_reviewed_scheme_terms"
+  },
+  "traces": [
+    {
+      "intent": "fund_facts",
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "fields": [
+        "minimum_sip"
+      ],
+      "topic": null,
+      "procedure": null,
+      "reason": "verified_exact_fields"
+    },
+    {
+      "evidence_ids": [
+        "pd02-80b9789991644cf2d354131c"
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "4881dcb4-1fb8-45d4-bc7d-11123a0afa18",
+          "filters": {
+            "canonical_key": "groww-elss-tax-saver-fund-direct-growth:minimum_sip",
+            "corpus_version": "corpus-cdb2819a0c72bd5e31d2a1248e5e013aed85d29aaa959efc1c2e1f2786450242",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 2.3360000050161034
+        },
+        {
+          "tool": "lookup_fund_facts",
+          "attempt_id": "aa80043a-71dc-4df5-a770-b0c0935c55ed",
+          "filters": {
+            "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+            "fields": [
+              "minimum_sip"
+            ],
+            "corpus_version": "corpus-cdb2819a0c72bd5e31d2a1248e5e013aed85d29aaa959efc1c2e1f2786450242",
+            "plan": "Direct",
+            "option": "Growth",
+            "effective_date": null
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [
+            "snapshot_3234594093ef7c9f0f6bf6cb",
+            "snapshot_8e5bb196f4f1a3afa3b84547"
+          ],
+          "gaps": [
+            "minimum_sip"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 8.314166974741966
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "770f5cb5-f37f-44ca-8448-1eaa30014394",
+          "filters": {
+            "topic": "minimum_sip",
+            "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+            "corpus_version": "corpus-cdb2819a0c72bd5e31d2a1248e5e013aed85d29aaa959efc1c2e1f2786450242",
+            "role": "scheme_terms",
+            "limit": 5,
+            "query_hash": "2f6f3acc4ed28ec3810db068b7e9a936f71fa2b835af87ff571c28eaf6de541d"
+          },
+          "evidence_ids": [
+            "pd02-80b9789991644cf2d354131c"
+          ],
+          "searched_source_ids": [
+            "snapshot_c2471d2410eb968a07e9f5ba"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 8.303792012156919
+        }
+      ],
+      "outcome": "supported",
+      "family": "generated-v1",
+      "unresolved_scopes": [],
+      "reason": "complete_reviewed_scheme_terms"
+    }
+  ],
+  "usage": {
+    "calls": 3,
+    "tools": 3,
+    "context": 253,
+    "repairs": 0,
+    "steps": 4,
+    "passages": 1,
+    "active_seconds": 8.059280875022523
+  },
+  "stopped": [],
+  "provider_attempts": [
+    {
+      "stage": "azure_openai:gpt-6.2-sol:generate",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 572
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:review",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 541
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:audit",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 587
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "claims": 1,
+    "seeded_negative_caught": true,
+    "findings": {
+      "attempt_id": "4e202faa-52f7-4f39-b448-5634fcfa52cb",
+      "supported_claim_ids": [
+        "1"
+      ],
+      "unsupported_claim_ids": [
+        "seeded_negative"
+      ],
+      "issues": [
+        "unsupported_claim"
+      ]
+    }
+  }
+}

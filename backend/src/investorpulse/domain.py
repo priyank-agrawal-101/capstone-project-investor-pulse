@@ -24,7 +24,7 @@ class Source(Contract):
     date: str
     checked_at: str
     text: str
-    date_basis: Literal["effective", "snapshot"] = "effective"
+    date_basis: Literal["effective", "document", "snapshot"] = "effective"
     snapshot_id: str | None = None
     content_hash: str | None = None
     location: dict = Field(default_factory=dict)
@@ -118,6 +118,7 @@ class ImportReviews(Contract):
     source_sha256: str | None = Field(default=None, pattern=r"^[0-9a-f]{64}$")
     source_count: int | None = Field(default=None, ge=0, le=5000)
     week: str | None = None
+    source_complete: bool | None = None
 
 
 class ImportReceipt(Contract):
@@ -130,6 +131,7 @@ class ImportReceipt(Contract):
     source_count: int | None = None
     week: str | None = None
     rows: int = 0
+    source_complete: bool | None = None
 
 
 class Review(Contract):
@@ -247,7 +249,7 @@ class CandidateDecision(Contract):
     currency: Literal["dated", "snapshot", "uncertain", "superseded"]
     reviewed: bool
     supersession_reviewed: bool = False
-    reviewer: Literal["shared", "implementation_review"] = "shared"
+    reviewer: Literal["shared", "implementation_review", "scheduled_nav_policy"] = "shared"
 
 
 class CorpusActivation(Contract):
@@ -276,6 +278,7 @@ class WeeklySchedule(Contract):
     first_week: str
     import_ids: list[str] = Field(max_length=100)
     mode: Literal["baseline", "model"] = "baseline"
+    use_weekly_imports: bool = False
 
 
 class Explainer(Contract):

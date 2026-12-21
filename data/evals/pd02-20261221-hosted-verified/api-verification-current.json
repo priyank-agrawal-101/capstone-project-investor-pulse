@@ -1,0 +1,15 @@
+{
+  "origin": "https://capstone-project-investor-pulse-production.up.railway.app",
+  "candidate_id": "48f2edcc341991af2eddf9f34be72f29ad72e357866d7a82b9c8b21d29487bb9",
+  "generated_family_active": true,
+  "frozen_matches": 12,
+  "frozen_total": 18,
+  "generated_passed": 2,
+  "generated_total": 3,
+  "controls_passed": 4,
+  "controls_total": 4,
+  "controlled_questions": 25,
+  "origin_label": "reviewer_validation",
+  "published_pulses": 2,
+  "external_effects": 0
+}

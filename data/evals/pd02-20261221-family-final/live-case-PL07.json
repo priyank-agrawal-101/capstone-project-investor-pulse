@@ -1,0 +1,238 @@
+{
+  "id": "PL07",
+  "question_id": "781f1946-988d-4af2-b42b-1ffe11877819",
+  "question": "Briefly summarize which account receives a mutual fund redemption payout.",
+  "family": null,
+  "passed": null,
+  "evidence_match": null,
+  "status": "needs_review",
+  "outcome": "supported",
+  "elapsed_ms": 9225.851249997504,
+  "reply": null,
+  "artifact": {
+    "outcome": "supported",
+    "evidence": [
+      {
+        "id": "pd01-913b129a2f96fd0f8f343b85",
+        "role": "support",
+        "source": {
+          "id": "pd01-913b129a2f96fd0f8f343b85",
+          "url": "https://groww.in/help/my-account/ma-bank-accounts/can-i-change-which-account-my-money-is-redeemed-to-2",
+          "date": "2026-12-21",
+          "checked_at": "2026-12-21T09:31:28.269320+00:00",
+          "text": "As per SEBI regulations, when you redeem your funds, the payout will be credited to the bank account linked with your folio. To change the bank details linked to your folio, please do so through the MF Central website. Here\u2019s how to do it:\n1. Log in or create an account on MF Central.\n2. Go to 'Service Requests'.\n3. Select 'Change of Bank Account Details'.\n4. Choose the fund and follow the next steps.\nNote: Once the bank account change request is processed, it takes 10 working days to complete. After that, you can redeem your funds.",
+          "date_basis": "snapshot",
+          "snapshot_id": "pd01-snapshot-fa3be5d9b20cb84c70a435d5",
+          "content_hash": "fa3be5d9b20cb84c70a435d574bea194bee8beb95dd2ddc0bf4f79f8d3d165ca",
+          "location": {
+            "format": "html",
+            "section": 1,
+            "anchor": null
+          },
+          "unit": null,
+          "conditions": null
+        },
+        "scheme_id": null,
+        "scheme_ids": [],
+        "field": null,
+        "value": null,
+        "unit": null,
+        "basis": null,
+        "conditions": null,
+        "topic_tags": [
+          "MF redemption"
+        ],
+        "text": "As per SEBI regulations, when you redeem your funds, the payout will be credited to the bank account linked with your folio. To change the bank details linked to your folio, please do so through the MF Central website. Here\u2019s how to do it:\n1. Log in or create an account on MF Central.\n2. Go to 'Service Requests'.\n3. Select 'Change of Bank Account Details'.\n4. Choose the fund and follow the next steps.\nNote: Once the bank account change request is processed, it takes 10 working days to complete. After that, you can redeem your funds.",
+        "excerpt_id": null
+      }
+    ],
+    "traces": [
+      {
+        "tool": "get_approved_explainer",
+        "attempt_id": "32094f69-24ad-43ec-afe6-041c8f0b5cfa",
+        "filters": {
+          "canonical_key": "support:briefly summarize which account receives a mutual fund redemption payout",
+          "corpus_version": "corpus-948ed7e6aadffb33cf4c511d048698235850b2c1d44c598e29a57c1359e22cc2",
+          "policy_version": "reply-gate-v2"
+        },
+        "evidence_ids": [],
+        "searched_source_ids": [],
+        "gaps": [
+          "no_approved_excerpt"
+        ],
+        "outcome": "miss",
+        "elapsed_ms": 2.2982090013101697
+      },
+      {
+        "tool": "search_official_passages",
+        "attempt_id": "a7562e8b-9ad4-4325-823d-c6ecdd5c801a",
+        "filters": {
+          "topic": "MF redemption",
+          "scheme_id": null,
+          "corpus_version": "corpus-948ed7e6aadffb33cf4c511d048698235850b2c1d44c598e29a57c1359e22cc2",
+          "role": "support",
+          "limit": 2,
+          "query_hash": "49db4f1f9e87968e2f504f2bc2506b4718bc03ba2b85f0e956516ab1ce9f529c"
+        },
+        "evidence_ids": [
+          "pd01-913b129a2f96fd0f8f343b85",
+          "pd01-caee030796cc502923862248"
+        ],
+        "searched_source_ids": [
+          "pd01-snapshot-78ec5524a074557e34ee779f",
+          "pd01-snapshot-fa3be5d9b20cb84c70a435d5"
+        ],
+        "gaps": [],
+        "outcome": "hit",
+        "elapsed_ms": 17.284750007092953
+      }
+    ],
+    "dependencies": [],
+    "candidate": {
+      "attempt_id": "0b505f94-cbcf-4b77-a6f6-47f63de557c3",
+      "claims": [
+        {
+          "id": "c1",
+          "text": "According to the 2026-12-21 source, under SEBI regulations, a mutual fund redemption payout is credited to the bank account linked to the folio.",
+          "evidence_ids": [
+            "pd01-913b129a2f96fd0f8f343b85"
+          ]
+        },
+        {
+          "id": "c2",
+          "text": "Once a bank account change request through MF Central is processed, the change takes 10 working days to complete, after which the funds can be redeemed.",
+          "evidence_ids": [
+            "pd01-913b129a2f96fd0f8f343b85"
+          ]
+        }
+      ]
+    },
+    "family": "generated-v1",
+    "verifier": "ai_review",
+    "review": {
+      "attempt_id": "0b505f94-cbcf-4b77-a6f6-47f63de557c3",
+      "supported_claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "unsupported_claim_ids": [],
+      "issues": []
+    },
+    "unresolved_scopes": [],
+    "reason": "complete_applicable_passage"
+  },
+  "traces": [
+    {
+      "intent": "support",
+      "scheme_id": null,
+      "fields": [],
+      "topic": "MF redemption",
+      "procedure": "briefly summarize which account receives a mutual fund redemption payout",
+      "reason": "supported_topic_scope"
+    },
+    {
+      "evidence_ids": [
+        "pd01-913b129a2f96fd0f8f343b85"
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "32094f69-24ad-43ec-afe6-041c8f0b5cfa",
+          "filters": {
+            "canonical_key": "support:briefly summarize which account receives a mutual fund redemption payout",
+            "corpus_version": "corpus-948ed7e6aadffb33cf4c511d048698235850b2c1d44c598e29a57c1359e22cc2",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 2.2982090013101697
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "a7562e8b-9ad4-4325-823d-c6ecdd5c801a",
+          "filters": {
+            "topic": "MF redemption",
+            "scheme_id": null,
+            "corpus_version": "corpus-948ed7e6aadffb33cf4c511d048698235850b2c1d44c598e29a57c1359e22cc2",
+            "role": "support",
+            "limit": 2,
+            "query_hash": "49db4f1f9e87968e2f504f2bc2506b4718bc03ba2b85f0e956516ab1ce9f529c"
+          },
+          "evidence_ids": [
+            "pd01-913b129a2f96fd0f8f343b85",
+            "pd01-caee030796cc502923862248"
+          ],
+          "searched_source_ids": [
+            "pd01-snapshot-78ec5524a074557e34ee779f",
+            "pd01-snapshot-fa3be5d9b20cb84c70a435d5"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 17.284750007092953
+        }
+      ],
+      "outcome": "supported",
+      "family": "generated-v1",
+      "unresolved_scopes": [],
+      "reason": "complete_applicable_passage"
+    }
+  ],
+  "usage": {
+    "calls": 4,
+    "tools": 2,
+    "context": 1265,
+    "repairs": 0,
+    "steps": 4,
+    "passages": 2,
+    "active_seconds": 11.039281248056795
+  },
+  "stopped": [],
+  "provider_attempts": [
+    {
+      "stage": "azure_openai:gpt-6.2-sol:plan",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 307
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:generate",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 665
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:review",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 713
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:audit",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 696
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "claims": 2,
+    "seeded_negative_caught": true,
+    "findings": {
+      "attempt_id": "0b505f94-cbcf-4b77-a6f6-47f63de557c3",
+      "supported_claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "unsupported_claim_ids": [
+        "seeded_negative"
+      ],
+      "issues": [
+        "unsupported_claim"
+      ]
+    }
+  }
+}

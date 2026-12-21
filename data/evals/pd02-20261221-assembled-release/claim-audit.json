@@ -1,0 +1,1046 @@
+{
+  "scope": "Two loops: exact official response proofs and published cleared weekly counts/quotes, plus separate live generated response audit",
+  "local_exact_claims": [
+    {
+      "id": "C-nav",
+      "loop": "response",
+      "artifact_id": "3d09de4e-f1b2-4b71-b6d7-927ba44a03b9",
+      "artifact_version": 1,
+      "claim_type": "dated official fund fact",
+      "claim": "HDFC Flexi Cap Direct Plan Growth: NAV INR 2471.649.",
+      "url": "https://portal.amfiindia.com/spages/NAVAll.txt",
+      "source_id": "fact_6808bd5a97aac69faf1803fc",
+      "date": "2026-12-18",
+      "date_basis": "effective",
+      "supporting_location": "Exact admitted fact record",
+      "applicability": "HDFC Flexi Cap Direct Plan Growth; stated date and unit",
+      "judgment": "supported",
+      "reviewer_type": "code exact-proof audit; project-author review required for interpretation"
+    },
+    {
+      "id": "C-ber",
+      "loop": "response",
+      "artifact_id": "d0ee349c-5db9-41c7-b8e5-6cd118b6d029",
+      "artifact_version": 1,
+      "claim_type": "dated official fund fact",
+      "claim": "HDFC Flexi Cap Direct Plan Growth: base expense ratio (BER) 0.55%.",
+      "url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "source_id": "fact_8929130efdb44d3a1951ffa8",
+      "date": "2026-12-17",
+      "date_basis": "effective",
+      "supporting_location": "Exact admitted fact record",
+      "applicability": "HDFC Flexi Cap Direct Plan Growth; stated date and unit",
+      "judgment": "supported",
+      "reviewer_type": "code exact-proof audit; project-author review required for interpretation"
+    },
+    {
+      "id": "C-ter",
+      "loop": "response",
+      "artifact_id": "d0ee349c-5db9-41c7-b8e5-6cd118b6d029",
+      "artifact_version": 1,
+      "claim_type": "dated official fund fact",
+      "claim": "HDFC Flexi Cap Direct Plan Growth: total expense ratio (TER) 0.73%.",
+      "url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "source_id": "fact_6722c9d8aa924f747ff02fd6",
+      "date": "2026-12-17",
+      "date_basis": "effective",
+      "supporting_location": "Exact admitted fact record",
+      "applicability": "HDFC Flexi Cap Direct Plan Growth; stated date and unit",
+      "judgment": "supported",
+      "reviewer_type": "code exact-proof audit; project-author review required for interpretation"
+    },
+    {
+      "id": "C-count-3",
+      "loop": "weekly",
+      "artifact_id": "82114815c54df147ada857091fd5753ec8eca67c1ef282747d3ea9d51e257c6c",
+      "artifact_version": 1,
+      "claim_type": "code-owned classified count",
+      "claim": "Generic / unclassified: 566 reviews",
+      "private_evidence_reference": "Pinned assignment snapshot; no raw rows exported",
+      "supporting_location": "weekly_batches joined by immutable review_id",
+      "date": "2026-12-07/2026-12-14 end exclusive IST",
+      "applicability": "Selected imported reviews only; generic is not a validated complaint theme",
+      "judgment": "supported",
+      "reviewer_type": "code recomputation; not independent theme-accuracy audit"
+    },
+    {
+      "id": "C-count-4",
+      "loop": "weekly",
+      "artifact_id": "82114815c54df147ada857091fd5753ec8eca67c1ef282747d3ea9d51e257c6c",
+      "artifact_version": 1,
+      "claim_type": "code-owned classified count",
+      "claim": "App experience: 233 reviews",
+      "private_evidence_reference": "Pinned assignment snapshot; no raw rows exported",
+      "supporting_location": "weekly_batches joined by immutable review_id",
+      "date": "2026-12-07/2026-12-14 end exclusive IST",
+      "applicability": "Selected imported reviews only; generic is not a validated complaint theme",
+      "judgment": "supported",
+      "reviewer_type": "code recomputation; not independent theme-accuracy audit"
+    },
+    {
+      "id": "C-count-5",
+      "loop": "weekly",
+      "artifact_id": "82114815c54df147ada857091fd5753ec8eca67c1ef282747d3ea9d51e257c6c",
+      "artifact_version": 1,
+      "claim_type": "code-owned classified count",
+      "claim": "Statements & records: 5 reviews",
+      "private_evidence_reference": "Pinned assignment snapshot; no raw rows exported",
+      "supporting_location": "weekly_batches joined by immutable review_id",
+      "date": "2026-12-07/2026-12-14 end exclusive IST",
+      "applicability": "Selected imported reviews only; generic is not a validated complaint theme",
+      "judgment": "supported",
+      "reviewer_type": "code recomputation; not independent theme-accuracy audit"
+    },
+    {
+      "id": "C-count-6",
+      "loop": "weekly",
+      "artifact_id": "82114815c54df147ada857091fd5753ec8eca67c1ef282747d3ea9d51e257c6c",
+      "artifact_version": 1,
+      "claim_type": "code-owned classified count",
+      "claim": "Payments & SIPs: 13 reviews",
+      "private_evidence_reference": "Pinned assignment snapshot; no raw rows exported",
+      "supporting_location": "weekly_batches joined by immutable review_id",
+      "date": "2026-12-07/2026-12-14 end exclusive IST",
+      "applicability": "Selected imported reviews only; generic is not a validated complaint theme",
+      "judgment": "supported",
+      "reviewer_type": "code recomputation; not independent theme-accuracy audit"
+    },
+    {
+      "id": "C-count-7",
+      "loop": "weekly",
+      "artifact_id": "82114815c54df147ada857091fd5753ec8eca67c1ef282747d3ea9d51e257c6c",
+      "artifact_version": 1,
+      "claim_type": "code-owned classified count",
+      "claim": "KYC & onboarding: 9 reviews",
+      "private_evidence_reference": "Pinned assignment snapshot; no raw rows exported",
+      "supporting_location": "weekly_batches joined by immutable review_id",
+      "date": "2026-12-07/2026-12-14 end exclusive IST",
+      "applicability": "Selected imported reviews only; generic is not a validated complaint theme",
+      "judgment": "supported",
+      "reviewer_type": "code recomputation; not independent theme-accuracy audit"
+    },
+    {
+      "id": "C-count-8",
+      "loop": "weekly",
+      "artifact_id": "82114815c54df147ada857091fd5753ec8eca67c1ef282747d3ea9d51e257c6c",
+      "artifact_version": 1,
+      "claim_type": "code-owned classified count",
+      "claim": "Withdrawals: 4 reviews",
+      "private_evidence_reference": "Pinned assignment snapshot; no raw rows exported",
+      "supporting_location": "weekly_batches joined by immutable review_id",
+      "date": "2026-12-07/2026-12-14 end exclusive IST",
+      "applicability": "Selected imported reviews only; generic is not a validated complaint theme",
+      "judgment": "supported",
+      "reviewer_type": "code recomputation; not independent theme-accuracy audit"
+    },
+    {
+      "id": "C-quote-9",
+      "loop": "weekly",
+      "artifact_id": "82114815c54df147ada857091fd5753ec8eca67c1ef282747d3ea9d51e257c6c",
+      "artifact_version": 1,
+      "claim_type": "cleared verbatim feedback report",
+      "claim": "The chart never opens in one go with this app, the chart opens after trying 5-6 times, so how will anyone trade in such a situation, it is a very",
+      "private_evidence_reference": "08ad82307be409f7a6fdeb853a405997159d078859caa1459e035dc79cfceaa7",
+      "supporting_location": {
+        "start": 0,
+        "end": 145
+      },
+      "date": "2026-12-13T07:16:40+00:00",
+      "applicability": "One reported experience; does not establish cause or account diagnosis",
+      "judgment": "supported",
+      "reviewer_type": "code exact-span check plus prior exact human quote/context approval"
+    },
+    {
+      "id": "C-quote-10",
+      "loop": "weekly",
+      "artifact_id": "82114815c54df147ada857091fd5753ec8eca67c1ef282747d3ea9d51e257c6c",
+      "artifact_version": 1,
+      "claim_type": "cleared verbatim feedback report",
+      "claim": "I had negative balance on 5th November 2026 against that I had pledged my mf units , on 17th November 2026 my mf units was transferred to you guys ,but",
+      "private_evidence_reference": "16b74b2d9720800231c8bf822de379178d9be772cd16e500e96677def0186fa7",
+      "supporting_location": {
+        "start": 0,
+        "end": 151
+      },
+      "date": "2026-12-09T00:34:54+00:00",
+      "applicability": "One reported experience; does not establish cause or account diagnosis",
+      "judgment": "supported",
+      "reviewer_type": "code exact-span check plus prior exact human quote/context approval"
+    },
+    {
+      "id": "C-quote-11",
+      "loop": "weekly",
+      "artifact_id": "82114815c54df147ada857091fd5753ec8eca67c1ef282747d3ea9d51e257c6c",
+      "artifact_version": 1,
+      "claim_type": "cleared verbatim feedback report",
+      "claim": "I'm genuinely telling you guys please avoid to use groww for use f&O trading & also equity because on every trade too much charges & if you trading in f&O",
+      "private_evidence_reference": "179f405fa43ede6a3b28cf6ddc744b8801e3295a6e5da26be28e5559429ae585",
+      "supporting_location": {
+        "start": 0,
+        "end": 154
+      },
+      "date": "2026-12-10T04:24:13+00:00",
+      "applicability": "One reported experience; does not establish cause or account diagnosis",
+      "judgment": "supported",
+      "reviewer_type": "code exact-span check plus prior exact human quote/context approval"
+    }
+  ],
+  "local_exact_total": 12,
+  "live_generated_audit": [
+    {
+      "id": "bfb966c8-d4c1-4db3-8c7b-5b4b2cb80a06",
+      "claims": 3,
+      "claim_details": [
+        {
+          "claim_id": "c1",
+          "claim": "The 2026-12-21 source snapshot says KYC reverification is required to comply with SEBI rules: a central agency (KRA) must confirm your KYC before you can buy new funds, and orders may be rejected without that confirmation.",
+          "artifact_attempt": "3381bed7-74df-4187-8c71-ce4e0ba3b5b2",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd01-0fea6643c629568a0139e5b6",
+              "url": "https://groww.in/help/most-visited-faqs/most-visited-faqs/why-do-i-need-to-reverify-my-kyc--63",
+              "date": "2026-12-21",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Briefly summarize why I need to reverify my KYC.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        },
+        {
+          "claim_id": "c2",
+          "claim": "Common reasons for unconfirmed KYC include incomplete Aadhaar verification, unverified contact details, and changes to personal information such as name, date of birth, or address.",
+          "artifact_attempt": "3381bed7-74df-4187-8c71-ce4e0ba3b5b2",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd01-0fea6643c629568a0139e5b6",
+              "url": "https://groww.in/help/most-visited-faqs/most-visited-faqs/why-do-i-need-to-reverify-my-kyc--63",
+              "date": "2026-12-21",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Briefly summarize why I need to reverify my KYC.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        },
+        {
+          "claim_id": "c3",
+          "claim": "After KYC reverification, confirmation may take 5-7 working days.",
+          "artifact_attempt": "3381bed7-74df-4187-8c71-ce4e0ba3b5b2",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd01-0fea6643c629568a0139e5b6",
+              "url": "https://groww.in/help/most-visited-faqs/most-visited-faqs/why-do-i-need-to-reverify-my-kyc--63",
+              "date": "2026-12-21",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Briefly summarize why I need to reverify my KYC.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        }
+      ],
+      "passed": true,
+      "seeded_negative_caught": true
+    },
+    {
+      "id": "0120e65b-d796-488f-8cc6-5082b3e2270d",
+      "claims": 1,
+      "claim_details": [
+        {
+          "claim_id": "c1",
+          "claim": "As of the 2026-12-21 snapshot, Groww charged no fees for setting up or maintaining mandates, but banks charged penalties for failed transactions, and some banks also charged nominal maintenance fees.",
+          "artifact_attempt": "ddc6fd7f-8499-47ee-ab8e-afba080005be",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd01-e6ca8f0a187b2f83bb71f1af",
+              "url": "https://groww.in/help/my-account/ma-bank-accounts/are-there-any-charges-for-mandates--18",
+              "date": "2026-12-21",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Briefly summarize the charges for setting up or maintenance of mandates on Groww.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        }
+      ],
+      "passed": true,
+      "seeded_negative_caught": true
+    },
+    {
+      "id": "0ea4847d-3403-4150-9290-5d4f43a725ce",
+      "claims": 3,
+      "claim_details": [
+        {
+          "claim_id": "1",
+          "claim": "As documented on 2026-12-21, open Mutual Funds from your home screen, select the SIPs tab at the top, and choose the SIP you want to edit.",
+          "artifact_attempt": "8301db9a-90bb-4975-abfa-eca199217d18",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd01-fb4249dba997fab2e4cf2fe5",
+              "url": "https://groww.in/help/mutual-funds/mf-sip/how-to-change-sip-date-or-amount",
+              "date": "2026-12-21",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Briefly summarize how to change my SIP date or amount.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        },
+        {
+          "claim_id": "2",
+          "claim": "Select \u201cChange Amount/Date,\u201d update the amount or date, select \u201cSave Changes,\u201d then review your changes and select \u201cConfirm.\u201d",
+          "artifact_attempt": "8301db9a-90bb-4975-abfa-eca199217d18",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd01-fb4249dba997fab2e4cf2fe5",
+              "url": "https://groww.in/help/mutual-funds/mf-sip/how-to-change-sip-date-or-amount",
+              "date": "2026-12-21",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Briefly summarize how to change my SIP date or amount.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        },
+        {
+          "claim_id": "3",
+          "claim": "If your next instalment is within 2 working days, the changes apply only to future instalments.",
+          "artifact_attempt": "8301db9a-90bb-4975-abfa-eca199217d18",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd01-fb4249dba997fab2e4cf2fe5",
+              "url": "https://groww.in/help/mutual-funds/mf-sip/how-to-change-sip-date-or-amount",
+              "date": "2026-12-21",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Briefly summarize how to change my SIP date or amount.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        }
+      ],
+      "passed": true,
+      "seeded_negative_caught": true
+    },
+    {
+      "id": "927c145c-93ba-456e-887b-c2c5a5787f1a",
+      "claims": 3,
+      "claim_details": [
+        {
+          "claim_id": "c1",
+          "claim": "As of 2026-12-21, the cancellation flow was Home \u2192 Mutual Funds \u2192 SIPs tab at the top \u2192 select the SIP \u2192 Cancel SIP at the top right \u2192 select a reason \u2192 Cancel SIP again to confirm.",
+          "artifact_attempt": "6ffb32b2-956f-45d2-9b4a-38a6f93a5230",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd01-5022678de42a612f2b718c7c",
+              "url": "https://groww.in/help/mutual-funds/mf-sip/how-to-cancel-my-sip",
+              "date": "2026-12-21",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Briefly summarize how to cancel an ongoing SIP.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        },
+        {
+          "claim_id": "c2",
+          "claim": "If the next installment is due within the next 7 days, it must be paid before cancellation.",
+          "artifact_attempt": "6ffb32b2-956f-45d2-9b4a-38a6f93a5230",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd01-5022678de42a612f2b718c7c",
+              "url": "https://groww.in/help/mutual-funds/mf-sip/how-to-cancel-my-sip",
+              "date": "2026-12-21",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Briefly summarize how to cancel an ongoing SIP.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        },
+        {
+          "claim_id": "c3",
+          "claim": "A submitted cancellation request cannot be undone; cancellation stops future installments but leaves the invested amount in place until redemption, and a new SIP in the same fund adds to the existing investment.",
+          "artifact_attempt": "6ffb32b2-956f-45d2-9b4a-38a6f93a5230",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd01-5022678de42a612f2b718c7c",
+              "url": "https://groww.in/help/mutual-funds/mf-sip/how-to-cancel-my-sip",
+              "date": "2026-12-21",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Briefly summarize how to cancel an ongoing SIP.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        }
+      ],
+      "passed": true,
+      "seeded_negative_caught": true
+    },
+    {
+      "id": "3cf58ab4-0a31-469c-8efe-b4a3ca8b70b2",
+      "claims": 3,
+      "claim_details": [
+        {
+          "claim_id": "1",
+          "claim": "The 2026-12-21 snapshot states that setting up and using the mandate on the Groww app is free.",
+          "artifact_attempt": "7bf70225-caaf-40c8-aae3-52cb4e377c85",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd01-1065de4b3d32419a08b3b77f",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/are-there-any-charges-for-setting-up-a-upi-autopay-mandate--25",
+              "date": "2026-12-21",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Briefly summarize the charges for setting up a UPI AutoPay mandate.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        },
+        {
+          "claim_id": "2",
+          "claim": "During setup, \u20b91 is deducted and refunded by the Indian Clearing Corporation (Bombay Stock Exchange) within 3-5 business days.",
+          "artifact_attempt": "7bf70225-caaf-40c8-aae3-52cb4e377c85",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd01-1065de4b3d32419a08b3b77f",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/are-there-any-charges-for-setting-up-a-upi-autopay-mandate--25",
+              "date": "2026-12-21",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Briefly summarize the charges for setting up a UPI AutoPay mandate.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        },
+        {
+          "claim_id": "3",
+          "claim": "There is no penalty or charge if your SIP payment fails because your account has insufficient funds.",
+          "artifact_attempt": "7bf70225-caaf-40c8-aae3-52cb4e377c85",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd01-1065de4b3d32419a08b3b77f",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/are-there-any-charges-for-setting-up-a-upi-autopay-mandate--25",
+              "date": "2026-12-21",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Briefly summarize the charges for setting up a UPI AutoPay mandate.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        }
+      ],
+      "passed": true,
+      "seeded_negative_caught": true
+    },
+    {
+      "id": "bcec308f-b6ac-4edb-8f9d-c33c3728e5d3",
+      "claims": 1,
+      "claim_details": [
+        {
+          "claim_id": "1",
+          "claim": "The 2026-12-21 snapshot says that if autopay fails, you can pay the installment by opening your dashboard, locating the pending payment, clicking 'Pay', and choosing a payment method.",
+          "artifact_attempt": "836ce753-316a-4cd1-97ae-99e8a476eb86",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd01-7f6738a7fa5fb5bc828e76ca",
+              "url": "https://groww.in/help/mutual-funds/mf-sip/how-do-i-pay-for-my-sip-installment-if-the-autopay-debit-has-failed--40",
+              "date": "2026-12-21",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Briefly summarize how to pay for my SIP installment if the autopay debit has failed.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        }
+      ],
+      "passed": true,
+      "seeded_negative_caught": true
+    },
+    {
+      "id": "077c2bfd-2728-42bd-acfe-c1f42e2ceadf",
+      "claims": 2,
+      "claim_details": [
+        {
+          "claim_id": "1",
+          "claim": "According to the 2026-12-21 snapshot, under SEBI regulations, a mutual fund redemption payout is credited to the bank account linked to your folio.",
+          "artifact_attempt": "317d94a7-a10d-4cab-8692-ac73bcf2eedc",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd01-913b129a2f96fd0f8f343b85",
+              "url": "https://groww.in/help/my-account/ma-bank-accounts/can-i-change-which-account-my-money-is-redeemed-to-2",
+              "date": "2026-12-21",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Briefly summarize which account receives a mutual fund redemption payout.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        },
+        {
+          "claim_id": "2",
+          "claim": "If you request a change to the linked bank account through MF Central, the change takes 10 working days to complete once the request is processed, and you can redeem after the change is complete.",
+          "artifact_attempt": "317d94a7-a10d-4cab-8692-ac73bcf2eedc",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd01-913b129a2f96fd0f8f343b85",
+              "url": "https://groww.in/help/my-account/ma-bank-accounts/can-i-change-which-account-my-money-is-redeemed-to-2",
+              "date": "2026-12-21",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Briefly summarize which account receives a mutual fund redemption payout.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        }
+      ],
+      "passed": true,
+      "seeded_negative_caught": true
+    },
+    {
+      "id": "e06308bd-29a2-430b-8277-c46bb496dd8b",
+      "claims": 3,
+      "claim_details": [
+        {
+          "claim_id": "c1",
+          "claim": "The 2026-12-21 snapshot lists redemption times by fund type: liquid, T+1 working day; debt, T+2 working days; equity, T+3 working days; international, T+5 or more working days (T is the order approval date).",
+          "artifact_attempt": "5d1c998c-d367-4085-8d19-e708a103566d",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd01-caee030796cc502923862248",
+              "url": "https://groww.in/help/mutual-funds/order/how-long-will-it-take-for-my-redeem-amount-to-reflect-in-my-bank-account-groww-balance--16",
+              "date": "2026-12-21",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Briefly summarize how long a redemption takes to reflect in my bank account.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        },
+        {
+          "claim_id": "c2",
+          "claim": "RTA bank verification can delay the transfer; if verification fails or the account is closed, the AMC will mail a physical cheque to the registered address linked to the folio, which may take a few more days to arrive.",
+          "artifact_attempt": "5d1c998c-d367-4085-8d19-e708a103566d",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd01-caee030796cc502923862248",
+              "url": "https://groww.in/help/mutual-funds/order/how-long-will-it-take-for-my-redeem-amount-to-reflect-in-my-bank-account-groww-balance--16",
+              "date": "2026-12-21",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Briefly summarize how long a redemption takes to reflect in my bank account.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        },
+        {
+          "claim_id": "c3",
+          "claim": "Delayed updates from AMCs and RTAs to Groww can leave the mutual funds dashboard behind even after the money reaches your bank account.",
+          "artifact_attempt": "5d1c998c-d367-4085-8d19-e708a103566d",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd01-caee030796cc502923862248",
+              "url": "https://groww.in/help/mutual-funds/order/how-long-will-it-take-for-my-redeem-amount-to-reflect-in-my-bank-account-groww-balance--16",
+              "date": "2026-12-21",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Briefly summarize how long a redemption takes to reflect in my bank account.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        }
+      ],
+      "passed": true,
+      "seeded_negative_caught": true
+    },
+    {
+      "id": "83be895d-8d67-4637-8874-f5800583f3f0",
+      "claims": 2,
+      "claim_details": [
+        {
+          "claim_id": "1",
+          "claim": "For Direct\u2013Growth, the document dated 2026-10-30 lists an ongoing lump-sum minimum of Rs.500 and multiples of Re. 1 thereafter, with the minimum subscription limits for new and additional purchases applying to each Option separately.",
+          "artifact_attempt": "690174ca-c2c3-46ca-925a-47a6c99fb112",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd01-b96f7e1a78b0732414860d23",
+              "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+              "date": "2026-10-30",
+              "date_basis": "document",
+              "location": {
+                "format": "pdf",
+                "pages": [
+                  8
+                ],
+                "selection": "Contiguous whitespace-normalized KIM span"
+              }
+            }
+          ],
+          "applicability": "Briefly summarize the minimum lump sum for Groww Small Cap.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        },
+        {
+          "claim_id": "2",
+          "claim": "For Direct\u2013Growth, the same document lists a switch-in minimum of Rs.500 and multiples of Re.1 thereafter.",
+          "artifact_attempt": "690174ca-c2c3-46ca-925a-47a6c99fb112",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd01-b96f7e1a78b0732414860d23",
+              "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+              "date": "2026-10-30",
+              "date_basis": "document",
+              "location": {
+                "format": "pdf",
+                "pages": [
+                  8
+                ],
+                "selection": "Contiguous whitespace-normalized KIM span"
+              }
+            }
+          ],
+          "applicability": "Briefly summarize the minimum lump sum for Groww Small Cap.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        }
+      ],
+      "passed": true,
+      "seeded_negative_caught": true
+    },
+    {
+      "id": "7ec831bb-be68-46aa-8eac-2842b9e1fdad",
+      "claims": 1,
+      "claim_details": [
+        {
+          "claim_id": "1",
+          "claim": "The document dated 2026-10-30 lists a 1% exit load if redeemed within 1 year from the date of allotment and NIL if redeemed after 1 year from the date of allotment.",
+          "artifact_attempt": "76c242fb-cf0d-46ba-8849-fe1af9845596",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd01-d2f12b34fc70d16ab88a398d",
+              "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+              "date": "2026-10-30",
+              "date_basis": "document",
+              "location": {
+                "format": "pdf",
+                "pages": [
+                  10
+                ],
+                "selection": "Contiguous whitespace-normalized KIM span"
+              }
+            }
+          ],
+          "applicability": "Briefly summarize the exit load for Groww Small Cap.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        }
+      ],
+      "passed": true,
+      "seeded_negative_caught": true
+    },
+    {
+      "id": "cd46c4ee-df1f-4046-b1f3-555a79ba6a0f",
+      "claims": 1,
+      "claim_details": [
+        {
+          "claim_id": "1",
+          "claim": "As stated in the document dated 2026-10-30, the Day 6 exit load is 0.0045% of redemption proceeds, and the number of subscription days is determined using the date of the applicable NAV for the units being redeemed.",
+          "artifact_attempt": "e09cb9fc-5459-4d58-a64a-7a389350743f",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd01-liquid-location-7c9aec74868d376c3543fa10",
+              "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+              "date": "2026-10-30",
+              "date_basis": "document",
+              "location": {
+                "format": "pdf",
+                "pages": [
+                  6,
+                  7
+                ],
+                "selection": "Reviewed table-column transcription and complete applicable date basis",
+                "excluded_columns": [
+                  7
+                ],
+                "cross_check_pages": [
+                  34,
+                  35
+                ],
+                "supersedes": "pd01-bee834bcb688c1db7e3d213f"
+              }
+            }
+          ],
+          "applicability": "Briefly summarize the Groww Liquid exit load on day 6.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        }
+      ],
+      "passed": true,
+      "seeded_negative_caught": true
+    },
+    {
+      "id": "08c4a6d8-6cb2-47bd-890d-bf43d03221fa",
+      "claims": 1,
+      "claim_details": [
+        {
+          "claim_id": "c1",
+          "claim": "The document dated 2026-10-23 lists a minimum purchase amount of Rs.500, with purchases above that amount in multiples of Re.1.",
+          "artifact_attempt": "7a78c837-cd51-4638-b4c0-2858444c4939",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd02-a51ed2076506ebf6949f2938",
+              "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Index%20Funds/SID_Groww%20Nifty%2050%20Index%20Fund.pdf",
+              "date": "2026-10-23",
+              "date_basis": "document",
+              "location": {
+                "format": "pdf",
+                "pdf_pages": [
+                  5,
+                  6
+                ],
+                "table": "Minimum Application Amount",
+                "column": "Purchase/ongoing and relevant switch qualifications",
+                "normalization": "Reviewed column projection; no redemption/additional-purchase substitution"
+              }
+            }
+          ],
+          "applicability": "Briefly summarize the minimum application amount for Groww Nifty 50 Index Fund Direct Growth.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        }
+      ],
+      "passed": true,
+      "seeded_negative_caught": true
+    },
+    {
+      "id": "33687287-1eee-4ed1-aaa5-237b89ebaab0",
+      "claims": 2,
+      "claim_details": [
+        {
+          "claim_id": "1",
+          "claim": "The 2026-10-30 document lists a minimum monthly SIP of Rs.500 in multiples of Re.1, with 12 instalments.",
+          "artifact_attempt": "9fcabca7-df38-4580-b3b5-11090ba36d62",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd02-d7512689d4477cb81d9ea33c",
+              "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+              "date": "2026-10-30",
+              "date_basis": "document",
+              "location": {
+                "format": "pdf",
+                "pdf_pages": [
+                  27
+                ],
+                "table": "SIP instalment options",
+                "columns": [
+                  "Daily",
+                  "Weekly",
+                  "Monthly",
+                  "Quarterly"
+                ],
+                "normalization": "Visually reviewed cells; dates, multiples and minimum instalments retained"
+              }
+            }
+          ],
+          "applicability": "Briefly summarize the minimum monthly SIP for Groww Liquid Direct Growth.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        },
+        {
+          "claim_id": "2",
+          "claim": "The monthly SIP can be scheduled for any date from 1 to 28, with 15 as the default.",
+          "artifact_attempt": "9fcabca7-df38-4580-b3b5-11090ba36d62",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd02-d7512689d4477cb81d9ea33c",
+              "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+              "date": "2026-10-30",
+              "date_basis": "document",
+              "location": {
+                "format": "pdf",
+                "pdf_pages": [
+                  27
+                ],
+                "table": "SIP instalment options",
+                "columns": [
+                  "Daily",
+                  "Weekly",
+                  "Monthly",
+                  "Quarterly"
+                ],
+                "normalization": "Visually reviewed cells; dates, multiples and minimum instalments retained"
+              }
+            }
+          ],
+          "applicability": "Briefly summarize the minimum monthly SIP for Groww Liquid Direct Growth.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        }
+      ],
+      "passed": true,
+      "seeded_negative_caught": true
+    },
+    {
+      "id": "dd0df3e4-0494-4436-8990-002642643d3e",
+      "claims": 1,
+      "claim_details": [
+        {
+          "claim_id": "1",
+          "claim": "The 2026-10-30 document lists the minimum monthly SIP as Rs.500, in multiples of Rs.500, with at least 12 instalments and a SIP date from 1 to 28 (default 15).",
+          "artifact_attempt": "4e202faa-52f7-4f39-b448-5634fcfa52cb",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd02-80b9789991644cf2d354131c",
+              "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+              "date": "2026-10-30",
+              "date_basis": "document",
+              "location": {
+                "format": "pdf",
+                "pdf_pages": [
+                  27
+                ],
+                "table": "SIP instalment options",
+                "columns": [
+                  "Daily",
+                  "Weekly",
+                  "Monthly",
+                  "Quarterly"
+                ],
+                "normalization": "Visually reviewed cells; dates, multiples and minimum instalments retained"
+              }
+            }
+          ],
+          "applicability": "Briefly summarize the minimum monthly SIP for Groww ELSS Tax Saver Direct Growth.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        }
+      ],
+      "passed": true,
+      "seeded_negative_caught": true
+    },
+    {
+      "id": "5dd25cde-4c34-4fcc-961b-335b3aabebcc",
+      "claims": 1,
+      "claim_details": [
+        {
+          "claim_id": "1",
+          "claim": "The document dated 2026-10-30 lists an exit load of 1% if redeemed or switched out within 7 Days from the date of allotment, and Nil if redeemed or switched out after 7 Days from the date of allotment.",
+          "artifact_attempt": "fe6b3869-991c-47ee-b922-113b57b92f74",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd02-0c86b49f0255ae195489e0a4",
+              "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Largecap%20Fund.pdf",
+              "date": "2026-10-30",
+              "date_basis": "document",
+              "location": {
+                "format": "pdf",
+                "pdf_pages": [
+                  12
+                ],
+                "section": "Load Structure",
+                "corroborating_sid": "snapshot_58b8699855934ec0f1261324, page 6"
+              }
+            }
+          ],
+          "applicability": "Briefly summarize the exit load for Groww Large Cap Direct Growth.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        }
+      ],
+      "passed": true,
+      "seeded_negative_caught": true
+    },
+    {
+      "id": "b38158ca-7f38-49b0-80a0-4f54aac7bac4",
+      "claims": 2,
+      "claim_details": [
+        {
+          "claim_id": "1",
+          "claim": "The document dated 2026-10-30 lists the exit load as Nil.",
+          "artifact_attempt": "7dd18945-658e-4679-b97a-58f80ca0e01f",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd02-3cc46c3c26adbb957a7717d0",
+              "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20ELSS%20Tax%20Saver%20Fund.pdf",
+              "date": "2026-10-30",
+              "date_basis": "document",
+              "location": {
+                "format": "pdf",
+                "pdf_pages": [
+                  10,
+                  29
+                ],
+                "section": "Load Structure and STP/SWP item 8",
+                "corroborating_sid": "snapshot_ceb905be5f47891f2cb0df1a, page 7"
+              }
+            }
+          ],
+          "applicability": "Briefly summarize the exit load for Groww ELSS Tax Saver Direct Growth.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        },
+        {
+          "claim_id": "2",
+          "claim": "STP and SWP apply only after the 3 years of lock-in.",
+          "artifact_attempt": "7dd18945-658e-4679-b97a-58f80ca0e01f",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "pd02-3cc46c3c26adbb957a7717d0",
+              "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20ELSS%20Tax%20Saver%20Fund.pdf",
+              "date": "2026-10-30",
+              "date_basis": "document",
+              "location": {
+                "format": "pdf",
+                "pdf_pages": [
+                  10,
+                  29
+                ],
+                "section": "Load Structure and STP/SWP item 8",
+                "corroborating_sid": "snapshot_ceb905be5f47891f2cb0df1a, page 7"
+              }
+            }
+          ],
+          "applicability": "Briefly summarize the exit load for Groww ELSS Tax Saver Direct Growth.",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        }
+      ],
+      "passed": true,
+      "seeded_negative_caught": true
+    }
+  ],
+  "live_generated_total": 30,
+  "live_generated_receipt": {
+    "path": "data/evals/pd02-20261221-qualified-v4/live.json",
+    "sha256": "5f7018479016715347405734a9c579fad12ed5b25606f11b547b99f138ef7c69",
+    "verified": true
+  },
+  "reviewer_limits": "Code checks and provider independent reviewer; project-authored sample, not held-out human semantic accuracy. Newly generated weekly candidate remains private and unpublished."
+}

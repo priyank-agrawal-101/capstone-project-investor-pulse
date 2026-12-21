@@ -15,7 +15,7 @@ export function Footer() {
 }
 export function Alert({ text }: { text: string }) { return text ? <p className="alert" role="status">{text}</p> : null; }
 export function SourceNote({ source }: { source: Source }) {
-  return <div className="source-note"><a href={source.url} target="_blank" rel="noopener noreferrer">Official source ↗</a><span>{source.date_basis === "snapshot" ? "Snapshot date" : "As of"} {source.date} · Checked {source.checked_at.slice(0, 10)}</span></div>;
+  return <div className="source-note"><a href={source.url} target="_blank" rel="noopener noreferrer">Official source ↗</a><span>{source.date_basis === "snapshot" ? "Snapshot date" : source.date_basis === "document" ? "Document date" : "As of"} {source.date} · Checked {source.checked_at.slice(0, 10)}</span></div>;
 }
 export function Composer({ initial = "", fundId, hero = false, navQuestion }: { initial?: string; fundId?: string; hero?: boolean; navQuestion?: string }) {
   const router = useRouter();

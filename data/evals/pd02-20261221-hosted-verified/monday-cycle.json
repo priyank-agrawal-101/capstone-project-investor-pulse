@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "3db562a428faf5e050115e70cedcbbf515e58a9309d7d5f4dd533a49a9730086",
+    "week": "2026-12-14",
+    "state": "completed",
+    "pulse_id": "3db562a428faf5e050115e70cedcbbf515e58a9309d7d5f4dd533a49a9730086",
+    "pulse_findings": [],
+    "explainer_findings": [
+      "no_recurrence_signal"
+    ]
+  },
+  "usage": {
+    "input_revision": 1,
+    "corpus_version": "corpus-5956beb9d728446026cfadd332417d6b3e906c55f51dc1a9993a68cb3ae206c3",
+    "model": "azure_openai:gpt-6.2-sol",
+    "policy": "reply-gate-v2",
+    "prompt": "weekly-evidence-v6-navigation-grounding",
+    "started_at": "2026-12-21T14:07:13.118678+00:00",
+    "used": {
+      "calls": 21,
+      "tools": 0,
+      "context": 31375,
+      "repairs": 0,
+      "steps": 22,
+      "passages": 0,
+      "active_seconds": 105.87920794636011
+    }
+  },
+  "batches": 19,
+  "failed_batches": 0,
+  "due_week": "2026-12-14",
+  "published": false,
+  "external_effects": 0,
+  "pulse": {
+    "id": "3db562a428faf5e050115e70cedcbbf515e58a9309d7d5f4dd533a49a9730086",
+    "version": 1,
+    "payload_hash": "65beb1e37d4e4a4418a286a04cd41c29cbf547e9e9af1a8c36c3cbaed5ada14d",
+    "status": "draft",
+    "total": 729,
+    "counts": {
+      "Generic / unclassified": 518,
+      "App experience": 188,
+      "Statements & records": 5,
+      "Payments & SIPs": 7,
+      "Withdrawals": 6,
+      "KYC & onboarding": 5
+    },
+    "partial": false,
+    "analysis_method": "Live weekly roles; human-reviewed publication",
+    "failed_batches": [],
+    "words": 136,
+    "quotes": 3
+  }
+}

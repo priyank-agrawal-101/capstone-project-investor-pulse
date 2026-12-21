@@ -1,0 +1,245 @@
+{
+  "id": "PL06",
+  "question_id": "ce3ac1aa-450b-4c21-983a-5010117b7578",
+  "question": "Briefly summarize how to pay for my SIP installment if the autopay debit has failed.",
+  "family": null,
+  "passed": null,
+  "evidence_match": null,
+  "status": "needs_review",
+  "outcome": "supported",
+  "elapsed_ms": 6255.985083000269,
+  "reply": null,
+  "artifact": {
+    "outcome": "supported",
+    "evidence": [
+      {
+        "id": "pd01-7f6738a7fa5fb5bc828e76ca",
+        "role": "support",
+        "source": {
+          "id": "pd01-7f6738a7fa5fb5bc828e76ca",
+          "url": "https://groww.in/help/mutual-funds/mf-sip/how-do-i-pay-for-my-sip-installment-if-the-autopay-debit-has-failed--40",
+          "date": "2026-12-21",
+          "checked_at": "2026-12-21T09:35:23.969959+00:00",
+          "text": "If your automatic payment for your SIP investment doesn't go through, it could be because of two common reasons: not enough money in your account or your bank's payment system. To fix it: 1. Go to your dashboard. 2. Locate the pending SIP payment. 3. Click 'Pay' and choose your payment method.",
+          "date_basis": "snapshot",
+          "snapshot_id": "pd01-snapshot-105adea5630302a3dcce6c9e",
+          "content_hash": "105adea5630302a3dcce6c9ed8446cfaa7b41cb746135d4db598993ac25d6064",
+          "location": {
+            "format": "html",
+            "section": 1,
+            "anchor": null
+          },
+          "unit": null,
+          "conditions": null
+        },
+        "scheme_id": null,
+        "scheme_ids": [],
+        "field": null,
+        "value": null,
+        "unit": null,
+        "basis": null,
+        "conditions": null,
+        "topic_tags": [
+          "SIP/AutoPay"
+        ],
+        "text": "If your automatic payment for your SIP investment doesn't go through, it could be because of two common reasons: not enough money in your account or your bank's payment system. To fix it: 1. Go to your dashboard. 2. Locate the pending SIP payment. 3. Click 'Pay' and choose your payment method.",
+        "excerpt_id": null
+      }
+    ],
+    "traces": [
+      {
+        "tool": "get_approved_explainer",
+        "attempt_id": "19b175ff-8c24-4004-b8c2-ab4f01dc10d9",
+        "filters": {
+          "canonical_key": "support:briefly summarize how to pay for my sip installment if the autopay debit has failed",
+          "corpus_version": "corpus-24848ce2652183098aa2e616dd649b6eae766ce45f5050185fc092ab9576ea58",
+          "policy_version": "reply-gate-v2"
+        },
+        "evidence_ids": [],
+        "searched_source_ids": [],
+        "gaps": [
+          "no_approved_excerpt"
+        ],
+        "outcome": "miss",
+        "elapsed_ms": 2.5700840051285923
+      },
+      {
+        "tool": "search_official_passages",
+        "attempt_id": "9e65ae2a-e37a-4710-86c1-5bbe681c0693",
+        "filters": {
+          "topic": "SIP/AutoPay",
+          "scheme_id": null,
+          "corpus_version": "corpus-24848ce2652183098aa2e616dd649b6eae766ce45f5050185fc092ab9576ea58",
+          "role": "support",
+          "limit": 2,
+          "query_hash": "5a02340e6a662149d96dec0b466917dd6171a51dab8da2f8c95def8fbc639577"
+        },
+        "evidence_ids": [
+          "pd01-7f6738a7fa5fb5bc828e76ca",
+          "passage_39d75f6d4ff10dbd597fbb83"
+        ],
+        "searched_source_ids": [
+          "pd01-snapshot-0b9b624851f8ac4045ec3695",
+          "pd01-snapshot-105adea5630302a3dcce6c9e",
+          "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+          "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+          "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+          "pd01-snapshot-b1e910070ff2a6292ee7435c",
+          "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+          "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+          "snapshot_eb919dfc84d164d988e43547",
+          "snapshot_f33e028c038e3b67cdf4658d"
+        ],
+        "gaps": [],
+        "outcome": "hit",
+        "elapsed_ms": 16.902832983760163
+      }
+    ],
+    "dependencies": [],
+    "candidate": {
+      "attempt_id": "94647256-1897-40d3-aea0-aebd8d65c029",
+      "claims": [
+        {
+          "id": "1",
+          "text": "According to the 2026-12-21 snapshot, if your SIP autopay debit fails, you can pay the installment manually by finding the pending SIP payment on your dashboard, clicking \u201cPay,\u201d and choosing a payment method.",
+          "evidence_ids": [
+            "pd01-7f6738a7fa5fb5bc828e76ca"
+          ]
+        }
+      ]
+    },
+    "family": "generated-v1",
+    "verifier": "ai_review",
+    "review": {
+      "attempt_id": "94647256-1897-40d3-aea0-aebd8d65c029",
+      "supported_claim_ids": [
+        "1"
+      ],
+      "unsupported_claim_ids": [],
+      "issues": []
+    },
+    "unresolved_scopes": [],
+    "reason": "complete_applicable_passage"
+  },
+  "traces": [
+    {
+      "intent": "support",
+      "scheme_id": null,
+      "fields": [],
+      "topic": "SIP/AutoPay",
+      "procedure": "briefly summarize how to pay for my sip installment if the autopay debit has failed",
+      "reason": "supported_topic_scope"
+    },
+    {
+      "evidence_ids": [
+        "pd01-7f6738a7fa5fb5bc828e76ca"
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "19b175ff-8c24-4004-b8c2-ab4f01dc10d9",
+          "filters": {
+            "canonical_key": "support:briefly summarize how to pay for my sip installment if the autopay debit has failed",
+            "corpus_version": "corpus-24848ce2652183098aa2e616dd649b6eae766ce45f5050185fc092ab9576ea58",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 2.5700840051285923
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "9e65ae2a-e37a-4710-86c1-5bbe681c0693",
+          "filters": {
+            "topic": "SIP/AutoPay",
+            "scheme_id": null,
+            "corpus_version": "corpus-24848ce2652183098aa2e616dd649b6eae766ce45f5050185fc092ab9576ea58",
+            "role": "support",
+            "limit": 2,
+            "query_hash": "5a02340e6a662149d96dec0b466917dd6171a51dab8da2f8c95def8fbc639577"
+          },
+          "evidence_ids": [
+            "pd01-7f6738a7fa5fb5bc828e76ca",
+            "passage_39d75f6d4ff10dbd597fbb83"
+          ],
+          "searched_source_ids": [
+            "pd01-snapshot-0b9b624851f8ac4045ec3695",
+            "pd01-snapshot-105adea5630302a3dcce6c9e",
+            "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+            "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+            "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+            "pd01-snapshot-b1e910070ff2a6292ee7435c",
+            "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+            "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+            "snapshot_eb919dfc84d164d988e43547",
+            "snapshot_f33e028c038e3b67cdf4658d"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 16.902832983760163
+        }
+      ],
+      "outcome": "supported",
+      "family": "generated-v1",
+      "unresolved_scopes": [],
+      "reason": "complete_applicable_passage"
+    }
+  ],
+  "usage": {
+    "calls": 4,
+    "tools": 2,
+    "context": 837,
+    "repairs": 0,
+    "steps": 4,
+    "passages": 2,
+    "active_seconds": 8.535275292000733
+  },
+  "stopped": [],
+  "provider_attempts": [
+    {
+      "stage": "azure_openai:gpt-6.2-sol:plan",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 326
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:generate",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 508
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:review",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 530
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:audit",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 575
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "claims": 1,
+    "seeded_negative_caught": true,
+    "findings": {
+      "attempt_id": "94647256-1897-40d3-aea0-aebd8d65c029",
+      "supported_claim_ids": [
+        "1"
+      ],
+      "unsupported_claim_ids": [
+        "seeded_negative"
+      ],
+      "issues": [
+        "unsupported_claim"
+      ]
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "candidate_id": "48f2edcc341991af2eddf9f34be72f29ad72e357866d7a82b9c8b21d29487bb9",
+  "previous_active": "corpus-83dca9858ebe4d0a9c4b390ae418f1c7da103fe82a7a24028f9b24b1b51045f9",
+  "activation": {
+    "active": "corpus-5956beb9d728446026cfadd332417d6b3e906c55f51dc1a9993a68cb3ae206c3",
+    "build_hash": "5956beb9d728446026cfadd332417d6b3e906c55f51dc1a9993a68cb3ae206c3"
+  },
+  "counts_by_role": {
+    "fact": 90,
+    "support": 17,
+    "education": 2,
+    "scheme_terms": 36
+  },
+  "decisions": [
+    {
+      "id": "pd02-3937bd9153fb5bda1dc7b565",
+      "candidate_hash": "56114ec2362b7c08b8fe35dd533c6e00b49f9e09851204e15a4ddde187669eef",
+      "decision": "approve"
+    },
+    {
+      "id": "pd02-91dddda5e445b0cf072f0961",
+      "candidate_hash": "39162b30e943b5735d6e54ef4eae9c2081f917b496944ade7922c21e16e822f4",
+      "decision": "approve"
+    },
+    {
+      "id": "pd02-d52691f7458d93c16b5d77e6",
+      "candidate_hash": "982cb069355e1cad6de4217d47d4d9fe1f2f3394c82b470eb9e318213c33385a",
+      "decision": "approve"
+    },
+    {
+      "id": "pd02-3aa54b86571edab4fa709657",
+      "candidate_hash": "9ff8f386ee8c5a7c1a1995f8fb51837d5ddf2e31d2b4d25f1c0c9c0c5f9af6f4",
+      "decision": "approve"
+    },
+    {
+      "id": "pd02-fe244a2a2815ba9200afd671",
+      "candidate_hash": "9dfb24891cc8372ae374d5ca80abf87a2bde5f55b3969a9c7ccb16d4099f728b",
+      "decision": "approve"
+    },
+    {
+      "id": "pd02-2f1f9c597334ec48fe1d0972",
+      "candidate_hash": "177a66f4338697109ee43643d5f5c0ad4ebb3629efffd29c77ad6b7e29fb7d42",
+      "decision": "approve"
+    },
+    {
+      "id": "pd02-686639c2681f784058e75c43",
+      "candidate_hash": "def28595a1b861a03273485965bd6295d22bd23e048d1ad01b3ee2f6923fcbba",
+      "decision": "approve"
+    },
+    {
+      "id": "pd02-2dc163bb7e5cc4f0575761e4",
+      "candidate_hash": "2dd419e68f6cc94caca131d54388ca62ad196baa2c9ca7098cd573b6d40d2f21",
+      "decision": "approve"
+    },
+    {
+      "id": "pd02-2185760186058c7071b19198",
+      "candidate_hash": "77c8d78346fe31895d6055e34aac2f48c9abb6b748284528ef6a37e6dad447ac",
+      "decision": "approve"
+    },
+    {
+      "id": "pd02-f148b4c7026741ead261df83",
+      "candidate_hash": "aeced2a5298c83a6faea709853d2d4588719504c0acd796446466a6837ee0bd9",
+      "decision": "approve"
+    },
+    {
+      "id": "pd02-7405d8d9d717c4a0b0133ead",
+      "candidate_hash": "23d80d5710c0340f7569ed54d5c2b8006fe7a4c505016136c397da345ff7b50f",
+      "decision": "approve"
+    },
+    {
+      "id": "pd02-525216dae9df802f6f247752",
+      "candidate_hash": "898cf2bf6fe95be43c0f178bf450e0768fe9dbe9364dbe7ad71c10cb6d53f9b5",
+      "decision": "approve"
+    },
+    {
+      "id": "pd02-a51ed2076506ebf6949f2938",
+      "candidate_hash": "5840eb294314365bed15811121b38754317453c6bf202f9b542c334905100ffa",
+      "decision": "approve"
+    },
+    {
+      "id": "pd02-81072886ed69f1d7e9745f72",
+      "candidate_hash": "479661aeed546cec15df29e103a6bfe3067442519faca79699b22597cf2704e8",
+      "decision": "approve"
+    },
+    {
+      "id": "pd02-9952ac95973d84394d24d112",
+      "candidate_hash": "c3279ec072d6ce54ab1224ce9f8d57821926bb532b4c4ba25773ca69a863a70c",
+      "decision": "approve"
+    },
+    {
+      "id": "pd02-d7512689d4477cb81d9ea33c",
+      "candidate_hash": "d82d21b637642c379268979c1283780ede584e0a501c4463b6eb8dcd8a865832",
+      "decision": "approve"
+    },
+    {
+      "id": "pd02-80b9789991644cf2d354131c",
+      "candidate_hash": "e0db0cf0a23e56f49a3f272483df27b623777e4d654dd708cd8c98e47517b3d3",
+      "decision": "approve"
+    },
+    {
+      "id": "pd02-e462d756a7d8445fa7236c06",
+      "candidate_hash": "7fc47da225f35aa7ca8fe7a1bf462a7452c0d723c08fabc7479138c4491a1214",
+      "decision": "approve"
+    },
+    {
+      "id": "pd02-0c86b49f0255ae195489e0a4",
+      "candidate_hash": "78d76ecb43c47ce00b12f2615538802763b25a491eee1d795cc6c23772d9542a",
+      "decision": "approve"
+    },
+    {
+      "id": "pd02-3cc46c3c26adbb957a7717d0",
+      "candidate_hash": "7b88fb92a7115f86df9fd7bdcb707148129f3d3319d415031a02dd9c23d674e3",
+      "decision": "approve"
+    }
+  ],
+  "new_review_imports": 0,
+  "external_effects": 0
+}

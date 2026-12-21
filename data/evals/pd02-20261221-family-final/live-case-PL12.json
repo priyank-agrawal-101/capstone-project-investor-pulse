@@ -1,0 +1,124 @@
+{
+  "id": "PL12",
+  "question_id": "ccf19978-44dd-47fb-9425-635b79364b17",
+  "question": "Briefly summarize the minimum application amount for Groww Nifty 50 Index Fund Direct Growth.",
+  "family": null,
+  "passed": null,
+  "evidence_match": null,
+  "status": "needs_review",
+  "outcome": "service_failure",
+  "elapsed_ms": 1983.798208006192,
+  "reply": null,
+  "artifact": null,
+  "traces": [
+    {
+      "intent": "fund_facts",
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "fields": [
+        "minimum_application"
+      ],
+      "topic": null,
+      "procedure": null,
+      "reason": "verified_exact_fields"
+    },
+    {
+      "evidence_ids": [
+        "pd02-a51ed2076506ebf6949f2938"
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "e046e20d-8c90-4187-ab2f-ca61d50dc59b",
+          "filters": {
+            "canonical_key": "groww-nifty-50-index-fund-direct-growth:minimum_application",
+            "corpus_version": "corpus-948ed7e6aadffb33cf4c511d048698235850b2c1d44c598e29a57c1359e22cc2",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 2.430209016893059
+        },
+        {
+          "tool": "lookup_fund_facts",
+          "attempt_id": "3f3cd449-5849-412c-9f8a-cbec9f15fcd4",
+          "filters": {
+            "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+            "fields": [
+              "minimum_application"
+            ],
+            "corpus_version": "corpus-948ed7e6aadffb33cf4c511d048698235850b2c1d44c598e29a57c1359e22cc2",
+            "plan": "Direct",
+            "option": "Growth",
+            "effective_date": null
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [
+            "snapshot_3234594093ef7c9f0f6bf6cb",
+            "snapshot_8e5bb196f4f1a3afa3b84547"
+          ],
+          "gaps": [
+            "minimum_application"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 9.037083014845848
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "666523f8-edb9-44b6-9585-cfde3a534d06",
+          "filters": {
+            "topic": "minimum_application",
+            "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+            "corpus_version": "corpus-948ed7e6aadffb33cf4c511d048698235850b2c1d44c598e29a57c1359e22cc2",
+            "role": "scheme_terms",
+            "limit": 5,
+            "query_hash": "f7372f1f944cf984a430a51e4d6691ab4e5ae1dbb3a87b1aa9b6257cef17a2ec"
+          },
+          "evidence_ids": [
+            "pd02-a51ed2076506ebf6949f2938"
+          ],
+          "searched_source_ids": [
+            "snapshot_495be186096e549a3353712a"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 8.396040997467935
+        }
+      ],
+      "outcome": "supported",
+      "family": "generated-v1",
+      "unresolved_scopes": [],
+      "reason": "complete_reviewed_scheme_terms"
+    }
+  ],
+  "usage": {
+    "calls": 1,
+    "tools": 3,
+    "context": 53,
+    "repairs": 0,
+    "steps": 3,
+    "passages": 1,
+    "active_seconds": 1.9710514169710223
+  },
+  "stopped": [
+    {
+      "code": "GROUNDING_BLOCKED",
+      "outcome": "service_failure",
+      "input_revision": 1
+    }
+  ],
+  "provider_attempts": [
+    {
+      "stage": "azure_openai:gpt-6.2-sol:generate",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 487
+    }
+  ],
+  "audit": {
+    "status": "not_executed"
+  }
+}

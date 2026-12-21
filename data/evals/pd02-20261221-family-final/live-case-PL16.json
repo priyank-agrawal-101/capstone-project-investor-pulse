@@ -1,0 +1,290 @@
+{
+  "id": "PL16",
+  "question_id": "733a98ea-b6b2-43bb-87ff-729e497f03b6",
+  "question": "Briefly summarize the exit load for Groww ELSS Tax Saver Direct Growth.",
+  "family": null,
+  "passed": null,
+  "evidence_match": null,
+  "status": "needs_review",
+  "outcome": "supported",
+  "elapsed_ms": 5087.164582975674,
+  "reply": null,
+  "artifact": {
+    "outcome": "supported",
+    "evidence": [
+      {
+        "id": "pd02-3cc46c3c26adbb957a7717d0",
+        "role": "scheme_terms",
+        "source": {
+          "id": "pd02-3cc46c3c26adbb957a7717d0",
+          "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20ELSS%20Tax%20Saver%20Fund.pdf",
+          "date": "2026-10-30",
+          "checked_at": "2026-12-20T16:01:21.898276+00:00",
+          "text": "Exit load: Nil. STP and SWP for Groww ELSS Tax Saver Fund will be applicable after 3 years of lock-in period.",
+          "date_basis": "document",
+          "snapshot_id": "snapshot_93c5a7909bc3ea05703a3f6a",
+          "content_hash": "4a6f0779fc1e7a62b9e0492dfaf9af311c0ff159f272eb82e3d83bbb400559bf",
+          "location": {
+            "format": "pdf",
+            "pdf_pages": [
+              10,
+              29
+            ],
+            "section": "Load Structure and STP/SWP item 8",
+            "corroborating_sid": "snapshot_ceb905be5f47891f2cb0df1a, page 7"
+          },
+          "unit": null,
+          "conditions": {
+            "complete_excerpt": true,
+            "scope": "Nil exit load does not remove lock-in restrictions"
+          }
+        },
+        "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+        "scheme_ids": [
+          "groww-elss-tax-saver-fund-direct-growth"
+        ],
+        "field": null,
+        "value": null,
+        "unit": null,
+        "basis": null,
+        "conditions": {
+          "complete_excerpt": true,
+          "scope": "Nil exit load does not remove lock-in restrictions"
+        },
+        "topic_tags": [
+          "exit_load"
+        ],
+        "text": "Exit load: Nil. STP and SWP for Groww ELSS Tax Saver Fund will be applicable after 3 years of lock-in period.",
+        "excerpt_id": null
+      }
+    ],
+    "traces": [
+      {
+        "tool": "get_approved_explainer",
+        "attempt_id": "9fbf78c2-46b6-4ee9-932d-d7129f539e0f",
+        "filters": {
+          "canonical_key": "groww-elss-tax-saver-fund-direct-growth:exit_load",
+          "corpus_version": "corpus-948ed7e6aadffb33cf4c511d048698235850b2c1d44c598e29a57c1359e22cc2",
+          "policy_version": "reply-gate-v2"
+        },
+        "evidence_ids": [],
+        "searched_source_ids": [],
+        "gaps": [
+          "no_approved_excerpt"
+        ],
+        "outcome": "miss",
+        "elapsed_ms": 2.276292012538761
+      },
+      {
+        "tool": "lookup_fund_facts",
+        "attempt_id": "4d1f4785-e7ed-4afe-9bdb-661101d86582",
+        "filters": {
+          "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+          "fields": [
+            "exit_load"
+          ],
+          "corpus_version": "corpus-948ed7e6aadffb33cf4c511d048698235850b2c1d44c598e29a57c1359e22cc2",
+          "plan": "Direct",
+          "option": "Growth",
+          "effective_date": null
+        },
+        "evidence_ids": [],
+        "searched_source_ids": [
+          "snapshot_3234594093ef7c9f0f6bf6cb",
+          "snapshot_8e5bb196f4f1a3afa3b84547"
+        ],
+        "gaps": [
+          "exit_load"
+        ],
+        "outcome": "miss",
+        "elapsed_ms": 8.977249992312863
+      },
+      {
+        "tool": "search_official_passages",
+        "attempt_id": "73653888-b2fb-4cd4-8fbc-15c689d498e2",
+        "filters": {
+          "topic": "exit_load",
+          "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+          "corpus_version": "corpus-948ed7e6aadffb33cf4c511d048698235850b2c1d44c598e29a57c1359e22cc2",
+          "role": "scheme_terms",
+          "limit": 5,
+          "query_hash": "2064304be769e1118da687f00f2a141ee026471da042500b226317cdf8e52600"
+        },
+        "evidence_ids": [
+          "pd02-3cc46c3c26adbb957a7717d0"
+        ],
+        "searched_source_ids": [
+          "snapshot_93c5a7909bc3ea05703a3f6a"
+        ],
+        "gaps": [],
+        "outcome": "hit",
+        "elapsed_ms": 8.151540998369455
+      }
+    ],
+    "dependencies": [],
+    "candidate": {
+      "attempt_id": "560fdcd1-bd69-4f39-8548-0bf404d2b234",
+      "claims": [
+        {
+          "id": "c1",
+          "text": "The document dated 2026-10-30 lists the exit load for Groww ELSS Tax Saver Fund Direct Growth as Nil.",
+          "evidence_ids": [
+            "pd02-3cc46c3c26adbb957a7717d0"
+          ]
+        },
+        {
+          "id": "c2",
+          "text": "The same document states that STP and SWP for Groww ELSS Tax Saver Fund apply after the lock-in period of 3 years.",
+          "evidence_ids": [
+            "pd02-3cc46c3c26adbb957a7717d0"
+          ]
+        }
+      ]
+    },
+    "family": "generated-v1",
+    "verifier": "ai_review",
+    "review": {
+      "attempt_id": "560fdcd1-bd69-4f39-8548-0bf404d2b234",
+      "supported_claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "unsupported_claim_ids": [],
+      "issues": []
+    },
+    "unresolved_scopes": [],
+    "reason": "complete_reviewed_scheme_terms"
+  },
+  "traces": [
+    {
+      "intent": "fund_facts",
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "fields": [
+        "exit_load"
+      ],
+      "topic": null,
+      "procedure": null,
+      "reason": "verified_exact_fields"
+    },
+    {
+      "evidence_ids": [
+        "pd02-3cc46c3c26adbb957a7717d0"
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "9fbf78c2-46b6-4ee9-932d-d7129f539e0f",
+          "filters": {
+            "canonical_key": "groww-elss-tax-saver-fund-direct-growth:exit_load",
+            "corpus_version": "corpus-948ed7e6aadffb33cf4c511d048698235850b2c1d44c598e29a57c1359e22cc2",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 2.276292012538761
+        },
+        {
+          "tool": "lookup_fund_facts",
+          "attempt_id": "4d1f4785-e7ed-4afe-9bdb-661101d86582",
+          "filters": {
+            "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+            "fields": [
+              "exit_load"
+            ],
+            "corpus_version": "corpus-948ed7e6aadffb33cf4c511d048698235850b2c1d44c598e29a57c1359e22cc2",
+            "plan": "Direct",
+            "option": "Growth",
+            "effective_date": null
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [
+            "snapshot_3234594093ef7c9f0f6bf6cb",
+            "snapshot_8e5bb196f4f1a3afa3b84547"
+          ],
+          "gaps": [
+            "exit_load"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 8.977249992312863
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "73653888-b2fb-4cd4-8fbc-15c689d498e2",
+          "filters": {
+            "topic": "exit_load",
+            "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+            "corpus_version": "corpus-948ed7e6aadffb33cf4c511d048698235850b2c1d44c598e29a57c1359e22cc2",
+            "role": "scheme_terms",
+            "limit": 5,
+            "query_hash": "2064304be769e1118da687f00f2a141ee026471da042500b226317cdf8e52600"
+          },
+          "evidence_ids": [
+            "pd02-3cc46c3c26adbb957a7717d0"
+          ],
+          "searched_source_ids": [
+            "snapshot_93c5a7909bc3ea05703a3f6a"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 8.151540998369455
+        }
+      ],
+      "outcome": "supported",
+      "family": "generated-v1",
+      "unresolved_scopes": [],
+      "reason": "complete_reviewed_scheme_terms"
+    }
+  ],
+  "usage": {
+    "calls": 3,
+    "tools": 3,
+    "context": 109,
+    "repairs": 0,
+    "steps": 4,
+    "passages": 1,
+    "active_seconds": 7.758501211035764
+  },
+  "stopped": [],
+  "provider_attempts": [
+    {
+      "stage": "azure_openai:gpt-6.2-sol:generate",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 565
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:review",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 551
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:audit",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 614
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "claims": 2,
+    "seeded_negative_caught": true,
+    "findings": {
+      "attempt_id": "560fdcd1-bd69-4f39-8548-0bf404d2b234",
+      "supported_claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "unsupported_claim_ids": [
+        "seeded_negative"
+      ],
+      "issues": [
+        "unsupported_claim"
+      ]
+    }
+  }
+}

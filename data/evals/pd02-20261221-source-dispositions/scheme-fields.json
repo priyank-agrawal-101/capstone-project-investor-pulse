@@ -1,0 +1,2117 @@
+{
+  "review_type": "Current implementation review with user-excluded HDFC primary evidence; original roster dispositions preserved separately.",
+  "fields": [
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "exit_load",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "lock_in",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "minimum_application",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "excluded_by_user_primary_access",
+      "evidence_id": null,
+      "reason": "User excluded HDFC primary evidence on 21 December; automated access is blocked. Existing dated AMFI facts remain admitted."
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-d2f12b34fc70d16ab88a398d",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-3937bd9153fb5bda1dc7b565",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-3937bd9153fb5bda1dc7b565",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "conflicting_official_document",
+      "evidence_id": null,
+      "reason": "The same saved SID states one year in the summary and three months in detailed terms. No value admitted."
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-91dddda5e445b0cf072f0961",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-91dddda5e445b0cf072f0961",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-0c86b49f0255ae195489e0a4",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d52691f7458d93c16b5d77e6",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d52691f7458d93c16b5d77e6",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-3cc46c3c26adbb957a7717d0",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-e462d756a7d8445fa7236c06",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-3aa54b86571edab4fa709657",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-3aa54b86571edab4fa709657",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-80b9789991644cf2d354131c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-80b9789991644cf2d354131c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-88532420d4ee4e5126c84037",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-fe244a2a2815ba9200afd671",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-fe244a2a2815ba9200afd671",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-15401deb5361bc576c4856fd",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-2f1f9c597334ec48fe1d0972",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-2f1f9c597334ec48fe1d0972",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-liquid-location-7c9aec74868d376c3543fa10",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-686639c2681f784058e75c43",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-686639c2681f784058e75c43",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-e1bee906d81ba37fb5cca6e5",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-2dc163bb7e5cc4f0575761e4",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-2dc163bb7e5cc4f0575761e4",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-bb6d4b59d549f144dc1ec556",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-2185760186058c7071b19198",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-2185760186058c7071b19198",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-bea5e1e0b92cd87334fe4836",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-f148b4c7026741ead261df83",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-f148b4c7026741ead261df83",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-913fdf88e32f7eb3268aa93f",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-7405d8d9d717c4a0b0133ead",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-7405d8d9d717c4a0b0133ead",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-42ae759028105138d0de2ffc",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-525216dae9df802f6f247752",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-525216dae9df802f6f247752",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-a33e6660f22d3f33162cca5c",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "lock_in",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "minimum_application",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-a51ed2076506ebf6949f2938",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-a51ed2076506ebf6949f2938",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-7f9505caf3eea507b8517682",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "lock_in",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "minimum_application",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-81072886ed69f1d7e9745f72",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-81072886ed69f1d7e9745f72",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "ber",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "exit_load",
+      "disposition": "admitted_complete_term",
+      "evidence_id": "pd01-ab944d98feac6b520de7e913",
+      "reason": "Exact reviewed AMC KIM/SID excerpt; preserve units, multiples, date and all applicable conditions."
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "lock_in",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "No complete applicable statutory lock-in span; missing is not zero. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "lumpsum_allowed",
+      "disposition": "justified_evidence_gap",
+      "evidence_id": null,
+      "reason": "SIP frequency/installment requirements or mode currency not established by the exact reviewed primary spans. Accessible primary snapshots/tables were reviewed; no missing value is inferred as zero or availability."
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "minimum_application",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-9952ac95973d84394d24d112",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "minimum_lumpsum",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-9952ac95973d84394d24d112",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "minimum_sip",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "nav",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "sip_allowed",
+      "disposition": "admitted_reviewed_document",
+      "evidence_id": "pd02-d7512689d4477cb81d9ea33c",
+      "reason": "Exact reviewed KIM/SID projection; document date, units and conditions retained."
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "ter",
+      "disposition": "admitted_fact",
+      "evidence_id": null,
+      "reason": "Verified dated AMFI identity/disclosure."
+    }
+  ],
+  "original_sha256": "e5c49858e54f9636e7a18643be690f6b6ee1f8f4c47a7285aafdfe26fb0ec3e6",
+  "current_catalog_refresh": {
+    "status": "blocked_http_403",
+    "receipt": "data/acquisition/pd02-20261221-catalogs/failure.json",
+    "policy": "Saved dated documents only; no live availability promise."
+  },
+  "limits": [
+    "Other lock-ins are unknown, not zero.",
+    "Scheme mode/current availability and MF-specific tax-report location lack exact applicable evidence.",
+    "Groww Liquid Day 7+ withheld due ambiguous table/footnote.",
+    "HDFC primary terms excluded by user; AMFI facts retained."
+  ]
+}

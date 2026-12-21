@@ -1,0 +1,263 @@
+{
+  "id": "PL04",
+  "question_id": "927c145c-93ba-456e-887b-c2c5a5787f1a",
+  "question": "Briefly summarize how to cancel an ongoing SIP.",
+  "family": null,
+  "passed": null,
+  "evidence_match": null,
+  "status": "needs_review",
+  "outcome": "supported",
+  "elapsed_ms": 7588.049750018399,
+  "reply": null,
+  "artifact": {
+    "outcome": "supported",
+    "evidence": [
+      {
+        "id": "pd01-5022678de42a612f2b718c7c",
+        "role": "support",
+        "source": {
+          "id": "pd01-5022678de42a612f2b718c7c",
+          "url": "https://groww.in/help/mutual-funds/mf-sip/how-to-cancel-my-sip",
+          "date": "2026-12-21",
+          "checked_at": "2026-12-21T09:32:10.841968+00:00",
+          "text": "To cancel your ongoing SIP, follow these steps:\n1. On your home screen, navigate to the 'Mutual Funds' section.\n2. Select the \u2018SIPs' tab at the top.\n3. Choose the SIP you want to cancel.\n4. Click on 'Cancel SIP' in the top right corner.\n5. Select your reason for cancellation.\n6. Confirm by clicking 'Cancel SIP' once more.\nNote:\n1. You cannot cancel your SIP if the next installment is due within the next 7 days. The installment must be paid before you can cancel it.\n2. Canceling the SIP will stop future installments, but your invested amount will remain as is until you redeem it.\n3. Once you place the request to cancel the SIP, it cannot be undone. You can create a new SIP in the same fund, and the amount will be added to the investment.\nClick the 'SIPs' button below to go directly to the SIP section.",
+          "date_basis": "snapshot",
+          "snapshot_id": "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+          "content_hash": "b3bbe63ce0dec4aa8a85f4273bfc686158b1a98502b411c5dffbef5f4c266d14",
+          "location": {
+            "format": "html",
+            "section": 1,
+            "anchor": null
+          },
+          "unit": null,
+          "conditions": null
+        },
+        "scheme_id": null,
+        "scheme_ids": [],
+        "field": null,
+        "value": null,
+        "unit": null,
+        "basis": null,
+        "conditions": null,
+        "topic_tags": [
+          "SIP/AutoPay"
+        ],
+        "text": "To cancel your ongoing SIP, follow these steps:\n1. On your home screen, navigate to the 'Mutual Funds' section.\n2. Select the \u2018SIPs' tab at the top.\n3. Choose the SIP you want to cancel.\n4. Click on 'Cancel SIP' in the top right corner.\n5. Select your reason for cancellation.\n6. Confirm by clicking 'Cancel SIP' once more.\nNote:\n1. You cannot cancel your SIP if the next installment is due within the next 7 days. The installment must be paid before you can cancel it.\n2. Canceling the SIP will stop future installments, but your invested amount will remain as is until you redeem it.\n3. Once you place the request to cancel the SIP, it cannot be undone. You can create a new SIP in the same fund, and the amount will be added to the investment.\nClick the 'SIPs' button below to go directly to the SIP section.",
+        "excerpt_id": null
+      }
+    ],
+    "traces": [
+      {
+        "tool": "get_approved_explainer",
+        "attempt_id": "63f1b639-9871-4577-a067-fb4365d8333d",
+        "filters": {
+          "canonical_key": "support:briefly summarize how to cancel an ongoing sip",
+          "corpus_version": "corpus-cdb2819a0c72bd5e31d2a1248e5e013aed85d29aaa959efc1c2e1f2786450242",
+          "policy_version": "reply-gate-v2"
+        },
+        "evidence_ids": [],
+        "searched_source_ids": [],
+        "gaps": [
+          "no_approved_excerpt"
+        ],
+        "outcome": "miss",
+        "elapsed_ms": 2.432458015391603
+      },
+      {
+        "tool": "search_official_passages",
+        "attempt_id": "871e27c0-44f4-4ddd-8faa-23a46a89a9fe",
+        "filters": {
+          "topic": "SIP/AutoPay",
+          "scheme_id": null,
+          "corpus_version": "corpus-cdb2819a0c72bd5e31d2a1248e5e013aed85d29aaa959efc1c2e1f2786450242",
+          "role": "support",
+          "limit": 2,
+          "query_hash": "65031a0228d9e97dde2407f0c647444a72752f3515da89169dffaf2409739e61"
+        },
+        "evidence_ids": [
+          "pd01-5022678de42a612f2b718c7c",
+          "pd01-fb4249dba997fab2e4cf2fe5"
+        ],
+        "searched_source_ids": [
+          "pd01-snapshot-0b9b624851f8ac4045ec3695",
+          "pd01-snapshot-105adea5630302a3dcce6c9e",
+          "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+          "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+          "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+          "pd01-snapshot-b1e910070ff2a6292ee7435c",
+          "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+          "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+          "snapshot_eb919dfc84d164d988e43547",
+          "snapshot_f33e028c038e3b67cdf4658d"
+        ],
+        "gaps": [],
+        "outcome": "hit",
+        "elapsed_ms": 16.67237500078045
+      }
+    ],
+    "dependencies": [],
+    "candidate": {
+      "attempt_id": "6ffb32b2-956f-45d2-9b4a-38a6f93a5230",
+      "claims": [
+        {
+          "id": "c1",
+          "text": "As of 2026-12-21, the cancellation flow was Home \u2192 Mutual Funds \u2192 SIPs tab at the top \u2192 select the SIP \u2192 Cancel SIP at the top right \u2192 select a reason \u2192 Cancel SIP again to confirm.",
+          "evidence_ids": [
+            "pd01-5022678de42a612f2b718c7c"
+          ]
+        },
+        {
+          "id": "c2",
+          "text": "If the next installment is due within the next 7 days, it must be paid before cancellation.",
+          "evidence_ids": [
+            "pd01-5022678de42a612f2b718c7c"
+          ]
+        },
+        {
+          "id": "c3",
+          "text": "A submitted cancellation request cannot be undone; cancellation stops future installments but leaves the invested amount in place until redemption, and a new SIP in the same fund adds to the existing investment.",
+          "evidence_ids": [
+            "pd01-5022678de42a612f2b718c7c"
+          ]
+        }
+      ]
+    },
+    "family": "generated-v1",
+    "verifier": "ai_review",
+    "review": {
+      "attempt_id": "6ffb32b2-956f-45d2-9b4a-38a6f93a5230",
+      "supported_claim_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "unsupported_claim_ids": [],
+      "issues": []
+    },
+    "unresolved_scopes": [],
+    "reason": "complete_applicable_passage"
+  },
+  "traces": [
+    {
+      "intent": "support",
+      "scheme_id": null,
+      "fields": [],
+      "topic": "SIP/AutoPay",
+      "procedure": "briefly summarize how to cancel an ongoing sip",
+      "reason": "supported_topic_scope"
+    },
+    {
+      "evidence_ids": [
+        "pd01-5022678de42a612f2b718c7c"
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "63f1b639-9871-4577-a067-fb4365d8333d",
+          "filters": {
+            "canonical_key": "support:briefly summarize how to cancel an ongoing sip",
+            "corpus_version": "corpus-cdb2819a0c72bd5e31d2a1248e5e013aed85d29aaa959efc1c2e1f2786450242",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 2.432458015391603
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "871e27c0-44f4-4ddd-8faa-23a46a89a9fe",
+          "filters": {
+            "topic": "SIP/AutoPay",
+            "scheme_id": null,
+            "corpus_version": "corpus-cdb2819a0c72bd5e31d2a1248e5e013aed85d29aaa959efc1c2e1f2786450242",
+            "role": "support",
+            "limit": 2,
+            "query_hash": "65031a0228d9e97dde2407f0c647444a72752f3515da89169dffaf2409739e61"
+          },
+          "evidence_ids": [
+            "pd01-5022678de42a612f2b718c7c",
+            "pd01-fb4249dba997fab2e4cf2fe5"
+          ],
+          "searched_source_ids": [
+            "pd01-snapshot-0b9b624851f8ac4045ec3695",
+            "pd01-snapshot-105adea5630302a3dcce6c9e",
+            "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+            "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+            "pd01-snapshot-a0b1ffd73d38b2eec098343c",
+            "pd01-snapshot-b1e910070ff2a6292ee7435c",
+            "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+            "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+            "snapshot_eb919dfc84d164d988e43547",
+            "snapshot_f33e028c038e3b67cdf4658d"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 16.67237500078045
+        }
+      ],
+      "outcome": "supported",
+      "family": "generated-v1",
+      "unresolved_scopes": [],
+      "reason": "complete_applicable_passage"
+    }
+  ],
+  "usage": {
+    "calls": 4,
+    "tools": 2,
+    "context": 1404,
+    "repairs": 0,
+    "steps": 4,
+    "passages": 2,
+    "active_seconds": 9.799524790025316
+  },
+  "stopped": [],
+  "provider_attempts": [
+    {
+      "stage": "azure_openai:gpt-6.2-sol:plan",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 311
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:generate",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 840
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:review",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 824
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:audit",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 868
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "claims": 3,
+    "seeded_negative_caught": true,
+    "findings": {
+      "attempt_id": "6ffb32b2-956f-45d2-9b4a-38a6f93a5230",
+      "supported_claim_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "unsupported_claim_ids": [
+        "seeded_negative"
+      ],
+      "issues": [
+        "unsupported_claim"
+      ]
+    }
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "id": "PL11",
+  "question_id": "4dbf0d8c-1a85-4b9e-a9df-44df80defdf5",
+  "question": "Briefly summarize the Groww Liquid exit load on day 6.",
+  "family": null,
+  "passed": null,
+  "evidence_match": null,
+  "status": "needs_review",
+  "outcome": "supported",
+  "elapsed_ms": 4000.4546660056803,
+  "reply": null,
+  "artifact": {
+    "outcome": "supported",
+    "evidence": [
+      {
+        "id": "pd01-liquid-location-7c9aec74868d376c3543fa10",
+        "role": "scheme_terms",
+        "source": {
+          "id": "pd01-liquid-location-7c9aec74868d376c3543fa10",
+          "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+          "date": "2026-10-30",
+          "checked_at": "2026-12-20T16:01:32.549006+00:00",
+          "text": "Exit Load as a % of redemption proceeds: Day 1: 0.0070%; Day 2: 0.0065%; Day 3: 0.0060%; Day 4: 0.0055%; Day 5: 0.0050%; Day 6: 0.0045%. The date of applicable NAV towards redemption units shall be considered for calculating the number of subscription days.",
+          "date_basis": "document",
+          "snapshot_id": "snapshot_4feae6fd1a9d02fd7097b8ec",
+          "content_hash": "8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f",
+          "location": {
+            "format": "pdf",
+            "pages": [
+              6,
+              7
+            ],
+            "selection": "Reviewed table-column transcription and complete applicable date basis",
+            "excluded_columns": [
+              7
+            ],
+            "cross_check_pages": [
+              34,
+              35
+            ],
+            "supersedes": "pd01-bee834bcb688c1db7e3d213f"
+          },
+          "unit": null,
+          "conditions": {
+            "complete_excerpt": true,
+            "allowed_holding_days": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "excluded_scope": "Day 7 and later: conflicting SID note; no boundary or calculation inference."
+          }
+        },
+        "scheme_id": "groww-liquid-fund-direct-growth",
+        "scheme_ids": [
+          "groww-liquid-fund-direct-growth"
+        ],
+        "field": null,
+        "value": null,
+        "unit": null,
+        "basis": null,
+        "conditions": {
+          "complete_excerpt": true,
+          "allowed_holding_days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "excluded_scope": "Day 7 and later: conflicting SID note; no boundary or calculation inference."
+        },
+        "topic_tags": [
+          "exit_load"
+        ],
+        "text": "Exit Load as a % of redemption proceeds: Day 1: 0.0070%; Day 2: 0.0065%; Day 3: 0.0060%; Day 4: 0.0055%; Day 5: 0.0050%; Day 6: 0.0045%. The date of applicable NAV towards redemption units shall be considered for calculating the number of subscription days.",
+        "excerpt_id": null
+      }
+    ],
+    "traces": [
+      {
+        "tool": "get_approved_explainer",
+        "attempt_id": "4a688b49-66c2-4b89-a98b-755a6caa423b",
+        "filters": {
+          "canonical_key": "groww-liquid-fund-direct-growth:exit_load",
+          "corpus_version": "corpus-24848ce2652183098aa2e616dd649b6eae766ce45f5050185fc092ab9576ea58",
+          "policy_version": "reply-gate-v2"
+        },
+        "evidence_ids": [],
+        "searched_source_ids": [],
+        "gaps": [
+          "no_approved_excerpt"
+        ],
+        "outcome": "miss",
+        "elapsed_ms": 2.3257499851752073
+      },
+      {
+        "tool": "lookup_fund_facts",
+        "attempt_id": "6391c0dd-2553-4c9f-9042-8a3292d18f65",
+        "filters": {
+          "scheme_id": "groww-liquid-fund-direct-growth",
+          "fields": [
+            "exit_load"
+          ],
+          "corpus_version": "corpus-24848ce2652183098aa2e616dd649b6eae766ce45f5050185fc092ab9576ea58",
+          "plan": "Direct",
+          "option": "Growth",
+          "effective_date": null
+        },
+        "evidence_ids": [],
+        "searched_source_ids": [
+          "snapshot_3234594093ef7c9f0f6bf6cb",
+          "snapshot_8e5bb196f4f1a3afa3b84547"
+        ],
+        "gaps": [
+          "exit_load"
+        ],
+        "outcome": "miss",
+        "elapsed_ms": 8.428625005763024
+      },
+      {
+        "tool": "search_official_passages",
+        "attempt_id": "9bf292fb-fb31-488d-a86b-fe35f72b3402",
+        "filters": {
+          "topic": "exit_load",
+          "scheme_id": "groww-liquid-fund-direct-growth",
+          "corpus_version": "corpus-24848ce2652183098aa2e616dd649b6eae766ce45f5050185fc092ab9576ea58",
+          "role": "scheme_terms",
+          "limit": 5,
+          "query_hash": "7736c05736e3755f3433c1210913894e0d6ef32d25efbf995c86fc8e6c21f01d"
+        },
+        "evidence_ids": [
+          "pd01-liquid-location-7c9aec74868d376c3543fa10"
+        ],
+        "searched_source_ids": [
+          "snapshot_4feae6fd1a9d02fd7097b8ec"
+        ],
+        "gaps": [],
+        "outcome": "hit",
+        "elapsed_ms": 8.768916974077001
+      }
+    ],
+    "dependencies": [],
+    "candidate": {
+      "attempt_id": "be43ba98-9515-4682-bbd7-46730ef8ee21",
+      "claims": [
+        {
+          "id": "claim-1",
+          "text": "The Groww Liquid Fund \u2013 Direct Growth document dated 2026-10-30 lists a day 6 exit load of 0.0045% of redemption proceeds, with the number of subscription days determined using the applicable NAV date for the units being redeemed.",
+          "evidence_ids": [
+            "pd01-liquid-location-7c9aec74868d376c3543fa10"
+          ]
+        }
+      ]
+    },
+    "family": "generated-v1",
+    "verifier": "ai_review",
+    "review": {
+      "attempt_id": "be43ba98-9515-4682-bbd7-46730ef8ee21",
+      "supported_claim_ids": [
+        "claim-1"
+      ],
+      "unsupported_claim_ids": [],
+      "issues": []
+    },
+    "unresolved_scopes": [],
+    "reason": "complete_reviewed_scheme_terms"
+  },
+  "traces": [
+    {
+      "intent": "fund_facts",
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "fields": [
+        "exit_load"
+      ],
+      "topic": null,
+      "procedure": null,
+      "reason": "verified_exact_fields"
+    },
+    {
+      "evidence_ids": [
+        "pd01-liquid-location-7c9aec74868d376c3543fa10"
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "4a688b49-66c2-4b89-a98b-755a6caa423b",
+          "filters": {
+            "canonical_key": "groww-liquid-fund-direct-growth:exit_load",
+            "corpus_version": "corpus-24848ce2652183098aa2e616dd649b6eae766ce45f5050185fc092ab9576ea58",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 2.3257499851752073
+        },
+        {
+          "tool": "lookup_fund_facts",
+          "attempt_id": "6391c0dd-2553-4c9f-9042-8a3292d18f65",
+          "filters": {
+            "scheme_id": "groww-liquid-fund-direct-growth",
+            "fields": [
+              "exit_load"
+            ],
+            "corpus_version": "corpus-24848ce2652183098aa2e616dd649b6eae766ce45f5050185fc092ab9576ea58",
+            "plan": "Direct",
+            "option": "Growth",
+            "effective_date": null
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [
+            "snapshot_3234594093ef7c9f0f6bf6cb",
+            "snapshot_8e5bb196f4f1a3afa3b84547"
+          ],
+          "gaps": [
+            "exit_load"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 8.428625005763024
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "9bf292fb-fb31-488d-a86b-fe35f72b3402",
+          "filters": {
+            "topic": "exit_load",
+            "scheme_id": "groww-liquid-fund-direct-growth",
+            "corpus_version": "corpus-24848ce2652183098aa2e616dd649b6eae766ce45f5050185fc092ab9576ea58",
+            "role": "scheme_terms",
+            "limit": 5,
+            "query_hash": "7736c05736e3755f3433c1210913894e0d6ef32d25efbf995c86fc8e6c21f01d"
+          },
+          "evidence_ids": [
+            "pd01-liquid-location-7c9aec74868d376c3543fa10"
+          ],
+          "searched_source_ids": [
+            "snapshot_4feae6fd1a9d02fd7097b8ec"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 8.768916974077001
+        }
+      ],
+      "outcome": "supported",
+      "family": "generated-v1",
+      "unresolved_scopes": [],
+      "reason": "complete_reviewed_scheme_terms"
+    }
+  ],
+  "usage": {
+    "calls": 3,
+    "tools": 3,
+    "context": 257,
+    "repairs": 0,
+    "steps": 4,
+    "passages": 1,
+    "active_seconds": 5.714766959019471
+  },
+  "stopped": [],
+  "provider_attempts": [
+    {
+      "stage": "azure_openai:gpt-6.2-sol:generate",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 558
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:review",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 560
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:audit",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 655
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "claims": 1,
+    "seeded_negative_caught": true,
+    "findings": {
+      "attempt_id": "be43ba98-9515-4682-bbd7-46730ef8ee21",
+      "supported_claim_ids": [
+        "claim-1"
+      ],
+      "unsupported_claim_ids": [
+        "seeded_negative"
+      ],
+      "issues": [
+        "unsupported_claim"
+      ]
+    }
+  }
+}

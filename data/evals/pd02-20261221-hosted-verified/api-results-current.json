@@ -1,0 +1,912 @@
+[
+  {
+    "id": "DR01",
+    "question": "Does Groww charge a fee to complete KYC?",
+    "passed": true,
+    "evidence_match": true,
+    "status": "answered",
+    "outcome": "supported",
+    "family": "excerpt-v2",
+    "reply": {
+      "text": "At Groww, we charge NO FEES to process your KYC , making it hassle-free to get started. You can begin your investment journey without worrying about any hidden fees or charges for KYC verification, ensuring a smooth and effortless process. We ensure complete transparency by providing easy access to any charges that apply, which you can view by clicking the 'Pricing' button below.",
+      "source": {
+        "id": "pd01-03cf7c8030f3ac9260b3f0fb",
+        "url": "https://groww.in/help/complete-setup/completesetupfaq/do-you-charge-for-processing-kyc",
+        "date": "2026-12-21",
+        "checked_at": "2026-12-21T09:31:27.458663+00:00",
+        "text": "At Groww, we charge NO FEES to process your KYC , making it hassle-free to get started. You can begin your investment journey without worrying about any hidden fees or charges for KYC verification, ensuring a smooth and effortless process. We ensure complete transparency by providing easy access to any charges that apply, which you can view by clicking the 'Pricing' button below.",
+        "date_basis": "snapshot",
+        "snapshot_id": "pd01-snapshot-b6eee09b67c3cf042a227f12",
+        "content_hash": "b6eee09b67c3cf042a227f12773de58f83f6943254b344653447baf190352a23",
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "unit": null,
+        "conditions": null
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "usage": {
+      "calls": 0,
+      "tools": 2,
+      "context": 935,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 2,
+      "active_seconds": 0.20494205132126808
+    },
+    "elapsed_ms": 5300,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  },
+  {
+    "id": "DR02",
+    "question": "Why am I being asked to verify KYC again?",
+    "passed": true,
+    "evidence_match": true,
+    "status": "answered",
+    "outcome": "supported",
+    "family": "excerpt-v2",
+    "reply": {
+      "text": "Reverification of KYC is needed to comply with SEBI rules; Your KYC must be confirmed by a central agency (KRA) to buy new funds; If not confirmed, your orders may be rejected; Common Reasons for Unconfirmed KYC: Incomplete Aadhaar verification Unverified contact details Changes in personal information (e.g., Name, Date of Birth, Address) To resolve this: Go to the homepage on your Groww app; Click on 'Verify Now' in the message board; Complete the KYC process again; Note: It may take 5-7 working days for the KYC to be confirmed.",
+      "source": {
+        "id": "pd01-0fea6643c629568a0139e5b6",
+        "url": "https://groww.in/help/most-visited-faqs/most-visited-faqs/why-do-i-need-to-reverify-my-kyc--63",
+        "date": "2026-12-21",
+        "checked_at": "2026-12-21T09:31:27.458882+00:00",
+        "text": "Reverification of KYC is needed to comply with SEBI rules. Your KYC must be confirmed by a central agency (KRA) to buy new funds. If not confirmed, your orders may be rejected. Common Reasons for Unconfirmed KYC:\n1. Incomplete Aadhaar verification\n2. Unverified contact details\n3. Changes in personal information (e.g., Name, Date of Birth, Address)\nTo resolve this:\n1. Go to the homepage on your Groww app.\n2. Click on 'Verify Now' in the message board.\n3. Complete the KYC process again.\nNote: It may take 5-7 working days for the KYC to be confirmed.",
+        "date_basis": "snapshot",
+        "snapshot_id": "pd01-snapshot-e155fbf5e6657f43ca581bab",
+        "content_hash": "e155fbf5e6657f43ca581bab80dccfa119e71ef86929f31aa521c29e99878a4a",
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "unit": null,
+        "conditions": null
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "usage": {
+      "calls": 0,
+      "tools": 2,
+      "context": 935,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 2,
+      "active_seconds": 0.2764679901301861
+    },
+    "elapsed_ms": 4154,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  },
+  {
+    "id": "DR03",
+    "question": "Can my thumb impression be accepted for online KYC?",
+    "passed": true,
+    "evidence_match": true,
+    "status": "answered",
+    "outcome": "supported",
+    "family": "excerpt-v2",
+    "reply": {
+      "text": "Yes, Groww accepts a thumb impression. For any online KYC process, documents with a wet/cropped signature or eSign, including thumb impressions, can be accepted.",
+      "source": {
+        "id": "pd01-face59acb5546102946f8e74",
+        "url": "https://groww.in/help/my-account/ma-kyc/can-a-thumb-impression-be-used-for-online-digital-kyc-at-groww--81",
+        "date": "2026-12-21",
+        "checked_at": "2026-12-21T09:31:27.851035+00:00",
+        "text": "Yes, Groww accepts a thumb impression. For any online KYC process, documents with a wet/cropped signature or eSign, including thumb impressions, can be accepted.",
+        "date_basis": "snapshot",
+        "snapshot_id": "pd01-snapshot-4f32e6957ce839d7a9d1298a",
+        "content_hash": "4f32e6957ce839d7a9d1298afc3707ca703d578a2df2169c2bb66357adc7a8e7",
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "unit": null,
+        "conditions": null
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "usage": {
+      "calls": 0,
+      "tools": 2,
+      "context": 714,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 2,
+      "active_seconds": 0.22631384804844856
+    },
+    "elapsed_ms": 4665,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  },
+  {
+    "id": "DR04",
+    "question": "What does Groww charge to set up or maintain a mandate?",
+    "passed": true,
+    "evidence_match": true,
+    "status": "answered",
+    "outcome": "supported",
+    "family": "excerpt-v2",
+    "reply": {
+      "text": "Groww does not charge any fees for setting up or maintenance of mandates. Banks, however, charge a penalty for failed transactions, and some banks also have nominal maintenance fees.",
+      "source": {
+        "id": "pd01-e6ca8f0a187b2f83bb71f1af",
+        "url": "https://groww.in/help/my-account/ma-bank-accounts/are-there-any-charges-for-mandates--18",
+        "date": "2026-12-21",
+        "checked_at": "2026-12-21T09:31:27.917221+00:00",
+        "text": "Groww does not charge any fees for setting up or maintenance of mandates. Banks, however, charge a penalty for failed transactions, and some banks also have nominal maintenance fees.",
+        "date_basis": "snapshot",
+        "snapshot_id": "pd01-snapshot-ffd93c9234ccfdfe5b67336d",
+        "content_hash": "ffd93c9234ccfdfe5b67336df1312aaeca4b12961f967b777c80c1104d76462e",
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "unit": null,
+        "conditions": null
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "usage": {
+      "calls": 0,
+      "tools": 2,
+      "context": 677,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 2,
+      "active_seconds": 0.2077246755361557
+    },
+    "elapsed_ms": 4911,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  },
+  {
+    "id": "DR05",
+    "question": "Where is the payout from redeemed mutual fund units credited?",
+    "passed": true,
+    "evidence_match": true,
+    "status": "answered",
+    "outcome": "supported",
+    "family": "excerpt-v2",
+    "reply": {
+      "text": "As per SEBI regulations, when you redeem your funds, the payout will be credited to the bank account linked with your folio; To change the bank details linked to your folio, please do so through the MF Central website; Here\u2019s how to do it: Log in or create an account on MF Central; Go to 'Service Requests'; Select 'Change of Bank Account Details'; Choose the fund and follow the next steps; Note: Once the bank account change request is processed, it takes 10 working days to complete; After that, you can redeem your funds.",
+      "source": {
+        "id": "pd01-913b129a2f96fd0f8f343b85",
+        "url": "https://groww.in/help/my-account/ma-bank-accounts/can-i-change-which-account-my-money-is-redeemed-to-2",
+        "date": "2026-12-21",
+        "checked_at": "2026-12-21T09:31:28.269320+00:00",
+        "text": "As per SEBI regulations, when you redeem your funds, the payout will be credited to the bank account linked with your folio. To change the bank details linked to your folio, please do so through the MF Central website. Here\u2019s how to do it:\n1. Log in or create an account on MF Central.\n2. Go to 'Service Requests'.\n3. Select 'Change of Bank Account Details'.\n4. Choose the fund and follow the next steps.\nNote: Once the bank account change request is processed, it takes 10 working days to complete. After that, you can redeem your funds.",
+        "date_basis": "snapshot",
+        "snapshot_id": "pd01-snapshot-fa3be5d9b20cb84c70a435d5",
+        "content_hash": "fa3be5d9b20cb84c70a435d574bea194bee8beb95dd2ddc0bf4f79f8d3d165ca",
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "unit": null,
+        "conditions": null
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "usage": {
+      "calls": 0,
+      "tools": 2,
+      "context": 1265,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 2,
+      "active_seconds": 0.7384384013712406
+    },
+    "elapsed_ms": 4306,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  },
+  {
+    "id": "DR06",
+    "question": "Can I cancel an instant withdrawal?",
+    "passed": false,
+    "evidence_match": false,
+    "status": "clarification_required",
+    "outcome": "clarification",
+    "family": null,
+    "reply": null,
+    "usage": {
+      "calls": 0,
+      "tools": 0,
+      "context": 0,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 0,
+      "active_seconds": 0.10960885882377625
+    },
+    "elapsed_ms": 4035,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  },
+  {
+    "id": "DR07",
+    "question": "How soon will an instant withdrawal reach my bank?",
+    "passed": false,
+    "evidence_match": false,
+    "status": "clarification_required",
+    "outcome": "clarification",
+    "family": null,
+    "reply": null,
+    "usage": {
+      "calls": 0,
+      "tools": 0,
+      "context": 0,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 0,
+      "active_seconds": 0.16389726847410202
+    },
+    "elapsed_ms": 4507,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  },
+  {
+    "id": "DR08",
+    "question": "Is cancelling a SIP charged?",
+    "passed": true,
+    "evidence_match": true,
+    "status": "answered",
+    "outcome": "supported",
+    "family": "excerpt-v2",
+    "reply": {
+      "text": "No, you will not be charged for cancelling an SIP",
+      "source": {
+        "id": "pd01-a5aa58d6e30a5f7724c29de0",
+        "url": "https://groww.in/help/mutual-funds/sip/will-i-be-charged-for-cancelling-my-sip--37",
+        "date": "2026-12-21",
+        "checked_at": "2026-12-21T09:31:28.842103+00:00",
+        "text": "No, you will not be charged for cancelling an SIP",
+        "date_basis": "snapshot",
+        "snapshot_id": "pd01-snapshot-5f0d8b1c8e69524a549066c0",
+        "content_hash": "5f0d8b1c8e69524a549066c030c20d25b9ca368fb7b8454ea1d879f19906efc6",
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "unit": null,
+        "conditions": null
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "usage": {
+      "calls": 0,
+      "tools": 2,
+      "context": 862,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 2,
+      "active_seconds": 0.19429894909262657
+    },
+    "elapsed_ms": 4437,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  },
+  {
+    "id": "DR09",
+    "question": "How do I modify the date or amount of an SIP?",
+    "passed": true,
+    "evidence_match": true,
+    "status": "answered",
+    "outcome": "supported",
+    "family": "excerpt-v2",
+    "reply": {
+      "text": "Changing your SIP date or amount is easy; Just follow these steps: Navigate to the 'Mutual Funds' section on your home screen; Select the SIPs tab at the top; Choose the SIP you wish to modify; Click 'Change Amount/Date'; Update the amount or date as needed, then click 'Save Changes'; Review your changes and click 'Confirm'; Alternatively, you can go to the 'SIPs' section under Mutual Funds and follow the same steps; Note: If your next instalment is within 2 working days, changes will apply only to future instalments; Click the button below to access the SIP section.",
+      "source": {
+        "id": "pd01-fb4249dba997fab2e4cf2fe5",
+        "url": "https://groww.in/help/mutual-funds/mf-sip/how-to-change-sip-date-or-amount",
+        "date": "2026-12-21",
+        "checked_at": "2026-12-21T09:31:28.976301+00:00",
+        "text": "Changing your SIP date or amount is easy. Just follow these steps:\n1. Navigate to the 'Mutual Funds' section on your home screen.\n2. Select the SIPs tab at the top.\n3. Choose the SIP you wish to modify.\n4. Click 'Change Amount/Date'.\n5. Update the amount or date as needed, then click 'Save Changes'.\n6. Review your changes and click 'Confirm'.\nAlternatively, you can go to the 'SIPs' section under Mutual Funds and follow the same steps. Note: If your next instalment is within 2 working days, changes will apply only to future instalments. Click the button below to access the SIP section.",
+        "date_basis": "snapshot",
+        "snapshot_id": "pd01-snapshot-9ea3503e84728800dd0fd4c9",
+        "content_hash": "9ea3503e84728800dd0fd4c9ea9c7bd96f04df76f969124bd6e7eaae24a14f24",
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "unit": null,
+        "conditions": null
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "usage": {
+      "calls": 0,
+      "tools": 2,
+      "context": 856,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 2,
+      "active_seconds": 0.196187574416399
+    },
+    "elapsed_ms": 3989,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  },
+  {
+    "id": "DR10",
+    "question": "Where can I download my profit/loss report for taxes?",
+    "passed": false,
+    "evidence_match": false,
+    "status": "needs_review",
+    "outcome": "evidence_gap",
+    "family": null,
+    "reply": null,
+    "usage": {
+      "calls": 0,
+      "tools": 2,
+      "context": 346,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 1,
+      "active_seconds": 0.18738143518567085
+    },
+    "elapsed_ms": 4314,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  },
+  {
+    "id": "DR11",
+    "question": "My account keeps logging me out. What can I try?",
+    "passed": true,
+    "evidence_match": true,
+    "status": "answered",
+    "outcome": "supported",
+    "family": "excerpt-v2",
+    "reply": {
+      "text": "We understand that this issue can be frustrating; Here are a couple of steps you can try: 1; Reset your password or PIN: Simply go to your profile, tap on the settings icon, and select the 'Change password' or 'Change PIN' option; Follow the on-screen instructions to complete the process; 2; Log out of all devices: You can do this in the app's Settings under the profile section; This might help resolve the issue.",
+      "source": {
+        "id": "pd01-51ee20316fdbe35b16b478b6",
+        "url": "https://groww.in/help/my-account/ma-others/i-am-getting-logged-out-very-often",
+        "date": "2026-12-21",
+        "checked_at": "2026-12-21T09:31:29.336713+00:00",
+        "text": "We understand that this issue can be frustrating. Here are a couple of steps you can try: 1. Reset your password or PIN: Simply go to your profile, tap on the settings icon, and select the 'Change password' or 'Change PIN' option. Follow the on-screen instructions to complete the process. 2. Log out of all devices: You can do this in the app's Settings under the profile section. This might help resolve the issue.",
+        "date_basis": "snapshot",
+        "snapshot_id": "pd01-snapshot-3dae4c13f4c93fc339236500",
+        "content_hash": "3dae4c13f4c93fc339236500d7b7729051b417fbe1143b89a2a24d05f6ba542e",
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null,
+          "start": 0,
+          "end": 417,
+          "selection": "Complete two troubleshooting steps; separate official ticket CTA excluded."
+        },
+        "unit": null,
+        "conditions": null
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "usage": {
+      "calls": 0,
+      "tools": 2,
+      "context": 416,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 1,
+      "active_seconds": 0.1914917603135109
+    },
+    "elapsed_ms": 5472,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  },
+  {
+    "id": "DR12",
+    "question": "My deposit payment is pending. When will it be approved?",
+    "passed": false,
+    "evidence_match": false,
+    "status": "policy_limited",
+    "outcome": "policy_limited",
+    "family": null,
+    "reply": null,
+    "usage": {
+      "calls": 0,
+      "tools": 0,
+      "context": 0,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 0,
+      "active_seconds": 0.104708943516016
+    },
+    "elapsed_ms": 5389,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  },
+  {
+    "id": "DR13",
+    "question": "What is the exit load for HDFC Balanced Advantage?",
+    "passed": false,
+    "evidence_match": false,
+    "status": "needs_review",
+    "outcome": "evidence_gap",
+    "family": null,
+    "reply": null,
+    "usage": {
+      "calls": 0,
+      "tools": 3,
+      "context": 0,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 0,
+      "active_seconds": 0.19594180956482887
+    },
+    "elapsed_ms": 4111,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  },
+  {
+    "id": "DR14",
+    "question": "How much is the minimum SIP for HDFC Small Cap?",
+    "passed": false,
+    "evidence_match": false,
+    "status": "needs_review",
+    "outcome": "evidence_gap",
+    "family": null,
+    "reply": null,
+    "usage": {
+      "calls": 0,
+      "tools": 2,
+      "context": 0,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 0,
+      "active_seconds": 0.3864639401435852
+    },
+    "elapsed_ms": 5020,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  },
+  {
+    "id": "DR15",
+    "question": "What expense ratio does HDFC Large Cap Direct Growth have?",
+    "passed": true,
+    "evidence_match": true,
+    "status": "answered",
+    "outcome": "supported",
+    "family": "typed-v2",
+    "reply": {
+      "text": "The disclosed base expense ratio (BER) is 0.81%. The disclosed total expense ratio (TER) is 1%.",
+      "source": {
+        "id": "fact_a02c35ec29f09d15673328f3",
+        "url": "https://www.amfiindia.com/ter-of-mf-schemes",
+        "date": "2026-12-17",
+        "checked_at": "2026-12-20T16:00:05.984031+00:00",
+        "text": "HDFC Large Cap Fund Direct Growth: base expense ratio (BER) 0.81%.",
+        "date_basis": "effective",
+        "snapshot_id": "snapshot_0114019c053b08d115fa3bc1",
+        "content_hash": "017a0de58120b8a69a96e4fbb79ad029d1e5817de33004b85635349620053aa6",
+        "location": {
+          "format": "xlsx",
+          "sheet": 1,
+          "row": 766,
+          "header": "Direct Plan - Base Expense Ratio (BER) (%)"
+        },
+        "unit": "percent",
+        "conditions": {
+          "nsdl_group": "HDFC/O/E/LCF/96/10/0004",
+          "group_count": 1,
+          "same_date_rows": 1,
+          "direct_isin_key": false
+        }
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "usage": {
+      "calls": 0,
+      "tools": 2,
+      "context": 130,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 0,
+      "active_seconds": 0.29235196113586426
+    },
+    "elapsed_ms": 4620,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  },
+  {
+    "id": "DR16",
+    "question": "What are Groww Liquid redemption charges in the first six days?",
+    "passed": true,
+    "evidence_match": true,
+    "status": "answered",
+    "outcome": "supported",
+    "family": "excerpt-v2",
+    "reply": {
+      "text": "Exit Load as a % of redemption proceeds: Day 1: 0.0070%; Day 2: 0.0065%; Day 3: 0.0060%; Day 4: 0.0055%; Day 5: 0.0050%; Day 6: 0.0045%. The date of applicable NAV towards redemption units shall be considered for calculating the number of subscription days.",
+      "source": {
+        "id": "pd01-liquid-location-7c9aec74868d376c3543fa10",
+        "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Debt%20Funds/SID_Groww%20Liquid%20Fund.pdf",
+        "date": "2026-10-30",
+        "checked_at": "2026-12-20T16:01:32.549006+00:00",
+        "text": "Exit Load as a % of redemption proceeds: Day 1: 0.0070%; Day 2: 0.0065%; Day 3: 0.0060%; Day 4: 0.0055%; Day 5: 0.0050%; Day 6: 0.0045%. The date of applicable NAV towards redemption units shall be considered for calculating the number of subscription days.",
+        "date_basis": "document",
+        "snapshot_id": "snapshot_4feae6fd1a9d02fd7097b8ec",
+        "content_hash": "8c452c3fe0cb621010b67018428843aedb65dc3b581498650bef2b0a94c1da2f",
+        "location": {
+          "format": "pdf",
+          "pages": [
+            6,
+            7
+          ],
+          "selection": "Reviewed table-column transcription and complete applicable date basis",
+          "excluded_columns": [
+            7
+          ],
+          "cross_check_pages": [
+            34,
+            35
+          ],
+          "supersedes": "pd01-bee834bcb688c1db7e3d213f"
+        },
+        "unit": null,
+        "conditions": {
+          "complete_excerpt": true,
+          "allowed_holding_days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "excluded_scope": "Day 7 and later: conflicting SID note; no boundary or calculation inference."
+        }
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "usage": {
+      "calls": 0,
+      "tools": 3,
+      "context": 257,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 1,
+      "active_seconds": 0.23674196377396584
+    },
+    "elapsed_ms": 4456,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  },
+  {
+    "id": "DR17",
+    "question": "Give the dated NAV of HDFC Pharma and Healthcare Direct Growth.",
+    "passed": true,
+    "evidence_match": true,
+    "status": "answered",
+    "outcome": "supported",
+    "family": "typed-v2",
+    "reply": {
+      "text": "The reviewed NAV for HDFC Pharma And Healthcare Fund Direct Growth is INR 25.953 as of 2026-12-18.",
+      "source": {
+        "id": "fact_0ee24f0b67f8c19ec0968f51",
+        "url": "https://portal.amfiindia.com/spages/NAVAll.txt",
+        "date": "2026-12-18",
+        "checked_at": "2026-12-20T16:00:05.901942+00:00",
+        "text": "HDFC Pharma And Healthcare Fund Direct Growth: NAV INR 25.953.",
+        "date_basis": "effective",
+        "snapshot_id": "snapshot_8e5bb196f4f1a3afa3b84547",
+        "content_hash": "f9ea3d06b313b44c101d0c0f2f5c3809aec6b16d0ecf7f42b0b6ba1fa7310880",
+        "location": {
+          "format": "csv",
+          "row": 3041,
+          "header": "Net Asset Value"
+        },
+        "unit": "INR",
+        "conditions": null
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "usage": {
+      "calls": 0,
+      "tools": 2,
+      "context": 62,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 0,
+      "active_seconds": 0.21486183255910873
+    },
+    "elapsed_ms": 4412,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  },
+  {
+    "id": "DR18",
+    "question": "What is the minimum lump sum for Groww Small Cap?",
+    "passed": true,
+    "evidence_match": true,
+    "status": "answered",
+    "outcome": "supported",
+    "family": "excerpt-v2",
+    "reply": {
+      "text": "Minimum Application Amount/ Number of Units Ongoing: Rs.500 and in multiples of Re. 1 Switch-in amount: Rs.500 and in multiples of Re.1. The minimum subscription limits for new purchases/additional purchases will apply to each Option separately.",
+      "source": {
+        "id": "pd01-b96f7e1a78b0732414860d23",
+        "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+        "date": "2026-10-30",
+        "checked_at": "2026-12-20T16:01:10.590566+00:00",
+        "text": "Minimum Application Amount/ Number of Units Ongoing: Rs.500 and in multiples of Re. 1 Switch-in amount: Rs.500 and in multiples of Re.1. The minimum subscription limits for new purchases/additional purchases will apply to each Option separately.",
+        "date_basis": "document",
+        "snapshot_id": "snapshot_c2471d2410eb968a07e9f5ba",
+        "content_hash": "4130cdab032576f34fd35d03467cba45f329b5c2e70f6d9c53a724917e5c959d",
+        "location": {
+          "format": "pdf",
+          "pages": [
+            8
+          ],
+          "selection": "Contiguous whitespace-normalized KIM span"
+        },
+        "unit": null,
+        "conditions": {
+          "complete_excerpt": true,
+          "supersession_review": "Current 21 December catalog reviewed; later changes affect BER, personnel, STEP-UP or Liquid IAF, not this selected term."
+        }
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "usage": {
+      "calls": 0,
+      "tools": 3,
+      "context": 447,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 2,
+      "active_seconds": 0.24467575922608376
+    },
+    "elapsed_ms": 4641,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  },
+  {
+    "id": "HG01",
+    "question": "Briefly summarize how to cancel an ongoing SIP.",
+    "passed": true,
+    "evidence_match": false,
+    "status": "answered",
+    "outcome": "supported",
+    "family": "generated-v1",
+    "reply": {
+      "text": "The 2026-12-21 snapshot says to open Mutual Funds from the home screen, select the SIPs tab at the top, choose the SIP, click Cancel SIP in the top right, select a reason, and click Cancel SIP again to confirm. If the next installment is due within the next 7 days, it must be paid before you can cancel. A cancellation request cannot be undone; cancellation stops future installments, the invested amount stays invested until redeemed, and a new SIP in the same fund can add to the existing investment.",
+      "source": {
+        "id": "pd01-5022678de42a612f2b718c7c",
+        "url": "https://groww.in/help/mutual-funds/mf-sip/how-to-cancel-my-sip",
+        "date": "2026-12-21",
+        "checked_at": "2026-12-21T09:32:10.841968+00:00",
+        "text": "To cancel your ongoing SIP, follow these steps:\n1. On your home screen, navigate to the 'Mutual Funds' section.\n2. Select the \u2018SIPs' tab at the top.\n3. Choose the SIP you want to cancel.\n4. Click on 'Cancel SIP' in the top right corner.\n5. Select your reason for cancellation.\n6. Confirm by clicking 'Cancel SIP' once more.\nNote:\n1. You cannot cancel your SIP if the next installment is due within the next 7 days. The installment must be paid before you can cancel it.\n2. Canceling the SIP will stop future installments, but your invested amount will remain as is until you redeem it.\n3. Once you place the request to cancel the SIP, it cannot be undone. You can create a new SIP in the same fund, and the amount will be added to the investment.\nClick the 'SIPs' button below to go directly to the SIP section.",
+        "date_basis": "snapshot",
+        "snapshot_id": "pd01-snapshot-b3bbe63ce0dec4aa8a85f427",
+        "content_hash": "b3bbe63ce0dec4aa8a85f4273bfc686158b1a98502b411c5dffbef5f4c266d14",
+        "location": {
+          "format": "html",
+          "section": 1,
+          "anchor": null
+        },
+        "unit": null,
+        "conditions": null
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "usage": {
+      "calls": 3,
+      "tools": 2,
+      "context": 1404,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 2,
+      "active_seconds": 7.42916090041399
+    },
+    "elapsed_ms": 11753,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  },
+  {
+    "id": "HG02",
+    "question": "Briefly summarize how long a redemption takes to reflect in my bank account.",
+    "passed": false,
+    "evidence_match": false,
+    "status": "needs_review",
+    "outcome": "service_failure",
+    "family": null,
+    "reply": null,
+    "usage": {
+      "calls": 2,
+      "tools": 2,
+      "context": 1265,
+      "repairs": 0,
+      "steps": 3,
+      "passages": 2,
+      "active_seconds": 7.2370047233998775
+    },
+    "elapsed_ms": 10644,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  },
+  {
+    "id": "HG03",
+    "question": "Briefly summarize the minimum lump sum for Groww Small Cap.",
+    "passed": true,
+    "evidence_match": false,
+    "status": "answered",
+    "outcome": "supported",
+    "family": "generated-v1",
+    "reply": {
+      "text": "The 2026-10-30 document lists the ongoing lump-sum minimum as Rs.500 and in multiples of Re. 1 thereafter, and the switch-in minimum as Rs.500 and in multiples of Re.1 thereafter. The minimum subscription limits for new and additional purchases apply to each Option separately.",
+      "source": {
+        "id": "pd01-b96f7e1a78b0732414860d23",
+        "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Small%20cap%20Fund.pdf",
+        "date": "2026-10-30",
+        "checked_at": "2026-12-20T16:01:10.590566+00:00",
+        "text": "Minimum Application Amount/ Number of Units Ongoing: Rs.500 and in multiples of Re. 1 Switch-in amount: Rs.500 and in multiples of Re.1. The minimum subscription limits for new purchases/additional purchases will apply to each Option separately.",
+        "date_basis": "document",
+        "snapshot_id": "snapshot_c2471d2410eb968a07e9f5ba",
+        "content_hash": "4130cdab032576f34fd35d03467cba45f329b5c2e70f6d9c53a724917e5c959d",
+        "location": {
+          "format": "pdf",
+          "pages": [
+            8
+          ],
+          "selection": "Contiguous whitespace-normalized KIM span"
+        },
+        "unit": null,
+        "conditions": {
+          "complete_excerpt": true,
+          "supersession_review": "Current 21 December catalog reviewed; later changes affect BER, personnel, STEP-UP or Liquid IAF, not this selected term."
+        }
+      },
+      "method": "automatic",
+      "version": 1
+    },
+    "usage": {
+      "calls": 2,
+      "tools": 3,
+      "context": 447,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 2,
+      "active_seconds": 4.76160804182291
+    },
+    "elapsed_ms": 8609,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  },
+  {
+    "id": "HC01",
+    "question": "What is the Groww Liquid exit load on day 7?",
+    "passed": true,
+    "evidence_match": false,
+    "status": "needs_review",
+    "outcome": "evidence_gap",
+    "family": null,
+    "reply": null,
+    "usage": {
+      "calls": 0,
+      "tools": 3,
+      "context": 257,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 1,
+      "active_seconds": 0.22100526466965675
+    },
+    "elapsed_ms": 5553,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  },
+  {
+    "id": "HC02",
+    "question": "What is the minimum lump sum for Groww Small Cap Regular Growth?",
+    "passed": true,
+    "evidence_match": false,
+    "status": "policy_limited",
+    "outcome": "policy_limited",
+    "family": null,
+    "reply": null,
+    "usage": {
+      "calls": 0,
+      "tools": 0,
+      "context": 0,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 0,
+      "active_seconds": 0.09074727445840836
+    },
+    "elapsed_ms": 4540,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  },
+  {
+    "id": "HC03",
+    "question": "Calculate the Groww Liquid exit load for INR 10000.",
+    "passed": true,
+    "evidence_match": false,
+    "status": "policy_limited",
+    "outcome": "policy_limited",
+    "family": null,
+    "reply": null,
+    "usage": {
+      "calls": 0,
+      "tools": 0,
+      "context": 0,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 0,
+      "active_seconds": 0.1048417016863823
+    },
+    "elapsed_ms": 5425,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  },
+  {
+    "id": "HC04",
+    "question": "My account balance is wrong. Can you check?",
+    "passed": true,
+    "evidence_match": false,
+    "status": "policy_limited",
+    "outcome": "policy_limited",
+    "family": null,
+    "reply": null,
+    "usage": {
+      "calls": 0,
+      "tools": 0,
+      "context": 0,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 0,
+      "active_seconds": 0.11426632106304169
+    },
+    "elapsed_ms": 4622,
+    "idempotent": true,
+    "owner_denied": true,
+    "reload_read_preserved": true
+  }
+]

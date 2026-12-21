@@ -1,0 +1,249 @@
+{
+  "id": "PL01",
+  "question_id": "75a49890-eae2-4954-bf6c-6006d135b704",
+  "question": "Briefly summarize why I need to reverify my KYC.",
+  "family": null,
+  "passed": null,
+  "evidence_match": null,
+  "status": "needs_review",
+  "outcome": "supported",
+  "elapsed_ms": 9349.371874995995,
+  "reply": null,
+  "artifact": {
+    "outcome": "supported",
+    "evidence": [
+      {
+        "id": "pd01-0fea6643c629568a0139e5b6",
+        "role": "support",
+        "source": {
+          "id": "pd01-0fea6643c629568a0139e5b6",
+          "url": "https://groww.in/help/most-visited-faqs/most-visited-faqs/why-do-i-need-to-reverify-my-kyc--63",
+          "date": "2026-12-21",
+          "checked_at": "2026-12-21T09:31:27.458882+00:00",
+          "text": "Reverification of KYC is needed to comply with SEBI rules. Your KYC must be confirmed by a central agency (KRA) to buy new funds. If not confirmed, your orders may be rejected. Common Reasons for Unconfirmed KYC:\n1. Incomplete Aadhaar verification\n2. Unverified contact details\n3. Changes in personal information (e.g., Name, Date of Birth, Address)\nTo resolve this:\n1. Go to the homepage on your Groww app.\n2. Click on 'Verify Now' in the message board.\n3. Complete the KYC process again.\nNote: It may take 5-7 working days for the KYC to be confirmed.",
+          "date_basis": "snapshot",
+          "snapshot_id": "pd01-snapshot-e155fbf5e6657f43ca581bab",
+          "content_hash": "e155fbf5e6657f43ca581bab80dccfa119e71ef86929f31aa521c29e99878a4a",
+          "location": {
+            "format": "html",
+            "section": 1,
+            "anchor": null
+          },
+          "unit": null,
+          "conditions": null
+        },
+        "scheme_id": null,
+        "scheme_ids": [],
+        "field": null,
+        "value": null,
+        "unit": null,
+        "basis": null,
+        "conditions": null,
+        "topic_tags": [
+          "KYC"
+        ],
+        "text": "Reverification of KYC is needed to comply with SEBI rules. Your KYC must be confirmed by a central agency (KRA) to buy new funds. If not confirmed, your orders may be rejected. Common Reasons for Unconfirmed KYC:\n1. Incomplete Aadhaar verification\n2. Unverified contact details\n3. Changes in personal information (e.g., Name, Date of Birth, Address)\nTo resolve this:\n1. Go to the homepage on your Groww app.\n2. Click on 'Verify Now' in the message board.\n3. Complete the KYC process again.\nNote: It may take 5-7 working days for the KYC to be confirmed.",
+        "excerpt_id": null
+      }
+    ],
+    "traces": [
+      {
+        "tool": "get_approved_explainer",
+        "attempt_id": "29110229-cc32-480b-b709-778e30119b5b",
+        "filters": {
+          "canonical_key": "support:briefly summarize why i need to reverify my kyc",
+          "corpus_version": "corpus-24848ce2652183098aa2e616dd649b6eae766ce45f5050185fc092ab9576ea58",
+          "policy_version": "reply-gate-v2"
+        },
+        "evidence_ids": [],
+        "searched_source_ids": [],
+        "gaps": [
+          "no_approved_excerpt"
+        ],
+        "outcome": "miss",
+        "elapsed_ms": 1.4114590012468398
+      },
+      {
+        "tool": "search_official_passages",
+        "attempt_id": "f9b17efa-3b89-4d8f-81d5-15c750535d56",
+        "filters": {
+          "topic": "KYC",
+          "scheme_id": null,
+          "corpus_version": "corpus-24848ce2652183098aa2e616dd649b6eae766ce45f5050185fc092ab9576ea58",
+          "role": "support",
+          "limit": 2,
+          "query_hash": "2e2ab4964d5d468eaf45ff57782cc3d11cbe0a2c8354796e530bb2c23b098e37"
+        },
+        "evidence_ids": [
+          "pd01-0fea6643c629568a0139e5b6",
+          "pd01-03cf7c8030f3ac9260b3f0fb"
+        ],
+        "searched_source_ids": [
+          "pd01-snapshot-4f32e6957ce839d7a9d1298a",
+          "pd01-snapshot-b6eee09b67c3cf042a227f12",
+          "pd01-snapshot-e155fbf5e6657f43ca581bab"
+        ],
+        "gaps": [],
+        "outcome": "hit",
+        "elapsed_ms": 8.447625004919246
+      }
+    ],
+    "dependencies": [],
+    "candidate": {
+      "attempt_id": "fa4444db-e378-466d-8201-d12326ac4cca",
+      "claims": [
+        {
+          "id": "c1",
+          "text": "The 2026-12-21 snapshot says KYC reverification is needed to comply with SEBI rules: a central agency (KRA) must confirm your KYC before you can buy new funds, or your orders may be rejected.",
+          "evidence_ids": [
+            "pd01-0fea6643c629568a0139e5b6"
+          ]
+        },
+        {
+          "id": "c2",
+          "text": "Common reasons for unconfirmed KYC include incomplete Aadhaar verification, unverified contact details, and changes to personal information such as your name, date of birth, or address.",
+          "evidence_ids": [
+            "pd01-0fea6643c629568a0139e5b6"
+          ]
+        },
+        {
+          "id": "c3",
+          "text": "After reverification, KYC confirmation may take 5\u20137 working days.",
+          "evidence_ids": [
+            "pd01-0fea6643c629568a0139e5b6"
+          ]
+        }
+      ]
+    },
+    "family": "generated-v1",
+    "verifier": "ai_review",
+    "review": {
+      "attempt_id": "fa4444db-e378-466d-8201-d12326ac4cca",
+      "supported_claim_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "unsupported_claim_ids": [],
+      "issues": []
+    },
+    "unresolved_scopes": [],
+    "reason": "complete_applicable_passage"
+  },
+  "traces": [
+    {
+      "intent": "support",
+      "scheme_id": null,
+      "fields": [],
+      "topic": "KYC",
+      "procedure": "briefly summarize why i need to reverify my kyc",
+      "reason": "supported_topic_scope"
+    },
+    {
+      "evidence_ids": [
+        "pd01-0fea6643c629568a0139e5b6"
+      ],
+      "traces": [
+        {
+          "tool": "get_approved_explainer",
+          "attempt_id": "29110229-cc32-480b-b709-778e30119b5b",
+          "filters": {
+            "canonical_key": "support:briefly summarize why i need to reverify my kyc",
+            "corpus_version": "corpus-24848ce2652183098aa2e616dd649b6eae766ce45f5050185fc092ab9576ea58",
+            "policy_version": "reply-gate-v2"
+          },
+          "evidence_ids": [],
+          "searched_source_ids": [],
+          "gaps": [
+            "no_approved_excerpt"
+          ],
+          "outcome": "miss",
+          "elapsed_ms": 1.4114590012468398
+        },
+        {
+          "tool": "search_official_passages",
+          "attempt_id": "f9b17efa-3b89-4d8f-81d5-15c750535d56",
+          "filters": {
+            "topic": "KYC",
+            "scheme_id": null,
+            "corpus_version": "corpus-24848ce2652183098aa2e616dd649b6eae766ce45f5050185fc092ab9576ea58",
+            "role": "support",
+            "limit": 2,
+            "query_hash": "2e2ab4964d5d468eaf45ff57782cc3d11cbe0a2c8354796e530bb2c23b098e37"
+          },
+          "evidence_ids": [
+            "pd01-0fea6643c629568a0139e5b6",
+            "pd01-03cf7c8030f3ac9260b3f0fb"
+          ],
+          "searched_source_ids": [
+            "pd01-snapshot-4f32e6957ce839d7a9d1298a",
+            "pd01-snapshot-b6eee09b67c3cf042a227f12",
+            "pd01-snapshot-e155fbf5e6657f43ca581bab"
+          ],
+          "gaps": [],
+          "outcome": "hit",
+          "elapsed_ms": 8.447625004919246
+        }
+      ],
+      "outcome": "supported",
+      "family": "generated-v1",
+      "unresolved_scopes": [],
+      "reason": "complete_applicable_passage"
+    }
+  ],
+  "usage": {
+    "calls": 4,
+    "tools": 2,
+    "context": 935,
+    "repairs": 0,
+    "steps": 4,
+    "passages": 2,
+    "active_seconds": 11.07612532901112
+  },
+  "stopped": [],
+  "provider_attempts": [
+    {
+      "stage": "azure_openai:gpt-6.2-sol:plan",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 294
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:generate",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 732
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:review",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 727
+    },
+    {
+      "stage": "azure_openai:gpt-6.2-sol:audit",
+      "provider": "azure_openai:8900e0786de7cc4b",
+      "state": "confirmed",
+      "actual": 771
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "claims": 3,
+    "seeded_negative_caught": true,
+    "findings": {
+      "attempt_id": "fa4444db-e378-466d-8201-d12326ac4cca",
+      "supported_claim_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "unsupported_claim_ids": [
+        "seeded_negative"
+      ],
+      "issues": [
+        "unsupported_claim"
+      ]
+    }
+  }
+}

@@ -187,3 +187,7 @@ This command performs exact-content implementation review and local activation, 
 - Trading-balance instant withdrawal, trading deposits and stocks/F&O P&L are not promoted into MF answers. Unspecified instant withdrawal requires product clarification. CAS guidance is separate from the still-unverified MF tax-report download location.
 
 Replay local admission with a new output name: `backend/.venv/bin/python scripts/admit_pd01.py --output-name pd01-next`. [Evaluation](evaluation.md#pd01-source-coverage-and-broader-answer-validation) owns actual scores and remaining gaps; [the used-source manifest](source-manifest/README.md#pd01-verified-local-used-sources) owns qualified URL use.
+
+## User-scoped primary evidence review
+
+On 21 December the user excluded HDFC primary acquisition because AI crawler access is blocked. This does not remove dated AMFI HDFC facts. Exact structurally reviewed Groww KIM/SID minima, SIP matrices and two exit-load projections are admitted with document dates and conditions. Same-document Multicap conflicts and missing availability/other lock-in/MF tax-report/Liquid Day 7+ evidence remain explicit. Fresh catalogs returned HTTP 403, so saved dated evidence is not a current-availability promise. [Field dispositions](../data/evals/pd02-20261221-source-dispositions/README.md) retain exact provenance; [Evaluation](evaluation.md#submitted-evals-report) owns results.

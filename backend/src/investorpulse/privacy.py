@@ -90,7 +90,10 @@ def validate_reply(text: str, source: Source) -> str:
     for pattern in (r"(\d+(?:\.\d+)?)\s*(?:%|percent\b)",
                     r"(\d+)\s*(?:st|nd|rd|th)?\s*(days?|months?|years?)\b",
                     r"(?:\bINR\s*|\b(?:Rs|Re)\.?\s*|₹\s*)(\d+(?:\.\d+)?)"):
-        if set(re.findall(pattern, value, re.I)) - set(re.findall(pattern, source.text, re.I)):
+        def units(text):
+            return {tuple([match[0], match[1].lower().rstrip('s')]) if isinstance(match, tuple) else match
+                    for match in re.findall(pattern, text, re.I)}
+        if units(value) - units(source.text):
             raise DomainError("GROUNDING_BLOCKED", "Numeric units and conditions must match the selected source text.")
     return value
 

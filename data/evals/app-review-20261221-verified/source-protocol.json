@@ -1,0 +1,10 @@
+{
+  "source_url": "https://portal.amfiindia.com/spages/NAVAll.txt",
+  "resolved_url": "https://portal.amfiindia.com/spages/NAVAll.txt",
+  "sha256": "fa654905876d74fcf431f59d3696f9f46d846eb1fb0792f4af151811a193a975",
+  "bytes": 1540425,
+  "actual_header": "Scheme Code;ISIN Div Payout/ ISIN Growth;ISIN Div Reinvestment;Scheme Name;Plan;Option;Net Asset Value;Date",
+  "expected_header": "Scheme Code;ISIN Div Payout/ ISIN Growth;ISIN Div Reinvestment;Scheme Name;Plan;Option;Net Asset Value;Date",
+  "parser_status": "passed",
+  "scheme_codes": 14540
+}

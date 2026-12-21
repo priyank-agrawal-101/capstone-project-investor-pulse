@@ -1,0 +1,13 @@
+{
+  "local_document_links_checked": 353,
+  "missing_local_links": 0,
+  "git_diff_check": "passed",
+  "backend_dependency_check": "passed",
+  "research_dependency_check": "passed",
+  "executed_scheduler_probe_hash": "verified",
+  "fifteen_claim_count": 15,
+  "application_code_changed_by_review": false,
+  "deployment_performed": false,
+  "new_review_committed_or_pushed": false,
+  "manifest_sha256": "e83024143c425baf135864933eac38e5582237e2260b6a2819d4f5b37a9e5eae"
+}

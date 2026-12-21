@@ -1,0 +1,494 @@
+{
+  "status": "partial",
+  "results": [
+    {
+      "id": "PL12",
+      "question_id": "9124ecbf-a393-46f2-a342-a36dcb52faef",
+      "question": "Briefly summarize the minimum application amount for Groww Nifty 50 Index Fund Direct Growth.",
+      "family": null,
+      "passed": null,
+      "evidence_match": null,
+      "status": "needs_review",
+      "outcome": "evidence_gap",
+      "elapsed_ms": 41.42829097690992,
+      "reply": null,
+      "artifact": {
+        "outcome": "evidence_gap",
+        "evidence": [],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "90ebdf16-6043-42cc-9baa-5e94501218a0",
+            "filters": {
+              "canonical_key": "groww-nifty-50-index-fund-direct-growth:minimum_application",
+              "corpus_version": "corpus-a951442491a947839b4cfad01939cd0df19f8b4e5dd72bc30eeb022ae1987f16",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.477540994528681
+          },
+          {
+            "tool": "lookup_fund_facts",
+            "attempt_id": "73f701dc-24c2-482f-b420-9bfbacf5a763",
+            "filters": {
+              "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+              "fields": [
+                "minimum_application"
+              ],
+              "corpus_version": "corpus-a951442491a947839b4cfad01939cd0df19f8b4e5dd72bc30eeb022ae1987f16",
+              "plan": "Direct",
+              "option": "Growth",
+              "effective_date": null
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [
+              "snapshot_3234594093ef7c9f0f6bf6cb",
+              "snapshot_8e5bb196f4f1a3afa3b84547"
+            ],
+            "gaps": [
+              "minimum_application"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 5.2874169778078794
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "7833cb43-9a2f-4836-8dd6-54db5e4826c4",
+            "filters": {
+              "topic": "minimum_application",
+              "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+              "corpus_version": "corpus-a951442491a947839b4cfad01939cd0df19f8b4e5dd72bc30eeb022ae1987f16",
+              "role": "scheme_terms",
+              "limit": 5,
+              "query_hash": "f7372f1f944cf984a430a51e4d6691ab4e5ae1dbb3a87b1aa9b6257cef17a2ec"
+            },
+            "evidence_ids": [
+              "pd02-a51ed2076506ebf6949f2938"
+            ],
+            "searched_source_ids": [
+              "snapshot_495be186096e549a3353712a"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 7.014999981038272
+          }
+        ],
+        "dependencies": [],
+        "candidate": null,
+        "family": null,
+        "verifier": null,
+        "review": null,
+        "unresolved_scopes": [
+          "minimum_application"
+        ],
+        "reason": "requested_condition_not_admitted"
+      },
+      "traces": [
+        {
+          "intent": "fund_facts",
+          "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+          "fields": [
+            "minimum_application"
+          ],
+          "topic": null,
+          "procedure": null,
+          "reason": "verified_exact_fields"
+        },
+        {
+          "evidence_ids": [],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "90ebdf16-6043-42cc-9baa-5e94501218a0",
+              "filters": {
+                "canonical_key": "groww-nifty-50-index-fund-direct-growth:minimum_application",
+                "corpus_version": "corpus-a951442491a947839b4cfad01939cd0df19f8b4e5dd72bc30eeb022ae1987f16",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.477540994528681
+            },
+            {
+              "tool": "lookup_fund_facts",
+              "attempt_id": "73f701dc-24c2-482f-b420-9bfbacf5a763",
+              "filters": {
+                "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+                "fields": [
+                  "minimum_application"
+                ],
+                "corpus_version": "corpus-a951442491a947839b4cfad01939cd0df19f8b4e5dd72bc30eeb022ae1987f16",
+                "plan": "Direct",
+                "option": "Growth",
+                "effective_date": null
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [
+                "snapshot_3234594093ef7c9f0f6bf6cb",
+                "snapshot_8e5bb196f4f1a3afa3b84547"
+              ],
+              "gaps": [
+                "minimum_application"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 5.2874169778078794
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "7833cb43-9a2f-4836-8dd6-54db5e4826c4",
+              "filters": {
+                "topic": "minimum_application",
+                "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+                "corpus_version": "corpus-a951442491a947839b4cfad01939cd0df19f8b4e5dd72bc30eeb022ae1987f16",
+                "role": "scheme_terms",
+                "limit": 5,
+                "query_hash": "f7372f1f944cf984a430a51e4d6691ab4e5ae1dbb3a87b1aa9b6257cef17a2ec"
+              },
+              "evidence_ids": [
+                "pd02-a51ed2076506ebf6949f2938"
+              ],
+              "searched_source_ids": [
+                "snapshot_495be186096e549a3353712a"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 7.014999981038272
+            }
+          ],
+          "outcome": "evidence_gap",
+          "family": null,
+          "unresolved_scopes": [
+            "minimum_application"
+          ],
+          "reason": "requested_condition_not_admitted"
+        }
+      ],
+      "usage": {
+        "calls": 0,
+        "tools": 3,
+        "context": 53,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 1,
+        "active_seconds": 0.035217460012063384
+      },
+      "stopped": [],
+      "provider_attempts": [],
+      "audit": {
+        "status": "not_executed"
+      }
+    },
+    {
+      "id": "PL15",
+      "question_id": "6442159e-3f3a-4ca1-95ab-e9346e210f81",
+      "question": "Briefly summarize the exit load for Groww Large Cap Direct Growth.",
+      "family": null,
+      "passed": null,
+      "evidence_match": null,
+      "status": "needs_review",
+      "outcome": "supported",
+      "elapsed_ms": 4855.658249987755,
+      "reply": null,
+      "artifact": {
+        "outcome": "supported",
+        "evidence": [
+          {
+            "id": "pd02-0c86b49f0255ae195489e0a4",
+            "role": "scheme_terms",
+            "source": {
+              "id": "pd02-0c86b49f0255ae195489e0a4",
+              "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/KIM/Equity%20Funds/KIM_Groww%20Largecap%20Fund.pdf",
+              "date": "2026-10-30",
+              "checked_at": "2026-12-20T16:01:16.748145+00:00",
+              "text": "Exit: 1% if redeemed/switched out within 7 Days from the date of allotment. Nil if redeemed/switched out after 7 Days from the date of allotment.",
+              "date_basis": "document",
+              "snapshot_id": "snapshot_4af1f7bbfaccc25f650d4d19",
+              "content_hash": "12dc42b0380c19ffb84558bf3b3976e1ed4b3198276820acb435ad8803432ca7",
+              "location": {
+                "format": "pdf",
+                "pdf_pages": [
+                  12
+                ],
+                "section": "Load Structure",
+                "corroborating_sid": "snapshot_58b8699855934ec0f1261324, page 6"
+              },
+              "unit": null,
+              "conditions": {
+                "complete_excerpt": true,
+                "corroboration": "Dated KIM and SID agree; no numeric fee calculation"
+              }
+            },
+            "scheme_id": "groww-large-cap-fund-direct-growth",
+            "scheme_ids": [
+              "groww-large-cap-fund-direct-growth"
+            ],
+            "field": null,
+            "value": null,
+            "unit": null,
+            "basis": null,
+            "conditions": {
+              "complete_excerpt": true,
+              "corroboration": "Dated KIM and SID agree; no numeric fee calculation"
+            },
+            "topic_tags": [
+              "exit_load"
+            ],
+            "text": "Exit: 1% if redeemed/switched out within 7 Days from the date of allotment. Nil if redeemed/switched out after 7 Days from the date of allotment.",
+            "excerpt_id": null
+          }
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "c4750eb1-75e7-4ff6-a339-e6e1468cc6cf",
+            "filters": {
+              "canonical_key": "groww-large-cap-fund-direct-growth:exit_load",
+              "corpus_version": "corpus-a951442491a947839b4cfad01939cd0df19f8b4e5dd72bc30eeb022ae1987f16",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.446791982743889
+          },
+          {
+            "tool": "lookup_fund_facts",
+            "attempt_id": "2b3a89fa-d2cf-4b92-9144-26345fb0c9a4",
+            "filters": {
+              "scheme_id": "groww-large-cap-fund-direct-growth",
+              "fields": [
+                "exit_load"
+              ],
+              "corpus_version": "corpus-a951442491a947839b4cfad01939cd0df19f8b4e5dd72bc30eeb022ae1987f16",
+              "plan": "Direct",
+              "option": "Growth",
+              "effective_date": null
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [
+              "snapshot_3234594093ef7c9f0f6bf6cb",
+              "snapshot_8e5bb196f4f1a3afa3b84547"
+            ],
+            "gaps": [
+              "exit_load"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 5.264542007353157
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "f0700904-8819-494d-a8d7-86651dd6d7b1",
+            "filters": {
+              "topic": "exit_load",
+              "scheme_id": "groww-large-cap-fund-direct-growth",
+              "corpus_version": "corpus-a951442491a947839b4cfad01939cd0df19f8b4e5dd72bc30eeb022ae1987f16",
+              "role": "scheme_terms",
+              "limit": 5,
+              "query_hash": "fa60fe93e0c018fa059400e88d18dc13622d9a6cf5a2e242353df35e68f8d378"
+            },
+            "evidence_ids": [
+              "pd02-0c86b49f0255ae195489e0a4"
+            ],
+            "searched_source_ids": [
+              "snapshot_4af1f7bbfaccc25f650d4d19"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 7.3144169873557985
+          }
+        ],
+        "dependencies": [],
+        "candidate": {
+          "attempt_id": "3d797794-b789-4e17-8dcf-abd19e689ee7",
+          "claims": [
+            {
+              "id": "1",
+              "text": "The 2026-10-30 document states that Groww Large Cap Fund Direct Growth has a 1% exit load if units are redeemed or switched out within 7 days from the date of allotment, and no exit load if units are redeemed or switched out after 7 days from the date of allotment.",
+              "evidence_ids": [
+                "pd02-0c86b49f0255ae195489e0a4"
+              ]
+            }
+          ]
+        },
+        "family": "generated-v1",
+        "verifier": "ai_review",
+        "review": {
+          "attempt_id": "3d797794-b789-4e17-8dcf-abd19e689ee7",
+          "supported_claim_ids": [
+            "1"
+          ],
+          "unsupported_claim_ids": [],
+          "issues": []
+        },
+        "unresolved_scopes": [],
+        "reason": "complete_reviewed_scheme_terms"
+      },
+      "traces": [
+        {
+          "intent": "fund_facts",
+          "scheme_id": "groww-large-cap-fund-direct-growth",
+          "fields": [
+            "exit_load"
+          ],
+          "topic": null,
+          "procedure": null,
+          "reason": "verified_exact_fields"
+        },
+        {
+          "evidence_ids": [
+            "pd02-0c86b49f0255ae195489e0a4"
+          ],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "c4750eb1-75e7-4ff6-a339-e6e1468cc6cf",
+              "filters": {
+                "canonical_key": "groww-large-cap-fund-direct-growth:exit_load",
+                "corpus_version": "corpus-a951442491a947839b4cfad01939cd0df19f8b4e5dd72bc30eeb022ae1987f16",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.446791982743889
+            },
+            {
+              "tool": "lookup_fund_facts",
+              "attempt_id": "2b3a89fa-d2cf-4b92-9144-26345fb0c9a4",
+              "filters": {
+                "scheme_id": "groww-large-cap-fund-direct-growth",
+                "fields": [
+                  "exit_load"
+                ],
+                "corpus_version": "corpus-a951442491a947839b4cfad01939cd0df19f8b4e5dd72bc30eeb022ae1987f16",
+                "plan": "Direct",
+                "option": "Growth",
+                "effective_date": null
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [
+                "snapshot_3234594093ef7c9f0f6bf6cb",
+                "snapshot_8e5bb196f4f1a3afa3b84547"
+              ],
+              "gaps": [
+                "exit_load"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 5.264542007353157
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "f0700904-8819-494d-a8d7-86651dd6d7b1",
+              "filters": {
+                "topic": "exit_load",
+                "scheme_id": "groww-large-cap-fund-direct-growth",
+                "corpus_version": "corpus-a951442491a947839b4cfad01939cd0df19f8b4e5dd72bc30eeb022ae1987f16",
+                "role": "scheme_terms",
+                "limit": 5,
+                "query_hash": "fa60fe93e0c018fa059400e88d18dc13622d9a6cf5a2e242353df35e68f8d378"
+              },
+              "evidence_ids": [
+                "pd02-0c86b49f0255ae195489e0a4"
+              ],
+              "searched_source_ids": [
+                "snapshot_4af1f7bbfaccc25f650d4d19"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 7.3144169873557985
+            }
+          ],
+          "outcome": "supported",
+          "family": "generated-v1",
+          "unresolved_scopes": [],
+          "reason": "complete_reviewed_scheme_terms"
+        }
+      ],
+      "usage": {
+        "calls": 3,
+        "tools": 3,
+        "context": 145,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 1,
+        "active_seconds": 6.711659207037883
+      },
+      "stopped": [],
+      "provider_attempts": [
+        {
+          "stage": "azure_openai:gpt-6.2-sol:generate",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 521
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:review",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 518
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:audit",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "state": "confirmed",
+          "actual": 587
+        }
+      ],
+      "audit": {
+        "passed": true,
+        "claims": 1,
+        "seeded_negative_caught": true,
+        "findings": {
+          "attempt_id": "3d797794-b789-4e17-8dcf-abd19e689ee7",
+          "supported_claim_ids": [
+            "1"
+          ],
+          "unsupported_claim_ids": [
+            "seeded_negative"
+          ],
+          "issues": [
+            "unsupported_claim"
+          ]
+        }
+      }
+    }
+  ],
+  "audited_claims": 1,
+  "failed_claims": 1,
+  "qualification": null,
+  "automatic_releases": [],
+  "source_withdrawal_withheld": null,
+  "selected_cases": [
+    "PL12",
+    "PL15"
+  ],
+  "family_claim_gate": false,
+  "model_calls": 3,
+  "known_tokens": 1626,
+  "unknown_usage_attempts": 0,
+  "model": {
+    "provider": "azure_openai",
+    "model": "gpt-6.2-sol",
+    "endpoint": "https://mayank-home-resource.cognitiveservices.azure.com/openai/v1/",
+    "deployment": "gpt-6.2-sol",
+    "model_name": "",
+    "api_mode": "v1",
+    "api_version": "2024-10-21"
+  },
+  "scope": "Separate actual generation/reviewer/audit checks; seeded negatives; no broad or independent human qualification. Qualification, when requested, binds exact code/profile/source hashes only."
+}

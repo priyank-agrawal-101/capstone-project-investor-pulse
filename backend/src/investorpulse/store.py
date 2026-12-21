@@ -37,6 +37,7 @@ class Store:
                 CREATE INDEX IF NOT EXISTS question_owner ON questions(owner,created_at);
                 CREATE INDEX IF NOT EXISTS review_date ON reviews(date);
                 CREATE TABLE IF NOT EXISTS source_snapshots(id TEXT PRIMARY KEY, hash TEXT NOT NULL, data TEXT NOT NULL);
+                CREATE TABLE IF NOT EXISTS staged_import_coverage(id TEXT PRIMARY KEY, data TEXT NOT NULL);
                 CREATE TABLE IF NOT EXISTS corpus_candidates(id TEXT PRIMARY KEY, hash TEXT NOT NULL, data TEXT NOT NULL,
                   decision TEXT NOT NULL DEFAULT 'pending', review TEXT);
                 CREATE TABLE IF NOT EXISTS corpus_builds(id TEXT PRIMARY KEY, hash TEXT NOT NULL, data TEXT NOT NULL);
@@ -64,6 +65,13 @@ class Store:
                 CREATE TABLE IF NOT EXISTS weekly_schedule(id INTEGER PRIMARY KEY CHECK(id=1), data TEXT NOT NULL);
                 CREATE TABLE IF NOT EXISTS weekly_due(week TEXT PRIMARY KEY, run_id TEXT NOT NULL);
                 CREATE TABLE IF NOT EXISTS explainer_candidates(id TEXT PRIMARY KEY, data TEXT NOT NULL);
+                CREATE TABLE IF NOT EXISTS scheduled_jobs(kind TEXT NOT NULL, due_key TEXT NOT NULL, state TEXT NOT NULL,
+                  attempts INTEGER NOT NULL DEFAULT 0, next_attempt REAL NOT NULL DEFAULT 0, lease_until REAL NOT NULL DEFAULT 0,
+                  result TEXT, last_error TEXT, updated_at TEXT NOT NULL, PRIMARY KEY(kind,due_key));
+                CREATE TABLE IF NOT EXISTS scheduler_settings(kind TEXT PRIMARY KEY, enabled INTEGER NOT NULL);
+                CREATE TABLE IF NOT EXISTS staged_imports(id TEXT PRIMARY KEY, week TEXT, source_ref TEXT NOT NULL, sha256 TEXT NOT NULL,
+                  row_count INTEGER NOT NULL, excluded INTEGER NOT NULL, csv TEXT NOT NULL, state TEXT NOT NULL, import_id TEXT,
+                  created_at TEXT NOT NULL, UNIQUE(week,sha256));
                 PRAGMA user_version=5;
             """)
             if db.execute("PRAGMA foreign_key_list(workflow_runs)").fetchall():

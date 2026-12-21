@@ -1,0 +1,20 @@
+{
+  "user_exact_file_approval": "Internal AI analysis and quote reuse, 21 December 2026",
+  "staged_id": "840679ac-e8e9-4906-b9ce-7e5f22e2217b",
+  "sha256": "571ae5c1f17df846e3c3e932c606d67f13b2076e5311ab748c403c54f95a7ffb",
+  "rows": 729,
+  "receipt": {
+    "id": "a99fb5df-17a9-451d-928d-11409f271e6f",
+    "accepted": 729,
+    "excluded": 0,
+    "sha256": "5f51b164fe0c65b57d8ef8e70d94a7f0293cece6492dc7156fa6c980a1c5a489",
+    "source_ref": "google-play:com.nextbillion.groww",
+    "source_sha256": "571ae5c1f17df846e3c3e932c606d67f13b2076e5311ab748c403c54f95a7ffb",
+    "source_count": 729,
+    "week": "2026-12-14",
+    "rows": 729,
+    "source_complete": true
+  },
+  "published": false,
+  "external_effects": 0
+}

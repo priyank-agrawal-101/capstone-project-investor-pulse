@@ -13,7 +13,7 @@ from .rag_models import (Candidate, Claim, EvidencePlan, ExplainerRequest, FactR
 from .store import digest
 
 POLICY='reply-gate-v2'
-PROMPT='evidence-roles-v3'
+PROMPT='evidence-roles-v4-scoped-date-basis'
 
 from .support_scopes import support_scope
 from .retrieval_terms import search_tokens
@@ -42,8 +42,9 @@ class Orchestrator:
         evidence,identities,_,titles=self.tools.view(version)
         fields=[]
         patterns={'nav':r'\b(nav|net asset value)\b','ber':r'\b(ber|base expense)\b','ter':r'\b(ter|total expense)\b',
-                  'exit_load':r'\bexit load\b','lock_in':r'\block in\b','minimum_sip':r'\bminimum (?:monthly )?sip\b|\b(?:smallest|minimum).*\bsip (?:amount|investment)\b',
+                  'exit_load':r'\bexit load\b','lock_in':r'\block in\b','minimum_sip':r'\bminimum (?:(?:daily|weekly|monthly|quarterly) )?sip\b|\b(?:smallest|minimum).*\bsip (?:amount|investment)\b',
                   'minimum_lumpsum':r'\bminimum (?:lump sum|lumpsum|one time)|\bsmallest lump sum',
+                  'minimum_application':r'\bminimum (?:initial )?application(?: amount)?\b',
                   'sip_allowed':r'(?:is|are) sips? (?:allowed|available)|\bsip availability\b','lumpsum_allowed':r'(?:is|are) lump ?sum (?:allowed|available)|\blump sum availability\b'}
         for field,pattern in patterns.items():
             if re.search(pattern,query):fields.append(field)
@@ -104,6 +105,9 @@ class RagService:
         if re.search(r'\bwhen\b',query) and not re.search(r'due date|\d+.*(?:days?|minutes?|hours?)',body):return False
         if normal(title)==query:return True
         question_words=set(search_tokens(query));body_words=set(search_tokens(body))
+        if evidence.role == 'scheme_terms':
+            if re.search(r'\bswitch(?:es|ed|ing)?\b',query) and not re.search(r'\bswitch(?:es|ed|ing)?\b',body):return False
+            if 'additional' in question_words and 'additional' not in body_words:return False
         for action in ('fee','cancel','change','maintenance','reverify','thumb','logout','upi','penalty'):
             if action in question_words and action not in body_words:return False
         procedure='cancel' in question_words or bool(re.search(r'\bhow (?:can i |do i |to )?(?:set up|setup|create|start)\b',query))
@@ -143,14 +147,14 @@ class RagService:
             missing=[field for field in route.fields if field not in {e.field for e in result.evidence}]
             if missing:
                 items,*_=self.tools.view(request.corpus_version)
-                _,_,_,titles=self.tools.view(request.corpus_version)
+                _,identities,_,titles=self.tools.view(request.corpus_version)
                 for field in missing:
                     if not any(e.role=='scheme_terms' and route.scheme_id in e.scheme_ids and field in e.topic_tags for e in items):continue
                     terms=self.tools.search_official_passages(PassageRequest(topic=field,query=request.text,
                         scheme_id=route.scheme_id,corpus_version=request.corpus_version,role='scheme_terms'))
                     traces.append(terms.trace)
                     complete=[e for e in terms.evidence if isinstance(e.conditions,dict) and e.conditions.get('complete_excerpt')
-                              and self.sufficient(request.text,e,titles.get(e.id,''))]
+                              and self.sufficient(request.text,e,titles.get(e.id,'')+' '+identities[route.scheme_id]['name']+' '+field.replace('_',' ')+(' amount' if field.startswith('minimum_') else ''))]
                     if complete:
                         unresolved=[f for f in route.fields if f not in complete[0].topic_tags]
                         family='generated-v1' if generated or len(procedure_excerpt(complete[0].text))>700 else 'excerpt-v2'
@@ -287,8 +291,9 @@ class RagService:
                     dependencies=[Source.model_validate(s) for s in json.loads(row['data'])['sources']]
             return RagResult(**common,evidence=evidence,dependencies=dependencies,candidate=candidate,verifier='approved_excerpt' if selection.family=='approved-reuse-v1' else 'complete_excerpt')
         if not self.gateway.enabled:return RagResult(outcome='service_failure',evidence=evidence,traces=selection.traces,family=selection.family,reason='provider_disabled')
-        payload={'question':request.text,'evidence':[{'id':e.id,'text':e.text,'date':e.source.date,'scope':e.scheme_id} for e in evidence],
-                 'instruction':'Return at most three claims, each one plain-text sentence; the entire reply must be at most three sentences and 700 characters. Preserve every applicable condition, numeric unit and source scope; use the supplied source date rather than claiming current freshness. Do not give calculation instructions; describe any sourced holding-day basis without an imperative.'}
+        payload={'question':request.text,'evidence':[{'id':e.id,'text':e.text,'date':e.source.date,'date_basis':e.source.date_basis,
+                 'scope':request.route.scheme_id if request.route.scheme_id in e.scheme_ids else e.scheme_id} for e in evidence],
+                 'instruction':'Return at most three claims, each one plain-text sentence; the entire reply must be at most three sentences and 700 characters. Preserve every applicable condition, numeric unit and source scope; keep numeric tokens and decimal precision exactly as printed. Do not restate scheme names in claims; the saved question provides the verified scheme context. Use the supplied source date rather than claiming current freshness. Do not give calculation instructions; describe any sourced holding-day basis without an imperative.'}
         seen=set();candidate=None;review=None
         for attempt in range(2):
             if self.budget.used()['calls']+2>self.budget.limits.model_calls:raise DomainError('BUDGET_EXHAUSTED','Generation must preserve allowance for independent review.')
@@ -297,7 +302,16 @@ class RagService:
             if candidate.attempt_id!=payload['attempt_id']:raise DomainError('REVIEW_MISMATCH','The candidate did not match this generation attempt.')
             fingerprint=digest([c.model_dump() for c in candidate.claims])
             if fingerprint in seen:raise DomainError('REPEATED_CANDIDATE','The repair repeated an unchanged candidate.')
-            seen.add(fingerprint);self.validate_candidate(candidate,evidence)
+            seen.add(fingerprint)
+            try:
+                self.validate_candidate(candidate,evidence)
+            except DomainError as error:
+                if attempt == 0 and error.code in {'GROUNDING_BLOCKED','SHAPE_BLOCKED'}:
+                    self.budget.repair()
+                    payload['issues']=['Use only exact supplied evidence IDs, numbers, units and conditions. Omit scheme names and internal IDs. At most three plain sentences.']
+                    # Invalid candidate text must not enter prompts, logs or checkpoints.
+                    continue
+                raise
             review=self.gateway.structured('review',{'question':request.text,'candidate':candidate.model_dump(),'evidence':payload['evidence'],'instruction':'Copy candidate.attempt_id exactly. Assess every supplied claim ID once; preserve each exact ID in the supported or unsupported list. Check all claims and omitted conditions against the supplied evidence only.'},ReviewFindings,self.budget)
             claim_ids={c.id for c in candidate.claims}
             if review.attempt_id!=candidate.attempt_id or set(review.supported_claim_ids)|set(review.unsupported_claim_ids)!=claim_ids or set(review.supported_claim_ids)&set(review.unsupported_claim_ids):

@@ -1,0 +1,58 @@
+{
+  "id": "PL12",
+  "question_id": "55da7ffd-1565-41e5-b0cb-efce646abedc",
+  "question": "Briefly summarize the minimum initial application amount for Groww Nifty 50 Direct Growth.",
+  "family": null,
+  "passed": null,
+  "evidence_match": null,
+  "status": "clarification_required",
+  "outcome": "clarification",
+  "elapsed_ms": 35.20683399983682,
+  "reply": null,
+  "artifact": {
+    "outcome": "clarification",
+    "evidence": [],
+    "traces": [],
+    "dependencies": [],
+    "candidate": null,
+    "family": null,
+    "verifier": null,
+    "review": null,
+    "unresolved_scopes": [],
+    "reason": "scheme_required"
+  },
+  "traces": [
+    {
+      "intent": "clarification",
+      "scheme_id": null,
+      "fields": [
+        "minimum_application"
+      ],
+      "topic": null,
+      "procedure": null,
+      "reason": "scheme_required"
+    },
+    {
+      "evidence_ids": [],
+      "traces": [],
+      "outcome": "clarification",
+      "family": null,
+      "unresolved_scopes": [],
+      "reason": "scheme_required"
+    }
+  ],
+  "usage": {
+    "calls": 0,
+    "tools": 0,
+    "context": 0,
+    "repairs": 0,
+    "steps": 4,
+    "passages": 0,
+    "active_seconds": 0.024595833994681016
+  },
+  "stopped": [],
+  "provider_attempts": [],
+  "audit": {
+    "status": "not_executed"
+  }
+}

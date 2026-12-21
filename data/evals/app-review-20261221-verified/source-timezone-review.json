@@ -1,0 +1,7 @@
+{
+  "scope": "Labelled naive UTC timestamp matching scraper datetime.fromtimestamp on a UTC host",
+  "expected_review_count": 1,
+  "actual_review_count": 0,
+  "contract_met": false,
+  "impact": "UTC 6 December 20:00 is IST 7 December 01:30; replacing its timezone misclassifies the completed week"
+}

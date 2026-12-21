@@ -462,3 +462,26 @@ def test_weekly_review_diagnostics_store_codes_and_links_without_model_prose(sys
     assert len(diagnostics)==2 and all(d['issues']==['other_review_issue'] for d in diagnostics)
     assert all(d['linked_reviews'] and 'candidate_hash' in d for d in diagnostics)
     assert TEXT not in json.dumps(diagnostics) and 'unsupported' not in json.dumps(diagnostics)
+
+
+def test_navigation_return_reaches_independent_evidence_review(system):
+    app,*_=system
+    imported(app, 'The chart closes when users return to the app after minimizing it and the app needs clearer recovery.', 'navigation-fixture')
+    class Navigation(WeeklyTransport):
+        def structured(self, stage, payload, schema, max_tokens, *, timeout=20):
+            value, usage = super().structured(stage,payload,schema,max_tokens,timeout=timeout)
+            if stage == 'weekly_classify':
+                for item in value['assignments']: item['theme'] = 'App experience'
+            if stage == 'weekly_synthesize':
+                value['actions'][0]['text'] = 'Inspect reported chart closure when users return to the app after minimizing it.'
+            return value, usage
+    transport=Navigation();model_workflow(app,transport);result=run(app,'model')
+    assert result.pulse_id and not result.pulse_findings and 'weekly_review' in transport.calls
+
+
+@pytest.mark.parametrize('text', ['Inspect investment returns to the app.', 'Inspect profits when users return to the app.',
+                                'Inspect NAV when users return to the app.', 'Inspect guaranteed returns when users return to the app.',
+                                'Inspect a 10% return when users reopen the app.'])
+def test_navigation_context_does_not_admit_financial_claims(text):
+    from investorpulse.weekly_workflow import financial_action
+    assert financial_action(text)

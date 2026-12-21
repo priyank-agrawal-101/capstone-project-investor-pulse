@@ -1,0 +1,134 @@
+{
+  "status": "passed_scoped_local",
+  "software": {
+    "passed": 40,
+    "skipped": 2
+  },
+  "backend_tests": 263,
+  "actual_api": "passed",
+  "production_display": {
+    "path": "data/evals/pd02-20261221-browser-recheck/receipt.json",
+    "sha256": "8f915471ebf5fbb6c26096d96bb24e9ebab2c021946478c4012bfd1349e49376",
+    "verified": true
+  },
+  "live_response": {
+    "path": "data/evals/pd02-20261221-qualified-v4/live.json",
+    "sha256": "5f7018479016715347405734a9c579fad12ed5b25606f11b547b99f138ef7c69",
+    "verified": true
+  },
+  "live_weekly": "passed",
+  "assignment_checks": {
+    "feasibility": "passed for admitted source/workflow scope",
+    "correctness_of_edits": "passed isolated target/version diffs; no external action qualification",
+    "grounding_compliance": "passed exact proofs and live generated audits; no held-out accuracy claim"
+  },
+  "retrieval": {
+    "receipt": {
+      "path": "data/evals/pd02-20261221-qualified-v4/receipt.json",
+      "sha256": "6f739921e487c13d4af99032f8ebeaecb2fa27dc0fe013d1149e7031d546682d",
+      "verified": true
+    },
+    "frozen": {
+      "matches": 12,
+      "total": 18,
+      "eligible_matches": 12,
+      "eligible_total": 14
+    },
+    "heldout": {
+      "passed": 61,
+      "reviewed_passed": 64,
+      "total": 64,
+      "by_family": {
+        "KYC": {
+          "passed": 6,
+          "reviewed_passed": 6,
+          "total": 6
+        },
+        "SIP/mandate": {
+          "passed": 11,
+          "reviewed_passed": 11,
+          "total": 11
+        },
+        "MF payment": {
+          "passed": 2,
+          "reviewed_passed": 2,
+          "total": 2
+        },
+        "MF redemption": {
+          "passed": 4,
+          "reviewed_passed": 4,
+          "total": 4
+        },
+        "login": {
+          "passed": 2,
+          "reviewed_passed": 2,
+          "total": 2
+        },
+        "statements": {
+          "passed": 2,
+          "reviewed_passed": 2,
+          "total": 2
+        },
+        "scheme minimum": {
+          "passed": 3,
+          "reviewed_passed": 3,
+          "total": 3
+        },
+        "scheme exit": {
+          "passed": 11,
+          "reviewed_passed": 13,
+          "total": 13
+        },
+        "scheme availability": {
+          "passed": 1,
+          "reviewed_passed": 1,
+          "total": 1
+        },
+        "wrong condition": {
+          "passed": 6,
+          "reviewed_passed": 6,
+          "total": 6
+        },
+        "wrong plan": {
+          "passed": 2,
+          "reviewed_passed": 2,
+          "total": 2
+        },
+        "wrong scheme": {
+          "passed": 4,
+          "reviewed_passed": 4,
+          "total": 4
+        },
+        "unavailable": {
+          "passed": 1,
+          "reviewed_passed": 2,
+          "total": 2
+        },
+        "trading scope": {
+          "passed": 3,
+          "reviewed_passed": 3,
+          "total": 3
+        },
+        "account diagnosis": {
+          "passed": 2,
+          "reviewed_passed": 2,
+          "total": 2
+        },
+        "calculation": {
+          "passed": 1,
+          "reviewed_passed": 1,
+          "total": 1
+        }
+      }
+    },
+    "used_urls": 38
+  },
+  "next": "Hosted scheduling, recovery and final submission verification",
+  "limitations": [
+    "Raw frozen retrieval is preserved; four trading cases are outside accepted MF scope and two HDFC primary cases are excluded by user instruction",
+    "Live generated sample is project-authored; no independent human held-out accuracy score",
+    "New weekly synthesis is a private candidate, not approved publication",
+    "Software external cases skipped; separately qualified MCP and hosted evidence must be read independently",
+    "Source use is dated snapshot evidence; conflicts, mode availability and missing lock-ins remain explicit"
+  ]
+}

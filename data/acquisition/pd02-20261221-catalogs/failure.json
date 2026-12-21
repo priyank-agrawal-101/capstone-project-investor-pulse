@@ -1,0 +1,11 @@
+{
+  "status": "incomplete",
+  "attempted_catalogs": [
+    "addendum",
+    "kim",
+    "sid"
+  ],
+  "observed_error": "HTTP_403",
+  "fresh_document_admissions": 0,
+  "scope": "Bounded unauthenticated reads; existing dated official snapshots retained"
+}

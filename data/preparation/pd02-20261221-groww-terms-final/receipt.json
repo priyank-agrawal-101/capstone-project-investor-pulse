@@ -1,0 +1,17 @@
+{
+  "schema_version": "p1.preparation.v1",
+  "output_hashes": {
+    "sources.json": "bef9cc2dcb026089891cf968e4bbf4fe1eb287722984538e7dbedd4d481f0c14",
+    "documents.json": "e02b39edcacc117f0a01f3524de7c31693ac045875dac7920182f98ecc75525d",
+    "identities.json": "db15e181f8701d33379845a73674f0a3d353c0f02f7e601d12eb8180da5e63ce",
+    "passages.json": "e2e519f44d240e743ccb91e59552b530677e5a6a6fbdfdde417661ed8b6b59c3",
+    "facts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "coverage.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "gaps.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "conflicts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "quarantine.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "extractor_version": "pd02.reviewed-pdf-columns.v1",
+  "normalizer_version": "pd02.scheme-terms.v2",
+  "model_calls": 0
+}

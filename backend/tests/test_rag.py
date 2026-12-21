@@ -33,7 +33,7 @@ class FixtureTransport:
             text='Open the mandate section and select your bank. Confirm the mandate in your bank app.'
             if self.bad_claim:text='The mandate costs INR 999.'
             if self.private:text='My PAN is '+'ABCDE'+str(1234)+'F.'
-            if stage=='repair':text='Confirm the mandate in your bank app.'
+            if stage=='repair' and not self.bad_claim:text='Confirm the mandate in your bank app.'
             return {'attempt_id':payload['attempt_id'],'claims':[{'id':'c1','text':text,'evidence_ids':[payload['evidence'][0]['id']]}]},30
         candidate=payload['candidate']
         reject=self.reject_first and self.calls.count('review')==1
@@ -140,6 +140,22 @@ def test_repair_is_bounded_and_gets_its_own_attempt_matched_review(system):
     q=accepted(questions,'Briefly summarize how to set up a mandate');questions.work_once()
     assert questions.get(q.id).reply and transport.calls==['plan','generate','review','repair','review']
     assert w.trace(q.id)['run']['used']['repairs']==1
+
+
+def test_grounding_repair_does_not_review_or_persist_the_invalid_candidate(system):
+    app=build(system)
+    class RepairGrounding(FixtureTransport):
+        def structured(self,stage,payload,schema,max_tokens,*,timeout=20):
+            value,usage=super().structured(stage,payload,schema,max_tokens,timeout=timeout)
+            if stage=='generate':value['claims'][0]['text']='The mandate costs INR 999.'
+            if stage=='repair':assert 'INR 999' not in json.dumps(payload)
+            return value,usage
+    transport=RepairGrounding();questions,w,_=services(app,transport=transport)
+    q=accepted(questions,'Briefly summarize how to set up a mandate');questions.work_once()
+    assert questions.get(q.id).reply and transport.calls==['plan','generate','repair','review']
+    assert w.trace(q.id)['run']['used']['repairs']==1
+    with app.state.store.connection() as db:
+        assert all('INR 999' not in r[0] for r in db.execute('SELECT data FROM workflow_artifacts'))
 
 
 def test_model_disabled_and_budget_exhaustion_are_distinct_zero_call_outcomes(system):

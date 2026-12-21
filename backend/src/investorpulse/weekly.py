@@ -4,6 +4,7 @@ import io
 import json
 import re
 import uuid
+from contextlib import nullcontext
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
@@ -35,7 +36,7 @@ class Weekly:
     def __init__(self, store: Store):
         self.store = store
 
-    def import_reviews(self, request: ImportReviews) -> ImportReceipt:
+    def import_reviews(self, request: ImportReviews, *, db=None) -> ImportReceipt:
         if not request.privacy_reviewed or not request.reuse_reviewed:
             raise DomainError("REVIEW_REQUIRED", "Confirm privacy/context and source-use review before import.")
         safe_input(request.source_ref)
@@ -72,13 +73,15 @@ class Weekly:
             records.append(Review(id=ref, canonical_ref=canonical, date=date, rating=rating, text=text, theme=classify(text), verbatim_quote_eligible=eligibility == 'true', evidence_suitable=len(text.split()) >= 10 and not OUT_OF_SCOPE.search(text)))
         if request.expected_count is not None and request.expected_count != row_count:
             raise DomainError("COUNT_MISMATCH", "The uploaded row count differs from the reviewed manifest.", 409)
-        receipt = ImportReceipt(id=str(uuid.uuid4()), accepted=0, excluded=excluded, sha256=fingerprint, source_ref=request.source_ref, source_sha256=request.source_sha256, source_count=request.source_count, week=request.week, rows=row_count)
-        with self.store.connection() as db:
-            db.execute("BEGIN IMMEDIATE")
+        receipt = ImportReceipt(id=str(uuid.uuid4()), accepted=0, excluded=excluded, sha256=fingerprint, source_ref=request.source_ref, source_sha256=request.source_sha256, source_count=request.source_count, week=request.week, rows=row_count, source_complete=request.source_complete)
+        with self.store.connection() if db is None else nullcontext(db) as connection:
+            if db is None:
+                connection.execute("BEGIN IMMEDIATE")
+            db = connection
             existing = db.execute("SELECT data FROM imports WHERE hash=?", (fingerprint,)).fetchone()
             if existing:
                 saved = ImportReceipt.model_validate_json(existing["data"])
-                if saved.source_ref != request.source_ref or saved.week != request.week or saved.source_sha256 != request.source_sha256 or saved.source_count != request.source_count:
+                if saved.source_ref != request.source_ref or saved.week != request.week or saved.source_sha256 != request.source_sha256 or saved.source_count != request.source_count or saved.source_complete != request.source_complete:
                     raise DomainError("MANIFEST_CONFLICT", "This file already has a different reviewed source or period.", 409)
                 return saved
             for item in records:
@@ -89,7 +92,7 @@ class Weekly:
                 db.execute("INSERT OR IGNORE INTO import_reviews VALUES(?,?)", (receipt.id, item.id))
         return receipt
 
-    def build(self, run_id, week, reviews, signals, assignments, failed_batches, actions=None):
+    def build(self, run_id, week, reviews, signals, assignments, failed_batches, actions=None, *, source_partial=False):
         _, end = period(week)
         counts = Counter(assignments.get(r.id, "Classification incomplete") for r in reviews)
         default_actions = {name: action for name, _, action in THEMES}
@@ -108,7 +111,7 @@ class Weekly:
             if sensitive(text): continue
             quotes.append(Quote(review_id=review.id, text=text, start=0, end=offset))
             if len(quotes) == 3: break
-        partial = bool(failed_batches) or len(quotes) < 3 or len(themes) < 3
+        partial = source_partial or bool(failed_batches) or len(quotes) < 3 or len(themes) < 3
         parts = [f"App feedback for {week} to {end.date().isoformat()} (end exclusive): {len(reviews)} reviewed submissions."]
         for item in themes: parts.append(f"{item.name}: {item.count} reviews. {item.action}")
         parts.extend(f'“{quote.text}”' for quote in quotes)
@@ -117,6 +120,7 @@ class Weekly:
         if failed_batches:
             parts.append(f"Classification incomplete: {counts.get('Classification incomplete', 0)} reviews; all remain in the denominator.")
         if partial: parts.append("Coverage is partial: suitable theme or quote evidence is limited.")
+        if source_partial: parts.append('The review source fetch was incomplete; counts cover only the approved selected rows.')
         if signals: parts.append("Recurring support questions are listed separately from app-review counts for IST week " + (signals[0].week or week) + ".")
         if any(s.origin == "reviewer_validation" for s in signals): parts.append("Validation submissions are labelled separately from investor questions.")
         body = "\n\n".join(parts)

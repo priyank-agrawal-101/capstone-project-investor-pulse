@@ -1,0 +1,22 @@
+{
+  "scope": "Real Vercel browser → server proxy → Railway generated answer; no route fixtures",
+  "frontend": "https://capstone-investment-pulse.vercel.app",
+  "backend": "https://capstone-project-investor-pulse-production.up.railway.app",
+  "submissions": 1,
+  "reload_preserved_answer": true,
+  "generated_family": "generated-v1",
+  "usage": {
+    "calls": 3,
+    "tools": 2,
+    "context": 792,
+    "repairs": 0,
+    "steps": 4,
+    "passages": 2,
+    "active_seconds": 7.952720079571009
+  },
+  "source_url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+  "source_date": "2026-12-20",
+  "mobile_overflow": false,
+  "page_errors": 0,
+  "actual_external_effects": 0
+}

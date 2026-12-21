@@ -425,3 +425,43 @@ The first full backend run had 147 passes and two failures because the old P0 pr
 - [Scope overrides](../evals/datasets/system-scope-overrides.json) explicitly revise SG08 and SE10 for the user-deferred R13. The assembled runner pins the override alongside original dataset hashes; all 42 case references resolve. Original frozen datasets and previous results remain unchanged. No new assembled-system/live semantic score is claimed.
 
 No private records were deleted, sources approved, questions submitted by the smoke runner, content published or Google effects performed. The earlier deployment package remains immutable; actual image/hosted execution still needs its independent gate.
+
+
+## Railway backend deployment and hosted checks — 21 December 2026
+
+[Actual hosted evidence](../data/evals/p44-20261221-railway-verified/README.md) records a successful production deployment, immutable candidate/image identity and private transfer before API startup. One API process uses the mounted app/checkpoint/quota stores; the active corpus and original source/feedback/artifact records survived. New controlled verification records are counted separately from organic demand.
+
+| Check | Actual result / limit |
+| --- | --- |
+| State transfer | Original 23 questions, 25 jobs, 18 publications, 830 reviews, one import, three stored pulses and two approved explainers preserved; checkpoint and shared quota stores restored. One unconfirmed effect fenced; recovery marker retained |
+| API journeys | 30 actual checks passed: readiness/candidate, denied token/reviewer/owner access, 30 admitted schemes, published-only pulse, explicit exit-load meaning, dated NAV, approved AutoPay reuse, withheld advice, idempotent submissions and removed handoff |
+| Restart | Four saved verification questions retained exact replies/evidence after redeployment; qualified receipt and private stores persisted |
+| Hosted family audit | [Railway run](../data/evals/p44-20261221-railway-family/receipt.json): eight generated cases, 17 independently AI-audited claims, zero failed claims; 32 model calls. One exact official source hash; repeated-topic project-authored family, not broad held-out/human accuracy |
+| Real generated API answer | Automatic `generated-v1` reply with official source/date, three model calls, zero repairs and roughly 9.9 seconds wall latency; replay used the same question |
+| Software/retrieval in hosted evaluator | Eight deterministic cases and 90 typed checks passed in isolated stores; original frozen retrieval remained 2/18 |
+| Independent capabilities | Azure primary qualified and enabled. Groq deployed capability unverified/disabled. Google effects and weekly schedule disabled; no new weekly/action approval or external Google effect |
+
+Initial broader wording probes retained honest limitations: “How does exit load work?” requests a scheme, while the exact meaning control answers; an investment-selection prompt was withheld for review rather than labelled policy-limited. These are existing routing gaps under PD01, not passed broad coverage. A verification harness initially assumed a GET schedule endpoint; the production contract supports POST, and disabled state was checked in storage. The family evaluator completed every paid check but failed the final default-directory write; its verified qualification was recovered from the completed receipt without repeating paid calls. The helper now creates the configured receipt directory.
+
+This completes the verified Railway backend rollout for the admitted scope. Actual Vercel session/browser/mobile journeys, scheduled weekly catchup, broader rollback/withdrawal evidence, remote MCP/target qualification and final source/submission requirements remain incomplete. The backend API URL alone is not a deployed frontend. Railway also reports legacy config-as-code support ends 1 January 2027; operational migration needs verification before that cutoff.
+
+
+## Existing Vercel production project redeployed — 21 December 2026
+
+[Verification](../data/evals/p44-20261221-vercel-verified/README.md) records the existing project/domain, matching Git revision, Node 22 build and five server-only settings. Production previously returned homepage 500 and API proxy 503 with no production environment variables; both now return 200. The public production domain uses the verified Railway backend. Protected preview/deployment domains were not mistaken for the public app.
+
+- [Twelve hosted checks](../data/evals/p44-20261221-vercel-hosted/verification.json) passed without route fixtures: six public interfaces, backend identity/readiness, secure anonymous session, denied private/origin/owner requests, public-only Pulse, 320px homepage, exact saved hero answer/reload and shared reviewer login/private access/logout.
+- The actual live-corpus browser case passed, verifying 30 admitted fund records, the definition source, protected source pagination and reviewer logout on production.
+- [Real generated display](../data/evals/p44-20261221-vercel-generated/verification.json) passed with one actual hero submission, `generated-v1`, three model calls, zero repairs, exact source/date, stable answer after reload and no 320px overflow/page errors. Public desktop/mobile screenshots were visually reviewed.
+- The delivered homepage and referenced JavaScript had no configured secret matches. This targeted observation is not a complete security audit or new semantic-accuracy score.
+
+These results qualify core hosted display/session/privacy journeys for the admitted scope. Scheduled weekly catchup, wider rollback/withdrawal, independent Google target/effect qualification, deferred source/routing coverage and final submission requirements remain incomplete. No new weekly publication, source admission, Gmail send or Google effect occurred.
+
+
+## Git-compatible backend build preparation — 21 December 2026
+
+[Evidence](../data/evals/p44-20261221-git-build-verified/README.md) records 152 passing backend tests, including eight deployment cases. A no-credential bare checkout without `deploy/candidate.json` generated the same manifest as local preparation; a stale Docker asset allowlist failed before packaging. The actual Railway Docker build then succeeded with the same candidate identity and preserved private state and qualified response settings.
+
+Docker now prepares the hash-checked public context inside a separate build stage; its final stage includes only backend code, selected public data and the generated manifest. The input allowlist admits 164 exact public data files plus code/configuration. No private stores/feedback/credentials or paid model calls are part of preparation. The base image is pinned to the previous verified digest.
+
+The active corpus, 830 feedback records, two approved explainers, one public pulse, separate checkpoint/quota stores and generated-source qualification survived the rollout. Hosted checks reused the existing anonymous session. One initial access check failed after a slow request; targeted rechecks passed and the original failed run remains preserved. Source coverage, response semantics and remaining independent acceptance gaps were not changed to make the build pass. Git-source activation is recorded separately after publication/reconnection.

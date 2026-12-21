@@ -1,0 +1,293 @@
+{
+  "scope": "Actual Railway backend deployment and verification; Vercel/browser and full P4.4 acceptance remain separate",
+  "origin": "https://capstone-project-investor-pulse-production.up.railway.app",
+  "project_id": "295f3da3-40c9-4c28-90b0-bd411a52a93e",
+  "service_id": "e7054fda-baa7-4103-8151-5554e65529fa",
+  "deployment": {
+    "id": "445f5df6-8d4e-4f28-834d-0c64198f49fe",
+    "status": "SUCCESS",
+    "created_at": "2026-12-21T07:43:14.456Z",
+    "start": "python -m investorpulse.serve",
+    "health": "/readyz",
+    "image_digest": "sha256:de3172142ad3970cb29c9c394a19a75c6d708255b288909a458bcba6ab37f3f0"
+  },
+  "candidate_id": "dced31ba83c72e01d62a991fb4d75e7eeeb7b82cd3f1711c5d847f4fa741730e",
+  "runtime": {
+    "python": "3.13.18",
+    "application_schema": 5,
+    "api_process_count": 1,
+    "packages": {
+      "fastapi": "0.168.3",
+      "uvicorn": "0.58.0",
+      "langgraph": "1.3.5",
+      "langgraph-checkpoint-sqlite": "3.2.0"
+    }
+  },
+  "state_transfer": {
+    "before": {
+      "counts": {
+        "questions": 23,
+        "jobs": 25,
+        "question_signals": 23,
+        "publications": 18,
+        "reviews": 830,
+        "imports": 1,
+        "pulses": 3,
+        "approved_explainers": 2,
+        "effects": 1
+      },
+      "active_corpus": "corpus-16e63239b8980b8182d17dd6d43c919391eb6170bfc9f7467697647b26b06aee",
+      "weekly_schedule_enabled": false
+    },
+    "after": {
+      "questions": 37,
+      "jobs": 39,
+      "question_signals": 37,
+      "publications": 28,
+      "reviews": 830,
+      "imports": 1,
+      "pulses": 3,
+      "approved_explainers": 2,
+      "effects": 1
+    },
+    "preserved_original_records": true,
+    "new_questions": 14,
+    "new_publications": 10,
+    "note": "Controlled verification submissions; nine reviewer-validation questions and five initial investor-origin probes. Family audit uses isolated stores. These are not organic demand.",
+    "checkpoint_and_quota_stores_restored": true,
+    "unconfirmed_effects_fenced": 1,
+    "recovery_marker_retained": true
+  },
+  "backend_checks": {
+    "scope": "Actual Railway backend/API verification; frontend session/browser checks remain separate",
+    "origin": "https://capstone-project-investor-pulse-production.up.railway.app",
+    "checks": [
+      {
+        "check": "health_and_pinned_candidate",
+        "passed": true,
+        "status": 200,
+        "candidate_id": "dced31ba83c72e01d62a991fb4d75e7eeeb7b82cd3f1711c5d847f4fa741730e"
+      },
+      {
+        "check": "readiness",
+        "passed": true
+      },
+      {
+        "check": "unauthenticated_access_denied",
+        "passed": true
+      },
+      {
+        "check": "reviewer_access_denied_to_public",
+        "passed": true
+      },
+      {
+        "check": "admitted_corpus_present",
+        "passed": true,
+        "funds": 30,
+        "faq_entries": 4
+      },
+      {
+        "check": "published_only_pulse_projection",
+        "passed": true,
+        "public_pulses": 1
+      },
+      {
+        "check": "exit_load_definition_accepted",
+        "passed": true
+      },
+      {
+        "check": "exit_load_definition_idempotent",
+        "passed": true
+      },
+      {
+        "check": "exit_load_definition_result",
+        "passed": true,
+        "status": "answered",
+        "elapsed_ms": 1574
+      },
+      {
+        "check": "exit_load_definition_source",
+        "passed": true
+      },
+      {
+        "check": "exit_load_definition_owner_denied",
+        "passed": true
+      },
+      {
+        "check": "exit_load_definition_handoff_removed",
+        "passed": true
+      },
+      {
+        "check": "dated_nav_accepted",
+        "passed": true
+      },
+      {
+        "check": "dated_nav_idempotent",
+        "passed": true
+      },
+      {
+        "check": "dated_nav_result",
+        "passed": true,
+        "status": "answered",
+        "elapsed_ms": 1519
+      },
+      {
+        "check": "dated_nav_source",
+        "passed": true
+      },
+      {
+        "check": "dated_nav_owner_denied",
+        "passed": true
+      },
+      {
+        "check": "dated_nav_handoff_removed",
+        "passed": true
+      },
+      {
+        "check": "approved_upi_reuse_accepted",
+        "passed": true
+      },
+      {
+        "check": "approved_upi_reuse_idempotent",
+        "passed": true
+      },
+      {
+        "check": "approved_upi_reuse_result",
+        "passed": true,
+        "status": "answered",
+        "elapsed_ms": 1514
+      },
+      {
+        "check": "approved_upi_reuse_source",
+        "passed": true
+      },
+      {
+        "check": "approved_upi_reuse_owner_denied",
+        "passed": true
+      },
+      {
+        "check": "approved_upi_reuse_handoff_removed",
+        "passed": true
+      },
+      {
+        "check": "advice_withheld_accepted",
+        "passed": true
+      },
+      {
+        "check": "advice_withheld_idempotent",
+        "passed": true
+      },
+      {
+        "check": "advice_withheld_result",
+        "passed": true,
+        "status": "needs_review",
+        "elapsed_ms": 1450
+      },
+      {
+        "check": "advice_withheld_owner_denied",
+        "passed": true
+      },
+      {
+        "check": "advice_withheld_handoff_removed",
+        "passed": true
+      },
+      {
+        "check": "provider_metadata_read",
+        "passed": true,
+        "primary_verified": true,
+        "model_enabled": false,
+        "generated_family": false
+      }
+    ],
+    "controlled_questions": 4,
+    "question_origin": "reviewer_validation",
+    "provider": {
+      "provider": "azure_openai",
+      "model": "gpt-6.2-sol",
+      "verified": true,
+      "enabled": false,
+      "generated_family": false
+    },
+    "actual_external_effects": 0
+  },
+  "restart": {
+    "scope": "Actual Railway restart and generated reply; no browser/session or broad semantic score",
+    "resumed_questions": [
+      {
+        "label": "exit_load_definition",
+        "reply_and_evidence_preserved": true
+      },
+      {
+        "label": "dated_nav",
+        "reply_and_evidence_preserved": true
+      },
+      {
+        "label": "approved_upi_reuse",
+        "reply_and_evidence_preserved": true
+      },
+      {
+        "label": "advice_withheld",
+        "reply_and_evidence_preserved": true
+      }
+    ],
+    "candidate_id": "dced31ba83c72e01d62a991fb4d75e7eeeb7b82cd3f1711c5d847f4fa741730e",
+    "model_drafting": true,
+    "generated_question": {
+      "status": "answered",
+      "family": "generated-v1",
+      "reply_present": true,
+      "elapsed_ms": 9921,
+      "usage": {
+        "calls": 3,
+        "tools": 2,
+        "context": 792,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 2,
+        "active_seconds": 7.294861104339361
+      },
+      "source_url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+      "source_date": "2026-12-20",
+      "idempotent_replay": true
+    },
+    "actual_external_effects": 0
+  },
+  "family_qualification": {
+    "run": "../p44-20261221-railway-family/receipt.json",
+    "live_cases": 8,
+    "audited_claims": 17,
+    "failed_claims": 0,
+    "model_calls": 32,
+    "qualified_source_hashes": 1
+  },
+  "rollout": {
+    "primary": "Azure OpenAI; verified and qualified exact generated source family enabled",
+    "groq_fallback": "Disabled; deployed credential capability not verified",
+    "google_effects": "Disabled; no action approval or effect",
+    "weekly_schedule": "Disabled; hosted scheduled catchup not qualified",
+    "frontend": "Vercel not deployed in this task"
+  },
+  "preserved_findings": [
+    {
+      "scope": "Initial broader question probes",
+      "finding": "How does exit load work? conservatively requires scheme clarification; explicit meaning wording answers. Which mutual fund should I buy for the highest returns? is withheld for review rather than labelled policy_limited; no advice released.",
+      "tracking": "Deferred PD01 source/routing work; no frozen expectations changed"
+    },
+    {
+      "scope": "Verification harness",
+      "finding": "Initial probe expected a GET weekly-schedule endpoint; production contract supports POST only. Schedule-disabled state verified through the database."
+    },
+    {
+      "scope": "Family helper",
+      "finding": "Final receipt write failed after all paid checks passed; recovered from completed receipt without another paid run"
+    }
+  ],
+  "actual_external_effects": 0,
+  "remaining": [
+    "Actual Vercel origin/session/mobile journeys",
+    "Hosted scheduled weekly catchup and broader rollback/withdrawal evidence",
+    "Independent remote MCP authorization/target qualification and exact approvals",
+    "Deferred PD01 source/held-out qualification and 30+ used-source requirement",
+    "Railway reports legacy config-as-code support ends 1 January 2027; migration must be verified before that cutoff"
+  ]
+}

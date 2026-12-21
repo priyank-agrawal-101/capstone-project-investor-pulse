@@ -157,7 +157,7 @@ def main():
     for name,value in [('receipt',receipt),('software-cases',results),('frozen-retrieval',retrieval),('frozen-expense',expense),('live',live)]:
         (output/(name+'.json')).write_text(json.dumps(value,indent=2)+'\n')
     if qualification:
-        target=ROOT/'.local/generated-family.json';target.write_text(json.dumps(qualification,indent=2)+'\n');target.chmod(0o600)
+        target=Path(os.environ.get('INVESTORPULSE_GENERATED_FAMILY_RECEIPT',str(ROOT/'.local/generated-family.json')));target.parent.mkdir(parents=True,exist_ok=True,mode=0o700);target.write_text(json.dumps(qualification,indent=2)+'\n');target.chmod(0o600)
     (output/'README.md').write_text('# P2 local evidence and workflow checks\n\n'
         'Actual admitted official evidence, isolated labelled questions, deterministic tools and LangGraph checkpoints. Frozen datasets remain unchanged. Missing terms/support are reported as gaps, rather than replaced with plausible answers.\n\n'
         '- [Receipt](receipt.json): source/dataset/code identities, software checks and measured baseline/tool-graph timings.\n'

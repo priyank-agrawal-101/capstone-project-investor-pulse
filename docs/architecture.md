@@ -98,6 +98,7 @@ flowchart TB
 - Run one API process with a managed worker in FastAPI lifespan; do not start duplicate workers through multiple Uvicorn processes.
 - Use async network calls; move bounded CPU-heavy parsing/index work away from the event loop.
 - Start jobs only after their enqueue transaction commits. Closing the browser does not cancel or own execution.
+- Docker prepares the hash-checked public corpus and candidate manifest from Git inputs in a separate build stage. The final image receives only that prepared context; credentials, private feedback and stores remain outside the build. `.dockerignore` is generated from the exact public asset inventory and must match it.
 - The backend volume contains `/data/investorpulse/app.sqlite`, `/data/investorpulse/checkpoints.sqlite` and the shared `/data/investorpulse/provider-usage.sqlite` ledger. Reviewed seed/import data stays on the backend. [Deployment plan](deployment-plan.md) owns packaging and state-transfer commands.
 - Graphs can access evidence/model adapters. Only the deterministic action dispatcher receives a Workspace write capability.
 - The capstone holds provider credentials and an MCP client credential. The MCP server owns Google authorization, encrypted credential storage, and its own operation ledger.

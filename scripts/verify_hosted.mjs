@@ -87,7 +87,7 @@ try {
   }
   if (questions) {
     await check('hero-answer-ownership-and-reload', async () => {
-      await page.getByRole('textbox', { name: 'Your question' }).fill('How does exit load work?');
+      await page.getByRole('textbox', { name: 'Your question' }).fill('What does exit load mean?');
       await page.getByRole('button', { name: 'Ask', exact: true }).click();
       await page.waitForURL(/\/chat\/[a-zA-Z0-9-]+$/);
       const id = new URL(page.url()).pathname.split('/').pop();

@@ -1,0 +1,115 @@
+{
+  "scope": "Redeployed existing Vercel production frontend, actual public/private browser flows and Railway proxy; remaining P4.4 gates stay separate",
+  "frontend": "https://capstone-investment-pulse.vercel.app",
+  "backend": "https://capstone-project-investor-pulse-production.up.railway.app",
+  "vercel_project_id": "prj_oxsNEkyz28klmZNZbOkjo2hHKZJZ",
+  "deployment": {
+    "id": "dpl_2t8wk6YikoT4D66pKxzhWam2BYx8",
+    "name": "capstone-investment-pulse",
+    "url": "capstone-investment-pulse-ge1oc188x-priyank18.vercel.app",
+    "readyState": "READY",
+    "target": "production",
+    "gitSource": {
+      "ref": "main",
+      "repoId": 1504687150,
+      "sha": "253d571b6e6348441c6b15f48f5fcd3c5ee092ba",
+      "type": "github",
+      "prId": null
+    },
+    "projectSettings": {
+      "buildCommand": "npm run build",
+      "devCommand": null,
+      "framework": "nextjs",
+      "commandForIgnoringBuildStep": null,
+      "installCommand": "npm ci",
+      "outputDirectory": null,
+      "speedInsights": {
+        "id": "LtDopCZClUbbSyRIxWESavSrumY",
+        "hasData": false
+      },
+      "webAnalytics": {
+        "id": "EpG4gzhkwFFym8bnXtUzmux64"
+      },
+      "nodeVersion": "22.x"
+    },
+    "alias": [
+      "capstone-investment-pulse.vercel.app",
+      "capstone-investment-pulse-priyank18.vercel.app",
+      "capstone-investment-pulse-git-main-priyank18.vercel.app"
+    ],
+    "createdAt": 1797839785135,
+    "ready": 1797839821828
+  },
+  "candidate_id": "dced31ba83c72e01d62a991fb4d75e7eeeb7b82cd3f1711c5d847f4fa741730e",
+  "git_commit": "253d571b6e6348441c6b15f48f5fcd3c5ee092ba",
+  "configuration": {
+    "root_directory": "frontend",
+    "framework": "nextjs",
+    "node_version": "22.x",
+    "install_command": "npm ci",
+    "build_command": "npm run build",
+    "production_server_variable_names": [
+      "INVESTORPULSE_BACKEND_URL",
+      "INVESTORPULSE_PROXY_TOKEN",
+      "INVESTORPULSE_SESSION_SECRET",
+      "INVESTORPULSE_REVIEWER_USERNAME",
+      "INVESTORPULSE_REVIEWER_PASSWORD"
+    ],
+    "backend_provider_google_mcp_variables_on_frontend": false
+  },
+  "observed_before": {
+    "homepage_http": 500,
+    "resources_proxy_http": 503,
+    "production_environment_variables": 0,
+    "project_node_version": "26.x"
+  },
+  "observed_after": {
+    "homepage_http": 200,
+    "resources_proxy_http": 200,
+    "hosted_checks_passed": 12,
+    "hosted_checks_failed": 0,
+    "actual_live_corpus_browser_case": "passed",
+    "generated_browser_case": {
+      "scope": "Real Vercel browser \u2192 server proxy \u2192 Railway generated answer; no route fixtures",
+      "frontend": "https://capstone-investment-pulse.vercel.app",
+      "backend": "https://capstone-project-investor-pulse-production.up.railway.app",
+      "submissions": 1,
+      "reload_preserved_answer": true,
+      "generated_family": "generated-v1",
+      "usage": {
+        "calls": 3,
+        "tools": 2,
+        "context": 792,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 2,
+        "active_seconds": 7.952720079571009
+      },
+      "source_url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+      "source_date": "2026-12-20",
+      "mobile_overflow": false,
+      "page_errors": 0,
+      "actual_external_effects": 0
+    },
+    "public_assets": {
+      "html_checked": true,
+      "javascript_assets_checked": 9,
+      "configured_secret_matches": [],
+      "scope": "Delivered homepage and referenced public JavaScript; not a complete source/security audit"
+    },
+    "screenshots_visually_reviewed": true
+  },
+  "evidence": {
+    "hosted": "../p44-20261221-vercel-hosted/verification.json",
+    "generated": "../p44-20261221-vercel-generated/verification.json",
+    "railway": "../p44-20261221-railway-verified/verification.json"
+  },
+  "railway_git_connection": "Keep disconnected until Git builds generate the candidate manifest and use the allowlisted public build context",
+  "actual_external_effects": 0,
+  "limitations": [
+    "Scheduled weekly catchup and wider rollback/withdrawal acceptance remain unexecuted",
+    "Remote Google/target qualification and exact effect approvals remain separate; Google effects disabled",
+    "Deferred PD01 source/routing gaps and 30+ used-source requirement remain",
+    "No new held-out semantic accuracy or full P4.4 completion claimed"
+  ]
+}

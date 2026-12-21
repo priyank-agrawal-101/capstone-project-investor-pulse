@@ -1,0 +1,45 @@
+{
+  "scope": "Git-compatible Docker preparation and actual Railway image build; source connection follows publication",
+  "candidate_id": "061b077f25e54ef0ca0f09abd43226fa170d7e720237932bd70944cf64af16c9",
+  "candidate_files": 227,
+  "software": {
+    "backend_tests": 152,
+    "passed": 152,
+    "deployment_tests": 8
+  },
+  "build": {
+    "deployment_id": "b973a55d-3c2c-4f91-959d-f2d288343c29",
+    "status": "SUCCESS",
+    "image_digest": "sha256:a8168bc5a58bdd4c5c6382d983492e8ad4323f9aeb90bbea46d1e34187dcf769",
+    "input": "Bare public checkout; deploy/candidate.json explicitly absent",
+    "generated_manifest": "prepare stage generated the same candidate as local freeze",
+    "python_base_digest": "sha256:608ead88b4be5e5f73e861b3fc7cc07076c9565a907051140a252e4d7be36534"
+  },
+  "privacy": {
+    "docker_input": "Deny by default; exact public data, code/configuration and no secrets/stores",
+    "public_data_files": 164,
+    "stale_allowlist_fails_closed": true,
+    "app_credentials_not_required_during_build": true,
+    "final_image": "Prepared public backend code/data/manifest only; private state remains on /data"
+  },
+  "state": {
+    "active_corpus": "corpus-16e63239b8980b8182d17dd6d43c919391eb6170bfc9f7467697647b26b06aee",
+    "feedback_reviews": 830,
+    "approved_explainers": 2,
+    "published_pulses": 1,
+    "checkpoint_and_quota_stores_present": true,
+    "generated_family_qualified": true,
+    "effects_enabled": false
+  },
+  "hosted_initial": "../p44-20261221-git-build-hosted/verification.json",
+  "hosted_final": "../p44-20261221-git-build-final/verification.json",
+  "preserved_findings": [
+    "Initial post-rollout access check failed after a slow request; targeted recheck returned 401/403/404 as expected. Original run retained."
+  ],
+  "remaining": [
+    "Publish the updated tracked build inputs, then connect Git source and verify a Git-triggered deployment",
+    "Existing source/semantic, schedule/rollback and MCP/submission limits remain unchanged"
+  ],
+  "model_calls_during_build": 0,
+  "actual_external_effects": 0
+}

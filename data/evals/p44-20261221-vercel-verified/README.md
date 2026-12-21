@@ -1,0 +1,9 @@
+# Vercel production redeployment
+
+The existing [production application](https://capstone-investment-pulse.vercel.app) now uses the verified Railway backend. [Verification](verification.json) pins the Vercel deployment, current Git/candidate identities and project settings. The earlier frontend returned 500 and its proxy 503 because production environment variables were absent. Five server-only values were configured; Node 22, `frontend`, `npm ci` and `npm run build` were verified before rebuilding the existing Git deployment.
+
+[Hosted checks](../p44-20261221-vercel-hosted/verification.json): twelve actual no-fixture browser/network checks passed, including six public routes, secure anonymous cookies, denied reviewer/owner/origin access, published-only Pulse, mobile layout, one saved hero answer/reload and shared reviewer login/logout. The real corpus/pagination browser case also passed against production. [Generated display](../p44-20261221-vercel-generated/README.md) separately verified one actual sourced generated answer, exactly one submission, reload and 320px display; three model calls and zero repairs. Desktop/mobile screenshots were visually checked.
+
+Delivered homepage/JavaScript assets contained no configured credential matches. This targeted check is not a complete security audit. Backend provider/Google/MCP secrets were not added to Vercel. Preview/deployment URLs retain Vercel protection; the named production app domain is public.
+
+Railway remains on its verified CLI-uploaded candidate. Reconnecting its Git source now would reintroduce the missing `deploy/candidate.json` build failure; a Git-compatible preparation/image pipeline must precede that change. Scheduled recovery, broader rollback, independent Google effects, deferred source qualification and final submission remain separate.

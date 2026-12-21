@@ -6,7 +6,7 @@ This document owns operational deployment, state transfer, hosted verification a
 
 ## Deployment input and release scope
 
-Use the frozen package **`.local/deployment/p44-20261221-no-human/context`** and its [candidate manifest](../data/evals/no-human-20261221-verified/candidate.json). It incorporates the removal of Connect with Human. [Local verification](../data/evals/no-human-20261221-verified/README.md) supplies the candidate evidence; the original package and earlier runs remain preserved. Before any upload, compare the workspace/package hashes with this manifest. If application code/data/configuration changes, freeze a new name and rerun affected checks.
+Use the Git-compatible package **`.local/deployment/p44-20261221-git-build/context`**. Docker now generates `deploy/candidate.json` from the same checked Git inputs during its preparation stage; no generated manifest needs to be committed. Preserve the [earlier candidate manifest](../data/evals/no-human-20261221-verified/candidate.json) and prior rollout evidence. It incorporates the removal of Connect with Human. [Local verification](../data/evals/no-human-20261221-verified/README.md) supplies the candidate evidence; the original package and earlier runs remain preserved. Before any upload, compare the workspace/package hashes with this manifest. If application code/data/configuration changes, freeze a new name and rerun affected checks.
 
 The release includes sourced investor answers and saved questions, the published Weekly Pulse dashboard, protected reviewer exceptions/edits/imports, and separately approved Docs append/Gmail draft actions. **Connect with Human and email sending are unavailable.** Gmail draft creation is not delivery. Only admitted source/response families may answer; deferred [PD01 source qualification](implementation-plan.md#postdeployment-fixes) remains outstanding.
 
@@ -42,16 +42,40 @@ Work locally until the user explicitly authorizes publication, as required by [A
 3. Build the selected context using `backend/Dockerfile`; these commands target the current no-human candidate:
 
    ```sh
-   docker build --file .local/deployment/p44-20261221-no-human/context/backend/Dockerfile --tag investorpulse:p44-no-human .local/deployment/p44-20261221-no-human/context
+   docker build --file .local/deployment/p44-20261221-git-build/context/backend/Dockerfile --tag investorpulse:p44-no-human .local/deployment/p44-20261221-git-build/context
    docker image inspect investorpulse:p44-no-human
    ```
 
-   Record the image digest, resolved Python base-image digest and installed dependency versions with the candidate evidence. The Python 3.13 base tag alone is not an immutable image identity. The Dockerfile deliberately requires `deploy/candidate.json`; a build from the raw project tree fails. Do not substitute an unrestricted `COPY data` from the original workspace.
+   Record the image digest, resolved Python base-image digest and installed dependency versions with the candidate evidence. The Python 3.13 base tag alone is not an immutable image identity. The Dockerfile runs the preparation command itself, then copies only the checked public context into the final image. `.dockerignore` denies files by default and admits exact public data plus code/configuration. Do not relax that input allowlist or copy private state into the image.
 4. Test the resulting image with an isolated mounted `/data` volume and a strong proxy credential. Check `/readyz`, startup candidate identity in `/healthz`, source imports, migrations and single-process worker behavior. Fresh evidence is pending; packaging never grants admission or pulse/explainer/action approval.
 
 Candidate hashes identify code/data/configuration. Model capability/family receipts and private active-state identities are additional rollout inputs; changing them requires appropriate qualification and an updated evidence record. A linked prior evaluation is provenance, not proof that every changed byte was previously tested.
 
+## Git build preparation and reconnect
+
+The Docker `prepare` stage validates preparation/snapshot hashes and creates the candidate using `scripts/prepare_deployment.py`. The runtime stage copies only its public backend code/data/manifest. Builds require no application/provider/Google credentials and never create admissions or run a model. The Python base image is pinned to the previously verified digest. Existing private state remains on `/data`.
+
+When changing the public asset inventory or snapshot paths, regenerate the Docker input allowlist before packaging/publishing:
+
+```sh
+backend/.venv/bin/python scripts/prepare_deployment.py --write-dockerignore
+backend/.venv/bin/python scripts/prepare_deployment.py --output-name git-next
+```
+
+A stale allowlist fails closed. New code files within the allowed source directories are included; caches, environment files, databases, CSV exports and unrelated data are excluded. A prepared context can also be built through the same Dockerfile and generates the same candidate identity as the corresponding Git checkout.
+
+After the tested changes are published, connect the existing Railway service:
+
+```sh
+railway service source connect --repo priyank-agrawal-101/capstone-project-investor-pulse --branch main --project 295f3da3-40c9-4c28-90b0-bd411a52a93e --service e7054fda-baa7-4103-8151-5554e65529fa --environment production --json
+```
+
+Keep `RAILWAY_DOCKERFILE_PATH=backend/Dockerfile`, `python -m investorpulse.serve`, `/readyz`, port 8020, one replica and the existing `/data` volume. Reconnection is not another database restore: preserve the live stores and qualified receipts. Verify the actual Git-triggered build, candidate identity, public frontend, saved ownership/evidence, and disabled Google effects after reconnecting. Never overwrite the volume or silently reapprove source/artifact/action records.
+
 ## Railway configuration
+
+For scripted private-volume transfers, pass the exact `--volume` ID to `railway volume files`; non-interactive transfer also requires an unlocked registered SSH key. Keep backup files private. The observed CLI `environment edit` did not apply start/health settings, so those settings were applied in the Railway UI and verified through deployment metadata. During future maintenance, use one consistent startup/health mode: `sleep infinity` requires no HTTP healthcheck; a health-only maintenance process requires its own matching endpoint. Avoid combining sleep with `/readyz`.
+
 
 Use the package context as the service root. [railway.json](../railway.json) sets the Dockerfile, `python -m investorpulse.serve`, `/readyz`, startup timeout, one replica and bounded failure restarts. `serve` reads Railway `PORT`, binds `0.0.0.0` and starts one Uvicorn process; its lifespan manages response, weekly and effect loops. Do not add a separate worker, scheduler, multiple Uvicorn workers or horizontal replicas. Mount the persistent volume at `/data`; disable overlapping deployments for this single-volume service.
 
@@ -72,8 +96,10 @@ Use the package context as the service root. [railway.json](../railway.json) set
 After target selection and publication authorization, upload only the frozen context. The installed Railway CLI supports a path used as the archive root:
 
 ```sh
-railway up .local/deployment/p44-20261221-no-human/context --path-as-root --project YOUR_PROJECT_ID --service YOUR_SERVICE --environment production
+railway up .local/deployment/p44-20261221-git-build/context --path-as-root --project YOUR_PROJECT_ID --service YOUR_SERVICE --environment production
 ```
+
+The backend now supports Git builds through its preparation stage. First publish the updated Dockerfile, preparer and generated `.dockerignore`; then connect the existing service to the same GitHub repository on `main`. Keep the repository root as the Railway build context, `backend/Dockerfile` as its Dockerfile, and the existing volume, secrets and runtime settings. Vercel can stay Git-connected to the same repository with `frontend` as its project root.
 
 Run this only with explicit target IDs and the appropriate startup mode. For the first stateful rollout, configure and verify maintenance mode before the upload; then restore the pinned production configuration after state transfer. Do not run `railway up` from the raw workspace. Do not use automatic project creation/default selection for the release. Preserve build/deployment identifiers and wait for actual readiness; upload success alone is insufficient.
 
@@ -106,7 +132,10 @@ For a newly reviewed feedback source, use the protected import API instead of by
 
 ## Vercel configuration
 
-Deploy the frozen `.local/deployment/p44-20261221-no-human/context/frontend` directory, or a Git revision whose file hashes match the manifest, after publication authorization. Use Next.js, Node 22.x, `npm ci`, `npm run build`, and the default output directory. A previous published repository snapshot does not contain unpushed local changes; verify the exact frontend revision separately.
+Use the existing `capstone-investment-pulse` Vercel project and public `capstone-investment-pulse.vercel.app` domain. Keep `frontend` as the Git repository Root Directory, Node 22.x, `npm ci` and `npm run build`. Production must receive all five server settings below; changing environment values requires a new deployment before they affect the running app. Rebuild the verified Git revision or a new candidate-matching revision in the same project rather than creating another frontend project.
+
+
+Deploy the frozen `.local/deployment/p44-20261221-git-build/context/frontend` directory, or a Git revision whose file hashes match the manifest, after publication authorization. Use Next.js, Node 22.x, `npm ci`, `npm run build`, and the default output directory. A previous published repository snapshot does not contain unpushed local changes; verify the exact frontend revision separately.
 
 | Frontend server setting | Requirement |
 | --- | --- |
@@ -124,7 +153,7 @@ Use the production origin for writes, cookie/origin checks and browser journeys.
 The real-origin runner uses Playwright and actual network requests, with no route fixtures. Its default mode reads pages/APIs and checks access/origin boundaries. It records timings and safe case/status metadata. Reviewer login/logout runs when the verifier receives credentials in its process environment; credentials are not exported.
 
 ```sh
-node scripts/verify_hosted.mjs --output-name p44-hosted-initial --frontend https://your-app.vercel.app --backend https://your-api.up.railway.app --candidate .local/deployment/p44-20261221-no-human/candidate.json
+node scripts/verify_hosted.mjs --output-name p44-hosted-initial --frontend https://your-app.vercel.app --backend https://your-api.up.railway.app --candidate .local/deployment/p44-20261221-git-build/candidate.json
 ```
 
 Add `--questions` to execute one real hero question, wait for the supported answer, verify rendering/reload, deny another owner and verify that the removed handoff route returns 404. This creates an evaluation question and may use configured models; it never publishes a pulse or performs a Workspace effect. The anonymous session and reply references are retained privately. After an independently recorded process/volume restart, run again under a new output name with `--resume p44-hosted-questions` instead of `--questions` to check the same saved owner, reply and evidence without resubmitting. SQL counts/lease/schedule diffs still need separate private evidence. `--allow-local` accepts only loopback origins and explicitly labels the results local.
@@ -132,9 +161,9 @@ Add `--questions` to execute one real hero question, wait for the supported answ
 Use different output names for each run. The resume input must name a previous **question** run, which created private session/reply records:
 
 ```sh
-node scripts/verify_hosted.mjs --output-name p44-hosted-questions --frontend https://your-app.vercel.app --backend https://your-api.up.railway.app --candidate .local/deployment/p44-20261221-no-human/candidate.json --questions
+node scripts/verify_hosted.mjs --output-name p44-hosted-questions --frontend https://your-app.vercel.app --backend https://your-api.up.railway.app --candidate .local/deployment/p44-20261221-git-build/candidate.json --questions
 # After an independently documented Railway restart/redeploy:
-node scripts/verify_hosted.mjs --output-name p44-hosted-restart --frontend https://your-app.vercel.app --backend https://your-api.up.railway.app --candidate .local/deployment/p44-20261221-no-human/candidate.json --resume p44-hosted-questions
+node scripts/verify_hosted.mjs --output-name p44-hosted-restart --frontend https://your-app.vercel.app --backend https://your-api.up.railway.app --candidate .local/deployment/p44-20261221-git-build/candidate.json --resume p44-hosted-questions
 ```
 
 | Remaining hosted journey | Required evidence beyond smoke checks |

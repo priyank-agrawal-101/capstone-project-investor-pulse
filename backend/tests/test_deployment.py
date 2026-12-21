@@ -1,6 +1,9 @@
 import json
 from pathlib import Path
 import sqlite3
+import shutil
+import subprocess
+import sys
 
 import pytest
 from fastapi.testclient import TestClient
@@ -8,7 +11,7 @@ from investorpulse.api import create_app
 from investorpulse.config import Settings
 from investorpulse.deployment import backup, restore, verify_candidate
 from investorpulse.store import Store
-from prepare_deployment import ROOT, freeze, public_assets
+from prepare_deployment import ROOT, freeze, public_assets, dockerignore, BUILD_FILES
 
 
 def state(directory):
@@ -71,6 +74,7 @@ def test_candidate_context_contains_all_preparations_without_private_assets(tmp_
     files = set(manifest['files'])
     assert 'data/research/home-insights.json' in files
     assert 'data/preparation/p4-20261221-exit-load-definition/receipt.json' in files
+    assert 'scripts/prepare_deployment.py' in files and '.dockerignore' in files
     assert not any('private' in name or name.endswith('.sqlite') or Path(name).name.startswith('.env') for name in files)
     assert verify_candidate(context / 'deploy/candidate.json', context) == manifest['candidate_id']
     settings = Settings(tmp_path / 'app.sqlite', context / 'data/research', 'x' * 32,
@@ -100,3 +104,43 @@ def test_snapshot_hash_mismatch_is_rejected_before_packaging(tmp_path):
     (base / 'sources.json').write_text('[]')
     with pytest.raises(ValueError, match='hash changed'):
         public_assets(tmp_path)
+
+
+def test_bare_git_build_generates_same_candidate_without_credentials_or_private_state(tmp_path):
+    original = freeze(ROOT, tmp_path / 'local-package', [])
+    checkout = tmp_path / 'checkout'
+    # This contains precisely the public files that Git/Docker need, without generated outputs.
+    shutil.copytree(tmp_path / 'local-package/context', checkout)
+    (checkout / 'deploy/candidate.json').unlink()
+    assert not (checkout / '.local').exists()
+    result = subprocess.run([sys.executable, 'scripts/prepare_deployment.py', '--output-name', 'image-build'],
+                            cwd=checkout, env={}, capture_output=True, text=True)
+    assert result.returncode == 0, result.stderr
+    generated = checkout / '.local/deployment/image-build/context'
+    receipt = json.loads((generated / 'deploy/candidate.json').read_text())
+    assert receipt['candidate_id'] == original['candidate_id']
+    assert verify_candidate(generated / 'deploy/candidate.json', generated) == original['candidate_id']
+    assert not any(name.startswith(('.local/', 'data/private/')) or Path(name).name.startswith('.env') for name in receipt['files'])
+
+
+def test_stale_docker_allowlist_fails_closed_without_creating_package(tmp_path):
+    checkout = tmp_path / 'checkout'
+    shutil.copytree(ROOT / 'deploy', checkout / 'deploy')
+    # Reuse only immutable public assets; no private app store is needed for validation.
+    for name in public_assets(ROOT) | BUILD_FILES:
+        target = checkout / name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(ROOT / name, target)
+    (checkout / '.dockerignore').write_text('**\n!data/**\n')
+    with pytest.raises(ValueError, match='allowlist is stale'):
+        freeze(checkout, tmp_path / 'package', [])
+    assert not (tmp_path / 'package').exists()
+
+
+def test_docker_data_inputs_are_exact_public_assets_and_source_code_is_allowed():
+    rules = dockerignore(ROOT).splitlines()
+    selected = {line[1:] for line in rules if line.startswith('!data/') and not line.endswith('/')}
+    assert selected == public_assets(ROOT)
+    assert '!backend/src/**' in rules and '!frontend/src/**' in rules
+    assert not any('private' in name or 'google_play' in name or name.startswith('.local/') for name in selected)
+    assert rules[1] == '**' and '**/.env*' in rules and '**/*.sqlite' in rules

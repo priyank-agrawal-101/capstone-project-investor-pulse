@@ -17,7 +17,7 @@ export function Alert({ text }: { text: string }) { return text ? <p className="
 export function SourceNote({ source }: { source: Source }) {
   return <div className="source-note"><a href={source.url} target="_blank" rel="noopener noreferrer">Official source ↗</a><span>{source.date_basis === "snapshot" ? "Snapshot date" : "As of"} {source.date} · Checked {source.checked_at.slice(0, 10)}</span></div>;
 }
-export function Composer({ initial = "", fundId, hero = false }: { initial?: string; fundId?: string; hero?: boolean }) {
+export function Composer({ initial = "", fundId, hero = false, navQuestion }: { initial?: string; fundId?: string; hero?: boolean; navQuestion?: string }) {
   const router = useRouter();
   const [text, setText] = useState(initial);
   const [busy, setBusy] = useState(false);
@@ -25,6 +25,8 @@ export function Composer({ initial = "", fundId, hero = false }: { initial?: str
   const input = useRef<HTMLTextAreaElement>(null);
   const attempt = useRef({ fingerprint: "", key: "" });
   const submitting = useRef(false);
+  const examples = [{ label: "What does exit load mean?", text: "What does exit load mean?" },
+    navQuestion ? { label: "Latest reviewed NAV", text: navQuestion } : { label: "How does UPI AutoPay work?", text: "How does UPI AutoPay work?" }];
   async function submit(event: React.FormEvent) {
     event.preventDefault();
     if (submitting.current || !text.trim()) return;
@@ -36,7 +38,7 @@ export function Composer({ initial = "", fundId, hero = false }: { initial?: str
       router.push("/chat/" + q.id);
     } catch (error) { setError(error instanceof Error ? error.message : "Try again."); submitting.current=false; setBusy(false); }
   }
-  return <div className={hero ? "hero-composer" : "composer"}><form onSubmit={submit} aria-busy={busy}><label className={hero ? "sr-only" : "composer-label"} htmlFor={hero ? "hero-question" : "question"}>Your question</label><textarea ref={input} id={hero ? "hero-question" : "question"} aria-describedby={hero ? "hero-question-hint" : "question-hint"} rows={hero ? 2 : 3} maxLength={1500} placeholder="e.g. What does exit load mean?" value={text} onChange={event => setText(event.target.value)} onKeyDown={event => { if (event.key === "Enter" && !event.shiftKey && !event.nativeEvent.isComposing) { event.preventDefault(); event.currentTarget.form?.requestSubmit(); } }} /><button type="submit" disabled={busy || !text.trim()}>{busy ? "Saving…" : "Ask"}<span aria-hidden="true">↗</span></button></form><div className="composer-examples" role="group" aria-label="Example questions"><span>Try asking</span>{["What does exit load mean?", "How does UPI AutoPay work?"].map(question => <button type="button" key={question} disabled={busy} onClick={() => { setText(question); setError(""); input.current?.focus(); }}>{question}</button>)}</div><Alert text={error} /><p className="input-hint" id={hero ? "hero-question-hint" : "question-hint"}>Leave out personal details and verification codes.</p></div>;
+  return <div className={hero ? "hero-composer" : "composer"}><form onSubmit={submit} aria-busy={busy}><label className={hero ? "sr-only" : "composer-label"} htmlFor={hero ? "hero-question" : "question"}>Your question</label><textarea ref={input} id={hero ? "hero-question" : "question"} aria-describedby={hero ? "hero-question-hint" : "question-hint"} rows={hero ? 2 : 3} maxLength={1500} placeholder="e.g. What does exit load mean?" value={text} onChange={event => setText(event.target.value)} onKeyDown={event => { if (event.key === "Enter" && !event.shiftKey && !event.nativeEvent.isComposing) { event.preventDefault(); event.currentTarget.form?.requestSubmit(); } }} /><button type="submit" disabled={busy || !text.trim()}>{busy ? "Saving…" : "Ask"}<span aria-hidden="true">↗</span></button></form><div className="composer-examples" role="group" aria-label="Example questions"><span>Try asking</span>{examples.map(question => <button type="button" key={question.label} title={question.text} disabled={busy} onClick={() => { setText(question.text); setError(""); input.current?.focus(); }}>{question.label}</button>)}</div><Alert text={error} /><p className="input-hint" id={hero ? "hero-question-hint" : "question-hint"}>Leave out personal details and verification codes.</p></div>;
 }
 export function KnowledgeCard({ item }: { item: Knowledge }) {
   const [open, setOpen] = useState(false);

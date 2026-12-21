@@ -5,12 +5,20 @@ import type { Knowledge, Source } from "@/lib/api";
 import { SourceNote } from "@/components/ui";
 
 export type NavSnapshot={id:string;title:string;value:string;source:Source};
-export function selectNavSnapshots(items:Knowledge[]):NavSnapshot[] {
- const eligible=items.flatMap(item=>{
+function eligibleNavSnapshots(items:Knowledge[]):NavSnapshot[] {
+ return items.flatMap(item=>{
   const value=item.facts?.nav;const source=item.field_sources?.nav;
   if(item.kind!=="fund" || !value || !/^\d+(?:\.\d+)?$/.test(value) || !Number.isFinite(Number(value)) || Number(value)<=0 || !source || source.unit!=="INR" || source.date_basis!=="effective" || !/^\d{4}-\d{2}-\d{2}$/.test(source.date))return [];
   return [{id:item.id,title:item.title,value,source}];
  }).sort((a,b)=>b.source.date.localeCompare(a.source.date)||a.title.localeCompare(b.title));
+}
+
+export function latestNavSnapshot(items:Knowledge[]):NavSnapshot|undefined {
+ return eligibleNavSnapshots(items)[0];
+}
+
+export function selectNavSnapshots(items:Knowledge[]):NavSnapshot[] {
+ const eligible=eligibleNavSnapshots(items);
  // A neutral sample across the reviewed houses, never sorted by price or performance.
  const selected=[eligible.find(item=>/^Groww\b/i.test(item.title)),eligible.find(item=>/^HDFC\b/i.test(item.title))].filter((item):item is NavSnapshot=>Boolean(item));
  for(const item of eligible)if(selected.length<2 && !selected.some(other=>other.id===item.id))selected.push(item);

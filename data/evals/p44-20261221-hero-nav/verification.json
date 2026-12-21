@@ -1,0 +1,26 @@
+{
+  "scope": "Hero alignment and latest reviewed NAV UI software checks",
+  "candidate_id": "74e2697e2490b06baa8e90acc4953c0a9f59fe394169fe9a48f31be9805f4fa4",
+  "frontend_build_and_types": "passed",
+  "existing_browser_checks_passed": 10,
+  "existing_browser_checks_failed": 0,
+  "local_public_knowledge_check": {
+    "scope": "local real public knowledge with API fixture",
+    "top_alignment": true,
+    "mobile_width": 320,
+    "overflow": false,
+    "latest_fund": "Groww Liquid Fund Direct Growth",
+    "latest_nav": "2802.1371",
+    "latest_date": "2026-12-20",
+    "question_posts": 0
+  },
+  "behavior": [
+    "Hero columns align at their top while snapshots load",
+    "Single-column hero copy and composer stay aligned",
+    "Mobile question box uses full width above Ask",
+    "Two homepage examples: exit-load definition and newest eligible reviewed NAV",
+    "NAV question names the fund; no value/date is invented and Ask remains explicit",
+    "Missing/invalid NAV proof leaves the general example available"
+  ],
+  "effects": 0
+}

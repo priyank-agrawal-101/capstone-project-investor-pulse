@@ -9,8 +9,12 @@ test('homepage uses latest dated evidence across houses and keeps exact precisio
  await page.route('**/api/**',route=>route.fulfill({json:new URL(route.request().url()).pathname==='/api/knowledge'?items:[]}));
  await page.goto('/');const panel=page.getByRole('complementary',{name:'Reviewed NAV snapshots'});
  await expect(panel.locator('article')).toHaveCount(2);await expect(panel.getByText('₹14.5017',{exact:true})).toBeVisible();await expect(panel.getByText('₹23.2500',{exact:true})).toBeVisible();await expect(panel.getByText(/Earlier/)).toHaveCount(0);
+ const focusBox=await page.locator('.hero-question-focus').boundingBox();const panelBox=await panel.boundingBox();expect(Math.abs(focusBox!.y-panelBox!.y)).toBeLessThan(2);
  await expect(panel.getByText('As of 2026-12-18 · Checked 2026-12-20',{exact:true})).toHaveCount(2);
  await expect(panel.getByRole('link',{name:/Official source/}).first()).toHaveAttribute('href',source.url);
+ const navExample=page.getByRole('button',{name:'Latest reviewed NAV',exact:true});await navExample.click();
+ await expect(page.getByRole('textbox',{name:'Your question'})).toHaveValue('What is the NAV of Groww Example Direct Growth?');
+ await expect(page.getByRole('textbox',{name:'Your question'})).toBeFocused();
  await expect(panel.getByText('Dated snapshots · Not a live price feed',{exact:true})).toBeVisible();
  await panel.getByRole('link',{name:/Explore fund facts/}).click();await expect(page).toHaveURL(/\/learn$/);expect(writes).toEqual([]);
 });
@@ -19,6 +23,7 @@ test('missing NAV proof, wrong units and snapshot dates omit cards while the que
  const missing={...items[1],field_sources:{}};
  await page.route('**/api/**',route=>route.fulfill({json:[missing,fund('zero','Zero','0'),fund('unit','Wrong unit','12',{...source,unit:'percent'}),fund('date','Capture only','12',{...source,date_basis:'snapshot'})]}));
  await page.goto('/');await expect(page.getByRole('complementary',{name:'Reviewed NAV snapshots'})).toHaveCount(0);
+ await expect(page.getByRole('button',{name:'Latest reviewed NAV',exact:true})).toHaveCount(0);
  const input=page.getByRole('textbox');await input.fill('What is exit load?');await expect(input).toHaveValue('What is exit load?');await expect(page.getByRole('button',{name:/Ask/})).toBeEnabled();
 });
 

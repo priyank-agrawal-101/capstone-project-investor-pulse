@@ -1,0 +1,3 @@
+# Hero alignment and reviewed NAV example
+
+[Verification](verification.json) and [candidate](candidate.json) record top-aligned hero columns, consistent single-column alignment and a full-width mobile question box. Homepage keeps two examples: exit-load meaning and Latest reviewed NAV. The NAV button fills a question for the newest eligible fund snapshot; ties use the fund title, with no performance ranking. Without verified NAV evidence the general AutoPay example remains. Ask is explicit. Ten existing browser checks and the production build/types pass. Desktop/mobile screenshots with actual public knowledge were visually inspected locally; hosted execution remains separate.

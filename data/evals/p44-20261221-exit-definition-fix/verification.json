@@ -1,0 +1,20 @@
+{
+  "scope": "Exit-load definition routing software regression",
+  "candidate_id": "192d55e7a206efec6168cedc90a075d8d7702a2bb7e28167015988e8bdfc44d1",
+  "software": {
+    "backend_tests_passed": 176,
+    "backend_tests_failed": 0
+  },
+  "behavior": [
+    "Definition paraphrases including what does exit load means do not require a scheme",
+    "An earlier fund selection does not restrict generic definition evidence to scheme terms",
+    "Rates, named schemes, days, NAV combinations and account-specific conditions retain scope checks",
+    "Saved clarification recovers through real question services; retired evidence still withdraws the answer"
+  ],
+  "preserved_test_setup_failures": [
+    "Recovery fixture initially lacked an admitted fund identity; added NAV admission without admitting exit-load terms",
+    "Retirement fixture used an invalid enum; corrected to superseded"
+  ],
+  "hosted": "pending Git deployment and actual exact-wording check",
+  "effects": 0
+}

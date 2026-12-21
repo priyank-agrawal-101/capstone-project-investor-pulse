@@ -402,6 +402,10 @@ def exit_terms_system(tmp_path):
     preparation,research=base.prepared(tmp_path);passages=json.loads((preparation/'passages.json').read_text())
     passages.append(dict(passage_id='fixture-exit',role='scheme_terms',scheme_ids=['fixture-b'],topic_tags=['Exit load'],text='Exit load is 1% if redeemed within 7 days; nil after 7 days.',
         heading_ancestry=['Exit load'],source_id='help',location={'format':'html','section':3},document_date=None,effective_dates=[],checked_at='2026-12-20',disposition='reviewable',quality_reasons=[]))
+    passages.append(dict(passage_id='fixture-exit-definition',role='education',scheme_ids=[],topic_tags=['MF expenses'],
+        text='Exit load is a fee charged when mutual fund units are redeemed before the specified period.',
+        heading_ancestry=['What is exit load?'],source_id='help',location={'format':'html','section':4},document_date=None,
+        effective_dates=[],checked_at='2026-12-20',disposition='reviewable',quality_reasons=[]))
     (preparation/'passages.json').write_text(json.dumps(passages));receipt=json.loads((preparation/'receipt.json').read_text())
     receipt['output_hashes']['passages.json']=hashlib.sha256((preparation/'passages.json').read_bytes()).hexdigest();(preparation/'receipt.json').write_text(json.dumps(receipt))
     settings=Settings(tmp_path/'app.sqlite',research,'fixture-'+uuid.uuid4().hex,preparation)
@@ -484,10 +488,13 @@ def test_family_disable_switch_is_configured_validated_and_recorded(system,monke
         release=json.loads(db.execute('SELECT data FROM publications WHERE question_id=?',(q.id,)).fetchone()[0])['release']
     assert release['disabled_families']==[]
 
-@pytest.mark.parametrize('text', ['What does exit load mean?', 'What do you mean by exit load?', 'Define exit load.', 'What is an exit load?'])
-def test_general_exit_load_definition_does_not_require_a_scheme(system,text):
+@pytest.mark.parametrize('selected', [None, 'fixture-a', 'fixture-b'])
+@pytest.mark.parametrize('text', ['What does exit load mean?', 'what does exit load means', 'What do you mean by exit load?',
+    'Define exit load.', 'What is an exit load?', 'What is the meaning of exit load?', 'How does exit load work?',
+    'Explain exit load in mutual funds.'])
+def test_general_exit_load_definition_does_not_require_a_scheme(system,text,selected):
     app=build(system);q=accepted(app.state.questions,text);t,b=tools(app,q)
-    route=Orchestrator(t,ModelGateway(ProviderConfig())).route(text,None,app.state.corpus.versions.active_id(),b)
+    route=Orchestrator(t,ModelGateway(ProviderConfig())).route(text,selected,app.state.corpus.versions.active_id(),b)
     assert route.intent=='support' and route.scheme_id is None and route.topic=='MF expenses'
     assert route.procedure=='What is exit load?' and route.reason=='fund_concept_scope'
 
@@ -497,8 +504,29 @@ def test_exit_load_rate_still_needs_a_verified_scheme(system):
     route=Orchestrator(t,ModelGateway(ProviderConfig())).route(q.text,None,app.state.corpus.versions.active_id(),b)
     assert route.intent=='clarification' and route.reason=='scheme_required'
 
-@pytest.mark.parametrize('text', ['What does exit load mean after ten days?', 'What does exit load mean for an unknown scheme?'])
+@pytest.mark.parametrize('text', ['What does exit load mean after ten days?', 'What does exit load mean for an unknown scheme?',
+    'How does exit load work after 7 days?', 'Explain exit load and NAV.', 'What does exit load mean for my fund?'])
 def test_exit_load_definition_does_not_silently_drop_conditions_or_unknown_scheme(system,text):
     app=build(system);q=accepted(app.state.questions,text);t,b=tools(app,q)
     route=Orchestrator(t,ModelGateway(ProviderConfig())).route(text,None,app.state.corpus.versions.active_id(),b)
     assert route.intent=='clarification' and route.reason=='scheme_required'
+
+
+def test_exit_load_definition_recovers_after_an_old_fund_clarification(exit_terms_system):
+    from investorpulse.domain import Clarification, QuestionStatus
+    app=exit_terms_system[0];c=app.state.corpus.versions
+    approve(c,'nav-fixture-a');approve(c,'fixture-exit-definition');activate(c)
+    questions,_,gateway=services(app,generated=False)
+    owner=str(uuid.uuid4());q=questions.ask(owner,Ask(text='what does exit load means',key=str(uuid.uuid4())))
+    # Reproduce an existing thread saved by the former router, then select a registered fund with no admitted terms.
+    q.status=QuestionStatus.CLARIFICATION
+    with app.state.store.connection() as db:
+        db.execute('DELETE FROM jobs WHERE question_id=?',(q.id,))
+        db.execute('UPDATE questions SET data=? WHERE id=?',(q.model_dump_json(),q.id))
+    questions.clarify(q.id,owner,Clarification(fund_id='fixture-a',version=q.version));questions.work_once()
+    result=questions.get(q.id,owner)
+    assert result.status=='answered' and result.reply.source.location=={'format':'html','section':4}
+    assert 'fee charged' in result.reply.text and result.reply.method=='automatic'
+    assert not gateway.enabled
+    c.retire('fixture-exit-definition',EvidenceRetirement(candidate_hash=c.preview('fixture-exit-definition')['candidate_hash'],reason='superseded'))
+    assert questions.get(q.id,owner).reply is None

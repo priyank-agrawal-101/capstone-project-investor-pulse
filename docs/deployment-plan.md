@@ -6,7 +6,7 @@ This document owns operational deployment, state transfer, hosted verification a
 
 ## Deployment input and release scope
 
-Use the Git-compatible package **`.local/deployment/p44-20261221-git-build/context`**. Docker now generates `deploy/candidate.json` from the same checked Git inputs during its preparation stage; no generated manifest needs to be committed. Preserve the [earlier candidate manifest](../data/evals/no-human-20261221-verified/candidate.json) and prior rollout evidence. It incorporates the removal of Connect with Human. [Local verification](../data/evals/no-human-20261221-verified/README.md) supplies the candidate evidence; the original package and earlier runs remain preserved. Before any upload, compare the workspace/package hashes with this manifest. If application code/data/configuration changes, freeze a new name and rerun affected checks.
+Use the Git-compatible package **`.local/deployment/p44-20261221-exit-definition-fix/context`**. Docker now generates `deploy/candidate.json` from the same checked Git inputs during its preparation stage; no generated manifest needs to be committed. Preserve the [earlier candidate manifest](../data/evals/no-human-20261221-verified/candidate.json) and prior rollout evidence. It incorporates the removal of Connect with Human. [Local verification](../data/evals/no-human-20261221-verified/README.md) supplies the candidate evidence; the original package and earlier runs remain preserved. Before any upload, compare the workspace/package hashes with this manifest. If application code/data/configuration changes, freeze a new name and rerun affected checks.
 
 The release includes sourced investor answers and saved questions, the published Weekly Pulse dashboard, protected reviewer exceptions/edits/imports, and separately approved Docs append/Gmail draft actions. **Connect with Human and email sending are unavailable.** Gmail draft creation is not delivery. Only admitted source/response families may answer; deferred [PD01 source qualification](implementation-plan.md#postdeployment-fixes) remains outstanding.
 
@@ -42,7 +42,7 @@ Work locally until the user explicitly authorizes publication, as required by [A
 3. Build the selected context using `backend/Dockerfile`; these commands target the current no-human candidate:
 
    ```sh
-   docker build --file .local/deployment/p44-20261221-git-build/context/backend/Dockerfile --tag investorpulse:p44-no-human .local/deployment/p44-20261221-git-build/context
+   docker build --file .local/deployment/p44-20261221-exit-definition-fix/context/backend/Dockerfile --tag investorpulse:p44-no-human .local/deployment/p44-20261221-exit-definition-fix/context
    docker image inspect investorpulse:p44-no-human
    ```
 
@@ -98,7 +98,7 @@ Use the package context as the service root. [railway.json](../railway.json) set
 After target selection and publication authorization, upload only the frozen context. The installed Railway CLI supports a path used as the archive root:
 
 ```sh
-railway up .local/deployment/p44-20261221-git-build/context --path-as-root --project YOUR_PROJECT_ID --service YOUR_SERVICE --environment production
+railway up .local/deployment/p44-20261221-exit-definition-fix/context --path-as-root --project YOUR_PROJECT_ID --service YOUR_SERVICE --environment production
 ```
 
 The backend now supports Git builds through its preparation stage. The updated Dockerfile, preparer and generated `.dockerignore` are published, and the existing service is connected to the same GitHub repository on `main`. Keep the repository root as the Railway build context, `backend/Dockerfile` as its Dockerfile, and the existing volume, secrets and runtime settings. Vercel can stay Git-connected to the same repository with `frontend` as its project root.
@@ -137,7 +137,7 @@ For a newly reviewed feedback source, use the protected import API instead of by
 Use the existing `capstone-investment-pulse` Vercel project and public `capstone-investment-pulse.vercel.app` domain. Keep `frontend` as the Git repository Root Directory, Node 22.x, `npm ci` and `npm run build`. Production must receive all five server settings below; changing environment values requires a new deployment before they affect the running app. Rebuild the verified Git revision or a new candidate-matching revision in the same project rather than creating another frontend project.
 
 
-Deploy the frozen `.local/deployment/p44-20261221-git-build/context/frontend` directory, or a Git revision whose file hashes match the manifest, after publication authorization. Use Next.js, Node 22.x, `npm ci`, `npm run build`, and the default output directory. A previous published repository snapshot does not contain unpushed local changes; verify the exact frontend revision separately.
+Deploy the frozen `.local/deployment/p44-20261221-exit-definition-fix/context/frontend` directory, or a Git revision whose file hashes match the manifest, after publication authorization. Use Next.js, Node 22.x, `npm ci`, `npm run build`, and the default output directory. A previous published repository snapshot does not contain unpushed local changes; verify the exact frontend revision separately.
 
 | Frontend server setting | Requirement |
 | --- | --- |

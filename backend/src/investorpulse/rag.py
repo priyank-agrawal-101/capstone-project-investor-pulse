@@ -40,6 +40,14 @@ class Orchestrator:
         for field,pattern in patterns.items():
             if re.search(pattern,query):fields.append(field)
         if re.search(r'expense (?:ratio|figure)',query) and not set(fields)&{'ber','ter'}:fields.extend(['ber','ter'])
+        concept = re.fullmatch(
+            r'(?:what (?:does (?:an? )?exit load means?|do you mean by (?:an? )?exit load|'
+            r'is (?:an? )?exit load|is meant by (?:an? )?exit load|is the meaning of (?:an? )?exit load)|'
+            r'(?:define|explain|meaning of|definition of) (?:an? )?exit load|'
+            r'how does (?:an? )?exit load work)(?: in mutual funds)?', query)
+        # A fund choice from an earlier clarification does not turn a definition into scheme terms.
+        if fields == ['exit_load'] and concept:
+            return RouteDecision(intent='support',topic='MF expenses',procedure='What is exit load?',reason='fund_concept_scope')
         matches=[]
         for id,identity in identities.items():
             aliases=[identity['name'],*identity.get('aliases',[])]
@@ -52,9 +60,6 @@ class Orchestrator:
         scheme=matches[0] if matches else selected
         if scheme and re.search(r'redemption charges|(?:charge|fee).*\b(?:day|days)\b',query) and not fields:fields=['exit_load']
         if fields:
-            concept = re.fullmatch(r'(?:what (?:does (?:an? )?exit load mean|do you mean by (?:an? )?exit load|is (?:an? )?exit load|is meant by (?:an? )?exit load)|(?:define|explain|meaning of|definition of) (?:an? )?exit load)(?: in mutual funds)?',query)
-            if not scheme and fields == ['exit_load'] and concept:
-                return RouteDecision(intent='support',topic='MF expenses',procedure='What is exit load?',reason='fund_concept_scope')
             if not scheme and set(fields) <= {'ber','ter'} and re.search(r'why|difference|separately|charged|reflected',query):
                 return RouteDecision(intent='support',topic='MF expenses',procedure=query,reason='expense_education_scope')
             if not scheme:return RouteDecision(intent='clarification',fields=fields,reason='scheme_required')

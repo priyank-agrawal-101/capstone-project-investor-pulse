@@ -1,0 +1,81 @@
+{
+  "scope": "Actual hosted read/session checks and explicitly selected question writes",
+  "frontend": "https://capstone-investment-pulse.vercel.app",
+  "backend": "https://capstone-project-investor-pulse-production.up.railway.app",
+  "candidate_id": "061b077f25e54ef0ca0f09abd43226fa170d7e720237932bd70944cf64af16c9",
+  "checks": [
+    {
+      "id": "backend-readiness-and-identity",
+      "status": "passed",
+      "elapsed_ms": 1250
+    },
+    {
+      "id": "public-home",
+      "status": "passed",
+      "elapsed_ms": 2544
+    },
+    {
+      "id": "public-chat",
+      "status": "passed",
+      "elapsed_ms": 1175
+    },
+    {
+      "id": "public-learn",
+      "status": "passed",
+      "elapsed_ms": 2043
+    },
+    {
+      "id": "public-pulse",
+      "status": "passed",
+      "elapsed_ms": 1131
+    },
+    {
+      "id": "public-support",
+      "status": "passed",
+      "elapsed_ms": 1323
+    },
+    {
+      "id": "public-about",
+      "status": "passed",
+      "elapsed_ms": 1069
+    },
+    {
+      "id": "anonymous-cookie-and-private-access",
+      "status": "passed",
+      "elapsed_ms": 2542
+    },
+    {
+      "id": "public-pulse-projection",
+      "status": "passed",
+      "elapsed_ms": 659,
+      "published_pulses": 1,
+      "note": "Public projection read"
+    },
+    {
+      "id": "mobile-home",
+      "status": "passed",
+      "elapsed_ms": 272
+    },
+    {
+      "id": "saved-owner-answer-after-operator-restart",
+      "status": "passed",
+      "elapsed_ms": 3449,
+      "preserved_reply_and_evidence": true,
+      "note": "Operator must independently record actual process/volume restart and SQL state diff"
+    }
+  ],
+  "pending": [
+    "Reviewed private import on hosted storage",
+    "Checked human answer through private review",
+    "Scheduled weekly catchup after process restart",
+    "Approved explainer and later actual reuse",
+    "Volume restart/redeploy with state diff",
+    "Backup restore and compatible image rollback",
+    "Independent provider/MCP qualification",
+    "Frontend platform revision matches frozen frontend",
+    "Real hero submission, supported answer, reload, denied owner and removed handoff (--questions)",
+    "Reviewer login/logout with server credentials"
+  ],
+  "hosted_gate_passed": false,
+  "actual_external_effects": 0
+}

@@ -1,5 +1,5 @@
 {
-  "scope": "Git-compatible Docker preparation and actual Railway image build; source connection follows publication",
+  "scope": "Git-compatible Docker preparation, Railway checkout build and Git-source deployment",
   "candidate_id": "061b077f25e54ef0ca0f09abd43226fa170d7e720237932bd70944cf64af16c9",
   "candidate_files": 227,
   "software": {
@@ -37,9 +37,21 @@
     "Initial post-rollout access check failed after a slow request; targeted recheck returned 401/403/404 as expected. Original run retained."
   ],
   "remaining": [
-    "Publish the updated tracked build inputs, then connect Git source and verify a Git-triggered deployment",
     "Existing source/semantic, schedule/rollback and MCP/submission limits remain unchanged"
   ],
   "model_calls_during_build": 0,
-  "actual_external_effects": 0
+  "actual_external_effects": 0,
+  "git_source": {
+    "repository": "priyank-agrawal-101/capstone-project-investor-pulse",
+    "branch": "main",
+    "commit": "32ad1df15fba2f894dbcb815527d570e36c283e9",
+    "deployment_id": "4c946c62-e9a0-4c95-9108-7bf83f48ef1e",
+    "status": "SUCCESS",
+    "image_digest": "sha256:a8168bc5a58bdd4c5c6382d983492e8ad4323f9aeb90bbea46d1e34187dcf769",
+    "hosted_checks": "../p44-20261221-git-connected/verification.json",
+    "selected_checks_passed": 11,
+    "selected_checks_failed": 0,
+    "vercel_production_deployment": "dpl_5kurtSN5YQuzgNRgnVgPfdQ256Nj",
+    "vercel_status": "Ready"
+  }
 }

@@ -64,7 +64,9 @@ backend/.venv/bin/python scripts/prepare_deployment.py --output-name git-next
 
 A stale allowlist fails closed. New code files within the allowed source directories are included; caches, environment files, databases, CSV exports and unrelated data are excluded. A prepared context can also be built through the same Dockerfile and generates the same candidate identity as the corresponding Git checkout.
 
-After the tested changes are published, connect the existing Railway service:
+The existing Railway service is now connected to `main`. Commit `32ad1df` produced successful Git deployment `4c946c62-e9a0-4c95-9108-7bf83f48ef1e`, with the same candidate and image as the verified checkout build. Vercel production is also Ready. [Hosted checks](../data/evals/p44-20261221-git-connected/verification.json) passed all eleven selected read/session/recovery cases; remaining acceptance gates stay explicit. No new variables or database restore were required. Future pushes use the preparation stage automatically.
+
+If the source is disconnected again, reconnect the same service with:
 
 ```sh
 railway service source connect --repo priyank-agrawal-101/capstone-project-investor-pulse --branch main --project 295f3da3-40c9-4c28-90b0-bd411a52a93e --service e7054fda-baa7-4103-8151-5554e65529fa --environment production --json
@@ -99,7 +101,7 @@ After target selection and publication authorization, upload only the frozen con
 railway up .local/deployment/p44-20261221-git-build/context --path-as-root --project YOUR_PROJECT_ID --service YOUR_SERVICE --environment production
 ```
 
-The backend now supports Git builds through its preparation stage. First publish the updated Dockerfile, preparer and generated `.dockerignore`; then connect the existing service to the same GitHub repository on `main`. Keep the repository root as the Railway build context, `backend/Dockerfile` as its Dockerfile, and the existing volume, secrets and runtime settings. Vercel can stay Git-connected to the same repository with `frontend` as its project root.
+The backend now supports Git builds through its preparation stage. The updated Dockerfile, preparer and generated `.dockerignore` are published, and the existing service is connected to the same GitHub repository on `main`. Keep the repository root as the Railway build context, `backend/Dockerfile` as its Dockerfile, and the existing volume, secrets and runtime settings. Vercel can stay Git-connected to the same repository with `frontend` as its project root.
 
 Run this only with explicit target IDs and the appropriate startup mode. For the first stateful rollout, configure and verify maintenance mode before the upload; then restore the pinned production configuration after state transfer. Do not run `railway up` from the raw workspace. Do not use automatic project creation/default selection for the release. Preserve build/deployment identifiers and wait for actual readiness; upload success alone is insufficient.
 

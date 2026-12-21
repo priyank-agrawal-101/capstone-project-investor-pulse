@@ -1,0 +1,34 @@
+{
+  "scope": "Local production browser validation using labelled API fixtures; no live provider calls or Google writes",
+  "typecheck": "passed",
+  "production_build": "passed",
+  "browser_tests": {
+    "passed": 49,
+    "skipped": 1,
+    "failed": 0,
+    "skip_reason": "Optional explicitly configured live-corpus integration not enabled"
+  },
+  "layouts": {
+    "task_screens": 6,
+    "modes": [
+      "1440px desktop",
+      "320px mobile",
+      "200% CSS zoom"
+    ],
+    "task_screen_checks": 18,
+    "selected_mobile_checks": 2
+  },
+  "tested_behaviors": [
+    "Shared login errors, session reload and logout UI",
+    "Start here and keyboard/back navigation without writes",
+    "Single staged feedback path and exact quote opt-in",
+    "Feedback approval to one draft and exact publication",
+    "Saved job reload without enqueue",
+    "Unsaved answer edits block old saved-draft publication",
+    "Stale report refresh clears confirmations",
+    "Late evidence cannot replace selected report",
+    "Independent source approval, library preparation and activation",
+    "Google capability refusal and outcome checking without dispatch"
+  ],
+  "boundaries": "Fixture journeys establish UI behavior, not live provider or hosted acceptance."
+}

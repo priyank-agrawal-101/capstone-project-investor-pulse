@@ -85,13 +85,18 @@ sequenceDiagram
 
 ## Reviewer Mode and public pulse
 
-- `/reviewer` uses one configured shared username/password. Investor use and published pulse reading need no login.
-- Reviewer tabs: Pulse, Question queue, Knowledge, Import, Actions. No individual-account management.
-- Question queue separates exceptions and answered history. Existing published replies remain identifiable during human edits.
-- Source candidates stay private until explicit source/context/use review. Publication labels never invent human review.
-- Inspect the pulse's full private evidence and exact public preview. **Approve & publish** binds that version and cleared public content.
-- Public reports show only the published projection. Drafts, raw records, private question text, and operation details stay private.
-- New drafts do not replace a published week until approved. Docs/Gmail actions keep separate approval.
+- `/reviewer` uses one configured shared username/password. Public questions and published reports need no login. After sign-in, **Start here** explains the tasks and offers continuation of a recent private report.
+- Main tasks: **Weekly reports**, **Questions**, **Sources & answers**, and **Google previews**. **Advanced tools** holds schedules. Keyboard tabs support arrows/Home/End; each selected task has a labelled panel.
+- Weekly reports carry one selected IST week through **Review feedback → Create draft → Review & publish**. Uploads use one path: stage privately, inspect the saved file, then approve for analysis. Privacy/context and source permissions require separate confirmations; public quote reuse defaults off.
+- Draft creation defaults to a rule-based summary. Model selection and an optional separate question-signal week stay under Analysis options. Saved jobs can be refreshed or reopened without generation; incomplete or withheld output has an explicit partial-draft recovery where supported.
+- Publication shows the exact public preview, partial-coverage limitations, and expandable private evidence. Both review confirmations remain required. **Publish weekly report** binds the inspected version/hash; the published result links to public reports and Google previews.
+- Questions separate Needs review from Answered history and display existing published answers. **Save draft** stores a private edit; **Publish saved answer** uses the separately displayed saved text/source. Unsaved changes block publishing until saved or discarded. A version conflict clears confirmations and refreshes the question.
+- Sources & answers presents three separate choices: Review official sources, Review library entries, and Review reusable answers. Official source content, dates, conditions, and exclusions precede technical details. Source approval, library preparation/activation, entry admission, and reusable-answer activation retain their own decisions.
+- Google previews remains a main task. Document/email previews show exact destinations and content without a Google effect. Approval is separate from execution and is disabled with a reason when configuration or live authorization is missing. Unknown outcomes offer checking without another write.
+- Schedules retain explicit pause/resume and a separate run-now confirmation under Advanced tools. Review any fetched feedback in Weekly reports before use.
+- Show instructions beside disabled actions and a next step after success. Hashes, raw projections, and diagnostic codes stay under Technical details; official evidence and limitations remain accessible. Counts from bounded lists are labelled recent.
+- Validated view, week, step, saved-job, and report navigation survive back/reload. URLs contain navigation values and IDs, never drafts or review text. Late responses from a previous selection cannot replace the current evidence.
+- Public reports expose only cleared published content. New drafts preserve the prior public version, and publication does not authorize Google actions. Support 320px screens, 200% zoom, reduced motion, and visible keyboard focus.
 
 ## User psychology and copy
 

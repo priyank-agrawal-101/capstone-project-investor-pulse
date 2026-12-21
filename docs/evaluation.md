@@ -770,3 +770,11 @@ The last command explicitly enables paid provider attempts with existing shared 
 | Final restart | Same-image Railway redeploy succeeded; all 25 API verification questions plus the saved browser-generated reply/session survived without new submissions or generation. Integrity-checked private backups remain on the volume and in ignored local storage |
 
 The [new qualification run](../data/evals/pd01-rollout-family-verified/README.md) binds the exact current code/profile/source hashes. The earlier [harness failure](../data/evals/pd01-rollout-family/README.md), initial dashboard-body timeout and browser response-check TypeError remain separate. The browser harness was corrected to use its response API; the application was not changed to hide these failures. Hosted smoke checks exercised 14 distinct official citation URLs; the separately labelled 35-source local probe inventory matches the activated source set. Remaining HDFC/lock-in/mode/tax-report and Liquid Day 7+ evidence gaps remain explicit; no global hosting, backup-restore, fallback-provider or submission completion is claimed.
+
+
+## Guided Reviewer Mode usability
+
+- Local production build and typecheck passed; the full browser suite passed **49 tests**, with **one optional live-corpus integration skipped**. [Verification and screenshots](../data/evals/reviewer-workflow-20261221-local/README.md) distinguish fixture UI validation from live/hosted acceptance.
+- Six task areas passed desktop, 320px and 200% zoom checks. Selected saved-answer evidence and a long Google destination also remained readable at 320px; screenshots were visually inspected.
+- Covered login/logout UI, task and keyboard/back navigation, staged feedback/quote opt-in, exact weekly publication, saved-job recovery without enqueue, unsaved answer protection, stale-report confirmation reset, late-response isolation, and independent source/library/Google approvals. Existing public-page regression and actual anonymous reviewer-spoof refusal passed.
+- Initial test setup/configuration and incomplete fixture failures were corrected before the passing run. No live model call, external effect, source/store migration, or deployment was performed. Prior evaluation runs remain preserved.

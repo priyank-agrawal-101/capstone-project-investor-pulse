@@ -13,8 +13,8 @@ test('a no-effect draft preview cannot approve while live capability is disabled
   if(path.endsWith('/decisions')||path.endsWith('/dispatch'))writes++;
   await route.fulfill({json:data});
  });
- await page.goto('/reviewer');await page.getByRole('tab',{name:'Actions',exact:true}).click();
- await expect(page.getByRole('button',{name:'Preview Docs append'})).toBeDisabled();await page.getByRole('button',{name:'Preview Gmail draft'}).click();
+ await page.goto('/reviewer');await page.getByRole('tab',{name:'Google previews',exact:true}).click();
+ await expect(page.getByRole('button',{name:'Preview document update'})).toBeDisabled();await page.getByRole('button',{name:'Preview email draft'}).click();
  await expect(page.getByRole('heading',{name:'Exact action preview'})).toBeVisible();await expect(page.getByText('To: reviewer@example.com',{exact:true})).toBeVisible();
  await page.getByLabel('I reviewed this action’s exact destination, text, separator and source version.').check();await expect(page.getByRole('button',{name:'Approve this action'})).toBeDisabled();
  expect(previews).toBe(1);expect(writes).toBe(0);
@@ -32,7 +32,7 @@ test('ready action approval binds only the selected exact version and payload',a
   if(path.endsWith('/dispatch'))dispatches++;
   await route.fulfill({json:data});
  });
- await page.goto('/reviewer');await page.getByRole('tab',{name:'Actions',exact:true}).click();await page.getByRole('button',{name:'Gmail draft · Version 1 · prepared'}).click();
+ await page.goto('/reviewer');await page.getByRole('tab',{name:'Google previews',exact:true}).click();await page.getByRole('button',{name:'Email draft · Version 1 · Preview ready'}).click();
  await expect(page.getByRole('button',{name:'Approve this action'})).toBeDisabled();await page.getByLabel('I reviewed this action’s exact destination, text, separator and source version.').check();
  await page.getByRole('button',{name:'Approve this action'}).click();await expect(page.getByRole('button',{name:'Approve this action'})).toBeDisabled();expect(decisions).toBe(1);expect(dispatches).toBe(0);
 });
@@ -49,6 +49,6 @@ test('uncertain action offers reconciliation without another write',async({page}
   if(path.endsWith('/dispatch'))writes++;
   await route.fulfill({json:data});
  });
- await page.goto('/reviewer');await page.getByRole('tab',{name:'Actions',exact:true}).click();await page.getByRole('button',{name:'Gmail draft · Version 1 · unknown'}).click();
- await page.getByRole('button',{name:'Reconcile without writing'}).click();expect(reconciles).toBe(1);expect(writes).toBe(0);await expect(page.getByRole('button',{name:'Approve this action'})).toBeDisabled();
+ await page.goto('/reviewer');await page.getByRole('tab',{name:'Google previews',exact:true}).click();await page.getByRole('button',{name:'Email draft · Version 1 · Outcome needs checking'}).click();
+ await page.getByRole('button',{name:'Check outcome without writing'}).click();expect(reconciles).toBe(1);expect(writes).toBe(0);await expect(page.getByRole('button',{name:'Approve this action'})).toBeDisabled();
 });

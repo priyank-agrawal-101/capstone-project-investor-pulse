@@ -141,15 +141,20 @@ R16's six public screens share the same backend services and admitted content. T
 
 `/reviewer` is a separate protected workbench, not a seventh public screen. One server-validated shared username/password grants reviewer access; there are no individual team accounts. [API/session contracts](#9-api-contracts-and-sessions) define the server checks.
 
-| Reviewer tab | Service responsibility |
+| Reviewer task | Service responsibility |
 | --- | --- |
-| Pulse | Select a completed week, inspect the private draft/evidence and exact public preview, then approve publication of that version |
-| Question queue | Separate exceptions and answered history; inspect evidence and submit target-specific edits/decisions |
-| Knowledge | Inspect candidate sources and admit the exact reviewed content; explainer activation remains a separate decision |
-| Import | Validate reviewed CSV/privacy/use flags and store sanitized review revisions in the backend |
-| Actions | Prepare/read Docs and Gmail previews, approve each exact action, and inspect confirmed or unknown outcomes |
+| Start here | Explain the work areas and offer continuation of recent private reports; read-only |
+| Weekly reports | Stage and inspect feedback, approve the exact file for analysis, create/resume a saved job, inspect evidence and publish the exact report version |
+| Questions | Separate exceptions and answered history; save private edits and approve only the displayed saved answer/version |
+| Sources & answers | Separate source review, library entries, and reusable answers; preserve independent source, build-activation, and explainer decisions |
+| Google previews | Prepare/read exact document/email previews from published reports, approve each action independently, and inspect confirmed or unknown outcomes |
+| Advanced tools | Read schedule health, explicitly pause/resume schedules, and confirm run-now operations |
 
-All reviewer reads and writes use protected `/internal/*` contracts. The proxy checks the reviewer session and the backend checks reviewer authority. Controls reflect backend capability and approval state; publishing a pulse cannot enable or authorize Google actions.
+All reviewer reads and writes use existing protected `/internal/*` contracts. The proxy checks the session and the backend checks reviewer authority. Controls reflect capability and approval state; publishing a report cannot enable or authorize Google actions.
+
+The frontend separates its authenticated shell from weekly, question, and library task components. `/reviewer` accepts validated navigation parameters: `view=home|weekly|questions|library|google|advanced`, `step=feedback|draft|publish`, `week` (ISO date), and `run`/`pulse` (bounded IDs). Omitted or invalid navigation values fall back to Start here or the default weekly step/week. These values select saved reads; they do not confer access or create jobs. Query-reading components use the installed Next.js Suspense boundary.
+
+The upload interface uses staging only; the existing direct-import API remains available to authorized integrations. Generation retains its existing import selection and version semantics. Refreshing a job uses GET, not enqueue. Selection changes clear confirmations; stale writes require another review. A question editor with unsaved changes cannot approve its prior saved draft. Source, library, reusable-answer, report, and Google approvals remain independently bound to their existing hashes/versions.
 
 ### User journeys across screens
 
@@ -159,8 +164,8 @@ All reviewer reads and writes use protected `/internal/*` contracts. The proxy c
 | Clarify missing details | Chat → select verified fund/plan → resume the same question/revision; no extra recurrence count | [Response state](#state-and-checkpoint-contract) |
 | Official Groww help | Chat → official resource links; saved answer and evidence remain available | [Human review and edits](#7-human-review-and-edits) |
 | Learn or find official help | Homepage/Chat → FAQs & Learning or Groww Support → official resource; browsing creates no submission or paid generation | [Evidence and rendering](#grounding-and-rendering) |
-| Review and publish feedback | Reviewer Import/Pulse → private evidence and exact preview → version-specific approval → public Weekly Pulse | [Weekly loop](#6-weekly-loop-and-support-connection); [publication sequence](#reviewer-mode-to-public-pulse-sequence) |
-| Improve reusable knowledge | Reviewer Knowledge → source admission or separate explainer activation → shared public library and eligible later answers | [Recurrence and reuse](#recurrence-and-explainer-reuse) |
+| Review and publish feedback | Reviewer Weekly reports → private evidence and exact preview → version-specific approval → public Weekly Pulse | [Weekly loop](#6-weekly-loop-and-support-connection); [publication sequence](#reviewer-mode-to-public-pulse-sequence) |
+| Improve reusable knowledge | Reviewer Sources & answers → source admission or separate explainer activation → shared public library and eligible later answers | [Recurrence and reuse](#recurrence-and-explainer-reuse) |
 
 ## 3. Multi-agent responsibilities
 

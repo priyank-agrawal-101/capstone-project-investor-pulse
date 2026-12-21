@@ -58,3 +58,11 @@ Use the existing deterministic worker loop for daily AMFI NAV and weekly review 
 Review source use and exact-file approval remain separate: fetching creates a private, privacy-filtered staged file, never an approved import. Full-file SHA/count and explicit source-use review are required; public quotes default off. Partial adapter coverage is propagated, not represented as complete store feedback. The unofficial adapter runs in a bounded isolated child with verified TLS and no provider credentials.
 
 Label AMC document dates as document dates. Preserve old approvals and let corrected source eligibility withhold stale packages; do not silently rewrite or reapprove them. The user excludes HDFC primary-document work because the site blocks AI crawlers. AMFI HDFC facts remain in scope; unavailable or conflicting Groww terms stay honest gaps. PPT/video follow technical acceptance.
+
+
+## Reviewer workflow simplification
+
+- User selected a guided workspace for occasional reviewers, with Google previews remaining a main task and schedules under Advanced tools.
+- Use one staged feedback upload path and three weekly steps. Keep source admission, library activation, reusable-answer activation, answer publication, weekly publication, and Google action approval independent.
+- Show the exact saved answer separately from the editor; unsaved changes block publication of an older saved draft. Resume saved jobs through reads, never navigation-triggered generation.
+- [UX/design](ux-design.md#reviewer-mode-and-public-pulse) owns task labels and guidance; [Architecture](architecture.md#reviewer-mode-and-shared-access) owns navigation and access contracts.

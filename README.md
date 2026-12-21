@@ -31,7 +31,7 @@ Cited investor support connected to a weekly product feedback loop. Start with t
 | Area | State |
 | --- | --- |
 | Publication | Public [GitHub repository](https://github.com/priyank-agrawal-101/capstone-project-investor-pulse). Reviewed PD02 code, official sources and evaluation evidence are synchronized through the existing Railway/Vercel connections; private review files, credentials and stores remain excluded. |
-| Product / architecture / UX | Updated for six screens, question-first chat, public Weekly Pulse dashboard and shared Reviewer Mode |
+| Product / architecture / UX | Six public screens and guided Reviewer Mode: Start here, weekly steps, questions, sources/answers and Google previews; schedules under Advanced tools |
 | P0 audit / preflight | Coverage audit implemented and generated; local runtime/checkpoint and storage recovery verified. Provider, authenticated MCP, hosting acceptance and seed-use gates remain explicit independent blockers. [Evidence](data/audits/p0-20261220-verified/README.md) |
 | P1.1 official acquisition | Immutable official snapshots and exact Groww document projections are admitted. HDFC primary evidence is excluded by user instruction; AMFI HDFC NAV/BER/TER remain available. Saved dated sources and conflicts are recorded in [dispositions](data/evals/pd02-20261221-source-dispositions/README.md). |
 | P1.2 extraction / normalization | Implemented and executed locally: structural HTML/PDF passages, decimal facts with availability/conditions, unique identities, document/addendum references and explicit quarantine/conflicts. Original preparation dispositions are preserved; subsequent admission is recorded below. [Evidence](data/preparation/p12-20261220-final/README.md) |
@@ -68,12 +68,13 @@ python3.13 scripts/dev.py
 
 - Open [InvestorPulse](http://localhost:3000). Backend runs on port 8020.
 - The launcher creates strong local secrets in the ignored `.env` file with restricted permissions. Open it locally for the shared reviewer username/password; do not commit or publish it.
-- The local store contains the reviewed P1 subset. In Reviewer Mode → Knowledge, inspect exact prepared candidates, build admitted content and activate its version; uncertain content stays excluded. Fresh stores import candidates without automatic activation.
-- Imports require reviewed CSV columns `date,rating,text` and optional `review_id`. Raw identity columns are rejected; no private seed is copied to frontend assets.
-- In Reviewer Mode → Import, supply the reviewed source/week and optional expected SHA-256/count. Seed preparation alone does not authorize import or public reuse.
-- Reviewer Mode → Pulse enqueues a saved weekly job and polls its state. Baseline makes no model calls; verified model mode is explicit. Inspect exact quotes/context and counts before publishing. A pending draft preserves the prior public week.
-- Reviewer Mode → Knowledge reviews supported two-source explainer candidates and their exact reply excerpts. Activation is separate from source admission and pulse publication; later equivalent questions reuse current evidence through the reply gate.
-- The protected `/internal/weekly-schedule` API enables/disables stored Monday 09:00 IST catchup for selected imports; scheduling starts disabled. Reviewer Mode → Actions prepares separate exact Docs/Gmail no-effect previews from published pulses. Google sending and document create/replace are unavailable; live action gates start disabled.
+- The local store contains the reviewed P1 subset. Reviewer Mode opens **Start here**, which explains each task and offers continuation of a recent private report.
+- **Weekly reports → Review feedback:** choose the completed IST week, select fetched feedback or upload a CSV (`date,rating,text`, optional `review_id`/`quote_eligible`), stage it privately, inspect the saved file, and approve privacy/context and source permissions. Public quote reuse is optional and off by default. Seed preparation alone does not authorize import or public reuse.
+- **Create draft → Review & publish:** rule-based analysis makes no model calls; verified model mode is explicit under Analysis options. Reopen/refresh saved jobs without generation, inspect exact quotes/context and counts, then confirm both publication checks. A pending draft preserves the prior public report.
+- **Questions:** check the exception and existing answer, save a private draft, review its saved preview, then publish. Unsaved changes block approval of the older saved draft.
+- **Sources & answers:** choose official-source review, library-entry review, or reusable-answer review. Approve exact source evidence, prepare a library version, inspect coverage and activate it separately. Uncertain content stays excluded; fresh stores do not activate candidates automatically. Reusable answers require their own evidence/excerpt checks.
+- **Google previews:** prepare separate document-update/email-draft previews from published reports. Each action retains its own exact approval and capability gates. The screen does not dispatch actions or send email.
+- **Advanced tools:** inspect schedule health and explicitly pause/resume or confirm run now. The protected `/internal/weekly-schedule` API retains stored Monday 09:00 IST catchup configuration; scheduling starts disabled on fresh stores.
 
 ## Model provider configuration
 

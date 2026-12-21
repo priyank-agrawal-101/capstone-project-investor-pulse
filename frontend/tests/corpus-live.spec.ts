@@ -15,9 +15,9 @@ test("live admitted corpus and protected reviewer pagination share the actual ba
   await page.getByLabel("Username",{exact:true}).fill(process.env.INVESTORPULSE_REVIEWER_USERNAME!);
   await page.getByLabel("Password",{exact:true}).fill(process.env.INVESTORPULSE_REVIEWER_PASSWORD!);
   await page.getByRole("button",{name:"Open Reviewer Mode"}).click();
-  await page.getByRole("tab",{name:"Knowledge",exact:true}).click();
-  await expect(page.getByRole("heading",{name:"Versioned official corpus"})).toBeVisible();
-  await expect(page.getByRole("heading",{name:"Active corpus",exact:true})).toBeVisible();
+  await page.getByRole("tab",{name:"Sources & answers",exact:true}).click();
+  await expect(page.getByRole("heading",{name:"Review official sources"})).toBeVisible();
+  await expect(page.getByRole("heading",{name:"Active library version",exact:true})).toBeVisible();
   const first=await page.request.get("/api/internal/corpus/candidates?offset=0&limit=2");
   const next=await page.request.get("/api/internal/corpus/candidates?offset=2&limit=2");
   const firstData=await first.json(),nextData=await next.json();

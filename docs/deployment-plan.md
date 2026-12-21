@@ -185,7 +185,7 @@ The runner deliberately reports outstanding journeys and does not mark the full 
 
 After the core hosted application works, provision the existing MCP service's encrypted Google authorization store on its own persistent volume. Verify authenticated schema discovery, granted Docs/Gmail compose scopes, enabled capabilities and actual target/allowlist access. Local consent or a dry-run preview does not prove remote access.
 
-Configure the existing Doc/tab and internal Gmail recipients on the capstone backend. Keep `INVESTORPULSE_EFFECTS_ENABLED=0` while restored-history reconciliation is incomplete. In Reviewer Mode → Actions, prepare the exact published-pulse payload and inspect its destination/content. After the recovery marker is cleared following reconciliation and capability checks pass, each selected append or draft needs its own version/hash approval. A pulse publication decision does not approve either effect. Confirm one recorded operation; reconcile unknown results without another dispatch. There is no Send email action in this release.
+Configure the existing Doc/tab and internal Gmail recipients on the capstone backend. Keep `INVESTORPULSE_EFFECTS_ENABLED=0` while restored-history reconciliation is incomplete. In Reviewer Mode → Google previews, prepare the exact published-pulse payload and inspect its destination/content. After the recovery marker is cleared following reconciliation and capability checks pass, each selected append or draft needs its own version/hash approval. A pulse publication decision does not approve either effect. Confirm one recorded operation; reconcile unknown results without another dispatch. There is no Send email action in this release.
 
 ## Rollback
 

@@ -82,7 +82,7 @@ test("fund facts keep BER and TER distinct and do not turn a missing value into 
 
 test("reviewer tools support arrow-key navigation with one active tab",async({page})=>{
  await page.route("**/api/**",async route=>{const path=new URL(route.request().url()).pathname;await route.fulfill({json:path==="/api/reviewer/session" ? {reviewer:true} : path==="/api/internal/dashboard" ? {questions:[],knowledge:[],pulses:[],review_count:0,capabilities:{}} : []});});
- await page.goto("/reviewer");const pulse=page.getByRole("tab",{name:"Pulse",exact:true});await pulse.focus();await pulse.press("End");
- await expect(page.getByRole("tab",{name:"Actions",exact:true})).toBeFocused();await expect(page.getByRole("heading",{name:"Independent external actions"})).toBeVisible();
- await page.getByRole("tab",{name:"Actions",exact:true}).press("Home");await expect(pulse).toBeFocused();await expect(pulse).toHaveAttribute("aria-selected","true");
+ await page.goto("/reviewer");const pulse=page.getByRole("tab",{name:"Start here",exact:true});await pulse.focus();await pulse.press("End");
+ await expect(page.getByRole("tab",{name:"Google previews",exact:true})).toBeFocused();await expect(page.getByRole("heading",{name:"Google previews"})).toBeVisible();
+ await page.getByRole("tab",{name:"Google previews",exact:true}).press("Home");await expect(pulse).toBeFocused();await expect(pulse).toHaveAttribute("aria-selected","true");
 });

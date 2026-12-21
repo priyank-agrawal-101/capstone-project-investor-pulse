@@ -57,7 +57,7 @@ flowchart LR
 
 - Public APIs serialize a controlled published view: period, coverage, counts/themes, cleared quotes, suggested actions and canonical recurrence labels.
 - Raw review rows, quote IDs/context, private question text, drafts, hashes and operation details remain reviewer-only.
-- Reviewers inspect private evidence and the exact public projection before **Approve & publish**. Bind approval to version/hash and explicit context/public-reuse checks.
+- Reviewers inspect private evidence and the exact public projection before **Publish weekly report**. Bind approval to version/hash and explicit context/public-reuse checks.
 - Preserve the prior published week while another draft is pending. Public reads use stored artifacts and create no model calls.
 - Shared reviewer events identify the shared role; they do not claim an individual reviewer identity.
 - Source admission, public pulse publication, human reply approval, explainer activation and MCP approval remain separate purposes.

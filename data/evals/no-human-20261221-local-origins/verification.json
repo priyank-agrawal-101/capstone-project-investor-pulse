@@ -1,0 +1,78 @@
+{
+  "scope": "Local real-origin verification; no hosted acceptance",
+  "frontend": "http://localhost:3034",
+  "backend": "http://localhost:8034",
+  "candidate_id": "dced31ba83c72e01d62a991fb4d75e7eeeb7b82cd3f1711c5d847f4fa741730e",
+  "checks": [
+    {
+      "id": "backend-readiness-and-identity",
+      "status": "passed",
+      "elapsed_ms": 18
+    },
+    {
+      "id": "public-home",
+      "status": "passed",
+      "elapsed_ms": 141
+    },
+    {
+      "id": "public-chat",
+      "status": "passed",
+      "elapsed_ms": 320
+    },
+    {
+      "id": "public-learn",
+      "status": "passed",
+      "elapsed_ms": 27
+    },
+    {
+      "id": "public-pulse",
+      "status": "passed",
+      "elapsed_ms": 18
+    },
+    {
+      "id": "public-support",
+      "status": "passed",
+      "elapsed_ms": 15
+    },
+    {
+      "id": "public-about",
+      "status": "passed",
+      "elapsed_ms": 11
+    },
+    {
+      "id": "anonymous-cookie-and-private-access",
+      "status": "passed",
+      "elapsed_ms": 18
+    },
+    {
+      "id": "public-pulse-projection",
+      "status": "passed",
+      "elapsed_ms": 9,
+      "published_pulses": 0,
+      "note": "Empty list; publication journey still pending"
+    },
+    {
+      "id": "mobile-home",
+      "status": "passed",
+      "elapsed_ms": 18
+    },
+    {
+      "id": "reviewer-login-private-access-and-logout",
+      "status": "passed",
+      "elapsed_ms": 19
+    }
+  ],
+  "pending": [
+    "Reviewed private import on hosted storage",
+    "Checked human answer through private review",
+    "Scheduled weekly catchup after process restart",
+    "Approved explainer and later actual reuse",
+    "Volume restart/redeploy with state diff",
+    "Backup restore and compatible image rollback",
+    "Independent provider/MCP qualification",
+    "Frontend platform revision matches frozen frontend",
+    "Real hero submission, supported answer, reload, denied owner and removed handoff (--questions)"
+  ],
+  "hosted_gate_passed": false,
+  "actual_external_effects": 0
+}

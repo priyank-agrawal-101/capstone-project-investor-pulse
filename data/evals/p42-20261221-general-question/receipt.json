@@ -1,0 +1,230 @@
+{
+  "status": "passed",
+  "corpus": {
+    "observed_active": "corpus-16e63239b8980b8182d17dd6d43c919391eb6170bfc9f7467697647b26b06aee",
+    "isolated_active": "corpus-bd8f95c78f1eba9fda083657e54b61999d9ce303f790aa1abf7501643439ba36",
+    "source_hashes": {
+      "snapshot_3234594093ef7c9f0f6bf6cb": "98999328fbece7cacda8d6872690c85ccaaeadaf4206e9cf7697ecde607004cf",
+      "snapshot_0114019c053b08d115fa3bc1": "017a0de58120b8a69a96e4fbb79ad029d1e5817de33004b85635349620053aa6",
+      "snapshot_8e5bb196f4f1a3afa3b84547": "f9ea3d06b313b44c101d0c0f2f5c3809aec6b16d0ecf7f42b0b6ba1fa7310880",
+      "snapshot_f33e028c038e3b67cdf4658d": "6cf40d1438d13594d51a3d884ae549eeea86ade2346f7b262e18ff438924156d",
+      "snapshot_8d63c138795cdb1857472022": "4caddeff89cad501366bf45dab3eef8a5b34a4c1afcfa47723deff40c824cd12",
+      "snapshot_p4_458f73f10a205eaf96651b93": "458f73f10a205eaf96651b9337af353c3f7a82680c3b1c26be6e8882aa71414b",
+      "snapshot_eb919dfc84d164d988e43547": "d60351772b83b87d46369e1443e1e3d8be157a358ec52e97d2f8f0e20d130bf3"
+    },
+    "counts_by_role": {
+      "fact": 90,
+      "support": 2,
+      "education": 2
+    }
+  },
+  "scope": "real Next.js proxy + FastAPI managed worker; typed-only or qualified live generation/review; isolated questions/checkpoints, shared account ledger",
+  "mode": "typed-only",
+  "frontend_mode": "production",
+  "browser": {
+    "typed_id": "137b1f46-c3d3-4fd0-af06-a7557d28cf6c",
+    "submissions": 1,
+    "owner_denial": 404,
+    "private_trace_denial": 401,
+    "typed_reply": "Exit load is a fee payable to a mutual fund house for exiting a fund (fully or partially) before the completion of a specified period from the date of investment.",
+    "owner_session_stable": true,
+    "delayed_reads": 3,
+    "read_failures_injected": 1
+  },
+  "counts": {
+    "questions": 1,
+    "jobs": 1,
+    "question_signals": 1,
+    "publications": 1
+  },
+  "response_trace": {
+    "run": {
+      "input_revision": 1,
+      "corpus_version": "corpus-bd8f95c78f1eba9fda083657e54b61999d9ce303f790aa1abf7501643439ba36",
+      "model": "disabled",
+      "policy": "reply-gate-v2",
+      "prompt": "evidence-roles-v1",
+      "started_at": "2026-12-21T04:50:08.782381+00:00",
+      "used": {
+        "calls": 0,
+        "tools": 2,
+        "context": 360,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 2,
+        "active_seconds": 0.04673087397532072
+      }
+    },
+    "stages": [
+      {
+        "intent": "support",
+        "scheme_id": null,
+        "fields": [],
+        "topic": "MF expenses",
+        "procedure": "What is exit load?",
+        "reason": "fund_concept_scope"
+      },
+      {
+        "evidence_ids": [
+          "p4-exit-load-definition-50dddc993fa97afe852bdea9"
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "93b1e1b4-86cb-4963-b896-ea404a978079",
+            "filters": {
+              "canonical_key": "support:what is exit load",
+              "corpus_version": "corpus-bd8f95c78f1eba9fda083657e54b61999d9ce303f790aa1abf7501643439ba36",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.3233750069048256
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "7014b46f-546e-4a28-9973-ff0a1c76cf7b",
+            "filters": {
+              "topic": "MF expenses",
+              "scheme_id": null,
+              "corpus_version": "corpus-bd8f95c78f1eba9fda083657e54b61999d9ce303f790aa1abf7501643439ba36",
+              "role": "education",
+              "limit": 5,
+              "query_hash": "e86d62e5d0e1f7d28f33aba8a347030accb12b89a8aa92a00fc4f2a35774da32"
+            },
+            "evidence_ids": [
+              "p4-exit-load-definition-50dddc993fa97afe852bdea9",
+              "p3-expenses-context-2714598aa960c7c75b621e89"
+            ],
+            "searched_source_ids": [
+              "snapshot_8d63c138795cdb1857472022",
+              "snapshot_p4_458f73f10a205eaf96651b93"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 11.450374993728474
+          }
+        ],
+        "outcome": "supported",
+        "family": "excerpt-v2",
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      }
+    ],
+    "checked_artifacts": [
+      {
+        "outcome": "supported",
+        "evidence": [
+          {
+            "id": "p4-exit-load-definition-50dddc993fa97afe852bdea9",
+            "role": "education",
+            "source": {
+              "id": "p4-exit-load-definition-50dddc993fa97afe852bdea9",
+              "url": "https://groww.in/help/mutual-funds/order/what-is-exit-load--71",
+              "date": "2026-12-21",
+              "checked_at": "2026-12-21T04:48:28.488001+00:00",
+              "text": "Exit load is a fee payable to a mutual fund house for exiting a fund (fully or partially) before the completion of a specified period from the date of investment.",
+              "date_basis": "snapshot",
+              "snapshot_id": "snapshot_p4_458f73f10a205eaf96651b93",
+              "content_hash": "458f73f10a205eaf96651b9337af353c3f7a82680c3b1c26be6e8882aa71414b",
+              "location": {
+                "format": "html",
+                "section": "Help answer",
+                "start": 86,
+                "end": 248
+              },
+              "unit": null,
+              "conditions": null
+            },
+            "scheme_id": null,
+            "scheme_ids": [],
+            "field": null,
+            "value": null,
+            "unit": null,
+            "basis": null,
+            "conditions": null,
+            "topic_tags": [
+              "MF expenses"
+            ],
+            "text": "Exit load is a fee payable to a mutual fund house for exiting a fund (fully or partially) before the completion of a specified period from the date of investment.",
+            "excerpt_id": null
+          }
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "93b1e1b4-86cb-4963-b896-ea404a978079",
+            "filters": {
+              "canonical_key": "support:what is exit load",
+              "corpus_version": "corpus-bd8f95c78f1eba9fda083657e54b61999d9ce303f790aa1abf7501643439ba36",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.3233750069048256
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "7014b46f-546e-4a28-9973-ff0a1c76cf7b",
+            "filters": {
+              "topic": "MF expenses",
+              "scheme_id": null,
+              "corpus_version": "corpus-bd8f95c78f1eba9fda083657e54b61999d9ce303f790aa1abf7501643439ba36",
+              "role": "education",
+              "limit": 5,
+              "query_hash": "e86d62e5d0e1f7d28f33aba8a347030accb12b89a8aa92a00fc4f2a35774da32"
+            },
+            "evidence_ids": [
+              "p4-exit-load-definition-50dddc993fa97afe852bdea9",
+              "p3-expenses-context-2714598aa960c7c75b621e89"
+            ],
+            "searched_source_ids": [
+              "snapshot_8d63c138795cdb1857472022",
+              "snapshot_p4_458f73f10a205eaf96651b93"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 11.450374993728474
+          }
+        ],
+        "dependencies": [],
+        "candidate": {
+          "attempt_id": "acb8f2c7-b6a7-4aaf-a0ba-eae95501ffb8",
+          "claims": [
+            {
+              "id": "excerpt",
+              "text": "Exit load is a fee payable to a mutual fund house for exiting a fund (fully or partially) before the completion of a specified period from the date of investment.",
+              "evidence_ids": [
+                "p4-exit-load-definition-50dddc993fa97afe852bdea9"
+              ]
+            }
+          ]
+        },
+        "family": "excerpt-v2",
+        "verifier": "complete_excerpt",
+        "review": null,
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      }
+    ]
+  },
+  "frontend_code_hashes": {
+    "frontend/src/proxy.ts": "3fc7c433f82cfb436c7404f8b8f8588c769ba15f9ade7ce1d7fb6cc20235397b",
+    "frontend/src/lib/session-token.ts": "1379c495a422c40dc037f6c29eeb58f9b804638875eae5b0aeba5f92290a47ee",
+    "frontend/src/lib/session.ts": "93af644b993851a2d3593ddfd8ca8520e79777db13be5c33612c98f2127adfe3",
+    "frontend/src/lib/api.ts": "0cf330d615dba99f07ef096306a6f66f951cefa722672054a2f2fca2ce4369cd",
+    "frontend/src/components/chat.tsx": "1e7b1b08010a74e6db55886db6b456caf6187b1f3467f7a414a9b6ca72ec74af",
+    "frontend/src/app/api/[...path]/route.ts": "00a04d968bf49f32bdf0cbde2cc6aa7ee73152eefa9e7e27d5440337b6897367"
+  },
+  "model_calls": 0,
+  "private_seed_imported": false,
+  "external_effects": 0
+}

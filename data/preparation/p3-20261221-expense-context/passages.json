@@ -1,0 +1,66 @@
+[
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_8d63c138795cdb1857472022",
+    "canonical_url": "https://groww.in/updates/groww-now-shows-base-expense-ratio-instead-of-total-expense-ratio",
+    "role": "education",
+    "scheme_ids": [],
+    "topic_tags": [
+      "expenses",
+      "MF expenses"
+    ],
+    "document_date": "2026-10-01",
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:02:10.059945+00:00",
+    "admission": "pending",
+    "text": "You don't pay BER separately. As an investor, you bear the Total Expense Ratio (TER), which includes BER along with other applicable expenses, and this is already reflected in the mutual fund's NAV.",
+    "heading_ancestry": [
+      "BER, TER and NAV accounting"
+    ],
+    "location": {
+      "format": "html",
+      "section": 4,
+      "anchor": null,
+      "parent_passage_id": "passage_c719e179dcb5b298cab74297",
+      "start": 0,
+      "end": 198
+    },
+    "tables": [
+      {
+        "caption": null,
+        "headers": [],
+        "rows": [
+          [
+            "Use case",
+            "What to use",
+            "Why"
+          ],
+          [
+            "Comparing management costs across funds",
+            "BER",
+            "BER shows what the AMC charges to manage and operate the scheme, without the effect of differences in trading activity. This makes it useful for comparing the core management cost of similar funds, such as two large-cap funds."
+          ],
+          [
+            "Tracking whether a fund's management fee has changed",
+            "BER",
+            "A change in BER indicates that the scheme's underlying cost structure has changed. A change in TER alone may instead reflect variations in trading costs, transaction expenses or statutory levies."
+          ],
+          [
+            "Understanding the fund's overall cost and return drag",
+            "TER",
+            "TER captures the broader costs borne by the scheme and reflected in its NAV. It is therefore the relevant measure when assessing the fund's overall cost to investors."
+          ],
+          [
+            "Evaluating high-churn, arbitrage or F&O-oriented funds",
+            "TER",
+            "For strategies where trading activity is integral to the investment approach, trading and transaction costs are a genuine part of running the strategy. TER captures these costs, whereas BER alone would not."
+          ]
+        ]
+      }
+    ],
+    "links": [],
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "p3-expenses-context-2714598aa960c7c75b621e89"
+  }
+]

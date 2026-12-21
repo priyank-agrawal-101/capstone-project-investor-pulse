@@ -1,0 +1,167 @@
+{
+  "scope": "Local software/fixture effect boundary; authenticated previews and Google authorization evidence linked separately",
+  "software": {
+    "cases": [
+      {
+        "name": "test_previews_are_immutable_and_action_approvals_are_independent",
+        "state": "passed"
+      },
+      {
+        "name": "test_stale_or_unreviewed_action_decision_cannot_dispatch[hash]",
+        "state": "passed"
+      },
+      {
+        "name": "test_stale_or_unreviewed_action_decision_cannot_dispatch[version]",
+        "state": "passed"
+      },
+      {
+        "name": "test_stale_or_unreviewed_action_decision_cannot_dispatch[review]",
+        "state": "passed"
+      },
+      {
+        "name": "test_lost_response_reconciles_without_repeating_write[docs_append]",
+        "state": "passed"
+      },
+      {
+        "name": "test_lost_response_reconciles_without_repeating_write[gmail_draft]",
+        "state": "passed"
+      },
+      {
+        "name": "test_missing_or_mismatched_gmail_evidence_remains_uncertain[not_found]",
+        "state": "passed"
+      },
+      {
+        "name": "test_missing_or_mismatched_gmail_evidence_remains_uncertain[wrong_hash]",
+        "state": "passed"
+      },
+      {
+        "name": "test_missing_or_mismatched_gmail_evidence_remains_uncertain[wrong_ref]",
+        "state": "passed"
+      },
+      {
+        "name": "test_restart_or_restored_dispatch_intent_never_retries_write[docs_append]",
+        "state": "passed"
+      },
+      {
+        "name": "test_restart_or_restored_dispatch_intent_never_retries_write[gmail_draft]",
+        "state": "passed"
+      },
+      {
+        "name": "test_definitive_refusal_and_uncertain_response_have_distinct_states[APPEND_DISABLED]",
+        "state": "passed"
+      },
+      {
+        "name": "test_definitive_refusal_and_uncertain_response_have_distinct_states[OUTCOME_UNKNOWN]",
+        "state": "passed"
+      },
+      {
+        "name": "test_tampered_payload_and_changed_destination_are_blocked",
+        "state": "passed"
+      },
+      {
+        "name": "test_pending_pulse_cannot_prepare_and_global_gate_blocks_live_effects",
+        "state": "passed"
+      },
+      {
+        "name": "test_api_denies_public_and_preserves_separate_effect_approval",
+        "state": "passed"
+      },
+      {
+        "name": "test_forbidden_workspace_tools_fail_before_network",
+        "state": "passed"
+      },
+      {
+        "name": "test_preview_mismatch_is_not_saved_or_approved",
+        "state": "passed"
+      },
+      {
+        "name": "test_disconnected_or_dry_run_server_blocks_before_dispatch_intent",
+        "state": "passed"
+      },
+      {
+        "name": "test_transport_blocks_confirmation_override_and_forbidden_tool",
+        "state": "passed"
+      },
+      {
+        "name": "test_worker_backoff_preserves_approval_without_recording_a_write_attempt",
+        "state": "passed"
+      },
+      {
+        "name": "test_bounded_doc_read_does_not_confirm_absence_duplicates_or_another_tab[absent]",
+        "state": "passed"
+      },
+      {
+        "name": "test_bounded_doc_read_does_not_confirm_absence_duplicates_or_another_tab[duplicate_marker]",
+        "state": "passed"
+      },
+      {
+        "name": "test_bounded_doc_read_does_not_confirm_absence_duplicates_or_another_tab[wrong_tab]",
+        "state": "passed"
+      },
+      {
+        "name": "test_another_artifact_cannot_bypass_an_uncertain_action_on_the_same_target",
+        "state": "passed"
+      },
+      {
+        "name": "test_google_scopes_authorize_draft_and_append_independently",
+        "state": "passed"
+      }
+    ],
+    "exit_code": 0,
+    "elapsed_ms": 1801.97
+  },
+  "code_hashes": {
+    "backend/src/investorpulse/effects.py": "ef2ba3271ae0b9473d4b0a4ceb4fb164e93c72503413fc3a373277c922e06022",
+    "backend/src/investorpulse/workspace.py": "ad540411b30e01b0c053763d4a7d66c2b11bb4dcb7540b2909789a95dee8f7b2",
+    "backend/tests/test_effects.py": "82237ad4b76a441ae2fcab80dc90c3cc9ecef4623daf15491ec09bbe8b94e2ad"
+  },
+  "discovery": "../p43-20261221-sdk-verified/discovery.json",
+  "forced_previews": "../p43-20261221-forced-previews/preview-results.json",
+  "local_remote_authorization": "../p43-20261221-auth-refreshed/authorization.json",
+  "exact_real_gmail_preview": "../p43-20261221-exact-preview/preview.json",
+  "remote_live_acceptance": "Deferred by user to Railway deployment; not executed",
+  "actual_external_effects": 0,
+  "fixture_journey": {
+    "mode": "Synthetic reviewed artifact, configured fake targets and recorded Workspace transport; no real human approval or provider effect",
+    "before": {
+      "pulse": "published",
+      "docs": "prepared",
+      "mail": "prepared"
+    },
+    "after_docs_only": {
+      "pulse": "published",
+      "docs": "confirmed",
+      "mail": "prepared"
+    },
+    "lost_response": "unknown",
+    "after_read_only_reconciliation": "confirmed",
+    "tool_calls": [
+      {
+        "tool": "google_docs_append_text",
+        "mode": "preview"
+      },
+      {
+        "tool": "gmail_create_draft",
+        "mode": "preview"
+      },
+      {
+        "tool": "google_docs_append_text",
+        "mode": "simulated_write"
+      },
+      {
+        "tool": "gmail_create_draft",
+        "mode": "simulated_write"
+      },
+      {
+        "tool": "gmail_get_operation_status",
+        "mode": "read"
+      }
+    ],
+    "simulated_writes": 2,
+    "replay_created_no_call": true,
+    "actual_external_effects": 0,
+    "model_calls": 0,
+    "email_sent": false,
+    "source_pulse_preserved": true
+  }
+}

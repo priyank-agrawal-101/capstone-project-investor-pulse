@@ -11,19 +11,20 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
+    "motion": "^15.0.3",
     "next": "16.5.3",
     "react": "19.2.4",
     "react-dom": "19.2.4"
   },
   "devDependencies": {
     "@playwright/test": "1.58.2",
+    "@tailwindcss/postcss": "^4.0.0",
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "openapi-typescript": "^7.0.0",
-    "typescript": "^5.9.0",
     "tailwindcss": "^4.0.0",
-    "@tailwindcss/postcss": "^4.0.0"
+    "typescript": "^5.9.0"
   },
   "engines": {
     "node": ">=22 <23"

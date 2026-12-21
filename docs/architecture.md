@@ -98,7 +98,7 @@ flowchart TB
 - Run one API process with a managed worker in FastAPI lifespan; do not start duplicate workers through multiple Uvicorn processes.
 - Use async network calls; move bounded CPU-heavy parsing/index work away from the event loop.
 - Start jobs only after their enqueue transaction commits. Closing the browser does not cancel or own execution.
-- The backend volume contains `/data/investorpulse/app.sqlite` and `/data/investorpulse/checkpoints.sqlite`. Reviewed seed/import data stays on the backend.
+- The backend volume contains `/data/investorpulse/app.sqlite`, `/data/investorpulse/checkpoints.sqlite` and the shared `/data/investorpulse/provider-usage.sqlite` ledger. Reviewed seed/import data stays on the backend. [Deployment plan](deployment-plan.md) owns packaging and state-transfer commands.
 - Graphs can access evidence/model adapters. Only the deterministic action dispatcher receives a Workspace write capability.
 - The capstone holds provider credentials and an MCP client credential. The MCP server owns Google authorization, encrypted credential storage, and its own operation ledger.
 - Vercel receives no fund-review seed, Google tokens, model credentials, or MCP credentials in browser bundles.
@@ -112,7 +112,7 @@ flowchart TB
 | Evidence tools | Bounded reads with typed scope | Allowed arguments → evidence IDs and selected content |
 | Response workflow | Route, retrieve, compose, review, release decision | Pinned request → published answer, review exception, or explicit outcome |
 | Weekly workflow | Classify, count, select evidence, draft artifacts | Pinned week/import → pulse/explainer candidates |
-| Review service | Exceptions, human edits/decisions, handoff, answer audit | Expected version/action → recorded transition |
+| Review service | Exceptions, human edits/decisions and answer audit | Expected version/action → recorded transition |
 | Reply release service | Code-owned eligibility, current-dependency checks, publication audit | Checked artifact → automatic publication or explicit review/withhold decision |
 | Job service | Atomic claims, leases, progress, budgets, recovery | Stored job → stored result |
 | Artifact renderer | One deterministic representation of approved content | Typed artifact → UI, Docs text, Gmail body |
@@ -126,14 +126,14 @@ R16's six public screens share the same backend services and admitted content. T
 | Public screen / browser route | Backend reads | Allowed interaction |
 | --- | --- | --- |
 | Homepage — `/` | Admitted knowledge, including `insight` myth/fact cards (never answer evidence) | Submit through `POST /questions`; open the returned saved question in chat |
-| Chat & KB — `/chat`, `/chat/{id}` | Owner's question/status/history; admitted knowledge and funds | Submit, clarify, or request human help on the owned question |
+| Chat & KB — `/chat`, `/chat/{id}` | Owner's question/status/history; admitted knowledge and funds | Submit or clarify an owned question; open official help links |
 | Weekly Pulse — `/pulse` | `GET /pulses` and `/pulses/{id}`; published public views only | Select/read a published week; no generation, private evidence access, or publication |
 | FAQs & Learning — `/learn` | Admitted knowledge, fund facts, and sources; activated explainers when available | Filter/read content and open official learning links; no question or model run |
 | Groww Support — `/groww-support` | `GET /resources`; verified institutional help/contact references | Open external resources; an email link opens the visitor's own client |
 | About — `/about` | Static product/scope/privacy content | Explain the independent application and its source/review process; no workflow write |
 
 - Homepage, chat/KB, and FAQs read one knowledge library. Fund cards preserve per-field source dates and BER/TER labels; optional tutorials stay outside reply citations.
-- Chat's mobile Chat/Knowledge views read the same saved question. Tab changes and reloads cannot resubmit or alter its job, answer, or human-help status.
+- Chat uses one saved question/answer column. Native recent-question and related-learning disclosures, focus changes and reloads cannot resubmit or alter its job, answer or human-help status. The next composer does not inherit a previous answer's fund; explicit fund-card context is separate from conditional saved-question clarification.
 - Public screens use the Next.js proxy. Anonymous sessions scope private question reads; published pulse and admitted knowledge reads require no reviewer login.
 
 ### Reviewer Mode and shared access
@@ -143,7 +143,7 @@ R16's six public screens share the same backend services and admitted content. T
 | Reviewer tab | Service responsibility |
 | --- | --- |
 | Pulse | Select a completed week, inspect the private draft/evidence and exact public preview, then approve publication of that version |
-| Question queue | Separate exceptions, human requests, and answered history; inspect evidence and submit target-specific edits/decisions |
+| Question queue | Separate exceptions and answered history; inspect evidence and submit target-specific edits/decisions |
 | Knowledge | Inspect candidate sources and admit the exact reviewed content; explainer activation remains a separate decision |
 | Import | Validate reviewed CSV/privacy/use flags and store sanitized review revisions in the backend |
 | Actions | Prepare/read Docs and Gmail previews, approve each exact action, and inspect confirmed or unknown outcomes |
@@ -156,7 +156,7 @@ All reviewer reads and writes use protected `/internal/*` contracts. The proxy c
 | --- | --- | --- |
 | Ask and receive an answer | Homepage → saved Chat → checked answer or accurate next step; one submission key, no retyping or duplicate job | [Response sequence](#5-response-sequence-and-graph-state); [hero submission](#hero-submission-and-public-pulse-boundary) |
 | Clarify missing details | Chat → select verified fund/plan → resume the same question/revision; no extra recurrence count | [Response state](#state-and-checkpoint-contract) |
-| Connect with Human | Chat → linked reviewer queue item → checked human decision → answer/status in the same Chat; keep a valid existing answer visible | [Human review and handoff](#7-human-review-edits-and-handoff) |
+| Official Groww help | Chat → official resource links; saved answer and evidence remain available | [Human review and edits](#7-human-review-and-edits) |
 | Learn or find official help | Homepage/Chat → FAQs & Learning or Groww Support → official resource; browsing creates no submission or paid generation | [Evidence and rendering](#grounding-and-rendering) |
 | Review and publish feedback | Reviewer Import/Pulse → private evidence and exact preview → version-specific approval → public Weekly Pulse | [Weekly loop](#6-weekly-loop-and-support-connection); [publication sequence](#reviewer-mode-to-public-pulse-sequence) |
 | Improve reusable knowledge | Reviewer Knowledge → source admission or separate explainer activation → shared public library and eligible later answers | [Recurrence and reuse](#recurrence-and-explainer-reuse) |
@@ -291,7 +291,7 @@ flowchart LR
 - Release binds to the exact source/claim/artifact, policy, prompt, provider profile and enabled family. Typed fields and complete admitted excerpts use deterministic verification. Generated wording requires semantic findings and a source-specific live family qualification receipt; a client flag cannot enable it. Source retirement also fences stale approved-explainer dependencies.
 - The composition root builds Azure OpenAI as primary and Groq as an explicitly configured fallback. Azure's request `model=` uses `AZURE_OPENAI_DEPLOYMENT`; optional `AZURE_OPENAI_MODEL_NAME` is descriptive metadata. An endpoint ending in `/openai/v1/` uses the OpenAI v1 client automatically; versioned resource endpoints use `AzureOpenAI` and the specified API version. Credentials stay in backend configuration.
 - Each provider needs its own bounded four-role capability check. Fallback handles transient availability/rate-limit or account-allowance failure within the same parent call/deadline budget and records the actual vendor/model attempt. Shape/privacy/grounding failures do not switch providers. SDK retries are disabled; unknown usage remains conservatively reserved.
-- The separate account ledger is shared by app, preflight and isolated live evals. Application and checkpoint stores remain separate. Worker claims/commits use a fencing token; public reads, imports, builds and handoff create no generation.
+- The separate account ledger is shared by app, preflight and isolated live evals. Application and checkpoint stores remain separate. Worker claims/commits use a fencing token; public reads, imports and builds create no generation.
 - The protected trace endpoint exposes safe stages, tool filters/IDs/gaps, checked artifacts and provider usage to reviewers. Human edits use the same identity/date/unit/citation/current-source checks, exact input version and independent publication decision.
 
 Provider setup is owned by [README](../README.md#model-provider-configuration) and [.env.example](../.env.example). Client choices follow the [OpenAI quickstart](https://developers.openai.com/api/docs/quickstart), [Azure client migration guide](https://learn.microsoft.com/en-us/azure/ai-foundry/openai/how-to/migration) and [Azure structured outputs guide](https://learn.microsoft.com/en-us/azure/ai-foundry/openai/how-to/structured-outputs). These implementation references do not enter the financial corpus.
@@ -374,7 +374,7 @@ The release service returns one typed decision:
 
 - **Automatic publication:** all conditions pass; persist the answer, release record, question pointer, and job completion atomically. No reviewer click or notification is a dependency.
 - **Needs human review:** safe candidate with complex interpretation, unresolved semantic uncertainty, or an unqualified family. Store privately with reason codes; show accurate queue status and relevant approved knowledge.
-- **Clarification/limitation:** missing identity, evidence, or supported scope. Show the reviewed fixed notice and actual searched-source references where applicable; offer handoff.
+- **Clarification/limitation:** missing identity, evidence, or supported scope. Show the reviewed fixed notice and actual searched-source references where applicable; offer official Groww help links.
 - **Blocked:** privacy, scope, grounding, or shape failure. Withhold the candidate, apply bounded repair where appropriate, and expose only safe status/issues.
 
 A semantic pass cannot compensate for failed hard checks. Human review must establish evidence support and pass the same hard controls before publication.
@@ -388,7 +388,7 @@ A semantic pass cannot compensate for failed hard checks. Human review must esta
 - “Immediate” means no human-review wait after automated checks finish; it is not a zero-latency or live-price promise.
 - Never stream unchecked candidate tokens. Publish the complete checked answer.
 - An automatic answer does not become approved reusable knowledge automatically. Explicit knowledge activation prevents unreviewed answers from recursively grounding later answers.
-- A human-requested handoff does not suppress a valid automatic answer. Keep the answer available and the human ticket open for additional help.
+- Investor-requested handoff is deferred. Keep automatic answers and saved evidence available; uncertainty remains in the protected reviewer queue.
 - A compound question may receive an independently supported portion with `coverage=partial`, explicit answered/unresolved scopes, and a clear limitation. Queue the unresolved part on the same question; never label the whole question resolved or hide uncertainty.
 - Partial release still meets every gate condition for its stated scope. If the parts cannot be safely separated, clarify or withhold the candidate instead.
 
@@ -523,7 +523,7 @@ flowchart LR
   L --> R[Later scoped retrieval]
 ```
 
-- Count each accepted question ID once. Reads, retries, handoff, edits, and clarification do not add counts.
+- Count each accepted question ID once. Reads, retries, edits, and clarification do not add counts.
 - Resolve pending identity before assigning an equivalent-question key. If resolution changes, move the same signal atomically rather than add another.
 - Key specificity matters: BER, TER, a generic expense request, and a redemption procedure are not automatically equivalent.
 - Policy-limited/advice requests can have separate operational categories; they do not become factual support-equivalence counts.
@@ -533,11 +533,19 @@ flowchart LR
 
 Weekly identity includes period, review-import hash, taxonomy, recurrence revision, corpus, and prompt/model/policy versions. Same identity returns the same stored run. Changed inputs produce a new candidate run; they do not overwrite a published pulse.
 
-## 7. Human review, edits, and handoff
+The local P3 adapter defaults to a no-model baseline; explicit model mode uses the verified application gateway and shared account ledger. SQL pins imports/review revisions/signals and owns the job fence, batch outcomes and assignments; LangGraph checkpoints contain run references and stage-completion flags. The separate weekly worker does not occupy the response worker while processing. Pulse and explainer findings remain distinct even when one branch fails. An absent two-source explainer is an evidence gap, not permission to add unrelated citations. General exit-load meaning requests have a narrow education route and canonical source-search wording; they do not request a scheme. Rate/amount questions retain the verified scheme-fact path.
 
-Human review is for exceptions, user-requested help, human edits, and weekly artifacts. Routine eligible replies already appear through the release gate.
+Wording-independent keys cover general mandate setup, UPI overview, SIP overview and BER/TER explanation. Amount/date/limit/cancellation and account-specific procedures retain distinct scopes; scheme field keys keep BER, TER and combined requests separate. Accepted question origin is assigned by the authenticated API role. Investor and reviewer-validation signals are grouped separately, with an independently pinned question week; a current validation question is never backdated into the headline review week. Approved reuse is rechecked at retrieval, reply commit and saved-answer reads, including every underlying source dependency. Compound BER/TER excerpts retain both source records even when their citation URL is shared; URL deduplication never removes a claim dependency. Public pulse counts include generic and failed-classification rows; private review IDs, full context, raw question text and operational findings stay behind Reviewer Mode.
 
-- Queue tabs distinguish **Needs review**, **Human requested**, and **Answered history** for audit.
+
+Classification uses compact per-batch aliases mapped by code to immutable review revisions and a bounded theme enum. Classification cache identity is independent of synthesis prompt identity. Synthesis samples complete contexts across the selected themes and uses compact evidence aliases in a separate `evidence_ids` field for each action. Code verifies distinct references from the action’s own theme, verb/word/character limits and prohibited content before a separate semantic reviewer. That reviewer checks each linked report for unsupported assertions, scope expansion and material omitted conditions; a concise inspection suggestion need not summarize unrelated symptoms. Attempt/hash/reason codes and private reference links are retained in protected traces without model-written prose. A bounded repair cannot bypass that review. If complete checked assignments exist but generated synthesis fails, the protected `reviewable-draft` action creates a new, explicitly partial deterministic artifact with exact quotes, code-owned counts and conservative inspection ideas. It preserves the failed source run, makes no model calls and still requires exact human publication approval. It does not turn rejected wording into an approved report.
+
+
+## 7. Human review and edits
+
+Human review is for exceptions, human edits, and weekly artifacts. Routine eligible replies already appear through the release gate.
+
+- Queue tabs distinguish **Needs review** and **Answered history** for audit.
 - Complex factual interpretation may need a human; investment advice, transactions, and account diagnosis remain outside scope.
 - Human edits create private versions and always need explicit human approval, even if their text would otherwise satisfy automatic eligibility.
 - A human can resolve an AI uncertainty with recorded official evidence/semantic findings or a rewritten checked answer. Unsupported claims and failed hard controls cannot be approved.
@@ -549,9 +557,9 @@ sequenceDiagram
   participant API as Question and review services
   participant DB as App database
   actor H as Human reviewer
-  U->>API: Connect with Human on owned question
-  API->>DB: Upsert one linked handoff ticket
-  API-->>U: Recorded queue status
+  U->>API: Submit a factual question
+  API->>DB: Save question and evidence; queue uncertainty
+  API-->>U: Stored answer or actual review status
   H->>API: Read existing answer or draft and evidence
   H->>API: Edit with expected draft version
   API->>API: Privacy and hard checks before persistence
@@ -571,7 +579,6 @@ sequenceDiagram
 | Withdraw reply | Withhold only the selected published version and record reason | Reviewer authority, expected version; preserve history |
 | Activate explainer | Set active pointer to the checked selected version | Underlying source dependencies and R06 |
 | Approve pulse | Record approval on that pulse version | Actual counts, evidence, scope, output checks |
-| Request human | Upsert linked ticket and queue event | Anonymous question ownership; no regeneration |
 | Approve external action | Only that action's exact effect specification | Independent preview/version/destination approval |
 
 - Reviewer edits do not create question submissions, alter other drafts, regenerate a pulse, or authorize external actions.
@@ -580,8 +587,7 @@ sequenceDiagram
 - A still-valid older published answer remains an identifiable historical version. Changed source eligibility can withhold it.
 - Check the origin artifact version again at action dispatch. An old approval cannot authorize changed content.
 - Confirmed external effects remain immutable history; edits do not rewrite what happened.
-- Handoff stores question/owner/current-draft or published-answer references, system-escalation/user-request origin, requested/claimed/answered/closed status, and safe reviewer events. A repeated request upserts the same ticket; an automatic answer does not falsely mark human help complete.
-- Release 1 handoff has no investor contact fields, email-ticket pipeline, or promise of connecting to Groww staff. Official Groww contact cards are separate external resources.
+- Connect with Human is deferred. The investor handoff route is absent; legacy `human_status` records remain readable for persistence compatibility. Official Groww contact cards stay separate from reviewer exception handling.
 
 ## 8. Domain data and lifecycle
 
@@ -670,21 +676,27 @@ Browser routes use a Next.js `/api` proxy; the table below names backend contrac
 | `GET /questions` | Same owner | Latest stored questions; owner-scoped read limit from App Efficiency |
 | `GET /questions/{id}` | Same owner | Published reply with delivery method/coverage/source dates, separate human-review status, safe clarification; no generation |
 | `POST /questions/{id}/clarifications` | Same owner | Verified choice and expected input revision → resume same question |
-| `POST /questions/{id}/handoff` | Same owner | Idempotent linked ticket/status |
 | `GET /knowledge`, `/funds`, `/sources` | Public | Admitted facts/FAQ excerpts/curated resources only; candidate records remain private |
 | `GET /resources` | Public | Source-checked institutional support links; no investor contact fields |
-| `GET /explainers` | Public | Activated canonical explainers; empty until that workflow is implemented |
+| `GET /explainers` | Public | Current activated explainers with official sources; stale dependencies are withheld |
 | `GET /pulses`, `GET /pulses/{id}` | Public | Latest published version per week / exact published public projection; unpublished IDs return not found |
 | `GET /internal/drafts`, `GET /internal/drafts/{id}` | Reviewer | Exception/human-request tabs and answered audit history; safe evidence/versions |
 | `PATCH /internal/drafts/{id}` | Reviewer | Expected version + safe structured edit → checked new version |
 | `POST /internal/drafts/{id}/decisions` | Reviewer | Exact target version + human approve/reject; never automatic authority |
 | `POST /internal/drafts/{id}/withdrawal` | Reviewer | Withhold selected published reply and record correction reason |
 | `GET /internal/dashboard` | Shared reviewer | Private queue, candidate knowledge, imports/counts, draft pulses, capability status |
+| `GET /internal/workspace` | Shared reviewer | Bounded authenticated schema/auth discovery; no generation or Google write |
+| `POST /internal/effects`, `GET /internal/effects/{id}` | Shared reviewer | Prepare/read exact independent artifact/target/payload preview; forced dry run |
+| `POST /internal/effects/{id}/decisions` | Shared reviewer | Exact action version/hash review; approve/reject only this action |
+| `POST /internal/effects/{id}/dispatch`, `/reconciliation` | Shared reviewer | Persist intent and single approved dispatch, or read-only uncertain-outcome reconciliation |
 | `GET /internal/knowledge/{id}`, `POST /internal/knowledge/{id}/admission` | Shared reviewer | Exact candidate/hash preview and explicit source admission |
 | `GET /internal/weekly-runs/{id}/evidence` | Shared reviewer | Pinned private review records for the selected run |
 | `POST /internal/pulses/{id}/publication` | Shared reviewer | Version/hash plus explicit quote/context/public-reuse approval → publish exact public view |
 | `POST /internal/review-imports` | Reviewer | Bounded reviewed CSV/manifest → sanitized import receipt |
-| `POST /internal/weekly-runs`, `GET /internal/weekly-runs/{id}` | Reviewer/scheduler | Enqueue/read pinned week; no generation on GET |
+| `POST /internal/weekly-runs`, `GET /internal/weekly-runs/{id}` | Reviewer/scheduler | 202 pinned job receipt / saved branch outcomes; no generation on GET |
+| `GET /internal/weekly-runs/{id}/trace`, `GET /internal/pulses/{id}` | Shared reviewer | Private pinned inputs, batch outcomes/usage and exact stored preview |
+| `GET /internal/review-imports`, `POST /internal/weekly-schedule` | Shared reviewer | Safe import receipts / enable or disable persisted Monday 09:00 IST catchup using selected imports |
+| `GET /internal/explainers`, `GET /internal/explainers/{id}`, `POST /internal/explainers/{id}/activation` | Shared reviewer | Exact candidate package / version-hash activation with separate source and excerpt review |
 | `POST /internal/actions`, `GET /internal/actions/{id}` | Reviewer | Prepare/read immutable exact preview and status |
 | `POST /internal/actions/{id}/decisions` | Reviewer | Approve/reject exact payload/version; approval enqueues dispatch |
 | `POST /internal/actions/{id}/reconcile` | Reviewer | Read-only provider evidence or recorded manual reconciliation |
@@ -695,6 +707,8 @@ Browser routes use a Next.js `/api` proxy; the table below names backend contrac
 - Public browser routes and interaction/copy live only in [UX](ux-design.md#public-screens-and-navigation).
 - The homepage composer calls the same submission service as chat. Privacy-safe intake commits the question/job before navigation; only the returned ID enters the URL.
 - Retries retain the key; chat/status/history reads never create new jobs or recurrence records.
+- The Next.js document proxy establishes the signed HttpOnly anonymous cookie before client API calls. Public API reads do not create/replace it; direct question submissions can establish a missing cookie. This prevents concurrent knowledge/history responses from replacing the owner of an accepted question.
+- Saved-question polling retries temporary read failures within a small bound and offers an explicit read refresh. Missing/denied ownership stops automatic retry; clarification resumes the same saved question through the same polling lifecycle.
 - One admitted knowledge store supplies FAQ/KB/home content. Financial facts carry per-field source dates/basis; an excerpt is not automatically a canonical explainer.
 - Public pulse views are a typed allowlist of period, coverage, counts/themes, cleared quote text, suggested actions and canonical recurrence labels. Exclude private question/review text, quote IDs, hashes and operational fields.
 - Reviewer publication binds the exact version/public payload hash and explicit public-reuse/context checks. No new summary is generated after approval.
@@ -771,7 +785,7 @@ Reuse is selective adaptation, not importing the entire M3 application. Its docu
 
 ### Client, protocol, and authorization
 
-- Use the official Python MCP SDK over authenticated Streamable HTTP, following M3's session/transport pattern.
+- Use the official Python MCP SDK over authenticated Streamable HTTP, following M3's session/transport pattern and the actually installed SDK interfaces. The narrow adapter denies redirects, external schema references, unapproved tools/arguments, compressed or oversized responses and automatic HTTP write retries.
 - Configure a credential-free HTTPS `/mcp` endpoint; do not embed credentials in its URL.
 - P0 initializes a session, discovers tools/paginated schemas, validates planned arguments, checks Google authorization, and runs forced previews.
 - Record selected structural schemas/capabilities and safe errors; omit account email, access/session tokens, raw bodies, and secrets.
@@ -863,6 +877,9 @@ stateDiagram-v2
 - Same key + same normalized payload can replay a recorded confirmation; changed payload conflicts.
 - After a possible dispatch, neither lease expiry nor a restored database proves that no effect occurred.
 - Disable automatic write retries, including client/SDK/auth replay. Retry safe reads only within bounded deadlines.
+- The application effects ledger has its own prepared/approved/dispatching/confirmed/failed/unknown states and fence. Expired dispatch intent becomes unknown; it is never claimed as a fresh write job. An uncertain action blocks another action of the same kind to the same target, including changed artifacts or keys.
+- Pre-dispatch authorization/feature checks are read-only. Unavailable capability keeps an existing exact approval pending with a bounded backoff and no write attempt; a changed/withdrawn source blocks the action. Successful reply/pulse/explainer decisions never populate this approval ledger.
+- Gmail reconciliation matches `operation_state=succeeded`, the server’s normalized email hash (including empty cc/bcc) and a valid draft reference. Docs matches one exact separator/marker/block in the configured tab; missing or duplicate markers cannot establish absence or success.
 - For Gmail, match returned operation payload hash to the server's normalized email representation and verify the draft reference. `not_found`, `dispatching`, or `uncertain` does not permit another creation.
 - For Docs, use an exact visible action marker in the approved appended block plus bounded readback/manual inspection of the configured target. The marker is operational metadata outside the pulse body.
 - Finding one exact marker/block can establish observed presence; absence from a bounded read is not proof of no append. Ambiguous/duplicate matches remain unresolved.
@@ -888,7 +905,7 @@ stateDiagram-v2
 - Unknown provider usage receives a conservative reservation, not zero. A crash can repeat a paid model attempt; do not claim exactly-once paid generation.
 - Keep short SQL transactions, WAL/busy timeout/foreign keys, parameterized queries, and no network calls while holding a transaction.
 - A graceful shutdown stops new claims, lets bounded work settle, and leaves recoverable leases/intents.
-- Backup with SQLite's supported backup mechanism and coordinated worker pause; do not copy a live database while ignoring its WAL.
+- Backup with SQLite's supported backup mechanism and coordinated worker pause; do not copy a live database while ignoring its WAL. The offline recovery CLI restores all three stores into a new directory, preserves confirmed effect history, fences every other saved effect and writes a recovery epoch. Configuration refuses live effects while that marker exists; post-backup MCP effects require independent reconciliation.
 - Keep ownership/version/effect records through migrations. Restore/retention choices must not erase duplicate-prevention history silently.
 
 ## 12. Modular code and operations
@@ -940,7 +957,7 @@ No latency, cost, reliability, compliance, or model-quality promise follows from
 | State ownership | Repair findings match candidate; replay creates no duplicate event/result | P1/P2; Evaluation |
 | Reply release/human review | Eligible answer needs no human wait; uncertainty escalates; human edits cannot auto-publish; target-only decisions and stale/blocked withholding | P2; Evaluation |
 | Weekly analytics | Thin quotes, failed batch, separate headline/context and question recurrence | P3; Research and Evaluation |
-| Handoff | Repeated request uses same question/draft; no model call or contact-data store | P1; Evaluation |
+| Saved question recovery | Existing answer/evidence retained; removed handoff route cannot create a ticket | P1/P4; Evaluation |
 | Public screens | Homepage opens one saved question; shared KB/FAQ content; reload/mobile tab changes do not submit again; public pulse exposes only cleared published content | P1/P3; Evaluation, R16/R17 |
 | Reviewer Mode | Shared login enforced at proxy/backend; private evidence stays protected; stale publication fails; prior published week survives a pending draft; MCP approval remains independent | P1/P3/P4; Evaluation, R17 |
 | MCP | Exact schemas, forced preview, independent approvals, lost result, replay, restoration | P0/P4; Evaluation |

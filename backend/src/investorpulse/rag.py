@@ -15,9 +15,13 @@ from .store import digest
 POLICY='reply-gate-v2'
 PROMPT='evidence-roles-v1'
 
+from .support_scopes import support_scope
+
 
 def canonical_key(text,scheme=None,fields=None):
-    return scheme+':'+','.join(sorted(fields)) if scheme and fields else 'support:'+normal(text)[:190]
+    if scheme and fields: return scheme+':'+','.join(sorted(fields))
+    scope = support_scope(text)
+    return scope.key if scope else 'support:'+normal(text)[:190]
 
 
 class Orchestrator:
@@ -48,6 +52,9 @@ class Orchestrator:
         scheme=matches[0] if matches else selected
         if scheme and re.search(r'redemption charges|(?:charge|fee).*\b(?:day|days)\b',query) and not fields:fields=['exit_load']
         if fields:
+            concept = re.fullmatch(r'(?:what (?:does (?:an? )?exit load mean|do you mean by (?:an? )?exit load|is (?:an? )?exit load|is meant by (?:an? )?exit load)|(?:define|explain|meaning of|definition of) (?:an? )?exit load)(?: in mutual funds)?',query)
+            if not scheme and fields == ['exit_load'] and concept:
+                return RouteDecision(intent='support',topic='MF expenses',procedure='What is exit load?',reason='fund_concept_scope')
             if not scheme and set(fields) <= {'ber','ter'} and re.search(r'why|difference|separately|charged|reflected',query):
                 return RouteDecision(intent='support',topic='MF expenses',procedure=query,reason='expense_education_scope')
             if not scheme:return RouteDecision(intent='clarification',fields=fields,reason='scheme_required')
@@ -93,6 +100,12 @@ class RagService:
 
     def select(self,request: RagRequest) -> Selection:
         route=request.route
+        if route.reason == 'fund_concept_scope':
+            request=request.model_copy(update={'text':route.procedure})
+        generated = bool(re.search(r'\b(summarize|briefly)\b', request.text, re.I))
+        scope = support_scope(request.text) if route.intent == 'support' else None
+        if scope and route.topic == scope.topic:
+            request = request.model_copy(update={'text': scope.question})
         if route.intent!='fund_facts' and route.intent!='support':
             return Selection(outcome='clarification' if route.intent=='clarification' else 'policy_limited' if route.intent=='policy_limited' else 'evidence_gap',reason=route.reason)
         traces=[];key=canonical_key(request.text,route.scheme_id,route.fields)
@@ -106,8 +119,16 @@ class RagService:
                 terms=self.tools.search_official_passages(PassageRequest(topic=topics[0] if topics else 'exit_load',query=request.text,
                     scheme_id=route.scheme_id,corpus_version=request.corpus_version,role='scheme_terms'))
                 traces.append(terms.trace)
+                # Every other requested field must be answered or reported; a conditional-term passage never replaces them silently.
+                others=[field for field in route.fields if field!='exit_load']
                 if terms.evidence:
-                    return Selection(outcome='supported',traces=traces,evidence_ids=[terms.evidence[0].id],family='generated-v1',reason='conditional_scheme_terms_selected')
+                    return Selection(outcome='partial' if others else 'supported',traces=traces,evidence_ids=[terms.evidence[0].id],family='generated-v1',
+                        unresolved_scopes=others,reason='conditional_scheme_terms_selected')
+                typed=[e for e in result.evidence if e.field in others]
+                if typed:
+                    url=typed[0].source.url;included=[e for e in typed if e.source.url==url]
+                    return Selection(outcome='partial',traces=traces,evidence_ids=[e.id for e in included],family='typed-v2',
+                        unresolved_scopes=[field for field in route.fields if field not in {e.field for e in included}],reason='conditional_term_needs_complete_evidence')
                 return Selection(outcome='evidence_gap',traces=traces,unresolved_scopes=route.fields,reason='conditional_term_needs_complete_evidence')
             evidence=result.evidence
             if not evidence:return Selection(outcome='evidence_gap',traces=traces,unresolved_scopes=route.fields,reason='missing_requested_fields')
@@ -115,10 +136,11 @@ class RagService:
             included=[e for e in evidence if e.source.url==url]
             unresolved=[field for field in route.fields if field not in {e.field for e in included}]
             return Selection(outcome='partial' if unresolved else 'supported',traces=traces,evidence_ids=[e.id for e in included],family='typed-v2',unresolved_scopes=unresolved,reason='typed_evidence_selected')
-        plan=EvidencePlan(tool='search_official_passages',topic=route.topic,query=request.text,role='support')
-        if self.gateway.enabled and re.search(r'\b(summarize|briefly)\b',request.text,re.I):
-            proposed=self.gateway.structured('plan',{'question':request.text,'topic':route.topic,'allowed_tools':['search_official_passages'],'role':'support'},EvidencePlan,self.budget)
-            if proposed.tool!=plan.tool or proposed.topic!=route.topic or proposed.role!='support':raise DomainError('INVALID_SCOPE','The proposed evidence plan changed the verified scope.')
+        role = 'education' if route.topic == 'MF expenses' else 'support'
+        plan=EvidencePlan(tool='search_official_passages',topic=route.topic,query=request.text,role=role)
+        if self.gateway.enabled and generated:
+            proposed=self.gateway.structured('plan',{'question':request.text,'topic':route.topic,'allowed_tools':['search_official_passages'],'role':role},EvidencePlan,self.budget)
+            if proposed.tool!=plan.tool or proposed.topic!=route.topic or proposed.role!=role:raise DomainError('INVALID_SCOPE','The proposed evidence plan changed the verified scope.')
             plan=proposed
         seen=set();_,_,_,titles=self.tools.view(request.corpus_version)
         for attempt in range(2):
@@ -129,7 +151,7 @@ class RagService:
                 corpus_version=request.corpus_version,role=plan.role));traces.append(result.trace)
             eligible=[e for e in result.evidence if self.sufficient(request.text,e,titles.get(e.id,''))]
             if eligible:
-                family='generated-v1' if re.search(r'\b(summarize|briefly)\b',request.text,re.I) else 'excerpt-v2'
+                family='generated-v1' if generated else 'excerpt-v2'
                 return Selection(outcome='supported',evidence_ids=[eligible[0].id],traces=traces,family=family,reason='complete_applicable_passage')
             # A materially different deterministic query seeks the missing action, within the same scope.
             replacements={'setup':'setting up','create':'setting up','stop':'cancel terminate','modify':'change update','charges':'fees cost'}
@@ -137,6 +159,29 @@ class RagService:
             if alternate==normal(plan.query or request.text):break
             plan=EvidencePlan(tool=plan.tool,topic=route.topic,query=alternate,role=plan.role,reason='missing_condition')
         return Selection(outcome='evidence_gap',traces=traces,reason='no_complete_applicable_passage',unresolved_scopes=[route.topic or 'procedure'])
+
+    def explainer_context(self, request: RagRequest, primary):
+        """Read a second applicable source through the same bounded official tools."""
+        route = request.route
+        items, *_ = self.tools.view(request.corpus_version)
+        if route.intent == 'fund_facts':
+            patterns = {'ber': r'\bBER\b|base expense', 'ter': r'\bTER\b|total expense', 'nav': r'\bNAV\b|net asset value'}
+            relevant = [e for e in items if e.role in {'education', 'scheme_terms'} and
+                        (not e.scheme_ids or route.scheme_id in e.scheme_ids) and
+                        any(re.search(patterns.get(field, r'(?!)'), e.text, re.I) for field in route.fields)]
+            query = ' '.join({'ber':'base expense ratio BER','ter':'total expense ratio TER','nav':'net asset value NAV'}.get(f, f.replace('_',' ')) for f in route.fields)
+        else:
+            relevant = [e for e in items if e.role in {'support','education'} and route.topic in e.topic_tags]
+            query = request.text
+        scopes = sorted({(e.role, topic) for e in relevant for topic in e.topic_tags})
+        selected = []
+        for role, topic in scopes[:4]:
+            result = self.tools.search_official_passages(PassageRequest(topic=topic, query=query[:500],
+                     scheme_id=route.scheme_id if role == 'scheme_terms' else None, corpus_version=request.corpus_version, role=role))
+            primary.traces.append(result.trace)
+            selected.extend(e for e in result.evidence if e.id in {r.id for r in relevant} and e.id not in {p.id for p in primary.evidence})
+            if any(e.source.url.split('#')[0] not in {p.source.url.split('#')[0] for p in primary.evidence} for e in selected): break
+        return list({e.id:e for e in selected}.values())
 
     def _evidence(self,request,selection):
         if selection.family=='approved-reuse-v1':
@@ -148,13 +193,14 @@ class RagService:
                 data=json.loads(row['data']);approval=json.loads(row['approval'])
                 if digest(data)!=row['hash'] or approval.get('artifact_hash')!=row['hash'] or approval.get('version')!=row['version'] or approval.get('excerpt_hash')!=digest(data.get('excerpt','')) or approval.get('decision')!='approve' or data.get('policy_version')!=POLICY:
                     return []
-                if 'excerpt:'+row['id']+':'+row['hash'] not in selection.evidence_ids:return []
+                base='excerpt:'+row['id']+':'+row['hash']
                 from .domain import Source
                 from .rag_models import Evidence
                 sources=[Source.model_validate(s) for s in data['sources']]
                 if not all(self.tools.corpus.current_source(s,db) for s in sources):return []
                 refs=[s for s in sources if s.id in data['excerpt_source_ids']]
-                return [Evidence(id='excerpt:'+row['id']+':'+row['hash'],role='approved_excerpt',source=refs[0],text=data['excerpt'],excerpt_id=row['id'])]
+                resolved=[Evidence(id=base if index==0 else base+':'+source.id,role='approved_excerpt',source=source,text=data['excerpt'],excerpt_id=row['id']) for index,source in enumerate(refs)]
+                return resolved if [e.id for e in resolved]==selection.evidence_ids else []
         return self.tools.resolve(selection.evidence_ids,request.corpus_version)
 
     @staticmethod
@@ -186,7 +232,7 @@ class RagService:
             candidate=Candidate(attempt_id=str(uuid.uuid4()),claims=claims);self.validate_candidate(candidate,evidence)
             return RagResult(**common,evidence=evidence,candidate=candidate,verifier='typed_renderer')
         if selection.family in {'excerpt-v2','approved-reuse-v1'}:
-            candidate=Candidate(attempt_id=str(uuid.uuid4()),claims=[Claim(id='excerpt',text=procedure_excerpt(evidence[0].text),evidence_ids=[evidence[0].id])])
+            candidate=Candidate(attempt_id=str(uuid.uuid4()),claims=[Claim(id='excerpt',text=procedure_excerpt(evidence[0].text),evidence_ids=[e.id for e in evidence])])
             self.validate_candidate(candidate,evidence)
             dependencies=[]
             if selection.family=='approved-reuse-v1':

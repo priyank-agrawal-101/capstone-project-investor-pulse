@@ -1,0 +1,45 @@
+{
+  "scope": "User-requested removal of investor Connect with Human; reviewer exception/edited-answer workflows remain",
+  "software": {
+    "backend_tests": 149,
+    "passed": 149,
+    "failed": 0
+  },
+  "frontend": {
+    "typecheck": "passed",
+    "production_build": "passed",
+    "browser_tests_passed": 29,
+    "browser_tests_skipped": 1,
+    "skip_reason": "Live-corpus integration requires explicitly configured actual Reviewer Mode; isolated browser run uses fixtures"
+  },
+  "behavior": [
+    "Chat button and human-ticket status removed, including legacy saved ticket UI",
+    "Homepage, About, support page and fallback notices no longer promise a human connection",
+    "Requested-help reviewer queue tab removed; exceptions and answered history preserved",
+    "Backend handoff route and service method removed; frontend proxy rejects old route with 404",
+    "Repeated old-route requests cannot mutate answer/evidence or create human-request events/questions/jobs",
+    "Legacy human_status data remains for backup compatibility; no migration or cleanup",
+    "Official Groww help, automatic replies and reviewer checked edits remain"
+  ],
+  "evaluation_inputs": {
+    "original_golden_adversarial_edge": "Preserved unchanged",
+    "current_scope_revision": "evals/datasets/system-scope-overrides.json",
+    "effective_case_count": 42,
+    "revised_cases": [
+      "SG08",
+      "SE10"
+    ],
+    "dataset_scores": "No new assembled/live semantic scores claimed"
+  },
+  "code_hashes": {
+    "frontend/src/components/chat.tsx": "665361c8aa0e766df0e4c84d000bef575114bb1e5dff4e8da6a528d1423060a2",
+    "frontend/src/app/reviewer/page.tsx": "cb714e90f7c64cf72cd8fc7d333cf3b7c91bbb791fb47c1f99f438e7c51e21ce",
+    "frontend/src/app/api/[...path]/route.ts": "e3871fed52c10e0f3349032dc9ce7a7d307c14844755ce566aa56287c17ee6de",
+    "backend/src/investorpulse/api.py": "28491606310362c4290414ea77727936f1b05002c3282e61474066d30c4a6112",
+    "backend/src/investorpulse/questions.py": "912f9c0e4cd89ddb61780de8e278fac8f3dbdc9fb1c0d6df6c6b31c64ad6cb19",
+    "backend/src/investorpulse/workflow.py": "bfaf86371b8c4e44630c3584ded62af61c6080a12530671cbfa222faed177de0",
+    "scripts/verify_hosted.mjs": "af2ce4241cd2e1c604a0533048980bd0913b89fd1df249253617312d1b6433d0",
+    "evals/datasets/system-scope-overrides.json": "87b76414b37c39b7a5aa8d41a4a01c90e598766c94b9f8792bca0a897a1d5187"
+  },
+  "deployment": "Earlier P4.4 candidate preserved; a new candidate required. No publication or Google effect."
+}

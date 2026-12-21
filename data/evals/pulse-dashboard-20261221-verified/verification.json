@@ -1,0 +1,34 @@
+{
+  "scope": "Published-data-only dashboard adaptation from M3; no new model labels, raw reviews or external effects",
+  "published_pulse_unchanged": true,
+  "pulse_version": 1,
+  "review_total": 830,
+  "topic_linked_reviews": 264,
+  "generic_reviews": 566,
+  "assigned_primary_labels": 830,
+  "published_quotes": 3,
+  "active_explainers": 2,
+  "verification": {
+    "typecheck": "passed",
+    "production_build": "passed",
+    "production_browser_tests": 27,
+    "browser_seconds": 11.9,
+    "layout_checks": 21,
+    "layout_failures": 0
+  },
+  "model_calls": 0,
+  "external_effects": 0,
+  "source_coverage_schedule": "PostDeployment Fixes, PD01",
+  "unavailable_metrics": [
+    "sentiment",
+    "rating aggregates",
+    "feature-request labels",
+    "journey labels",
+    "comparable theme changes"
+  ],
+  "code_sha256": {
+    "frontend/src/components/pulse-dashboard.tsx": "38e31b6c202702e210251300ed06895726dddba123337c056e893dc1ed42c2c4",
+    "frontend/src/app/pulse/page.tsx": "bd865a64c38ef6034ec3155213e6478babd3dd29d67fb9f320140cd5146b6a1c",
+    "frontend/tests/pulse-dashboard.spec.ts": "bd46157939d4d913f3f881eb3fe78361dd9752f429d6b353645c52a8361365fe"
+  }
+}

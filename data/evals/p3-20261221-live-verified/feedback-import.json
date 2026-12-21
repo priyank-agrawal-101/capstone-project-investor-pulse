@@ -1,0 +1,40 @@
+{
+  "receipt": {
+    "id": "a7c74f08-03c3-400a-bb5c-ae96db72aa7c",
+    "accepted": 830,
+    "excluded": 0,
+    "sha256": "0d456e284d55238909e719c741ef654257fb725c520be88adf1ccaedf339b728",
+    "source_ref": "google-play-cleared-dec-seven",
+    "source_sha256": "de0f248331adb1d4e97a9d08eac08b27e55f4366ec7ad33aa51a99353f1f7534",
+    "source_count": 830,
+    "week": "2026-12-07",
+    "rows": 830
+  },
+  "clearance": {
+    "status": "prepared_for_protected_import",
+    "source_use_clearance": "User explicitly confirmed internal AI analysis and public quote reuse on 21 December 2026.",
+    "original_manifest_sha256": "a07300005ec40908596fa80f7f9b3f75fb16c7078029903ef02a3a6f5ee75a45",
+    "source_sha256": "de0f248331adb1d4e97a9d08eac08b27e55f4366ec7ad33aa51a99353f1f7534",
+    "source_ref": "google-play-cleared-dec-seven",
+    "source_url": "https://play.google.com/store/apps/details?id=com.nextbillion.groww&hl=en_IN",
+    "week": {
+      "start": "2026-12-07",
+      "end_exclusive": "2026-12-14",
+      "timezone": "Asia/Kolkata"
+    },
+    "records": 830,
+    "import_sha256": "0d456e284d55238909e719c741ef654257fb725c520be88adf1ccaedf339b728",
+    "privacy_checks": {
+      "identity_columns_absent": true,
+      "unique_anonymous_refs": 830,
+      "detected_sensitive_texts": 0,
+      "quarantined": 0,
+      "redacted": 0
+    },
+    "quote_eligible": 830,
+    "privacy_limits": "Pattern checks plus original sanitized capture; exact selected quote context and public projection still require their own version-specific review."
+  },
+  "denial": 403,
+  "wrong_hash": 409,
+  "duplicate": "same receipt"
+}

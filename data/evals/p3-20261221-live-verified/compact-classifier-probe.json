@@ -1,0 +1,23 @@
+{
+  "scope": "one real cleared feedback batch; compact aliases map back to immutable review IDs in code",
+  "selected": 40,
+  "status": "passed",
+  "assigned": 40,
+  "counts": {
+    "App experience": 6,
+    "Generic / unclassified": 34,
+    "KYC & onboarding": 0,
+    "Payments & SIPs": 0,
+    "Statements & records": 0,
+    "Withdrawals": 0
+  },
+  "used": {
+    "calls": 1,
+    "tools": 0,
+    "context": 0,
+    "repairs": 0,
+    "steps": 0,
+    "passages": 0,
+    "active_seconds": 6.000975126007688
+  }
+}

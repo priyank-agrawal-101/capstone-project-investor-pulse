@@ -9,12 +9,16 @@ export type Pulse = components["schemas"]["Pulse"];
 export type Dashboard = components["schemas"]["Dashboard"];
 export type Resources = components["schemas"]["PublicResources"];
 
+export class ApiError extends Error {
+  constructor(message: string, readonly status: number) { super(message); }
+}
+
 export async function api<T>(path: string, method = "GET", body?: unknown): Promise<T> {
   const response = await fetch("/api/" + path, { method, cache: "no-store", headers: { "Content-Type": "application/json" }, body: body === undefined ? undefined : JSON.stringify(body) });
   let data: unknown;
   try { data = await response.json(); }
   catch { throw new Error("The service is unavailable. Try reading your saved question again."); }
-  if (!response.ok) throw new Error(typeof data === "object" && data && "message" in data && typeof data.message === "string" ? data.message : "Request unavailable.");
+  if (!response.ok) throw new ApiError(typeof data === "object" && data && "message" in data && typeof data.message === "string" ? data.message : "Request unavailable.", response.status);
   return data as T;
 }
 export function useData<T>(path: string, initial: T) {

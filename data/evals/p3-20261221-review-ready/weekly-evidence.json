@@ -1,0 +1,68 @@
+{
+  "id": "82114815c54df147ada857091fd5753ec8eca67c1ef282747d3ea9d51e257c6c",
+  "total": 830,
+  "classified": 830,
+  "counts": {
+    "Generic / unclassified": 566,
+    "App experience": 233,
+    "Statements & records": 5,
+    "Payments & SIPs": 13,
+    "KYC & onboarding": 9,
+    "Withdrawals": 4
+  },
+  "quotes": 3,
+  "partial": true,
+  "failed_batches": 0,
+  "pulse_hash": "00b7ec60bc021915e11170af3c86e5e784bbdb79d94a81ca590e6bfeead28f20",
+  "pulse_version": 1,
+  "question_signals": [
+    {
+      "origin": "reviewer_validation",
+      "title": "HDFC Flexi Cap Direct Plan Growth \u00b7 BER,TER",
+      "count": 5,
+      "week": "2026-12-21"
+    },
+    {
+      "origin": "reviewer_validation",
+      "title": "UPI AutoPay overview",
+      "count": 5,
+      "week": "2026-12-21"
+    }
+  ],
+  "explainer_packages": [
+    {
+      "id": "6921a3738684b550f46134a938c28da8563b5db0cd46f91d4078f3b30bfef0a8",
+      "title": "HDFC Flexi Cap Direct Plan Growth \u00b7 BER,TER",
+      "version": 3,
+      "artifact_hash": "2f50ce38b9bc402bc18ee5d1a81c97ffc9e067fd278b5d6a6ac5f736b1153664",
+      "urls": [
+        "https://www.amfiindia.com/ter-of-mf-schemes",
+        "https://www.amfiindia.com/ter-of-mf-schemes",
+        "https://groww.in/updates/groww-now-shows-base-expense-ratio-instead-of-total-expense-ratio"
+      ]
+    },
+    {
+      "id": "abac2b350765014ca6b9f79acf3198effe4f66a2855066d0dc08a002d72ba67e",
+      "title": "UPI AutoPay overview",
+      "version": 3,
+      "artifact_hash": "d69410e108cd2e0bb2c02be6427032a2209cbcf5986f5ed12d5b2c28b5a48244",
+      "urls": [
+        "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+        "https://groww.in/help/my-account/ma-bank-accounts/what-does-autopay-mandate-limit-mean--49"
+      ]
+    }
+  ],
+  "used": {
+    "calls": 0,
+    "tools": 0,
+    "context": 0,
+    "repairs": 0,
+    "steps": 0,
+    "passages": 0,
+    "active_seconds": 0
+  },
+  "model": "deterministic",
+  "taxonomy": "weekly-primary-v2",
+  "approvals": "pending exact human review; drafts not published or activated",
+  "external_effects": 0
+}

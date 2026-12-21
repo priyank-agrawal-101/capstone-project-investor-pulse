@@ -1,0 +1,19 @@
+{
+  "reviewer_type": "project-author source/context review by implementation agent; not independent held-out labeling",
+  "official_generated_claims_checked": 16,
+  "official_source": "Groww admitted UPI AutoPay procedure, snapshot 2026-12-20; setup, bank selection, SIP deduction date and clearing destination preserved",
+  "official_generated_judgment": "Supported by the exact official passage; seeded unsupported charge caught by separate live audit",
+  "dated_fund_fact_proofs_checked": 3,
+  "published_weekly_aggregate_checks": 6,
+  "published_exact_quote_checks": 3,
+  "new_weekly_action_contexts_checked": 3,
+  "weekly_candidate_hash": "cd6a4388add4943cc7dd881aba2557166965486595a31575c6d947f5d659cc1c",
+  "weekly_action_judgment": "Each action describes one reported symptom from its linked original review and proposes inspection; no asserted cause or promise",
+  "new_weekly_candidate_published": false,
+  "total_checks": 31,
+  "limits": [
+    "Count checks validate aggregation over model assignments, not independent theme accuracy",
+    "Three action checks do not establish broad weekly synthesis reliability",
+    "Generated sample repeats one topic and is project-authored; no held-out quality percentage"
+  ]
+}

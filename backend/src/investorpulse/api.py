@@ -15,10 +15,14 @@ from .domain import (Admission, Ask, Clarification, Dashboard, Decision, DomainE
 from .questions import Questions
 from .store import Store
 from .weekly import Weekly
+from .weekly_workflow import WeeklyWorkflow
+from .domain import WeeklyRun, WeeklySchedule, Explainer, ActivateExplainer, PublicExplainer
 from .provider import create_transport, ModelGateway
 from .workflow import ResponseWorkflow
 from .execution import QuotaLedger
 from .domain import CandidateDecision, CorpusActivation, EvidenceRetirement
+from .effects import Effects, Effect, PrepareEffect, EffectDecision
+from .workspace import WorkspaceClient
 
 
 class BodyTooLarge(Exception):
@@ -48,11 +52,16 @@ def create_app(settings: Settings, *, worker: bool = True) -> FastAPI:
     corpus = Corpus(store, settings.research)
     if settings.preparation is not None:
         corpus.versions.import_prepared(settings.preparation, settings.research.parent.parent)
+    for preparation in settings.preparations:
+        corpus.versions.import_prepared(preparation, settings.research.parent.parent)
     fallback_gateway = ModelGateway(settings.fallback, create_transport(settings.fallback)) if settings.provider.kind == "azure_openai" and settings.fallback and settings.fallback.ready else None
     gateway = ModelGateway(settings.provider, create_transport(settings.provider) if settings.provider.ready else None, fallback=fallback_gateway)
     workflow = ResponseWorkflow(corpus, gateway, settings.checkpoint or settings.database.with_name("checkpoints.sqlite"),
-                                ledger=QuotaLedger(settings.quota or settings.database.with_name("provider-usage.sqlite")))
+                                ledger=QuotaLedger(settings.quota or settings.database.with_name("provider-usage.sqlite")), disabled=settings.disabled_families)
     questions, weekly = Questions(store, corpus, workflow), Weekly(store)
+    weekly_workflow = WeeklyWorkflow(weekly, corpus, gateway, workflow.checkpoint, workflow.ledger)
+    workspace = WorkspaceClient(settings.workspace)
+    effects = Effects(store,weekly,weekly_workflow.explainers,workspace,settings.workspace)
 
     async def run_worker():
         while True:
@@ -66,21 +75,48 @@ def create_app(settings: Settings, *, worker: bool = True) -> FastAPI:
                 continue
             await asyncio.sleep(0.05 if worked else 0.3)
 
+    async def run_weekly_worker():
+        while True:
+            try:
+                await asyncio.to_thread(weekly_workflow.recover_due)
+                worked = await asyncio.to_thread(weekly_workflow.work_once)
+                app.state.weekly_ready = True
+            except Exception:
+                app.state.weekly_ready = False
+                logging.getLogger("investorpulse").error("weekly_storage_unavailable")
+                await asyncio.sleep(1)
+                continue
+            await asyncio.sleep(0.05 if worked else 0.5)
+
+    async def run_effect_worker():
+        while True:
+            try:
+                worked=await asyncio.to_thread(effects.work_once)
+                app.state.effects_ready = True
+            except Exception:
+                app.state.effects_ready = False
+                logging.getLogger("investorpulse").error("effect_storage_unavailable");worked=False
+            await asyncio.sleep(0.1 if worked else 1)
+
     @asynccontextmanager
     async def lifespan(app):
-        task = asyncio.create_task(run_worker()) if worker else None
+        tasks = [asyncio.create_task(run_worker()), asyncio.create_task(run_weekly_worker()),asyncio.create_task(run_effect_worker())] if worker else []
         try:
             yield
         finally:
-            if task:
-                task.cancel()
+            for task in tasks: task.cancel()
+            for task in tasks:
                 try: await task
                 except asyncio.CancelledError: pass
 
     app = FastAPI(title="InvestorPulse", version="0.1.0", lifespan=lifespan, docs_url=None, redoc_url=None)
     app.add_middleware(BodyLimit)
     app.state.questions, app.state.corpus, app.state.weekly, app.state.store = questions, corpus, weekly, store
-    app.state.worker_ready = True
+    app.state.weekly_workflow = weekly_workflow
+    app.state.effects = effects
+    app.state.worker_ready = not worker
+    app.state.weekly_ready = not worker
+    app.state.effects_ready = not worker
 
     @app.exception_handler(DomainError)
     async def domain_error(request, error):
@@ -103,18 +139,18 @@ def create_app(settings: Settings, *, worker: bool = True) -> FastAPI:
 
     @app.get("/healthz")
     def health():
-        return {"status": "ok", "model_drafting": gateway.enabled, "mcp_live": False}
+        return {"status": "ok", "model_drafting": gateway.enabled, "mcp_live": False, "candidate_id": settings.candidate_id}
 
     @app.get("/readyz")
     def ready():
         with store.connection() as db: db.execute("SELECT 1")
-        if not app.state.worker_ready:
+        if not app.state.worker_ready or not app.state.weekly_ready or not app.state.effects_ready:
             raise DomainError("SERVICE_UNAVAILABLE", "Worker recovery is pending.", 503)
         return {"status": "ready"}
 
     @app.post("/questions", response_model=Question, status_code=202)
     def ask(request: Ask, auth=Depends(principal)):
-        return questions.ask(auth[0], request)
+        return questions.ask(auth[0], request, origin="reviewer_validation" if auth[1] == "reviewer" else "investor")
 
     @app.get("/questions", response_model=list[Question])
     def recent(auth=Depends(principal)):
@@ -128,17 +164,13 @@ def create_app(settings: Settings, *, worker: bool = True) -> FastAPI:
     def clarify(id: str, request: Clarification, auth=Depends(principal)):
         return questions.clarify(id, auth[0], request)
 
-    @app.post("/questions/{id}/handoff", response_model=Question)
-    def handoff(id: str, auth=Depends(principal)):
-        return questions.handoff(id, auth[0])
-
     @app.get("/knowledge", response_model=list[Knowledge])
     def knowledge(auth=Depends(principal)):
         return corpus.all()
 
-    @app.get("/explainers", response_model=list[Knowledge])
+    @app.get("/explainers", response_model=list[PublicExplainer])
     def explainers(auth=Depends(principal)):
-        return []
+        return weekly_workflow.explainers.public()
 
     @app.get("/funds", response_model=list[Knowledge])
     def funds(auth=Depends(principal)):
@@ -233,13 +265,50 @@ def create_app(settings: Settings, *, worker: bool = True) -> FastAPI:
     def decide(id: str, request: Decision, auth=Depends(reviewer)):
         return questions.decide(id, request)
 
+    @app.get("/internal/review-imports", response_model=list[ImportReceipt])
+    def review_imports(auth=Depends(reviewer)):
+        with store.connection() as db:
+            return [ImportReceipt.model_validate_json(row[0]) for row in db.execute("SELECT data FROM imports ORDER BY rowid DESC LIMIT 100")]
+
     @app.post("/internal/review-imports", response_model=ImportReceipt)
     def import_reviews(request: ImportReviews, auth=Depends(reviewer)):
         return weekly.import_reviews(request)
 
-    @app.post("/internal/weekly-runs", response_model=Pulse)
+    @app.post("/internal/weekly-runs", response_model=WeeklyRun, status_code=202)
     def generate(request: GeneratePulse, auth=Depends(reviewer)):
-        return weekly.generate(request.week)
+        return weekly_workflow.enqueue(request)
+
+    @app.post("/internal/weekly-runs/{id}/reviewable-draft", response_model=WeeklyRun)
+    def reviewable_draft(id: str, auth=Depends(reviewer)):
+        return weekly_workflow.reviewable_draft(id)
+
+    @app.get("/internal/weekly-runs/{id}", response_model=WeeklyRun)
+    def weekly_run(id: str, auth=Depends(reviewer)):
+        return weekly_workflow.get(id)
+
+    @app.get("/internal/weekly-runs/{id}/trace")
+    def weekly_trace(id: str, auth=Depends(reviewer)):
+        return weekly_workflow.trace(id)
+
+    @app.post("/internal/weekly-schedule", response_model=WeeklySchedule)
+    def weekly_schedule(request: WeeklySchedule, auth=Depends(reviewer)):
+        return weekly_workflow.schedule(request)
+
+    @app.get("/internal/explainers", response_model=list[Explainer])
+    def explainer_candidates(auth=Depends(reviewer)):
+        return weekly_workflow.explainers.candidates()
+
+    @app.get("/internal/explainers/{id}", response_model=Explainer)
+    def explainer_candidate(id: str, auth=Depends(reviewer)):
+        return weekly_workflow.explainers.get(id)
+
+    @app.post("/internal/explainers/{id}/activation", response_model=Explainer)
+    def explainer_activation(id: str, request: ActivateExplainer, auth=Depends(reviewer)):
+        return weekly_workflow.explainers.activate(id, request)
+
+    @app.get("/internal/pulses/{id}", response_model=Pulse)
+    def pulse_preview(id: str, auth=Depends(reviewer)):
+        return weekly.get(id)
 
     @app.get("/internal/weekly-runs/{id}/evidence", response_model=list[Review])
     def review_evidence(id: str, auth=Depends(reviewer)):
@@ -248,5 +317,29 @@ def create_app(settings: Settings, *, worker: bool = True) -> FastAPI:
     @app.post("/internal/pulses/{id}/publication", response_model=Pulse)
     def publish(id: str, request: PublishPulse, auth=Depends(reviewer)):
         return weekly.publish(id, request)
+
+    @app.get("/internal/workspace")
+    def workspace_status(auth=Depends(reviewer)):
+        configured={'document_configured':bool(settings.workspace.document_id),'recipients_configured':bool(settings.workspace.recipients),'live_effects_enabled':settings.workspace.live_enabled}
+        try:return {**configured,'status':'connected',**workspace.discover()}
+        except DomainError as error:return {**configured,'status':'blocked','code':error.code}
+
+    @app.get("/internal/effects",response_model=list[Effect])
+    def effect_list(auth=Depends(reviewer)):return effects.list()
+
+    @app.post("/internal/effects",response_model=Effect,status_code=201)
+    def effect_prepare(request:PrepareEffect,auth=Depends(reviewer)):return effects.prepare(request)
+
+    @app.get("/internal/effects/{id}",response_model=Effect)
+    def effect_read(id:str,auth=Depends(reviewer)):return effects.get(id)
+
+    @app.post("/internal/effects/{id}/decisions",response_model=Effect)
+    def effect_decision(id:str,request:EffectDecision,auth=Depends(reviewer)):return effects.decide(id,request)
+
+    @app.post("/internal/effects/{id}/dispatch",response_model=Effect)
+    def effect_dispatch(id:str,auth=Depends(reviewer)):return effects.dispatch(id)
+
+    @app.post("/internal/effects/{id}/reconciliation",response_model=Effect)
+    def effect_reconcile(id:str,auth=Depends(reviewer)):return effects.reconcile(id)
 
     return app

@@ -23,7 +23,7 @@ Read [README](README.md) for current state and document ownership. [Final proble
 - Keep review text private until cleared for the intended use. Deploy through the reviewed import path, not public frontend assets.
 - Preserve source snapshots, original evaluation runs, failures, and unknown outcomes. New comparisons use new output names.
 - Follow `oodesign-coder`: composition root, inward dependencies, thin adapters, narrow ports, useful fakes, and no speculative patterns. App Efficiency owns the detailed coding guidance.
-- Human handoff is anonymous and in-app in Release 1. Do not add an investor contact store or email-ticket/send pipeline.
+- Connect with Human is deferred by user decision. Keep reviewer exception handling; do not add investor handoff, a contact store or an email-ticket/send pipeline.
 - R16/R17: keep published pulse views public and reviewer operations behind the shared server-validated credential. Never expose pending source/quote records in public API serialization.
 - Add meaningful conversation/build highlights to Project Documentation; keep full transcripts and current-status tables out of that log.
 

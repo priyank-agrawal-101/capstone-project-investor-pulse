@@ -135,7 +135,7 @@ class ModelGateway:
             if isinstance(value,str) and sensitive(value):raise DomainError('PRIVACY_BLOCKED','Provider input failed the privacy check.')
             if isinstance(value,dict):
                 for key,item in value.items():
-                    if key not in {'id','attempt_id','evidence_ids','scheme_id','question_id'}:scan(item)
+                    if key not in {'id','attempt_id','evidence_ids','scheme_id','question_id','review_id','candidate_hash'}:scan(item)
             elif isinstance(value,list):
                 for item in value:scan(item)
         scan(payload)

@@ -1,0 +1,1 @@
+{"stage":"manifest_import_check","status":"failed","code":"PRIVACY_BLOCKED","reason":"The operator source-reference label contained an eight-digit date that failed the generic privacy guard. No feedback was imported. Use an anonymous word-only source namespace; keep the guard intact."}

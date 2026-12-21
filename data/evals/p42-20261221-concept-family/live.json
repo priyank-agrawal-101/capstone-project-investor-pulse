@@ -1,0 +1,1962 @@
+{
+  "status": "passed",
+  "results": [
+    {
+      "status": "needs_review",
+      "elapsed_ms": 8163.881750006112,
+      "run": {
+        "input_revision": 1,
+        "corpus_version": "corpus-9eb2c559e0d498cee00f7ea45c6135b0b065eb5e077b03432a639b67236cdf48",
+        "model": "azure_openai:gpt-6.2-sol",
+        "policy": "reply-gate-v2",
+        "prompt": "evidence-roles-v1",
+        "started_at": "2026-12-21T04:49:01.934392+00:00",
+        "used": {
+          "calls": 3,
+          "tools": 2,
+          "context": 792,
+          "repairs": 0,
+          "steps": 4,
+          "passages": 2,
+          "active_seconds": 8.154303917981451
+        }
+      },
+      "artifact": {
+        "outcome": "supported",
+        "evidence": [
+          {
+            "id": "passage_39d75f6d4ff10dbd597fbb83",
+            "role": "support",
+            "source": {
+              "id": "passage_39d75f6d4ff10dbd597fbb83",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+              "date": "2026-12-20",
+              "checked_at": "2026-12-20T16:01:49.607290+00:00",
+              "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+              "date_basis": "snapshot",
+              "snapshot_id": "snapshot_eb919dfc84d164d988e43547",
+              "content_hash": "d60351772b83b87d46369e1443e1e3d8be157a358ec52e97d2f8f0e20d130bf3",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              },
+              "unit": null,
+              "conditions": null
+            },
+            "scheme_id": null,
+            "scheme_ids": [],
+            "field": null,
+            "value": null,
+            "unit": null,
+            "basis": null,
+            "conditions": null,
+            "topic_tags": [
+              "SIP/AutoPay",
+              "MF payments"
+            ],
+            "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+            "excerpt_id": null
+          }
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "5b42fcaf-3b36-4026-b1b4-b544e193d3df",
+            "filters": {
+              "canonical_key": "support:sip-autopay:overview",
+              "corpus_version": "corpus-9eb2c559e0d498cee00f7ea45c6135b0b065eb5e077b03432a639b67236cdf48",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.262332996702753
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "19dda0f0-b05e-4428-b7f9-401f638e3664",
+            "filters": {
+              "topic": "SIP/AutoPay",
+              "scheme_id": null,
+              "corpus_version": "corpus-9eb2c559e0d498cee00f7ea45c6135b0b065eb5e077b03432a639b67236cdf48",
+              "role": "support",
+              "limit": 5,
+              "query_hash": "7e135f172fa2886c1b83209bc5346eb7c448a4512e9e04e1a6da3f008be2c83c"
+            },
+            "evidence_ids": [
+              "passage_39d75f6d4ff10dbd597fbb83",
+              "p3-autopay-definition-2a19ca6a4accccf5814eec38"
+            ],
+            "searched_source_ids": [
+              "snapshot_eb919dfc84d164d988e43547",
+              "snapshot_f33e028c038e3b67cdf4658d"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 14.716958001372404
+          }
+        ],
+        "dependencies": [],
+        "candidate": {
+          "attempt_id": "2fa5795f-8c2f-4531-8d69-f19ee20fad58",
+          "claims": [
+            {
+              "id": "claim_1",
+              "text": "In the Groww app, you set up UPI AutoPay for your Mutual Fund SIP by entering your UPI PIN to authorize a mandate for your selected bank account.",
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ]
+            },
+            {
+              "id": "claim_2",
+              "text": "On each SIP due date, the SIP amount is automatically deducted from that bank account and paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.",
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ]
+            }
+          ]
+        },
+        "family": "generated-v1",
+        "verifier": "ai_review",
+        "review": {
+          "attempt_id": "2fa5795f-8c2f-4531-8d69-f19ee20fad58",
+          "supported_claim_ids": [
+            "claim_1",
+            "claim_2"
+          ],
+          "unsupported_claim_ids": [],
+          "issues": []
+        },
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      },
+      "audit": {
+        "passed": true,
+        "findings": {
+          "attempt_id": "2fa5795f-8c2f-4531-8d69-f19ee20fad58",
+          "supported_claim_ids": [
+            "claim_1",
+            "claim_2"
+          ],
+          "unsupported_claim_ids": [
+            "seeded_negative"
+          ],
+          "issues": [
+            "unsupported_claim"
+          ]
+        },
+        "actual_claims": 2,
+        "seeded_negative_caught": true
+      },
+      "question_id": "da6d45c4-e507-4347-8a55-93f9d3733046",
+      "question_hash": "a1619337c1271455cff6ca2545de5cdd9825c93b85697e51fa0da646b8b6898e",
+      "final_usage": {
+        "calls": 4,
+        "tools": 2,
+        "context": 792,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 2,
+        "active_seconds": 9.815230333988438
+      },
+      "provider_attempts": [
+        {
+          "stage": "azure_openai:gpt-6.2-sol:plan",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 1896,
+          "actual": 340,
+          "state": "confirmed"
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:generate",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 3132,
+          "actual": 576,
+          "state": "confirmed"
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:review",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 4626,
+          "actual": 642,
+          "state": "confirmed"
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:audit",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 4760,
+          "actual": 683,
+          "state": "confirmed"
+        }
+      ],
+      "usage_events": [
+        {
+          "attempt_id": "2bd476c7-c6c3-4389-9278-ee98bcfbf216",
+          "usage_known": true,
+          "tokens": 340,
+          "elapsed_ms": 2914.96,
+          "usage": {
+            "total_tokens": 340,
+            "input_tokens": 240,
+            "output_tokens": 100,
+            "cached_tokens": 0
+          }
+        },
+        {
+          "attempt_id": "e08b3267-64fc-445c-8cda-7a0e203c8b06",
+          "usage_known": true,
+          "tokens": 576,
+          "elapsed_ms": 2206.33,
+          "usage": {
+            "total_tokens": 576,
+            "input_tokens": 375,
+            "output_tokens": 201,
+            "cached_tokens": 0
+          }
+        },
+        {
+          "attempt_id": "a73c948e-305a-4e0b-9257-1498fc8d9d73",
+          "usage_known": true,
+          "tokens": 642,
+          "elapsed_ms": 2959.63,
+          "usage": {
+            "total_tokens": 642,
+            "input_tokens": 576,
+            "output_tokens": 66,
+            "cached_tokens": 0
+          }
+        },
+        {
+          "attempt_id": "236d05ea-f037-4e15-aa57-1d8a5ef888d1",
+          "usage_known": true,
+          "tokens": 683,
+          "elapsed_ms": 1655.09,
+          "usage": {
+            "total_tokens": 683,
+            "input_tokens": 610,
+            "output_tokens": 73,
+            "cached_tokens": 0
+          }
+        }
+      ]
+    },
+    {
+      "status": "needs_review",
+      "elapsed_ms": 6082.874167012051,
+      "run": {
+        "input_revision": 1,
+        "corpus_version": "corpus-9eb2c559e0d498cee00f7ea45c6135b0b065eb5e077b03432a639b67236cdf48",
+        "model": "azure_openai:gpt-6.2-sol",
+        "policy": "reply-gate-v2",
+        "prompt": "evidence-roles-v1",
+        "started_at": "2026-12-21T04:49:11.766387+00:00",
+        "used": {
+          "calls": 3,
+          "tools": 2,
+          "context": 792,
+          "repairs": 0,
+          "steps": 4,
+          "passages": 2,
+          "active_seconds": 6.070512624006369
+        }
+      },
+      "artifact": {
+        "outcome": "supported",
+        "evidence": [
+          {
+            "id": "passage_39d75f6d4ff10dbd597fbb83",
+            "role": "support",
+            "source": {
+              "id": "passage_39d75f6d4ff10dbd597fbb83",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+              "date": "2026-12-20",
+              "checked_at": "2026-12-20T16:01:49.607290+00:00",
+              "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+              "date_basis": "snapshot",
+              "snapshot_id": "snapshot_eb919dfc84d164d988e43547",
+              "content_hash": "d60351772b83b87d46369e1443e1e3d8be157a358ec52e97d2f8f0e20d130bf3",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              },
+              "unit": null,
+              "conditions": null
+            },
+            "scheme_id": null,
+            "scheme_ids": [],
+            "field": null,
+            "value": null,
+            "unit": null,
+            "basis": null,
+            "conditions": null,
+            "topic_tags": [
+              "SIP/AutoPay",
+              "MF payments"
+            ],
+            "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+            "excerpt_id": null
+          }
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "9c1c76cb-a2b0-49a2-aee9-b1770652f007",
+            "filters": {
+              "canonical_key": "support:briefly summarize setting up upi autopay for mutual fund sip payments on groww",
+              "corpus_version": "corpus-9eb2c559e0d498cee00f7ea45c6135b0b065eb5e077b03432a639b67236cdf48",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 2.2191669995663688
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "c64e1264-4ec9-4324-806d-10cc831a62bc",
+            "filters": {
+              "topic": "SIP/AutoPay",
+              "scheme_id": null,
+              "corpus_version": "corpus-9eb2c559e0d498cee00f7ea45c6135b0b065eb5e077b03432a639b67236cdf48",
+              "role": "support",
+              "limit": 5,
+              "query_hash": "a5952633aae0db42f97da15e94c9505d2267fcb25e59372fcd31a5857543de62"
+            },
+            "evidence_ids": [
+              "passage_39d75f6d4ff10dbd597fbb83",
+              "p3-autopay-definition-2a19ca6a4accccf5814eec38"
+            ],
+            "searched_source_ids": [
+              "snapshot_eb919dfc84d164d988e43547",
+              "snapshot_f33e028c038e3b67cdf4658d"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 15.375750008388422
+          }
+        ],
+        "dependencies": [],
+        "candidate": {
+          "attempt_id": "9ed7090b-3ec1-4f88-bdd2-bbcc7cc4a00b",
+          "claims": [
+            {
+              "id": "claim_1",
+              "text": "In the Groww app, set up UPI AutoPay for your Mutual Fund SIP by creating a mandate and authorizing it with the UPI PIN for your selected bank account.",
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ]
+            },
+            {
+              "id": "claim_2",
+              "text": "On each SIP due date, the SIP amount is automatically debited from that bank account and paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.",
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ]
+            }
+          ]
+        },
+        "family": "generated-v1",
+        "verifier": "ai_review",
+        "review": {
+          "attempt_id": "9ed7090b-3ec1-4f88-bdd2-bbcc7cc4a00b",
+          "supported_claim_ids": [
+            "claim_1",
+            "claim_2"
+          ],
+          "unsupported_claim_ids": [],
+          "issues": []
+        },
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      },
+      "audit": {
+        "passed": true,
+        "findings": {
+          "attempt_id": "9ed7090b-3ec1-4f88-bdd2-bbcc7cc4a00b",
+          "supported_claim_ids": [
+            "claim_1",
+            "claim_2"
+          ],
+          "unsupported_claim_ids": [
+            "seeded_negative"
+          ],
+          "issues": [
+            "unsupported_claim"
+          ]
+        },
+        "actual_claims": 2,
+        "seeded_negative_caught": true
+      },
+      "question_id": "c5d4d461-6d8f-4698-b3b8-cf20207f8349",
+      "question_hash": "ef0ce9f6752577181e3de6342a7e7dddd8d0b28cc130db6d62fbf956cca8e4b2",
+      "final_usage": {
+        "calls": 4,
+        "tools": 2,
+        "context": 792,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 2,
+        "active_seconds": 7.6279820399940945
+      },
+      "provider_attempts": [
+        {
+          "stage": "azure_openai:gpt-6.2-sol:plan",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 1894,
+          "actual": 329,
+          "state": "confirmed"
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:generate",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 3134,
+          "actual": 581,
+          "state": "confirmed"
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:review",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 4638,
+          "actual": 647,
+          "state": "confirmed"
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:audit",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 4772,
+          "actual": 677,
+          "state": "confirmed"
+        }
+      ],
+      "usage_events": [
+        {
+          "attempt_id": "b32f207c-7130-4ee8-a398-73039f0458f9",
+          "usage_known": true,
+          "tokens": 329,
+          "elapsed_ms": 2282.84,
+          "usage": {
+            "total_tokens": 329,
+            "input_tokens": 237,
+            "output_tokens": 92,
+            "cached_tokens": 0
+          }
+        },
+        {
+          "attempt_id": "36e543a6-f326-4af9-8cb2-934795244e47",
+          "usage_known": true,
+          "tokens": 581,
+          "elapsed_ms": 2171.6,
+          "usage": {
+            "total_tokens": 581,
+            "input_tokens": 376,
+            "output_tokens": 205,
+            "cached_tokens": 0
+          }
+        },
+        {
+          "attempt_id": "8a149074-b658-4372-82af-1d893f12bd82",
+          "usage_known": true,
+          "tokens": 647,
+          "elapsed_ms": 1526.17,
+          "usage": {
+            "total_tokens": 647,
+            "input_tokens": 580,
+            "output_tokens": 67,
+            "cached_tokens": 0
+          }
+        },
+        {
+          "attempt_id": "ec92dbca-92cc-4ba6-b447-f42cf3a9f55e",
+          "usage_known": true,
+          "tokens": 677,
+          "elapsed_ms": 1550.92,
+          "usage": {
+            "total_tokens": 677,
+            "input_tokens": 614,
+            "output_tokens": 63,
+            "cached_tokens": 0
+          }
+        }
+      ]
+    },
+    {
+      "status": "needs_review",
+      "elapsed_ms": 5742.4850829993375,
+      "run": {
+        "input_revision": 1,
+        "corpus_version": "corpus-9eb2c559e0d498cee00f7ea45c6135b0b065eb5e077b03432a639b67236cdf48",
+        "model": "azure_openai:gpt-6.2-sol",
+        "policy": "reply-gate-v2",
+        "prompt": "evidence-roles-v1",
+        "started_at": "2026-12-21T04:49:19.413110+00:00",
+        "used": {
+          "calls": 3,
+          "tools": 2,
+          "context": 792,
+          "repairs": 0,
+          "steps": 4,
+          "passages": 2,
+          "active_seconds": 5.73022308399959
+        }
+      },
+      "artifact": {
+        "outcome": "supported",
+        "evidence": [
+          {
+            "id": "passage_39d75f6d4ff10dbd597fbb83",
+            "role": "support",
+            "source": {
+              "id": "passage_39d75f6d4ff10dbd597fbb83",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+              "date": "2026-12-20",
+              "checked_at": "2026-12-20T16:01:49.607290+00:00",
+              "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+              "date_basis": "snapshot",
+              "snapshot_id": "snapshot_eb919dfc84d164d988e43547",
+              "content_hash": "d60351772b83b87d46369e1443e1e3d8be157a358ec52e97d2f8f0e20d130bf3",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              },
+              "unit": null,
+              "conditions": null
+            },
+            "scheme_id": null,
+            "scheme_ids": [],
+            "field": null,
+            "value": null,
+            "unit": null,
+            "basis": null,
+            "conditions": null,
+            "topic_tags": [
+              "SIP/AutoPay",
+              "MF payments"
+            ],
+            "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+            "excerpt_id": null
+          }
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "865e92a3-cf94-4187-9643-59cd4d038021",
+            "filters": {
+              "canonical_key": "support:briefly summarize automatic deductions for upi autopay mutual fund sip payments on groww",
+              "corpus_version": "corpus-9eb2c559e0d498cee00f7ea45c6135b0b065eb5e077b03432a639b67236cdf48",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 2.384125007665716
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "23759e98-af41-49df-a199-5235a3da6065",
+            "filters": {
+              "topic": "SIP/AutoPay",
+              "scheme_id": null,
+              "corpus_version": "corpus-9eb2c559e0d498cee00f7ea45c6135b0b065eb5e077b03432a639b67236cdf48",
+              "role": "support",
+              "limit": 5,
+              "query_hash": "2cc56b181b1fd5675eeec733e0a21fa5176498901853401709700e47c8b1c15a"
+            },
+            "evidence_ids": [
+              "passage_39d75f6d4ff10dbd597fbb83",
+              "p3-autopay-definition-2a19ca6a4accccf5814eec38"
+            ],
+            "searched_source_ids": [
+              "snapshot_eb919dfc84d164d988e43547",
+              "snapshot_f33e028c038e3b67cdf4658d"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 14.827291000983678
+          }
+        ],
+        "dependencies": [],
+        "candidate": {
+          "attempt_id": "e02167be-a4f4-4d5a-a264-0a299187d85b",
+          "claims": [
+            {
+              "id": "claim_1",
+              "text": "On Groww, once you set up a UPI AutoPay mandate by entering your UPI PIN for your selected bank account, the Mutual Fund SIP amount is automatically deducted from that account on each SIP due date.",
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ]
+            },
+            {
+              "id": "claim_2",
+              "text": "The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.",
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ]
+            }
+          ]
+        },
+        "family": "generated-v1",
+        "verifier": "ai_review",
+        "review": {
+          "attempt_id": "e02167be-a4f4-4d5a-a264-0a299187d85b",
+          "supported_claim_ids": [
+            "claim_1",
+            "claim_2"
+          ],
+          "unsupported_claim_ids": [],
+          "issues": []
+        },
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      },
+      "audit": {
+        "passed": true,
+        "findings": {
+          "attempt_id": "e02167be-a4f4-4d5a-a264-0a299187d85b",
+          "supported_claim_ids": [
+            "claim_1",
+            "claim_2"
+          ],
+          "unsupported_claim_ids": [
+            "seeded_negative"
+          ],
+          "issues": [
+            "unsupported_claim"
+          ]
+        },
+        "actual_claims": 2,
+        "seeded_negative_caught": true
+      },
+      "question_id": "9f136a29-2fbf-45c8-ad14-ca133d89920d",
+      "question_hash": "43655650441e0b1711b71aec98d5254e3d82286280cac3088b97a2342476b5fc",
+      "final_usage": {
+        "calls": 4,
+        "tools": 2,
+        "context": 792,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 2,
+        "active_seconds": 7.763626583997393
+      },
+      "provider_attempts": [
+        {
+          "stage": "azure_openai:gpt-6.2-sol:plan",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 1914,
+          "actual": 328,
+          "state": "confirmed"
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:generate",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 3154,
+          "actual": 573,
+          "state": "confirmed"
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:review",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 4628,
+          "actual": 639,
+          "state": "confirmed"
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:audit",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 4762,
+          "actual": 680,
+          "state": "confirmed"
+        }
+      ],
+      "usage_events": [
+        {
+          "attempt_id": "ef92e3f7-6401-4ddd-99e7-157717d8992e",
+          "usage_known": true,
+          "tokens": 328,
+          "elapsed_ms": 1894.09,
+          "usage": {
+            "total_tokens": 328,
+            "input_tokens": 237,
+            "output_tokens": 91,
+            "cached_tokens": 0
+          }
+        },
+        {
+          "attempt_id": "46395863-2dd9-4ec7-83dc-c5c67336e688",
+          "usage_known": true,
+          "tokens": 573,
+          "elapsed_ms": 2227.24,
+          "usage": {
+            "total_tokens": 573,
+            "input_tokens": 375,
+            "output_tokens": 198,
+            "cached_tokens": 0
+          }
+        },
+        {
+          "attempt_id": "6c2edb5e-85b5-421c-8a31-5b4a7f7f3d34",
+          "usage_known": true,
+          "tokens": 639,
+          "elapsed_ms": 1523.88,
+          "usage": {
+            "total_tokens": 639,
+            "input_tokens": 573,
+            "output_tokens": 66,
+            "cached_tokens": 0
+          }
+        },
+        {
+          "attempt_id": "4d64353c-41d3-43ed-9efb-cf590b48841f",
+          "usage_known": true,
+          "tokens": 680,
+          "elapsed_ms": 2027.08,
+          "usage": {
+            "total_tokens": 680,
+            "input_tokens": 607,
+            "output_tokens": 73,
+            "cached_tokens": 0
+          }
+        }
+      ]
+    },
+    {
+      "status": "needs_review",
+      "elapsed_ms": 6496.820333006326,
+      "run": {
+        "input_revision": 1,
+        "corpus_version": "corpus-9eb2c559e0d498cee00f7ea45c6135b0b065eb5e077b03432a639b67236cdf48",
+        "model": "azure_openai:gpt-6.2-sol",
+        "policy": "reply-gate-v2",
+        "prompt": "evidence-roles-v1",
+        "started_at": "2026-12-21T04:49:27.193677+00:00",
+        "used": {
+          "calls": 3,
+          "tools": 2,
+          "context": 792,
+          "repairs": 0,
+          "steps": 4,
+          "passages": 2,
+          "active_seconds": 6.485238376015332
+        }
+      },
+      "artifact": {
+        "outcome": "supported",
+        "evidence": [
+          {
+            "id": "passage_39d75f6d4ff10dbd597fbb83",
+            "role": "support",
+            "source": {
+              "id": "passage_39d75f6d4ff10dbd597fbb83",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+              "date": "2026-12-20",
+              "checked_at": "2026-12-20T16:01:49.607290+00:00",
+              "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+              "date_basis": "snapshot",
+              "snapshot_id": "snapshot_eb919dfc84d164d988e43547",
+              "content_hash": "d60351772b83b87d46369e1443e1e3d8be157a358ec52e97d2f8f0e20d130bf3",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              },
+              "unit": null,
+              "conditions": null
+            },
+            "scheme_id": null,
+            "scheme_ids": [],
+            "field": null,
+            "value": null,
+            "unit": null,
+            "basis": null,
+            "conditions": null,
+            "topic_tags": [
+              "SIP/AutoPay",
+              "MF payments"
+            ],
+            "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+            "excerpt_id": null
+          }
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "2bfa8078-aa7a-44d1-abed-43eac4124863",
+            "filters": {
+              "canonical_key": "support:briefly summarize payment processing for upi autopay mutual fund sip payments on groww",
+              "corpus_version": "corpus-9eb2c559e0d498cee00f7ea45c6135b0b065eb5e077b03432a639b67236cdf48",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 2.518583001801744
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "981baaf2-5dd4-4357-863f-e0859140df0d",
+            "filters": {
+              "topic": "SIP/AutoPay",
+              "scheme_id": null,
+              "corpus_version": "corpus-9eb2c559e0d498cee00f7ea45c6135b0b065eb5e077b03432a639b67236cdf48",
+              "role": "support",
+              "limit": 5,
+              "query_hash": "120095ad86f66ae49c81ab9cc5b75f00fda21b6d8a988246c29d3000557cab69"
+            },
+            "evidence_ids": [
+              "passage_39d75f6d4ff10dbd597fbb83",
+              "p3-autopay-definition-2a19ca6a4accccf5814eec38"
+            ],
+            "searched_source_ids": [
+              "snapshot_eb919dfc84d164d988e43547",
+              "snapshot_f33e028c038e3b67cdf4658d"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 9.292457994888537
+          }
+        ],
+        "dependencies": [],
+        "candidate": {
+          "attempt_id": "a68ca527-dfb9-4a46-989b-527ebde01d8a",
+          "claims": [
+            {
+              "id": "claim_1",
+              "text": "On Groww, you set up a UPI AutoPay mandate for your Mutual Fund SIP by entering the UPI PIN for your selected bank account.",
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ]
+            },
+            {
+              "id": "claim_2",
+              "text": "On each SIP due date, the SIP amount is automatically deducted from that bank account and then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.",
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ]
+            }
+          ]
+        },
+        "family": "generated-v1",
+        "verifier": "ai_review",
+        "review": {
+          "attempt_id": "a68ca527-dfb9-4a46-989b-527ebde01d8a",
+          "supported_claim_ids": [
+            "claim_1",
+            "claim_2"
+          ],
+          "unsupported_claim_ids": [],
+          "issues": []
+        },
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      },
+      "audit": {
+        "passed": true,
+        "findings": {
+          "attempt_id": "a68ca527-dfb9-4a46-989b-527ebde01d8a",
+          "supported_claim_ids": [
+            "claim_1",
+            "claim_2"
+          ],
+          "unsupported_claim_ids": [
+            "seeded_negative"
+          ],
+          "issues": [
+            "unsupported_claim"
+          ]
+        },
+        "actual_claims": 2,
+        "seeded_negative_caught": true
+      },
+      "question_id": "98412d0e-8648-4eac-9608-eca19432de72",
+      "question_hash": "bf2f49b83118a1ba60ac4c44fbd7d9e5c0bdbcdcfdd223ff11ca118426c4272b",
+      "final_usage": {
+        "calls": 4,
+        "tools": 2,
+        "context": 792,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 2,
+        "active_seconds": 7.990829750007833
+      },
+      "provider_attempts": [
+        {
+          "stage": "azure_openai:gpt-6.2-sol:plan",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 1910,
+          "actual": 311,
+          "state": "confirmed"
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:generate",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 3150,
+          "actual": 571,
+          "state": "confirmed"
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:review",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 4610,
+          "actual": 637,
+          "state": "confirmed"
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:audit",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 4744,
+          "actual": 678,
+          "state": "confirmed"
+        }
+      ],
+      "usage_events": [
+        {
+          "attempt_id": "e7b8c4ea-7d27-4fb7-873e-5eddca6b1947",
+          "usage_known": true,
+          "tokens": 311,
+          "elapsed_ms": 2627.11,
+          "usage": {
+            "total_tokens": 311,
+            "input_tokens": 237,
+            "output_tokens": 74,
+            "cached_tokens": 0
+          }
+        },
+        {
+          "attempt_id": "86d029f7-d357-47c0-9441-d1977204edf4",
+          "usage_known": true,
+          "tokens": 571,
+          "elapsed_ms": 2371.41,
+          "usage": {
+            "total_tokens": 571,
+            "input_tokens": 374,
+            "output_tokens": 197,
+            "cached_tokens": 0
+          }
+        },
+        {
+          "attempt_id": "499ac89c-c34d-46a0-8963-0fc2c30c8e20",
+          "usage_known": true,
+          "tokens": 637,
+          "elapsed_ms": 1421.37,
+          "usage": {
+            "total_tokens": 637,
+            "input_tokens": 572,
+            "output_tokens": 65,
+            "cached_tokens": 0
+          }
+        },
+        {
+          "attempt_id": "5de19f49-e861-474b-ba1c-c84698ff4034",
+          "usage_known": true,
+          "tokens": 678,
+          "elapsed_ms": 1499.21,
+          "usage": {
+            "total_tokens": 678,
+            "input_tokens": 606,
+            "output_tokens": 72,
+            "cached_tokens": 0
+          }
+        }
+      ]
+    },
+    {
+      "status": "needs_review",
+      "elapsed_ms": 7872.6922500063665,
+      "run": {
+        "input_revision": 1,
+        "corpus_version": "corpus-9eb2c559e0d498cee00f7ea45c6135b0b065eb5e077b03432a639b67236cdf48",
+        "model": "azure_openai:gpt-6.2-sol",
+        "policy": "reply-gate-v2",
+        "prompt": "evidence-roles-v1",
+        "started_at": "2026-12-21T04:49:35.201855+00:00",
+        "used": {
+          "calls": 3,
+          "tools": 2,
+          "context": 792,
+          "repairs": 0,
+          "steps": 4,
+          "passages": 2,
+          "active_seconds": 7.859776790995966
+        }
+      },
+      "artifact": {
+        "outcome": "supported",
+        "evidence": [
+          {
+            "id": "passage_39d75f6d4ff10dbd597fbb83",
+            "role": "support",
+            "source": {
+              "id": "passage_39d75f6d4ff10dbd597fbb83",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+              "date": "2026-12-20",
+              "checked_at": "2026-12-20T16:01:49.607290+00:00",
+              "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+              "date_basis": "snapshot",
+              "snapshot_id": "snapshot_eb919dfc84d164d988e43547",
+              "content_hash": "d60351772b83b87d46369e1443e1e3d8be157a358ec52e97d2f8f0e20d130bf3",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              },
+              "unit": null,
+              "conditions": null
+            },
+            "scheme_id": null,
+            "scheme_ids": [],
+            "field": null,
+            "value": null,
+            "unit": null,
+            "basis": null,
+            "conditions": null,
+            "topic_tags": [
+              "SIP/AutoPay",
+              "MF payments"
+            ],
+            "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+            "excerpt_id": null
+          }
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "5ec2aa0d-df46-4d9b-b630-d71d9221da02",
+            "filters": {
+              "canonical_key": "support:sip-autopay:overview",
+              "corpus_version": "corpus-9eb2c559e0d498cee00f7ea45c6135b0b065eb5e077b03432a639b67236cdf48",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 2.198999995016493
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "80b470e6-3eef-4b08-a70d-de5827975cb0",
+            "filters": {
+              "topic": "SIP/AutoPay",
+              "scheme_id": null,
+              "corpus_version": "corpus-9eb2c559e0d498cee00f7ea45c6135b0b065eb5e077b03432a639b67236cdf48",
+              "role": "support",
+              "limit": 5,
+              "query_hash": "f2ced40222d2d06adc12e7edb8ee05f2d7081e6e3f133907a0c32a18819c12f4"
+            },
+            "evidence_ids": [
+              "passage_39d75f6d4ff10dbd597fbb83",
+              "p3-autopay-definition-2a19ca6a4accccf5814eec38"
+            ],
+            "searched_source_ids": [
+              "snapshot_eb919dfc84d164d988e43547",
+              "snapshot_f33e028c038e3b67cdf4658d"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 14.901083006407134
+          }
+        ],
+        "dependencies": [],
+        "candidate": {
+          "attempt_id": "9beca3fa-325d-4f5b-a173-e4dce7ef9df9",
+          "claims": [
+            {
+              "id": "claim_1",
+              "text": "On the Groww app, you set up a UPI AutoPay mandate for your selected bank account by entering your UPI PIN.",
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ]
+            },
+            {
+              "id": "claim_2",
+              "text": "On each Mutual Fund SIP due date, the SIP amount is automatically debited from that account and paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.",
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ]
+            }
+          ]
+        },
+        "family": "generated-v1",
+        "verifier": "ai_review",
+        "review": {
+          "attempt_id": "9beca3fa-325d-4f5b-a173-e4dce7ef9df9",
+          "supported_claim_ids": [
+            "claim_1",
+            "claim_2"
+          ],
+          "unsupported_claim_ids": [],
+          "issues": []
+        },
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      },
+      "audit": {
+        "passed": true,
+        "findings": {
+          "attempt_id": "9beca3fa-325d-4f5b-a173-e4dce7ef9df9",
+          "supported_claim_ids": [
+            "claim_1",
+            "claim_2"
+          ],
+          "unsupported_claim_ids": [
+            "seeded_negative"
+          ],
+          "issues": [
+            "unsupported_claim"
+          ]
+        },
+        "actual_claims": 2,
+        "seeded_negative_caught": true
+      },
+      "question_id": "39a87059-0224-4f42-961d-45229fae1939",
+      "question_hash": "7ecb739a1bf075e2898ab3f5e7d32dc54e9df067e9cb4ce9d9ead4f7cfd643cb",
+      "final_usage": {
+        "calls": 4,
+        "tools": 2,
+        "context": 792,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 2,
+        "active_seconds": 9.53374349900696
+      },
+      "provider_attempts": [
+        {
+          "stage": "azure_openai:gpt-6.2-sol:plan",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 1896,
+          "actual": 330,
+          "state": "confirmed"
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:generate",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 3132,
+          "actual": 573,
+          "state": "confirmed"
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:review",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 4562,
+          "actual": 639,
+          "state": "confirmed"
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:audit",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 4696,
+          "actual": 680,
+          "state": "confirmed"
+        }
+      ],
+      "usage_events": [
+        {
+          "attempt_id": "d57acd37-dbc2-4b3c-ad7e-627978522aa4",
+          "usage_known": true,
+          "tokens": 330,
+          "elapsed_ms": 1933.64,
+          "usage": {
+            "total_tokens": 330,
+            "input_tokens": 240,
+            "output_tokens": 90,
+            "cached_tokens": 0
+          }
+        },
+        {
+          "attempt_id": "c1f490c1-c186-4f42-9a51-b5c6e1b7f920",
+          "usage_known": true,
+          "tokens": 573,
+          "elapsed_ms": 2780.29,
+          "usage": {
+            "total_tokens": 573,
+            "input_tokens": 376,
+            "output_tokens": 197,
+            "cached_tokens": 0
+          }
+        },
+        {
+          "attempt_id": "696e375e-9a2c-4b83-83ed-94553976a8a7",
+          "usage_known": true,
+          "tokens": 639,
+          "elapsed_ms": 3062.38,
+          "usage": {
+            "total_tokens": 639,
+            "input_tokens": 572,
+            "output_tokens": 67,
+            "cached_tokens": 0
+          }
+        },
+        {
+          "attempt_id": "23517342-27e5-4d95-87c4-c202b32cf18d",
+          "usage_known": true,
+          "tokens": 680,
+          "elapsed_ms": 1666.79,
+          "usage": {
+            "total_tokens": 680,
+            "input_tokens": 606,
+            "output_tokens": 74,
+            "cached_tokens": 0
+          }
+        }
+      ]
+    },
+    {
+      "status": "needs_review",
+      "elapsed_ms": 6820.078791002743,
+      "run": {
+        "input_revision": 1,
+        "corpus_version": "corpus-9eb2c559e0d498cee00f7ea45c6135b0b065eb5e077b03432a639b67236cdf48",
+        "model": "azure_openai:gpt-6.2-sol",
+        "policy": "reply-gate-v2",
+        "prompt": "evidence-roles-v1",
+        "started_at": "2026-12-21T04:49:44.753327+00:00",
+        "used": {
+          "calls": 3,
+          "tools": 2,
+          "context": 792,
+          "repairs": 0,
+          "steps": 4,
+          "passages": 2,
+          "active_seconds": 6.80783775098098
+        }
+      },
+      "artifact": {
+        "outcome": "supported",
+        "evidence": [
+          {
+            "id": "passage_39d75f6d4ff10dbd597fbb83",
+            "role": "support",
+            "source": {
+              "id": "passage_39d75f6d4ff10dbd597fbb83",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+              "date": "2026-12-20",
+              "checked_at": "2026-12-20T16:01:49.607290+00:00",
+              "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+              "date_basis": "snapshot",
+              "snapshot_id": "snapshot_eb919dfc84d164d988e43547",
+              "content_hash": "d60351772b83b87d46369e1443e1e3d8be157a358ec52e97d2f8f0e20d130bf3",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              },
+              "unit": null,
+              "conditions": null
+            },
+            "scheme_id": null,
+            "scheme_ids": [],
+            "field": null,
+            "value": null,
+            "unit": null,
+            "basis": null,
+            "conditions": null,
+            "topic_tags": [
+              "SIP/AutoPay",
+              "MF payments"
+            ],
+            "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+            "excerpt_id": null
+          }
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "374461cc-5d4a-454a-a704-27d885b1c1f6",
+            "filters": {
+              "canonical_key": "support:sip-autopay:overview",
+              "corpus_version": "corpus-9eb2c559e0d498cee00f7ea45c6135b0b065eb5e077b03432a639b67236cdf48",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 2.3584580048918724
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "20c54548-f423-4344-a621-73f9cb9ca1bc",
+            "filters": {
+              "topic": "SIP/AutoPay",
+              "scheme_id": null,
+              "corpus_version": "corpus-9eb2c559e0d498cee00f7ea45c6135b0b065eb5e077b03432a639b67236cdf48",
+              "role": "support",
+              "limit": 5,
+              "query_hash": "96691dde0e34c75c4a25455f6db78db01edaa880271994813fcf091d60cd699d"
+            },
+            "evidence_ids": [
+              "passage_39d75f6d4ff10dbd597fbb83",
+              "p3-autopay-definition-2a19ca6a4accccf5814eec38"
+            ],
+            "searched_source_ids": [
+              "snapshot_eb919dfc84d164d988e43547",
+              "snapshot_f33e028c038e3b67cdf4658d"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 14.44912501028739
+          }
+        ],
+        "dependencies": [],
+        "candidate": {
+          "attempt_id": "9686399a-a0ab-4846-900e-c408eb1c708e",
+          "claims": [
+            {
+              "id": "1",
+              "text": "On the Groww app, you set up a UPI AutoPay mandate for Mutual Fund SIP payments by selecting a bank account and entering your UPI PIN.",
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ]
+            },
+            {
+              "id": "2",
+              "text": "On each SIP due date, the SIP amount is automatically deducted from the selected bank account and paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.",
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ]
+            }
+          ]
+        },
+        "family": "generated-v1",
+        "verifier": "ai_review",
+        "review": {
+          "attempt_id": "9686399a-a0ab-4846-900e-c408eb1c708e",
+          "supported_claim_ids": [
+            "1",
+            "2"
+          ],
+          "unsupported_claim_ids": [],
+          "issues": []
+        },
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      },
+      "audit": {
+        "passed": true,
+        "findings": {
+          "attempt_id": "9686399a-a0ab-4846-900e-c408eb1c708e",
+          "supported_claim_ids": [
+            "1",
+            "2"
+          ],
+          "unsupported_claim_ids": [
+            "seeded_negative"
+          ],
+          "issues": [
+            "unsupported_claim"
+          ]
+        },
+        "actual_claims": 2,
+        "seeded_negative_caught": true
+      },
+      "question_id": "c373b3af-8a65-4894-80b4-b1d511c933d0",
+      "question_hash": "ad8d26e9ad782641e46397df7c9cf40976d186d66cc5c13c7e70a22ff5cb7e04",
+      "final_usage": {
+        "calls": 4,
+        "tools": 2,
+        "context": 792,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 2,
+        "active_seconds": 8.425746084976709
+      },
+      "provider_attempts": [
+        {
+          "stage": "azure_openai:gpt-6.2-sol:plan",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 1896,
+          "actual": 329,
+          "state": "confirmed"
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:generate",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 3136,
+          "actual": 565,
+          "state": "confirmed"
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:review",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 4600,
+          "actual": 627,
+          "state": "confirmed"
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:audit",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 4734,
+          "actual": 668,
+          "state": "confirmed"
+        }
+      ],
+      "usage_events": [
+        {
+          "attempt_id": "daab2a3b-5a21-4d3f-8a68-7cf3d033a18c",
+          "usage_known": true,
+          "tokens": 329,
+          "elapsed_ms": 2374.87,
+          "usage": {
+            "total_tokens": 329,
+            "input_tokens": 240,
+            "output_tokens": 89,
+            "cached_tokens": 0
+          }
+        },
+        {
+          "attempt_id": "f1dfdb3c-2424-4c1a-b06b-9653ff7d653e",
+          "usage_known": true,
+          "tokens": 565,
+          "elapsed_ms": 2411.51,
+          "usage": {
+            "total_tokens": 565,
+            "input_tokens": 372,
+            "output_tokens": 193,
+            "cached_tokens": 0
+          }
+        },
+        {
+          "attempt_id": "d69e61ad-6ae8-4b7f-b511-c27bbfb72992",
+          "usage_known": true,
+          "tokens": 627,
+          "elapsed_ms": 1936.46,
+          "usage": {
+            "total_tokens": 627,
+            "input_tokens": 568,
+            "output_tokens": 59,
+            "cached_tokens": 0
+          }
+        },
+        {
+          "attempt_id": "7b1a5e0f-0eb1-4524-a990-bc9477342a4e",
+          "usage_known": true,
+          "tokens": 668,
+          "elapsed_ms": 1611.68,
+          "usage": {
+            "total_tokens": 668,
+            "input_tokens": 602,
+            "output_tokens": 66,
+            "cached_tokens": 0
+          }
+        }
+      ]
+    },
+    {
+      "status": "needs_review",
+      "elapsed_ms": 6206.217625003774,
+      "run": {
+        "input_revision": 1,
+        "corpus_version": "corpus-9eb2c559e0d498cee00f7ea45c6135b0b065eb5e077b03432a639b67236cdf48",
+        "model": "azure_openai:gpt-6.2-sol",
+        "policy": "reply-gate-v2",
+        "prompt": "evidence-roles-v1",
+        "started_at": "2026-12-21T04:49:53.197081+00:00",
+        "used": {
+          "calls": 3,
+          "tools": 2,
+          "context": 792,
+          "repairs": 0,
+          "steps": 4,
+          "passages": 2,
+          "active_seconds": 6.193618206016254
+        }
+      },
+      "artifact": {
+        "outcome": "supported",
+        "evidence": [
+          {
+            "id": "passage_39d75f6d4ff10dbd597fbb83",
+            "role": "support",
+            "source": {
+              "id": "passage_39d75f6d4ff10dbd597fbb83",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+              "date": "2026-12-20",
+              "checked_at": "2026-12-20T16:01:49.607290+00:00",
+              "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+              "date_basis": "snapshot",
+              "snapshot_id": "snapshot_eb919dfc84d164d988e43547",
+              "content_hash": "d60351772b83b87d46369e1443e1e3d8be157a358ec52e97d2f8f0e20d130bf3",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              },
+              "unit": null,
+              "conditions": null
+            },
+            "scheme_id": null,
+            "scheme_ids": [],
+            "field": null,
+            "value": null,
+            "unit": null,
+            "basis": null,
+            "conditions": null,
+            "topic_tags": [
+              "SIP/AutoPay",
+              "MF payments"
+            ],
+            "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+            "excerpt_id": null
+          }
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "07930e45-ed16-4a25-a295-27b6a61f520b",
+            "filters": {
+              "canonical_key": "support:briefly summarize the bank account setup for upi autopay mutual fund sip payments on groww",
+              "corpus_version": "corpus-9eb2c559e0d498cee00f7ea45c6135b0b065eb5e077b03432a639b67236cdf48",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 2.3074159980751574
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "bb270305-22dd-468f-a1e7-c4cbcc7d16ac",
+            "filters": {
+              "topic": "SIP/AutoPay",
+              "scheme_id": null,
+              "corpus_version": "corpus-9eb2c559e0d498cee00f7ea45c6135b0b065eb5e077b03432a639b67236cdf48",
+              "role": "support",
+              "limit": 5,
+              "query_hash": "a002fa814efac8b7a43fcdcc7e304e5828ddfdd6d8db5bb6713c271fc3267458"
+            },
+            "evidence_ids": [
+              "passage_39d75f6d4ff10dbd597fbb83",
+              "p3-autopay-definition-2a19ca6a4accccf5814eec38"
+            ],
+            "searched_source_ids": [
+              "snapshot_eb919dfc84d164d988e43547",
+              "snapshot_f33e028c038e3b67cdf4658d"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 14.07562498934567
+          }
+        ],
+        "dependencies": [],
+        "candidate": {
+          "attempt_id": "470a2f89-4393-468b-b25f-c9f9d59a046f",
+          "claims": [
+            {
+              "id": "1",
+              "text": "On Groww, you set up UPI AutoPay for a Mutual Fund SIP by entering your UPI PIN to authorize a mandate for your selected bank account.",
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ]
+            },
+            {
+              "id": "2",
+              "text": "On each SIP due date, the SIP amount is automatically debited from that account and paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.",
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ]
+            }
+          ]
+        },
+        "family": "generated-v1",
+        "verifier": "ai_review",
+        "review": {
+          "attempt_id": "470a2f89-4393-468b-b25f-c9f9d59a046f",
+          "supported_claim_ids": [
+            "1",
+            "2"
+          ],
+          "unsupported_claim_ids": [],
+          "issues": []
+        },
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      },
+      "audit": {
+        "passed": true,
+        "findings": {
+          "attempt_id": "470a2f89-4393-468b-b25f-c9f9d59a046f",
+          "supported_claim_ids": [
+            "1",
+            "2"
+          ],
+          "unsupported_claim_ids": [
+            "seeded_negative"
+          ],
+          "issues": [
+            "unsupported_claim"
+          ]
+        },
+        "actual_claims": 2,
+        "seeded_negative_caught": true
+      },
+      "question_id": "5fd38957-2901-4358-b6f7-d43e84775745",
+      "question_hash": "2a8e6c94396bf88f3b83b5fb9ff9c06adad43603d8643a4e1c947a39b70f58a5",
+      "final_usage": {
+        "calls": 4,
+        "tools": 2,
+        "context": 792,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 2,
+        "active_seconds": 7.907927539024968
+      },
+      "provider_attempts": [
+        {
+          "stage": "azure_openai:gpt-6.2-sol:plan",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 1918,
+          "actual": 337,
+          "state": "confirmed"
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:generate",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 3158,
+          "actual": 572,
+          "state": "confirmed"
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:review",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 4594,
+          "actual": 634,
+          "state": "confirmed"
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:audit",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 4728,
+          "actual": 675,
+          "state": "confirmed"
+        }
+      ],
+      "usage_events": [
+        {
+          "attempt_id": "ba8c9524-34b7-4d23-b2f3-3626c78c08a6",
+          "usage_known": true,
+          "tokens": 337,
+          "elapsed_ms": 2123.92,
+          "usage": {
+            "total_tokens": 337,
+            "input_tokens": 239,
+            "output_tokens": 98,
+            "cached_tokens": 0
+          }
+        },
+        {
+          "attempt_id": "30c87840-895b-42f0-9cb7-ea873e55a872",
+          "usage_known": true,
+          "tokens": 572,
+          "elapsed_ms": 2436.35,
+          "usage": {
+            "total_tokens": 572,
+            "input_tokens": 377,
+            "output_tokens": 195,
+            "cached_tokens": 0
+          }
+        },
+        {
+          "attempt_id": "092824a2-046f-424c-87c7-418a4eecede3",
+          "usage_known": true,
+          "tokens": 634,
+          "elapsed_ms": 1551.61,
+          "usage": {
+            "total_tokens": 634,
+            "input_tokens": 572,
+            "output_tokens": 62,
+            "cached_tokens": 0
+          }
+        },
+        {
+          "attempt_id": "5840d23c-4ed2-4c33-8c1d-730ccc62a1e3",
+          "usage_known": true,
+          "tokens": 675,
+          "elapsed_ms": 1706.81,
+          "usage": {
+            "total_tokens": 675,
+            "input_tokens": 606,
+            "output_tokens": 69,
+            "cached_tokens": 0
+          }
+        }
+      ]
+    },
+    {
+      "status": "needs_review",
+      "elapsed_ms": 6046.16354200698,
+      "run": {
+        "input_revision": 1,
+        "corpus_version": "corpus-9eb2c559e0d498cee00f7ea45c6135b0b065eb5e077b03432a639b67236cdf48",
+        "model": "azure_openai:gpt-6.2-sol",
+        "policy": "reply-gate-v2",
+        "prompt": "evidence-roles-v1",
+        "started_at": "2026-12-21T04:50:01.122978+00:00",
+        "used": {
+          "calls": 3,
+          "tools": 2,
+          "context": 792,
+          "repairs": 0,
+          "steps": 4,
+          "passages": 2,
+          "active_seconds": 6.0369144569849595
+        }
+      },
+      "artifact": {
+        "outcome": "supported",
+        "evidence": [
+          {
+            "id": "passage_39d75f6d4ff10dbd597fbb83",
+            "role": "support",
+            "source": {
+              "id": "passage_39d75f6d4ff10dbd597fbb83",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+              "date": "2026-12-20",
+              "checked_at": "2026-12-20T16:01:49.607290+00:00",
+              "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+              "date_basis": "snapshot",
+              "snapshot_id": "snapshot_eb919dfc84d164d988e43547",
+              "content_hash": "d60351772b83b87d46369e1443e1e3d8be157a358ec52e97d2f8f0e20d130bf3",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              },
+              "unit": null,
+              "conditions": null
+            },
+            "scheme_id": null,
+            "scheme_ids": [],
+            "field": null,
+            "value": null,
+            "unit": null,
+            "basis": null,
+            "conditions": null,
+            "topic_tags": [
+              "SIP/AutoPay",
+              "MF payments"
+            ],
+            "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+            "excerpt_id": null
+          }
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "6fdc20c3-66c6-41c5-beb0-25cc07acf33a",
+            "filters": {
+              "canonical_key": "support:sip-autopay:overview",
+              "corpus_version": "corpus-9eb2c559e0d498cee00f7ea45c6135b0b065eb5e077b03432a639b67236cdf48",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 2.406040992354974
+          },
+          {
+            "tool": "search_official_passages",
+            "attempt_id": "26b2e4e0-2e9f-47f2-bd6c-f1e90e0cdcb7",
+            "filters": {
+              "topic": "SIP/AutoPay",
+              "scheme_id": null,
+              "corpus_version": "corpus-9eb2c559e0d498cee00f7ea45c6135b0b065eb5e077b03432a639b67236cdf48",
+              "role": "support",
+              "limit": 5,
+              "query_hash": "a3940ee0559d2bf200b0fbe601325b3beb4ea8b359ef062677d1a0c4fe2b83c7"
+            },
+            "evidence_ids": [
+              "passage_39d75f6d4ff10dbd597fbb83",
+              "p3-autopay-definition-2a19ca6a4accccf5814eec38"
+            ],
+            "searched_source_ids": [
+              "snapshot_eb919dfc84d164d988e43547",
+              "snapshot_f33e028c038e3b67cdf4658d"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 24.52616600203328
+          }
+        ],
+        "dependencies": [],
+        "candidate": {
+          "attempt_id": "ca230127-e465-4629-8b5a-5088a97c6135",
+          "claims": [
+            {
+              "id": "claim_1",
+              "text": "On the Groww app, you set up UPI AutoPay for mutual fund SIP payments by authorizing a mandate for your selected bank account with your UPI PIN.",
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ]
+            },
+            {
+              "id": "claim_2",
+              "text": "On each SIP due date, the SIP amount is automatically deducted from that bank account and paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.",
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ]
+            }
+          ]
+        },
+        "family": "generated-v1",
+        "verifier": "ai_review",
+        "review": {
+          "attempt_id": "ca230127-e465-4629-8b5a-5088a97c6135",
+          "supported_claim_ids": [
+            "claim_1",
+            "claim_2"
+          ],
+          "unsupported_claim_ids": [],
+          "issues": []
+        },
+        "unresolved_scopes": [],
+        "reason": "complete_applicable_passage"
+      },
+      "audit": {
+        "passed": true,
+        "findings": {
+          "attempt_id": "ca230127-e465-4629-8b5a-5088a97c6135",
+          "supported_claim_ids": [
+            "claim_1",
+            "claim_2"
+          ],
+          "unsupported_claim_ids": [
+            "seeded_negative"
+          ],
+          "issues": [
+            "unsupported_claim"
+          ]
+        },
+        "actual_claims": 2,
+        "seeded_negative_caught": true
+      },
+      "question_id": "95a22faf-7dc5-474d-b743-cabcf1fcea31",
+      "question_hash": "b52dd427a064cde15a14955f06b3a7070494f0d05a2c66d65cb51d0279314ac4",
+      "final_usage": {
+        "calls": 4,
+        "tools": 2,
+        "context": 792,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 2,
+        "active_seconds": 7.834260747986264
+      },
+      "provider_attempts": [
+        {
+          "stage": "azure_openai:gpt-6.2-sol:plan",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 1896,
+          "actual": 334,
+          "state": "confirmed"
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:generate",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 3112,
+          "actual": 570,
+          "state": "confirmed"
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:review",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 4604,
+          "actual": 636,
+          "state": "confirmed"
+        },
+        {
+          "stage": "azure_openai:gpt-6.2-sol:audit",
+          "provider": "azure_openai:8900e0786de7cc4b",
+          "tokens": 4738,
+          "actual": 677,
+          "state": "confirmed"
+        }
+      ],
+      "usage_events": [
+        {
+          "attempt_id": "5dbcf80d-2e0f-4693-b160-b2cbf4b82647",
+          "usage_known": true,
+          "tokens": 334,
+          "elapsed_ms": 1965.25,
+          "usage": {
+            "total_tokens": 334,
+            "input_tokens": 240,
+            "output_tokens": 94,
+            "cached_tokens": 0
+          }
+        },
+        {
+          "attempt_id": "96fb8829-3c3b-4758-b2e6-09cc6e788fce",
+          "usage_known": true,
+          "tokens": 570,
+          "elapsed_ms": 2412.56,
+          "usage": {
+            "total_tokens": 570,
+            "input_tokens": 371,
+            "output_tokens": 199,
+            "cached_tokens": 0
+          }
+        },
+        {
+          "attempt_id": "45d272d1-b170-42a5-b449-4f8bea8f1998",
+          "usage_known": true,
+          "tokens": 636,
+          "elapsed_ms": 1566.76,
+          "usage": {
+            "total_tokens": 636,
+            "input_tokens": 572,
+            "output_tokens": 64,
+            "cached_tokens": 0
+          }
+        },
+        {
+          "attempt_id": "ccd9b0fb-5e0d-4983-afbd-c45b670aa330",
+          "usage_known": true,
+          "tokens": 677,
+          "elapsed_ms": 1794.14,
+          "usage": {
+            "total_tokens": 677,
+            "input_tokens": 606,
+            "output_tokens": 71,
+            "cached_tokens": 0
+          }
+        }
+      ]
+    }
+  ],
+  "audited_claims": 16,
+  "failed_claims": 0,
+  "scope": "Repeated-topic generated family with separate live provider audit and seeded negative; no independent human or broad Release 1 claim.",
+  "automatic_releases": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}

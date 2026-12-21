@@ -6,7 +6,8 @@ async function proxy(request: NextRequest, context: { params: Promise<{ path: st
   try {
     const { path } = await context.params;
     if (!path.length || path.some(segment => !/^[a-zA-Z0-9_-]{1,120}$/.test(segment))) return NextResponse.json({ message: "Route not found." }, { status: 404 });
-    const user = await identity();
+    if (path[0] === "questions" && path.length === 3 && path[2] === "handoff") return NextResponse.json({ message: "Route not found." }, { status: 404 });
+    const user = await identity(path[0] === "questions" && request.method === "POST");
     const internal = path[0] === "internal";
     if (internal && !user.reviewer) return NextResponse.json({ message: "Reviewer login required." }, { status: 401 });
     if (!internal && !["questions", "funds", "knowledge", "explainers", "sources", "resources", "pulses"].includes(path[0])) return NextResponse.json({ message: "Route not found." }, { status: 404 });

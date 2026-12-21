@@ -41,10 +41,10 @@ class ReleasePolicy:
 
 
 class ResponseWorkflow:
-    def __init__(self,corpus,gateway: ModelGateway,checkpoint: Path,limits: Limits | None = None,policy: ReleasePolicy | None = None, ledger=None):
+    def __init__(self,corpus,gateway: ModelGateway,checkpoint: Path,limits: Limits | None = None,policy: ReleasePolicy | None = None, ledger=None, disabled: frozenset[str] = frozenset()):
         self.corpus,self.store,self.gateway,self.checkpoint=corpus,corpus.store,gateway,checkpoint
         self.limits=limits or Limits(daily_calls=gateway.config.daily_calls,daily_tokens=gateway.config.daily_tokens)
-        self.policy=policy or ReleasePolicy(generated=gateway.enabled and gateway.config.generated_qualified,source_hashes=gateway.config.qualified_sources)
+        self.policy=policy or ReleasePolicy(generated=gateway.enabled and gateway.config.generated_qualified,disabled=disabled,source_hashes=gateway.config.qualified_sources)
         self.views={}
         self.ledger=ledger
         checkpoint.parent.mkdir(parents=True,exist_ok=True,mode=0o700)
@@ -130,11 +130,11 @@ class ResponseWorkflow:
         if outcome=='clarification':return 'Which fund and Direct Growth plan do you mean? Choose one reviewed fund.'
         if outcome=='policy_limited':return 'I can explain supported fund facts and general procedures. Investment decisions, comparisons, calculations and account diagnosis are outside this app’s scope.'
         if outcome=='stale_source':return 'Supporting evidence changed. This saved question needs fresh evidence or review.'
-        if outcome=='budget_exhausted':return 'This saved response reached its execution limit. You can request human help.'
-        if reason in {'provider_disabled','PROVIDER_DISABLED'}:return 'The question is saved. Model access is not configured for this wording; browse reviewed knowledge or request human help.'
+        if outcome=='budget_exhausted':return 'This saved response reached its execution limit. Browse reviewed knowledge or official Groww help.'
+        if reason in {'provider_disabled','PROVIDER_DISABLED'}:return 'The question is saved. Model access is not configured for this wording; browse reviewed knowledge or official Groww help.'
         if reason=='unqualified_family':return 'This wording needs review before release. Your question and checked evidence are saved.'
-        if outcome=='service_failure':return 'This saved response could not complete safely. You can request human help.'
-        return 'The admitted evidence does not fully support this question. You can track it here or request human help.'
+        if outcome=='service_failure':return 'This saved response could not complete safely. Browse reviewed knowledge or official Groww help.'
+        return 'The admitted evidence does not fully support this question. You can track it here or browse official Groww help.'
 
     def store_trace(self,q,result,artifact,budget):
         with self.store.connection() as db:
@@ -149,8 +149,11 @@ class ResponseWorkflow:
         if not all(self.corpus.current_source(s,db) for s in result.dependencies):return False
         if result.family=='approved-reuse-v1':
             for evidence in result.evidence:
-                approved=db.execute('SELECT hash,status FROM approved_explainers WHERE id=?',(evidence.excerpt_id,)).fetchone()
-                if not approved or approved['status']!='active' or evidence.id!='excerpt:'+evidence.excerpt_id+':'+approved['hash']:return False
+                approved=db.execute('SELECT hash,status,data FROM approved_explainers WHERE id=?',(evidence.excerpt_id,)).fetchone()
+                if not approved or approved['status']!='active':return False
+                refs=json.loads(approved['data'])['excerpt_source_ids'];base='excerpt:'+evidence.excerpt_id+':'+approved['hash']
+                expected=base if refs and evidence.source.id==refs[0] else base+':'+evidence.source.id
+                if evidence.source.id not in refs or evidence.id!=expected:return False
         return valid
 
     def release_record(self,q,db):
@@ -160,7 +163,7 @@ class ResponseWorkflow:
             'corpus_version':q.corpus_version,'claim_map':[c.model_dump() for c in result.candidate.claims],
             'semantic_review_hash':digest(result.review.model_dump()) if result.review else None,'tool_attempts':[t.attempt_id for t in result.traces],
             'source_hashes':{s.id:digest(s.model_dump()) for s in q.evidence},
-            'provider_attempts':[dict(r) for r in db.execute('SELECT stage,provider,state,actual FROM usage_reservations WHERE run_id=?',(q.id,))], 'checks':['privacy','scope','current_dependencies','units_basis_dates','claim_support','shape','family']}
+            'provider_attempts':[dict(r) for r in db.execute('SELECT stage,provider,state,actual FROM usage_reservations WHERE run_id=?',(q.id,))], 'disabled_families':sorted(self.policy.disabled),'checks':['privacy','scope','current_dependencies','units_basis_dates','claim_support','shape','family']}
 
     def trace(self,id):
         self.store.question(id)

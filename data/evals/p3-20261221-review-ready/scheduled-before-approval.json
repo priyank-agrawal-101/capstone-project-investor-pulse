@@ -1,0 +1,16 @@
+{
+  "due_keys": [
+    {
+      "week": "2026-12-07",
+      "run_id": "f550bc7f504d7594284901ef61bc6a51a6869d7e1575768bb9c24ec63c411205"
+    }
+  ],
+  "states": [
+    "completed"
+  ],
+  "headline_total": 830,
+  "manual_matches_scheduled": true,
+  "prior_published_preserved": false,
+  "model_calls": 0,
+  "schedule_disabled_after_acceptance": true
+}

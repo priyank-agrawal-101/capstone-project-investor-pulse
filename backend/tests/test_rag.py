@@ -209,7 +209,7 @@ def test_approved_excerpt_reuse_and_dependency_retirement_remain_separate_from_a
     app=build(system);q=accepted(app.state.questions);t,b=tools(app,q);version=app.state.corpus.versions.active_id()
     facts=t.lookup_fund_facts(FactRequest(scheme_id='fixture-a',fields=['nav'],corpus_version=version)).evidence
     passage=t.search_official_passages(PassageRequest(topic='SIP/AutoPay',query='mandate',corpus_version=version)).evidence
-    sources=[e.source for e in [*facts,*passage]];key='support:how can i set up a mandate'
+    sources=[e.source for e in [*facts,*passage]];key='support:sip-autopay:setup-mandate'
     data={'policy_version':POLICY,'sources':[s.model_dump() for s in sources],'excerpt':'Open the mandate section and select your bank. Confirm the mandate in your bank app.','excerpt_source_ids':[sources[1].id]}
     approval={'artifact_hash':digest(data),'version':1,'excerpt_hash':digest(data['excerpt']),'decision':'approve'}
     with app.state.store.connection() as db:db.execute('INSERT INTO approved_explainers VALUES(?,?,?,?,?,?,?)',('fixture-explainer',key,1,digest(data),json.dumps(data),'active',json.dumps(approval)))
@@ -389,3 +389,116 @@ def test_credentials_and_explicit_identity_are_blocked_before_storage(system,kin
     with pytest.raises(DomainError,match='PRIVACY_BLOCKED'):accepted(app.state.questions,values[kind])
     with app.state.store.connection() as db:
         assert db.execute('SELECT COUNT(*) FROM questions').fetchone()[0]==0
+
+
+@pytest.fixture
+def exit_terms_system(tmp_path):
+    """The shared fixture plus one labelled exit-load passage for fixture-b (fixture-a deliberately has none)."""
+    import dataclasses
+    import test_corpus_versions as base
+    from fastapi.testclient import TestClient
+    from investorpulse.api import create_app
+    from investorpulse.config import Settings
+    preparation,research=base.prepared(tmp_path);passages=json.loads((preparation/'passages.json').read_text())
+    passages.append(dict(passage_id='fixture-exit',role='scheme_terms',scheme_ids=['fixture-b'],topic_tags=['Exit load'],text='Exit load is 1% if redeemed within 7 days; nil after 7 days.',
+        heading_ancestry=['Exit load'],source_id='help',location={'format':'html','section':3},document_date=None,effective_dates=[],checked_at='2026-12-20',disposition='reviewable',quality_reasons=[]))
+    (preparation/'passages.json').write_text(json.dumps(passages));receipt=json.loads((preparation/'receipt.json').read_text())
+    receipt['output_hashes']['passages.json']=hashlib.sha256((preparation/'passages.json').read_bytes()).hexdigest();(preparation/'receipt.json').write_text(json.dumps(receipt))
+    settings=Settings(tmp_path/'app.sqlite',research,'fixture-'+uuid.uuid4().hex,preparation)
+    app=create_app(settings,worker=False)
+    with TestClient(app) as client:yield app,client,{},{},settings
+
+
+def exit_select(app,text,scheme):
+    c=app.state.corpus.versions;approve(c,'nav-'+scheme);approve(c,'fixture-exit');activate(c)
+    q=accepted(app.state.questions);t,b=tools(app,q);version=c.active_id()
+    gateway=ModelGateway(ProviderConfig());route=Orchestrator(t,gateway).route(text,scheme,version,b)
+    return route,RagService(t,gateway,b).select(RagRequest(question_id=q.id,input_revision=1,text=text,corpus_version=version,route=route))
+
+
+def test_compound_exit_load_with_terms_reports_every_other_requested_field(exit_terms_system):
+    route,selection=exit_select(exit_terms_system[0],'What is the NAV and exit load of fixture-b?','fixture-b')
+    assert route.fields==['nav','exit_load']
+    # The scheme-terms passage answers the condition; the NAV that was also asked is explicit, never dropped.
+    assert selection.evidence_ids==['fixture-exit'] and selection.outcome=='partial' and selection.unresolved_scopes==['nav']
+
+
+def test_single_exit_load_question_stays_fully_supported_by_terms(exit_terms_system):
+    route,selection=exit_select(exit_terms_system[0],'What is the exit load of fixture-b on day 7?','fixture-b')
+    assert route.fields==['exit_load']
+    assert selection.outcome=='supported' and selection.unresolved_scopes==[] and selection.evidence_ids==['fixture-exit']
+
+
+def test_compound_exit_load_without_terms_releases_only_the_verified_part_as_partial(exit_terms_system):
+    app,*_=exit_terms_system;c=app.state.corpus.versions;approve(c,'nav-fixture-a');activate(c)
+    questions,w,g=services(app);q=accepted(questions,'What is the NAV and exit load of fixture-a?','fixture-a');questions.work_once();result=questions.get(q.id)
+    assert result.reply and 'INR 10.25' in result.reply.text and 'exit' not in result.reply.text.lower()
+    assert result.workflow_outcome=='partial' and result.coverage=='partial' and result.unresolved_scopes==['exit_load']
+    assert result.status=='needs_review' and 'remaining details' in result.notice
+    artifact=w.trace(q.id)['checked_artifacts'][0];assert artifact['family']=='typed-v2' and artifact['reason']=='conditional_term_needs_complete_evidence'
+
+
+def test_compound_exit_load_with_no_evidence_at_all_is_a_gap_for_every_field(exit_terms_system):
+    app,*_=exit_terms_system;c=app.state.corpus.versions;approve(c,'nav-fixture-b');activate(c)   # identity exists; no BER fact and no admitted terms
+    questions,w,g=services(app);q=accepted(questions,'What is the BER and exit load of fixture-b?','fixture-b');questions.work_once();result=questions.get(q.id)
+    assert result.reply is None and result.workflow_outcome=='evidence_gap' and result.unresolved_scopes==['ber','exit_load']
+
+
+def test_approved_explainer_tool_is_read_only_even_when_the_excerpt_is_invalid(system):
+    app=build(system);q=accepted(app.state.questions);t,b=tools(app,q);version=app.state.corpus.versions.active_id()
+    source=t.search_official_passages(PassageRequest(topic='SIP/AutoPay',query='mandate',corpus_version=version)).evidence[0].source;key='support:sip-autopay:setup-mandate'
+    data={'policy_version':POLICY,'sources':[source.model_dump()],'excerpt':'Confirm the mandate in your bank app.','excerpt_source_ids':[source.id]}
+    approval={'artifact_hash':'tampered','version':1,'excerpt_hash':digest(data['excerpt']),'decision':'approve'}
+    with app.state.store.connection() as db:db.execute('INSERT INTO approved_explainers VALUES(?,?,?,?,?,?,?)',('tampered-explainer',key,1,digest(data),json.dumps(data),'active',json.dumps(approval)))
+    def snapshot():
+        with app.state.store.connection() as db:return tuple(db.execute('SELECT status,hash,data,approval FROM approved_explainers WHERE id=?',('tampered-explainer',)).fetchone())
+    before=snapshot()
+    result=t.get_approved_explainer(ExplainerRequest(canonical_key=key,corpus_version=version,policy_version=POLICY))
+    assert result.trace.outcome=='stale' and result.trace.gaps==['stale_approved_excerpt'] and not result.evidence
+    assert snapshot()==before and before[0]=='active'
+
+
+def test_family_disable_switch_is_configured_validated_and_recorded(system,monkeypatch,tmp_path):
+    import dataclasses
+    from fastapi.testclient import TestClient
+    from investorpulse.api import create_app
+    from investorpulse.config import Settings
+    app,_,_,_,settings=system
+    monkeypatch.setenv('INVESTORPULSE_PROXY_TOKEN','t'*32);monkeypatch.setenv('INVESTORPULSE_DB_PATH',str(tmp_path/'switch.sqlite'))
+    monkeypatch.setenv('INVESTORPULSE_DISABLED_FAMILIES','typed-v2, generated-v1')
+    assert Settings.load().disabled_families=={'typed-v2','generated-v1'}
+    monkeypatch.setenv('INVESTORPULSE_DISABLED_FAMILIES','typed-v2,not-a-family')
+    with pytest.raises(ValueError,match='unknown reply family'):Settings.load()
+    monkeypatch.delenv('INVESTORPULSE_DISABLED_FAMILIES');assert Settings.load().disabled_families==frozenset()
+    # The production composition root hands the configured switch to the workflow that gates publication.
+    off=create_app(dataclasses.replace(settings,disabled_families=frozenset({'typed-v2'})),worker=False)
+    with TestClient(off):
+        assert off.state.questions.workflow.policy.disabled=={'typed-v2'}
+        c=off.state.corpus.versions;approve(c,'nav-fixture-a');activate(c)
+        q=accepted(off.state.questions,'What is the NAV?','fixture-a');off.state.questions.work_once();withheld=off.state.questions.get(q.id)
+        assert withheld.reply is None and withheld.status=='needs_review'
+        with off.state.store.connection() as db:assert db.execute('SELECT COUNT(*) FROM publications WHERE question_id=?',(q.id,)).fetchone()[0]==0
+    # An enabled family records the (empty) switch state in its release decision.
+    on=build(system);questions,w,g=services(on);q=accepted(questions,'What is the NAV?','fixture-a');questions.work_once()
+    with on.state.store.connection() as db:
+        release=json.loads(db.execute('SELECT data FROM publications WHERE question_id=?',(q.id,)).fetchone()[0])['release']
+    assert release['disabled_families']==[]
+
+@pytest.mark.parametrize('text', ['What does exit load mean?', 'What do you mean by exit load?', 'Define exit load.', 'What is an exit load?'])
+def test_general_exit_load_definition_does_not_require_a_scheme(system,text):
+    app=build(system);q=accepted(app.state.questions,text);t,b=tools(app,q)
+    route=Orchestrator(t,ModelGateway(ProviderConfig())).route(text,None,app.state.corpus.versions.active_id(),b)
+    assert route.intent=='support' and route.scheme_id is None and route.topic=='MF expenses'
+    assert route.procedure=='What is exit load?' and route.reason=='fund_concept_scope'
+
+
+def test_exit_load_rate_still_needs_a_verified_scheme(system):
+    app=build(system);q=accepted(app.state.questions,'What is the exit load rate?');t,b=tools(app,q)
+    route=Orchestrator(t,ModelGateway(ProviderConfig())).route(q.text,None,app.state.corpus.versions.active_id(),b)
+    assert route.intent=='clarification' and route.reason=='scheme_required'
+
+@pytest.mark.parametrize('text', ['What does exit load mean after ten days?', 'What does exit load mean for an unknown scheme?'])
+def test_exit_load_definition_does_not_silently_drop_conditions_or_unknown_scheme(system,text):
+    app=build(system);q=accepted(app.state.questions,text);t,b=tools(app,q)
+    route=Orchestrator(t,ModelGateway(ProviderConfig())).route(text,None,app.state.corpus.versions.active_id(),b)
+    assert route.intent=='clarification' and route.reason=='scheme_required'

@@ -160,7 +160,7 @@ def test_restart_duplicate_clarification_and_single_signal(system):
     assert client.post('/questions/'+q['id']+'/clarifications',headers=h,json={'fund_id':'fixture-a','version':q['version']}).status_code==200
     restarted=create_app(settings,worker=False);assert restarted.state.questions.work_once()
     answer=restarted.state.questions.get(q['id'],h['X-Owner']);assert answer.reply and answer.version==2
-    for _ in range(2):restarted.state.questions.handoff(q['id'],h['X-Owner'])
+    for _ in range(2):assert restarted.state.questions.get(q['id'],h['X-Owner']).reply == answer.reply
     with app.state.store.connection() as db:
         assert db.execute('SELECT COUNT(*) FROM question_signals').fetchone()[0]==1
         assert db.execute('SELECT signal_key FROM question_signals').fetchone()[0]=='fixture-a:nav'
@@ -194,7 +194,7 @@ def test_schema_migration_preserves_admitted_knowledge_and_publications(tmp_path
         db.execute('PRAGMA user_version=1')
     store=Store(path)
     with store.connection() as db:
-        assert db.execute('PRAGMA user_version').fetchone()[0]==4
+        assert db.execute('PRAGMA user_version').fetchone()[0]==5
         assert json.loads(db.execute('SELECT data FROM knowledge').fetchone()[0])['active']
     corpus=CorpusVersions(store);build=activate(corpus)
     assert build['receipt']['legacy_count']==1

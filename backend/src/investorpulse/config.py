@@ -3,6 +3,8 @@ from pathlib import Path
 import os
 import json
 from .provider import ProviderConfig, capability_verified, family_qualified
+from .rag_models import FAMILIES
+from .workspace import WorkspaceConfig
 
 
 def ceiling(value: str) -> int:
@@ -21,6 +23,10 @@ class Settings:
     provider: ProviderConfig = ProviderConfig()
     quota: Path | None = None
     fallback: ProviderConfig | None = None
+    disabled_families: frozenset[str] = frozenset()
+    workspace: WorkspaceConfig = WorkspaceConfig()
+    preparations: tuple[Path, ...] = ()
+    candidate_id: str | None = None
 
     @classmethod
     def load(cls) -> 'Settings':
@@ -28,6 +34,13 @@ class Settings:
         token=os.environ.get('INVESTORPULSE_PROXY_TOKEN','')
         if len(token)<32:raise RuntimeError('Set a strong INVESTORPULSE_PROXY_TOKEN before starting.')
         database=Path(os.environ.get('INVESTORPULSE_DB_PATH',str(root/'.local/app.sqlite')))
+        if database.with_name('recovery.json').exists() and os.environ.get('INVESTORPULSE_EFFECTS_ENABLED') == '1':
+            raise RuntimeError('Restored history requires MCP reconciliation before enabling effects.')
+        candidate_id = None
+        candidate_path = os.environ.get('INVESTORPULSE_CANDIDATE_PATH')
+        if candidate_path:
+            from .deployment import verify_candidate
+            candidate_id = verify_candidate(Path(candidate_path), root)
         enabled=os.environ.get('INVESTORPULSE_MODEL_ENABLED')=='1'
         kind=os.environ.get('INVESTORPULSE_PROVIDER','azure_openai')
         if kind=='openai':kind='azure_openai'
@@ -47,7 +60,10 @@ class Settings:
         family_path=Path(os.environ.get('INVESTORPULSE_GENERATED_FAMILY_RECEIPT',str(database.with_name('generated-family.json'))))
         qualified=os.environ.get('INVESTORPULSE_GENERATED_FAMILY_QUALIFIED')=='1' and family_qualified(provider,family_path)
         provider=replace(provider,generated_qualified=qualified,qualified_sources=frozenset(json.loads(family_path.read_text())['source_hashes']) if qualified else frozenset())
+        disabled=frozenset(name.strip() for name in os.environ.get('INVESTORPULSE_DISABLED_FAMILIES','').split(',') if name.strip())
+        if not disabled<=set(FAMILIES):raise ValueError('INVESTORPULSE_DISABLED_FAMILIES names an unknown reply family.')
         return cls(database,Path(os.environ.get('INVESTORPULSE_RESEARCH_PATH',str(root/'data/research'))),token,
             Path(os.environ.get('INVESTORPULSE_PREPARATION_PATH',str(root/'data/preparation/p12-20261220-final'))),
             Path(os.environ.get('INVESTORPULSE_CHECKPOINT_PATH',str(database.with_name('checkpoints.sqlite')))),provider,
-            Path(os.environ.get('INVESTORPULSE_QUOTA_PATH',str(database.with_name('provider-usage.sqlite')))),fallback)
+            Path(os.environ.get('INVESTORPULSE_QUOTA_PATH',str(database.with_name('provider-usage.sqlite')))),fallback,disabled,WorkspaceConfig.load(os.environ),
+            tuple(Path(p) for p in os.environ.get('INVESTORPULSE_EXTRA_PREPARATION_PATHS', '').split(',') if p), candidate_id)

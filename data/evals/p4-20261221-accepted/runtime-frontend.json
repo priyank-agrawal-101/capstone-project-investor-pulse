@@ -1,0 +1,23 @@
+{
+  "current_app": "http://localhost:3000",
+  "published_pulse_unchanged": true,
+  "active_explainers": 2,
+  "private_read_denied": 403,
+  "weekly_job_counts": {
+    "completed": 5
+  },
+  "schedule_enabled": false,
+  "reviews": 830,
+  "main_question_count": 16,
+  "new_model_calls": 0,
+  "frontend": {
+    "typecheck": "passed",
+    "production_build": "passed",
+    "generated_contracts_match": true,
+    "production_browser_passed": 12,
+    "production_browser_skipped": 1,
+    "browser_seconds": 8.4,
+    "mode": "labelled response fixtures; real production display receipt separate"
+  },
+  "contract_sha256": "394187a16b36f89bd157c1fceb8ed47a85aa777d28893c5c2a710ae61c3ca383"
+}

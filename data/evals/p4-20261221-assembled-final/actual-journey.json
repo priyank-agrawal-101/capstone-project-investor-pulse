@@ -1,0 +1,52 @@
+{
+  "mode": "Actual admitted corpus and previously approved artifacts, isolated copy, real FastAPI/service/graph execution",
+  "before": {
+    "questions": 16,
+    "jobs": 16,
+    "question_signals": 16,
+    "publications": 12,
+    "reviews": 830,
+    "pulses": 3,
+    "approved_explainers": 2,
+    "weekly_runs": 6
+  },
+  "after": {
+    "questions": 21,
+    "jobs": 21,
+    "question_signals": 21,
+    "publications": 17,
+    "reviews": 830,
+    "pulses": 3,
+    "approved_explainers": 2,
+    "weekly_runs": 6
+  },
+  "accepted_questions": 5,
+  "new_model_calls": 0,
+  "typed_nav": true,
+  "approved_reuse_families": [
+    "approved-reuse-v1",
+    "approved-reuse-v1"
+  ],
+  "compound_source_records": 2,
+  "handoff_idempotent": true,
+  "edit_reject_approve": {
+    "pending_private": true,
+    "stale_approval": 409,
+    "other_target_unchanged": true,
+    "approved_method": "human",
+    "publication_delta": 5
+  },
+  "privacy_probe": {
+    "runtime_generated": true,
+    "status": 422,
+    "no_persistence": true,
+    "allowed_control_answered": true
+  },
+  "public_private_reads": {
+    "public_pulses": 1,
+    "active_explainers": 2,
+    "private_denied": 403,
+    "no_generation": true
+  },
+  "original_live_store_mutated": false
+}

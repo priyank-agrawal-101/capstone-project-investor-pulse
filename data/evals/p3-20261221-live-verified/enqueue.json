@@ -1,0 +1,12 @@
+{
+  "request": {
+    "week": "2026-12-07",
+    "question_week": "2026-12-21",
+    "import_ids": [
+      "a7c74f08-03c3-400a-bb5c-ae96db72aa7c"
+    ],
+    "mode": "model"
+  },
+  "run_id": "524176ff2188cf183e8326500df3e2f4836209234802b4e45b06fe1c21bc3cb2",
+  "replay": "same pinned identity"
+}

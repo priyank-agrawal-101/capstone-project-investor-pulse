@@ -69,7 +69,7 @@ The [resource snapshot](../data/research/additional-resources.json) records newl
 | Get to Know Groww | App how-to channel and tutorial metadata captured | Relevant bounded learning links after content review; no transcript grounding |
 | Groww support contacts | Institutional email agrees; widget phone differs from article/channel | Default to official contact-page link; retain the discrepancy before enabling direct phone links |
 
-Institutional contacts are curated references, not investor contact data. Our anonymous handoff is separate from contacting Groww. Feature Requests owns the user's email-flow decision.
+Institutional contacts are curated references, not investor contact data. Investor-requested handoff is deferred; official Groww links remain separate from protected reviewer exception handling. Feature Requests owns the user's email-flow decision.
 
 ## Review evidence
 
@@ -113,8 +113,8 @@ The collector removes raw identities before saving, filters detectable identifie
 ## Deployable seed and source use
 
 - A full selected-week CSV candidate is prepared under ignored `data/private/seed-candidate/`.
-- Its [safe manifest](../data/research/seed-candidate-manifest.json) records source, period, count, and hash. It is **not approved** for activation or redistribution.
-- Complete privacy/context review and a source-use/reuse check. Public access alone does not establish redistribution permission.
+- Its [safe manifest](../data/research/seed-candidate-manifest.json) records source, period, count, and hash. It records the historical **unapproved candidate**; it does not grant activation or redistribution permission.
+- Complete privacy/context review and a source-use/reuse check. Public access alone does not establish redistribution permission. The subsequent [checked clearance/import receipt](../data/evals/p3-20261221-live-verified/feedback-import.json) records the user’s explicit internal-AI/public-quote clearance for this exact 830-row seed and the protected conversion hashes; preserve the historical manifest unchanged. This clearance is separate from the [exact artifact approvals](../data/evals/p3-20261221-review-ready/human-actions.json).
 - Import through an authenticated backend CSV path into persistent storage. Do not rely on ignored files reaching Railway or expose text in Vercel assets.
 - Preserve existing data during import/restart; verify counts/hash. If reuse is unresolved, use an appropriately authorised export through the same path.
 

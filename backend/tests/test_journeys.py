@@ -115,19 +115,22 @@ def test_sensitive_input_never_persists_or_appears_in_errors(system):
     assert client.post("/questions",headers=h,json={"text":private}).status_code==422
 
 
-def test_reading_knowledge_and_handoff_do_not_generate_questions(system):
+def test_removed_handoff_is_unavailable_and_preserves_saved_answer(system):
     app,client,h,reviewer,_=system
     admit(client,reviewer,"fixture-faq")
     for _ in range(3): assert client.get("/knowledge",headers=h).status_code==200
     q=ask(client,h,"How can I find a statement?",None)
     app.state.questions.work_once()
-    for _ in range(2): client.post("/questions/"+q["id"]+"/handoff",headers=h)
+    before=client.get("/questions/"+q["id"],headers=h).json()
+    for _ in range(2): assert client.post("/questions/"+q["id"]+"/handoff",headers=h).status_code==404
+    assert "/questions/{id}/handoff" not in app.openapi()["paths"]
     result=client.get("/questions/"+q["id"],headers=h).json()
-    assert result["reply"] and result["human_status"]=="requested"
+    assert result["reply"] == before["reply"] and result["evidence"] == before["evidence"]
+    assert result["human_status"] is None
     with app.state.store.connection() as db:
         assert db.execute("SELECT COUNT(*) FROM questions").fetchone()[0]==1
         assert db.execute("SELECT COUNT(*) FROM jobs").fetchone()[0]==1
-        assert db.execute("SELECT COUNT(*) FROM events WHERE kind='human_requested'").fetchone()[0]==1
+        assert db.execute("SELECT COUNT(*) FROM events WHERE kind='human_requested'").fetchone()[0]==0
 
 
 def test_human_edit_stays_private_and_target_specific(system):
@@ -169,7 +172,9 @@ def test_public_pulse_is_an_explicit_whitelisted_publication(system):
     first=client.post("/internal/review-imports",headers=reviewer,json=request)
     assert first.status_code==200 and first.json()["accepted"]==2
     assert client.post("/internal/review-imports",headers=reviewer,json=request).json()==first.json()
-    pulse=client.post("/internal/weekly-runs",headers=reviewer,json={"week":"2026-12-07"}).json()
+    run=client.post("/internal/weekly-runs",headers=reviewer,json={"week":"2026-12-07"}).json()
+    app.state.weekly_workflow.work_once()
+    pulse=client.get("/internal/pulses/"+run["id"],headers=reviewer).json()
     assert pulse["total"]==2 and pulse["partial"]
     assert client.get("/pulses/"+pulse["id"],headers=h).status_code==404
     payload={"version":pulse["version"],"payload_hash":pulse["payload_hash"],
@@ -232,7 +237,9 @@ def test_changed_review_keeps_immutable_context_and_latest_count(system):
         request={"csv":"date,rating,text,review_id\n2026-12-08,2,"+text+",fixture-review\n",
                  "privacy_reviewed":True,"reuse_reviewed":True}
         assert client.post("/internal/review-imports",headers=reviewer,json=request).status_code==200
-        pulse=client.post("/internal/weekly-runs",headers=reviewer,json={"week":"2026-12-07"}).json()
+        run=client.post("/internal/weekly-runs",headers=reviewer,json={"week":"2026-12-07"}).json()
+        app.state.weekly_workflow.work_once()
+        pulse=client.get("/internal/pulses/"+run["id"],headers=reviewer).json()
         assert pulse["total"]==1
         evidence=client.get("/internal/weekly-runs/"+pulse["id"]+"/evidence",headers=reviewer)
         assert evidence.status_code==200 and evidence.json()[0]["text"]==text

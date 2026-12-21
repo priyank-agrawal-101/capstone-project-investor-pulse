@@ -295,3 +295,15 @@ The inventory includes new candidates and preserved failures. Capture counts are
 The [exact-content implementation review](../../data/admission/p13-p14-20261220-final/README.md) identifies the active local subset and links its immutable source/build hashes. It uses the existing AMFI NAV feed, AMFI expense-disclosure citation and Groww UPI AutoPay Help entry already in this inventory: three distinct citation URLs, four underlying snapshots, 90 dated facts and one complete procedure. Export requests remain separate from human-facing citations.
 
 Other inventoried sources remain candidates, failures or excluded evidence. No conflicting scheme term, unresolved document date, private feedback or optional resource is activated by this review. Original snapshots and exclusions are preserved; this subset does not satisfy the final 30+ used-URL requirement.
+
+
+## P3 exact context admissions
+
+Two inventoried Groww URLs contribute narrowly reviewed spans: [BER/TER accounting context](../../data/preparation/p3-20261221-expense-context/README.md) and [AutoPay definition](../../data/preparation/p3-20261221-autopay-definition/README.md). Each preparation receipt preserves its immutable snapshot, parent passage and exact offsets; the [protected admission receipt](../../data/evals/p3-20261221-live-verified/source-admission.json) pins the decisions and resulting build. These are general context, not corroboration of scheme expense values or quantified mandate limits. Whole original candidates and exclusions remain unchanged.
+
+Together with the initial subset, these add two distinct citation URLs, for five used official URLs in this local scope. They do not satisfy the final 30+ used-source requirement. The private review seed’s provenance/clearance is recorded in [Research](../research.md#deployable-seed-and-source-use), separately from official claim evidence; raw rows and full contexts stay out of this manifest.
+
+
+## P4.2 exit-load meaning
+
+The existing inventory’s Groww “What is exit load?” Help URL now contributes one exact complete definition. [Preparation](../../data/preparation/p4-20261221-exit-load-definition/README.md) pins a new official snapshot, visible-text offsets and the selected sentence; [admission](../../data/evals/p4-20261221-ui-after/concept-admission.json) records the exact role/hash/build. Approximate percentages, examples and scheme rates remain excluded. This adds one distinct used official URL, bringing this local scope to six; the final 30+ requirement remains open. Original source candidates and exclusions are preserved.

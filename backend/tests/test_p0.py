@@ -126,7 +126,8 @@ def test_audit_preserves_inputs_and_never_reads_private_exports(monkeypatch, tmp
     assert data["store"]["status"] == "not_observed"
     assert {p: hashlib.sha256(p.read_bytes()).hexdigest() for p in paths} == before
     assert len(data["evals"]["groups"]) == 8
-    assert not any(r["present"] for r in data["evals"]["scheduled_datasets"])
+    assert all(r["present"] == (ROOT / r["path"]).exists() for r in data["evals"]["scheduled_datasets"])
+    assert len(data["evals"]["scheduled_datasets"]) == 3
 
 
 def test_local_checkpoint_resume_and_worker_recovery():

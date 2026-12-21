@@ -40,6 +40,10 @@ def isolate(store_path,directory):
         retired={r['id'] for r in db.execute('SELECT id FROM retired_evidence')}
     corpus=Corpus(Store(directory/'app.sqlite'),ROOT/'data/research')
     corpus.versions.import_prepared(ROOT/'data/preparation/p12-20261220-final',ROOT)
+    # Later reviewed spans retain their own preparation receipts. Importing candidates
+    # does not admit them; only the pinned active bundle's decisions are replayed below.
+    for name in ('p3-20261221-expense-context', 'p3-20261221-autopay-definition', 'p4-20261221-exit-load-definition'):
+        corpus.versions.import_prepared(ROOT/'data/preparation'/name,ROOT)
     for c in bundle['candidates']:
         if decisions.get(c['id'])!='approve' or c['id'] in retired:continue
         corpus.versions.decide(c['id'],CandidateDecision.model_validate(c['admission']))

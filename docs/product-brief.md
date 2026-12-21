@@ -7,7 +7,7 @@ This document owns audiences/value, release scope, and detailed requirements. Th
 ## Users and value
 
 - **Investors:** understandable, cited answers about mutual funds and general Groww support procedures.
-- **Support/CX:** handle exceptions and human requests, inspect answer evidence, and improve reusable explanations.
+- **Support/CX:** handle exceptions, inspect answer evidence, and improve reusable explanations.
 - **Product/Growth/Engineering/Leadership:** understand recurring confusion through actual feedback and support-question signals.
 - **Distinctive benefit:** a useful support explanation becomes reusable knowledge and a product insight.
 
@@ -22,7 +22,7 @@ This is an independent capstone application using public sources. It does not ac
 | 30 unique Direct Growth schemes: 15 HDFC / 15 Groww | Additional AMCs and independently evaluated semantic retrieval |
 | Dated fund facts, explicit BER/TER labels, conditional exit loads | Broader source-refresh automation |
 | General KYC, SIP/AutoPay, payments, withdrawals, login, statements | Multilingual answers, voice, richer integrations |
-| Public question/status, anonymous human handoff, protected reviewer workbench | Email-based support tickets/replies after privacy and integration design |
+| Public question/status and protected reviewer workbench | Connect with Human and email-based support tickets/replies after privacy and integration design |
 | Weekly feedback pulse and approved explanation reuse | Deeper analytics and operational workflows |
 | Curated official tutorials/contact references; later UX polish | Cached Google-SERP news feed and wider video content |
 
@@ -49,13 +49,13 @@ This is an independent capstone application using public sources. It does not ac
 | R10 | Public question/status, reviewed learning views, and published pulse; protected reviewer queue, source review, draft pulse and action controls |
 | R11 | Distinct policy limitation, evidence gap, service failure, stale data, exhausted-budget states; list sources actually searched |
 | R12 | Golden/adversarial/edge cases; feasibility, edit-correctness and grounding/compliance checks; state diffs and fifteen-claim audit; submitted Markdown evals report with datasets and actual model/system scores; hosted journey, repository/app/source links, PPT and five-minute demo video |
-| R13 | Anonymous Connect with Human links to the existing question/draft, preserves evidence, and exposes accurate reviewer/status flow; repeated handoff creates no new question/model run |
-| R14 | Scope-checked official guidance/tutorial/contact resources open separately from reply citations; institutional contacts are sourced; no claim of contacting Groww staff through our queue |
+| R13 | **Deferred by user decision:** Connect with Human is unavailable in Release 1; saved questions/evidence and protected reviewer exception handling remain |
+| R14 | Scope-checked official guidance/tutorial/contact resources open separately from reply citations; institutional contacts are sourced; no claim of contacting Groww staff through this app |
 | R15 | Automatically publish eligible factual replies from admitted evidence after code-owned checks; automatic release of newly generated text also needs passing AI semantic review. Escalate uncertain/complex cases, label automatic vs human-reviewed delivery, preserve version/evidence audit, and never auto-publish human edits or bypass R04/R08/R09. |
 | R16 | Six public interfaces: homepage, investor chat/KB, Weekly Pulse, FAQs/learning, official Groww support, About; hero question input submits once and opens the saved question without retyping |
 | R17 | Public pulse reads expose only cleared published content; one shared reviewer username/password protects generation, private evidence, edits/imports and exact version publication; no individual team accounts; public publishing does not authorize MCP |
 
-**User-approved adaptation:** R15 replaces per-answer human review for eligible investor replies. The [original assignment](problemStatement.txt) is preserved as reference; weekly content approval and action-specific MCP approval remain required.
+**User-approved adaptations:** R15 replaces per-answer human review for eligible investor replies; R13 is deferred, removing investor-requested handoff while retaining protected reviewer exceptions. The [original assignment](problemStatement.txt) is preserved as reference; weekly content approval and action-specific MCP approval remain required.
 
 Question counts represent submissions, not unique investors. They remain separate from review counts. Thin evidence produces a partial result; trailing context must not fill gaps in the headline week silently.
 

@@ -1,0 +1,33 @@
+{
+  "typecheck": "passed",
+  "production_build": "passed",
+  "browser_tests": {
+    "passed": 30,
+    "failed": 0
+  },
+  "layout_checks": {
+    "passed": 21,
+    "failed": 0
+  },
+  "visual_review": [
+    "home-desktop.png",
+    "home-mobile.png"
+  ],
+  "public_snapshot_examples": [
+    {
+      "id": "groww-liquid-fund-direct-growth",
+      "title": "Groww Liquid Fund Direct Growth",
+      "nav": "2802.1371",
+      "source": "https://portal.amfiindia.com/spages/NAVAll.txt",
+      "effective_date": "2026-12-20"
+    },
+    {
+      "id": "hdfc-liquid-fund-direct-growth",
+      "title": "HDFC Liquid Direct Plan Growth",
+      "nav": "5672.7814",
+      "source": "https://portal.amfiindia.com/spages/NAVAll.txt",
+      "effective_date": "2026-12-20"
+    }
+  ],
+  "scope": "Presentation only; existing reviewed data; no acquisition, model calls or external effects"
+}

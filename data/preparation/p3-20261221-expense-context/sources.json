@@ -1,0 +1,25 @@
+[
+  {
+    "source_id": "src_169dc480d914",
+    "url": "https://groww.in/updates/groww-now-shows-base-expense-ratio-instead-of-total-expense-ratio",
+    "resolved_url": "https://groww.in/updates/groww-now-shows-base-expense-ratio-instead-of-total-expense-ratio",
+    "canonical_url": "https://groww.in/updates/groww-now-shows-base-expense-ratio-instead-of-total-expense-ratio",
+    "authority": "Groww",
+    "kind": "official_education",
+    "content_type": "text/html; charset=utf-8",
+    "checked_at": "2026-12-20T16:02:10.059945+00:00",
+    "snapshot_path": "data/acquisition/p1-20261220-education/snapshots/4caddeff89cad501366bf45dab3eef8a5b34a4c1afcfa47723deff40c824cd12.bin",
+    "sha256": "4caddeff89cad501366bf45dab3eef8a5b34a4c1afcfa47723deff40c824cd12",
+    "discovered_from": "data/source-manifest.json",
+    "redirects": [],
+    "last_modified": null,
+    "attempt_id": "p1-20261220-education:src_169dc480d914",
+    "snapshot_id": "snapshot_8d63c138795cdb1857472022",
+    "admission": "pending",
+    "extractor_version": "p1.extract.v1",
+    "normalizer_version": "p1.normalize.v1",
+    "date_basis": "source dates remain independent of fetch/catalog modification times",
+    "citation_url": "https://groww.in/updates/groww-now-shows-base-expense-ratio-instead-of-total-expense-ratio",
+    "publisher_date": "2026-10-01"
+  }
+]

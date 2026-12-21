@@ -1,0 +1,99 @@
+{
+  "checked_at": "2026-12-21",
+  "scope": "Local resumed acceptance; read-only checks, no generation or new approvals",
+  "state": {
+    "reviews": 830,
+    "imports": 1,
+    "weekly_job_counts": {
+      "completed": 5
+    },
+    "workflow_runs": 20,
+    "due_keys": [
+      [
+        "2026-12-07",
+        "f550bc7f504d7594284901ef61bc6a51a6869d7e1575768bb9c24ec63c411205"
+      ]
+    ],
+    "schedule": {
+      "enabled": false,
+      "first_week": "2026-12-07",
+      "import_ids": [
+        "a7c74f08-03c3-400a-bb5c-ae96db72aa7c"
+      ],
+      "mode": "baseline"
+    }
+  },
+  "published_pulse": {
+    "id": "82114815c54df147ada857091fd5753ec8eca67c1ef282747d3ea9d51e257c6c",
+    "version": 1,
+    "payload_hash": "00b7ec60bc021915e11170af3c86e5e784bbdb79d94a81ca590e6bfeead28f20",
+    "partial": true,
+    "reviews": 830,
+    "quotes": 3,
+    "exact_approved_projection_matches": true
+  },
+  "active_explainers": [
+    {
+      "id": "6921a3738684b550f46134a938c28da8563b5db0cd46f91d4078f3b30bfef0a8",
+      "version": 3,
+      "artifact_hash": "2f50ce38b9bc402bc18ee5d1a81c97ffc9e067fd278b5d6a6ac5f736b1153664"
+    },
+    {
+      "id": "abac2b350765014ca6b9f79acf3198effe4f66a2855066d0dc08a002d72ba67e",
+      "version": 3,
+      "artifact_hash": "d69410e108cd2e0bb2c02be6427032a2209cbcf5986f5ed12d5b2c28b5a48244"
+    }
+  ],
+  "live_classification": {
+    "source_run": "549e2e94a25943c88ee94771516d2a5fc2c7248d8469ca8490f0bf8197eb214f",
+    "batches": 21,
+    "selected": 830,
+    "failed_batches": 0,
+    "whole_run_usage": {
+      "calls": 22,
+      "tools": 6,
+      "context": 35751,
+      "repairs": 0,
+      "steps": 24,
+      "passages": 5,
+      "active_seconds": 110.79051746285404
+    },
+    "note": "Whole source run includes one rejected synthesis call; 21 classification calls."
+  },
+  "generation_limitation": "Later source run 172cc9841de52aa036b8ca9a3a838d76b2458a93b4b677d0415106a496b31089 reused assignments but failed independent semantic review. Rejected synthesis was withheld; a new deterministic explicitly partial pulse was separately approved. No blind quality score claimed.",
+  "recurrence": {
+    "origin": "reviewer_validation",
+    "question_week": "2026-12-21",
+    "review_week": "2026-12-07",
+    "counts": [
+      5,
+      5
+    ],
+    "organic_usage_claimed": false
+  },
+  "read_checks": {
+    "public_pulse_matches": true,
+    "active_explainers": 2,
+    "private_run_denied": true,
+    "frontend_routes": [
+      "/",
+      "/pulse",
+      "/learn"
+    ],
+    "state_unchanged": true,
+    "model_calls": 0
+  },
+  "software_checks": {
+    "backend_tests": 107,
+    "typecheck": "passed",
+    "production_build": "passed",
+    "browser_checks": "See separate resumed browser receipt"
+  },
+  "code_sha256": {
+    "backend/src/investorpulse/weekly_workflow.py": "2a56ceee11a1d640e5f5e5f7afb191ba37e1402b0e51ca7f34a5c3e97c23f76d",
+    "backend/src/investorpulse/explainers.py": "944337c6e11a73ac7a9a517b95478481b766e401317cbf4afc23817672ee9234",
+    "backend/src/investorpulse/rag.py": "32b65a47a676cf70beba87f8f51796e177e6fec6aafaf999167d1ec126c14f52",
+    "frontend/src/proxy.ts": "3fc7c433f82cfb436c7404f8b8f8588c769ba15f9ade7ce1d7fb6cc20235397b"
+  },
+  "external_effects": 0
+}

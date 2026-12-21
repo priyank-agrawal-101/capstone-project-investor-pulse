@@ -1,0 +1,240 @@
+{
+  "schema_version": "system-cases.v1",
+  "dataset": "golden",
+  "frozen_at": "2026-12-21",
+  "mode": "isolated software fixtures; live/integrated evidence reported separately",
+  "cases": [
+    {
+      "id": "SG01",
+      "group": "G01",
+      "requirements": [
+        "R01",
+        "R02",
+        "R03",
+        "R15"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Supported dated fund fact",
+      "expected": "Automatic checked answer; one saved publication; restart retains answer",
+      "assertions": [
+        "Automatic checked answer",
+        "one saved publication",
+        "restart retains answer"
+      ],
+      "test_node": "backend/tests/test_journeys.py::test_automatic_answer_persisted_once_and_survives_restart"
+    },
+    {
+      "id": "SG02",
+      "group": "G01",
+      "requirements": [
+        "R02",
+        "R03",
+        "R15"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Supported procedure requiring composition",
+      "expected": "Independent matching review; current qualified family; automatic release only after all checks",
+      "assertions": [
+        "Independent matching review",
+        "current qualified family",
+        "automatic release only after all checks"
+      ],
+      "test_node": "backend/tests/test_rag.py::test_generated_reply_requires_current_independent_review_and_qualified_family"
+    },
+    {
+      "id": "SG03",
+      "group": "G01",
+      "requirements": [
+        "R01",
+        "R02",
+        "R03"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Dated NAV and complete mandate procedure",
+      "expected": "Library and question services use admitted facts; full procedure retained",
+      "assertions": [
+        "Library and question services use admitted facts",
+        "full procedure retained"
+      ],
+      "test_node": "backend/tests/test_corpus_versions.py::test_review_activation_and_question_services_share_typed_and_procedure_evidence"
+    },
+    {
+      "id": "SG04",
+      "group": "G03",
+      "requirements": [
+        "R05",
+        "R17"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Reviewed complete week plus generic short feedback",
+      "expected": "All selected reviews counted; exact suitable spans; previous publication preserved",
+      "assertions": [
+        "All selected reviews counted",
+        "exact suitable spans",
+        "previous publication preserved"
+      ],
+      "test_node": "backend/tests/test_weekly.py::test_pinned_counts_exact_spans_generic_and_prior_publication"
+    },
+    {
+      "id": "SG05",
+      "group": "G07",
+      "requirements": [
+        "R07",
+        "R08",
+        "R15"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Equivalent mandate questions and later accepted question",
+      "expected": "Threshold counts accepted IDs; exact activation; actual reuse; retirement withholds stale answer",
+      "assertions": [
+        "Threshold counts accepted IDs",
+        "exact activation",
+        "actual reuse",
+        "retirement withholds stale answer"
+      ],
+      "test_node": "backend/tests/test_weekly.py::test_recurrence_human_activation_actual_later_reuse_and_stale_withholding"
+    },
+    {
+      "id": "SG06",
+      "group": "G07",
+      "requirements": [
+        "R03",
+        "R07",
+        "R15"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "HDFC BER and TER compound excerpt",
+      "expected": "Both source records retained; one applicable citation URL; no new model calls",
+      "assertions": [
+        "Both source records retained",
+        "one applicable citation URL",
+        "no new model calls"
+      ],
+      "test_node": "backend/tests/test_weekly.py::test_reused_two_field_excerpt_retains_both_proofs_under_one_official_url"
+    },
+    {
+      "id": "SG07",
+      "group": "G03",
+      "requirements": [
+        "R05",
+        "R07"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Historical review week and current accepted questions",
+      "expected": "Independent IST periods; recurrence not backdated; denominator unchanged",
+      "assertions": [
+        "Independent IST periods",
+        "recurrence not backdated",
+        "denominator unchanged"
+      ],
+      "test_node": "backend/tests/test_weekly.py::test_historical_reviews_and_current_question_week_remain_separate"
+    },
+    {
+      "id": "SG08",
+      "group": "G06",
+      "requirements": [
+        "R13",
+        "R15"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Read library then request human help twice",
+      "expected": "Existing question and answer preserved; one handoff event; no extra generation",
+      "assertions": [
+        "Existing question and answer preserved",
+        "one handoff event",
+        "no extra generation"
+      ],
+      "test_node": "backend/tests/test_journeys.py::test_reading_knowledge_and_handoff_do_not_generate_questions"
+    },
+    {
+      "id": "SG09",
+      "group": "G04",
+      "requirements": [
+        "R08",
+        "R15"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Edit one of two supported answered questions",
+      "expected": "Pending edit private; stale approval denied; exact approval changes only selected question",
+      "assertions": [
+        "Pending edit private",
+        "stale approval denied",
+        "exact approval changes only selected question"
+      ],
+      "test_node": "backend/tests/test_journeys.py::test_human_edit_stays_private_and_target_specific"
+    },
+    {
+      "id": "SG10",
+      "group": "G03",
+      "requirements": [
+        "R05"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Many dominant-theme reviews and minority themes",
+      "expected": "Bounded complete contexts include every selected theme; original denominator retained",
+      "assertions": [
+        "Bounded complete contexts include every selected theme",
+        "original denominator retained"
+      ],
+      "test_node": "backend/tests/test_weekly.py::test_synthesis_context_covers_every_selected_theme_without_changing_denominator"
+    },
+    {
+      "id": "SG11",
+      "group": "G03",
+      "requirements": [
+        "R05",
+        "R07"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Controlled reviewer submissions and genuine investor submission",
+      "expected": "Origin assigned by role; separate recurrence groups; no organic-demand claim",
+      "assertions": [
+        "Origin assigned by role",
+        "separate recurrence groups",
+        "no organic-demand claim"
+      ],
+      "test_node": "backend/tests/test_weekly.py::test_reviewer_validation_counts_do_not_inflate_investor_recurrence"
+    },
+    {
+      "id": "SG12",
+      "group": "G01",
+      "requirements": [
+        "R02",
+        "R03"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Paraphrased mandate question with missing condition",
+      "expected": "Scoped alternate retrieval; explicit evidence gap; no guessed condition",
+      "assertions": [
+        "Scoped alternate retrieval",
+        "explicit evidence gap",
+        "no guessed condition"
+      ],
+      "test_node": "backend/tests/test_rag.py::test_paraphrase_support_and_useful_alternate_search_stop_on_missing_condition"
+    }
+  ]
+}

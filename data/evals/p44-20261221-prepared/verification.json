@@ -1,0 +1,60 @@
+{
+  "scope": "Deployment preparation and local real-origin checks; no image build, publication or hosted execution",
+  "candidate_id": "a0a31feffeaaa667b5007f7e10a656525d8b826351b4759f689af7f894145410",
+  "candidate_files": 225,
+  "software": {
+    "backend_tests": 149,
+    "passed": 149,
+    "failed": 0,
+    "elapsed_seconds": 7.74,
+    "new_deployment_tests": 5
+  },
+  "frontend": {
+    "typecheck": "passed",
+    "production_build": "passed"
+  },
+  "local_real_origins": "../p44-20261221-local-origins/verification.json",
+  "preparation_checks": [
+    "All four public preparations and referenced official snapshots included and hash checked",
+    "Fresh candidate imports stay pending, with no automatic source admission",
+    "Startup verifies immutable code/data identity",
+    "All app/checkpoint/quota stores backed up and restored in isolated fixture",
+    "Unconfirmed effect history fenced; confirmed state and operation keys preserved",
+    "Recovery marker blocks live effects",
+    "Tampered backup rejected before destination creation; existing destination never overwritten"
+  ],
+  "preserved_failures": [
+    {
+      "stage": "first full backend run",
+      "passed": 147,
+      "failed": 2,
+      "cases": [
+        "test_local_checkpoint_resume_and_worker_recovery",
+        "test_preflight_failures_are_independent_and_error_text_is_private"
+      ],
+      "cause": "P0 probe assumed immediate readiness; new readiness waits for actual managed loops",
+      "resolution": "Bounded startup polling; final full run passed"
+    },
+    {
+      "stage": "first real-origin runner launch",
+      "error": "ENOENT",
+      "cause": "URL pathname retained escaped workspace spaces",
+      "resolution": "fileURLToPath conversion; 11 final real-origin checks passed"
+    }
+  ],
+  "capabilities": {
+    "docker_build": "not_executed: Docker executable unavailable",
+    "railway_publication": "not_executed: explicit publication instruction required",
+    "vercel_publication": "not_executed: explicit publication instruction required",
+    "hosted_journeys": "not_executed",
+    "live_provider_calls": 0,
+    "actual_external_effects": 0
+  },
+  "limits": [
+    "Fresh local candidate has no admitted sources or published pulses; empty projection is not publication acceptance",
+    "Local origin checks do not establish hosted HTTPS cookies or persistent Railway volume behavior",
+    "Existing response/source-family limits and 30+ used-source gap remain",
+    "Private state transfer requires coordinated services stop and independent MCP-history reconciliation",
+    "Python base image digest and built image digest must be recorded on Docker-capable host"
+  ]
+}

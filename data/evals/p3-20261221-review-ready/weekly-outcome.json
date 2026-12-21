@@ -1,0 +1,15 @@
+{
+  "id": "172cc9841de52aa036b8ca9a3a838d76b2458a93b4b677d0415106a496b31089",
+  "week": "2026-12-07",
+  "state": "completed",
+  "pulse_id": null,
+  "explainer_ids": [
+    "6921a3738684b550f46134a938c28da8563b5db0cd46f91d4078f3b30bfef0a8",
+    "abac2b350765014ca6b9f79acf3198effe4f66a2855066d0dc08a002d72ba67e"
+  ],
+  "pulse_findings": [
+    "SEMANTIC_REVIEW_FAILED"
+  ],
+  "explainer_findings": [],
+  "mode": "model"
+}

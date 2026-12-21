@@ -37,7 +37,7 @@ flowchart LR
 | Reply release | Prefer faithful typed rendering or approved reply excerpts; eligible answers publish after checks without human waiting |
 | Review | Run hard checks first; retain semantic review for newly generated claims |
 | Weekly analysis | Classify the selected week in batches; cache versioned assignments; keep generic/unclassified counts without inventing topics |
-| Human handoff | Reuse the existing question/draft; queueing a human request needs no extra model call |
+| Saved question reads | Reuse the existing question/answer and evidence without another model call; investor handoff is deferred |
 
 Agent roles do not require one model call each. Faithful typed rendering, a deterministic limitation, or an unchanged approved excerpt may need no generation. R15's release checks still apply; newly composed claims retain semantic review.
 

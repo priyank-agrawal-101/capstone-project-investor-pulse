@@ -1,0 +1,491 @@
+{
+  "scope": "software + synthetic assembled weekly/reuse journey; no live provider or genuine-seed score",
+  "software": {
+    "tests": 92,
+    "failures": 0,
+    "cases": [
+      {
+        "name": "test_review_activation_and_question_services_share_typed_and_procedure_evidence",
+        "status": "passed"
+      },
+      {
+        "name": "test_wrong_hash_conflicts_and_unresolved_document_dates_are_excluded",
+        "status": "passed"
+      },
+      {
+        "name": "test_competing_fact_versions_fail_build_without_changing_active_pointer",
+        "status": "passed"
+      },
+      {
+        "name": "test_unrelated_addition_preserves_answer_and_retirement_withdraws_only_dependency",
+        "status": "passed"
+      },
+      {
+        "name": "test_exact_version_activation_and_source_release_fence",
+        "status": "passed"
+      },
+      {
+        "name": "test_bm25_filters_scheme_scope_before_ranking",
+        "status": "passed"
+      },
+      {
+        "name": "test_preparation_and_snapshot_tampering_never_partially_imports",
+        "status": "passed"
+      },
+      {
+        "name": "test_restart_duplicate_clarification_and_single_signal",
+        "status": "passed"
+      },
+      {
+        "name": "test_protected_feedback_manifest_checks_precede_writes",
+        "status": "passed"
+      },
+      {
+        "name": "test_schema_migration_preserves_admitted_knowledge_and_publications",
+        "status": "passed"
+      },
+      {
+        "name": "test_revoked_candidate_is_withheld_without_waiting_for_another_build",
+        "status": "passed"
+      },
+      {
+        "name": "test_build_hash_tampering_never_switches_the_active_pointer",
+        "status": "passed"
+      },
+      {
+        "name": "test_automatic_answer_persisted_once_and_survives_restart",
+        "status": "passed"
+      },
+      {
+        "name": "test_unadmitted_evidence_is_not_released",
+        "status": "passed"
+      },
+      {
+        "name": "test_insight_cards_need_admission_and_never_answer_questions",
+        "status": "passed"
+      },
+      {
+        "name": "test_owner_scope_and_reviewer_boundary",
+        "status": "passed"
+      },
+      {
+        "name": "test_sensitive_input_never_persists_or_appears_in_errors",
+        "status": "passed"
+      },
+      {
+        "name": "test_reading_knowledge_and_handoff_do_not_generate_questions",
+        "status": "passed"
+      },
+      {
+        "name": "test_human_edit_stays_private_and_target_specific",
+        "status": "passed"
+      },
+      {
+        "name": "test_partial_sources_and_conflicting_identity",
+        "status": "passed"
+      },
+      {
+        "name": "test_public_pulse_is_an_explicit_whitelisted_publication",
+        "status": "passed"
+      },
+      {
+        "name": "test_import_rejects_identity_columns_and_excludes_sensitive_text",
+        "status": "passed"
+      },
+      {
+        "name": "test_concurrent_same_key_creates_one_record",
+        "status": "passed"
+      },
+      {
+        "name": "test_rephrased_identifiers_are_withheld[spaced_pan]",
+        "status": "passed"
+      },
+      {
+        "name": "test_rephrased_identifiers_are_withheld[separated_aadhaar]",
+        "status": "passed"
+      },
+      {
+        "name": "test_rephrased_identifiers_are_withheld[phone]",
+        "status": "passed"
+      },
+      {
+        "name": "test_numeric_human_edit_cannot_override_source_values",
+        "status": "passed"
+      },
+      {
+        "name": "test_changed_review_keeps_immutable_context_and_latest_count",
+        "status": "passed"
+      },
+      {
+        "name": "test_private_identifier_cannot_be_used_as_submission_metadata",
+        "status": "passed"
+      },
+      {
+        "name": "test_expense_source_cannot_authorize_a_nav_claim",
+        "status": "passed"
+      },
+      {
+        "name": "test_exact_identity_and_dates_required_for_nav",
+        "status": "passed"
+      },
+      {
+        "name": "test_official_growth_label_variants_do_not_create_false_ambiguity",
+        "status": "passed"
+      },
+      {
+        "name": "test_duplicate_expense_group_and_zero_are_distinct",
+        "status": "passed"
+      },
+      {
+        "name": "test_manifest_roster_prevents_silent_deleted_scheme",
+        "status": "passed"
+      },
+      {
+        "name": "test_null_lockin_and_liquid_boundary_remain_gaps",
+        "status": "passed"
+      },
+      {
+        "name": "test_failed_refresh_keeps_valid_acquisition_hash",
+        "status": "passed"
+      },
+      {
+        "name": "test_http200_shell_does_not_replace_extractable_evidence",
+        "status": "passed"
+      },
+      {
+        "name": "test_admission_requires_matching_current_version_and_event",
+        "status": "passed"
+      },
+      {
+        "name": "test_audit_preserves_inputs_and_never_reads_private_exports",
+        "status": "passed"
+      },
+      {
+        "name": "test_local_checkpoint_resume_and_worker_recovery",
+        "status": "passed"
+      },
+      {
+        "name": "test_provider_no_secret_or_fabricated_quota",
+        "status": "passed"
+      },
+      {
+        "name": "test_offline_preflight_makes_no_network_calls",
+        "status": "passed"
+      },
+      {
+        "name": "test_preflight_failures_are_independent_and_error_text_is_private",
+        "status": "passed"
+      },
+      {
+        "name": "test_missing_seed_is_an_explicit_independent_blocker",
+        "status": "passed"
+      },
+      {
+        "name": "test_existing_run_is_never_overwritten",
+        "status": "passed"
+      },
+      {
+        "name": "test_exact_fact_and_plan_date_missing_values_and_scope_guards",
+        "status": "passed"
+      },
+      {
+        "name": "test_scoped_bm25_distractors_and_cached_index_cannot_return_retired_evidence",
+        "status": "passed"
+      },
+      {
+        "name": "test_paraphrase_support_and_useful_alternate_search_stop_on_missing_condition",
+        "status": "passed"
+      },
+      {
+        "name": "test_conditional_fee_gap_searches_scheme_terms_without_generic_help_fallback",
+        "status": "passed"
+      },
+      {
+        "name": "test_generated_reply_requires_current_independent_review_and_qualified_family",
+        "status": "passed"
+      },
+      {
+        "name": "test_failed_generated_checks_never_persist_free_text_or_approve[wrong_review]",
+        "status": "passed"
+      },
+      {
+        "name": "test_failed_generated_checks_never_persist_free_text_or_approve[unsupported_numeric]",
+        "status": "passed"
+      },
+      {
+        "name": "test_failed_generated_checks_never_persist_free_text_or_approve[private]",
+        "status": "passed"
+      },
+      {
+        "name": "test_repair_is_bounded_and_gets_its_own_attempt_matched_review",
+        "status": "passed"
+      },
+      {
+        "name": "test_model_disabled_and_budget_exhaustion_are_distinct_zero_call_outcomes",
+        "status": "passed"
+      },
+      {
+        "name": "test_provider_quota_is_shared_across_questions_and_failures_remain_charged",
+        "status": "passed"
+      },
+      {
+        "name": "test_checkpoint_completed_artifact_resumes_without_repeating_provider_calls",
+        "status": "passed"
+      },
+      {
+        "name": "test_abandoned_usage_and_clarification_do_not_reset_parent_allowance",
+        "status": "passed"
+      },
+      {
+        "name": "test_lease_fence_prevents_stale_worker_reservations",
+        "status": "passed"
+      },
+      {
+        "name": "test_review_evidence_is_import_scoped_private_and_exact",
+        "status": "passed"
+      },
+      {
+        "name": "test_approved_excerpt_reuse_and_dependency_retirement_remain_separate_from_answers",
+        "status": "passed"
+      },
+      {
+        "name": "test_basis_labels_freshness_and_single_url_are_hard_gates",
+        "status": "passed"
+      },
+      {
+        "name": "test_account_ledger_is_shared_across_isolated_application_stores",
+        "status": "passed"
+      },
+      {
+        "name": "test_live_family_and_provider_flags_require_matching_local_evidence",
+        "status": "passed"
+      },
+      {
+        "name": "test_disable_switch_withholds_an_already_checked_artifact",
+        "status": "passed"
+      },
+      {
+        "name": "test_deadline_is_cumulative_and_checked_before_more_work",
+        "status": "passed"
+      },
+      {
+        "name": "test_azure_adapter_uses_deployment_and_strict_json_schema",
+        "status": "passed"
+      },
+      {
+        "name": "test_azure_resource_endpoint_modes_and_invalid_urls_are_checked",
+        "status": "passed"
+      },
+      {
+        "name": "test_explicit_groq_fallback_shares_parent_budget_and_records_both_attempts",
+        "status": "passed"
+      },
+      {
+        "name": "test_fallback_does_not_bypass_invalid_structured_output_or_parent_limit",
+        "status": "passed"
+      },
+      {
+        "name": "test_passage_allowance_is_shared_across_tool_attempts",
+        "status": "passed"
+      },
+      {
+        "name": "test_explicit_unlimited_daily_allowance_keeps_per_response_ceiling",
+        "status": "passed"
+      },
+      {
+        "name": "test_human_edits_cannot_select_another_scheme_source",
+        "status": "passed"
+      },
+      {
+        "name": "test_human_edits_cannot_replace_a_requested_year_with_another_snapshot",
+        "status": "passed"
+      },
+      {
+        "name": "test_future_nav_request_is_limited_without_a_model_call",
+        "status": "passed"
+      },
+      {
+        "name": "test_provider_timeout_is_capped_by_remaining_parent_deadline",
+        "status": "passed"
+      },
+      {
+        "name": "test_credentials_and_explicit_identity_are_blocked_before_storage[password]",
+        "status": "passed"
+      },
+      {
+        "name": "test_credentials_and_explicit_identity_are_blocked_before_storage[pin]",
+        "status": "passed"
+      },
+      {
+        "name": "test_credentials_and_explicit_identity_are_blocked_before_storage[api_key]",
+        "status": "passed"
+      },
+      {
+        "name": "test_credentials_and_explicit_identity_are_blocked_before_storage[name]",
+        "status": "passed"
+      },
+      {
+        "name": "test_reviewed_import_manifest_hash_count_period_and_privacy",
+        "status": "passed"
+      },
+      {
+        "name": "test_pinned_counts_exact_spans_generic_and_prior_publication",
+        "status": "passed"
+      },
+      {
+        "name": "test_failed_batch_keeps_whole_denominator_and_durable_usage",
+        "status": "passed"
+      },
+      {
+        "name": "test_semantic_failure_withholds_pulse_but_keeps_explainer_branch",
+        "status": "passed"
+      },
+      {
+        "name": "test_recurrence_human_activation_actual_later_reuse_and_stale_withholding",
+        "status": "passed"
+      },
+      {
+        "name": "test_restart_resumes_pulse_without_repeating_model_calls",
+        "status": "passed"
+      },
+      {
+        "name": "test_missed_due_schedule_uses_same_enqueue_and_survives_cursor_restart",
+        "status": "passed"
+      },
+      {
+        "name": "test_equivalence_keeps_specific_scopes_distinct",
+        "status": "passed"
+      },
+      {
+        "name": "test_publication_rejects_tampered_projection_and_cross_approval",
+        "status": "passed"
+      },
+      {
+        "name": "test_cache_reuses_assignments_and_fences_old_workers",
+        "status": "passed"
+      },
+      {
+        "name": "test_model_financial_claim_is_blocked_before_public_projection",
+        "status": "passed"
+      },
+      {
+        "name": "test_v4_usage_migration_preserves_response_runs_and_accepts_weekly_runs",
+        "status": "passed"
+      }
+    ]
+  },
+  "identities": {
+    "backend/src/investorpulse/__init__.py": "79e5223f69dd74b9bc0d87d5d3e57f762109e123393864337636d4e064ac9c29",
+    "backend/src/investorpulse/api.py": "0a0a3fa96fba6261a26970df5f43537cd51647cdecd2cae954571a88394b46c8",
+    "backend/src/investorpulse/config.py": "1905c1fa19468674c6901b57e630453d71c8e46935abad7e2e6cb380cf21b323",
+    "backend/src/investorpulse/corpus.py": "2b803e61bb03c38952999bfd5c12e7b0e6721a493fb3527f04a1a6aad7e78478",
+    "backend/src/investorpulse/corpus_versions.py": "6da362bb853a1e78e5dfca22d69461929536ec65710ab496ca2bcf6bf2eb61ec",
+    "backend/src/investorpulse/domain.py": "dc177e8d7c861aa2c8f56abbc1c05a2c660aaa637d68b205106c748be26cc9af",
+    "backend/src/investorpulse/evidence.py": "74cda3981b966d7c78d3053c49266aa4fc0ee64e2eb115d57caf89e9b301b394",
+    "backend/src/investorpulse/execution.py": "b9fc23cf441488b6febb1bb7ecf2686bdd2e043ffa73a516af2d8ca77ce644c6",
+    "backend/src/investorpulse/explainers.py": "d67b0edae4628158a02426cebb3b12d32aa8349d25d00f5fa0652a4bd9237bf2",
+    "backend/src/investorpulse/main.py": "8c94cf1525f9b66c7f0f4a7869505ed7c74156f1361d08478528f7cb5205e277",
+    "backend/src/investorpulse/privacy.py": "53298364224bc6c6c36c485c5f9dfbc996455948cc552b2aeb1b91ab6847ab7e",
+    "backend/src/investorpulse/provider.py": "257e5951897d040c5d8d6039b6ea92aedabb52ccce58d4fb48adee355c1f0c37",
+    "backend/src/investorpulse/questions.py": "a005082e958d7766db9ad81e5e989bba934e197a6d79f272e86681f064c9392a",
+    "backend/src/investorpulse/rag.py": "160b06a41a4bf46a5d3e2f31e749eaadc66ec409a5739a76426aaf890c3c297c",
+    "backend/src/investorpulse/rag_models.py": "815d5ab6f3e2bed6160c3c0dd20a7facd57a53e2155a7822150403ba3532480e",
+    "backend/src/investorpulse/serve.py": "7cbd863da4f58e9ac253978c74730ec909e6379022246fc89e4ea08bc856b362",
+    "backend/src/investorpulse/store.py": "508814bbbda98b256602d8eff515f6267743a3742e17675e9e169304350d847b",
+    "backend/src/investorpulse/weekly.py": "e3f5c8c9cad706e92262bf7bab635869e58a0b5b95d62e7df9b02e67481ef9d4",
+    "backend/src/investorpulse/weekly_workflow.py": "e0171391133162bed6bb9b07b12cfb90e320350465d1797ad3a648d1a4c93433",
+    "backend/src/investorpulse/workflow.py": "b55f9b4e12526d604c2d841016235a015b2d26df576e28e5a8ddf0aa8c7fcc66",
+    "backend/tests/test_weekly.py": "16516e207fb2ca342c639c29d9e28aedef0c58742e0ccfcfc16bfe6f39b79a6d"
+  },
+  "live_weekly": "not_executed: seed privacy/context and intended-use clearance remain pending",
+  "external_effects": 0,
+  "feedback_seed_imported": false,
+  "journey": {
+    "scope": "labelled synthetic feedback and official-source fixtures; actual service/graph execution",
+    "week": "2026-12-07",
+    "public_projection": {
+      "id": "a2cfde26f8536a144941cb9852bc4753176aad3fb1542efaedea99e378342c41",
+      "week": "2026-12-07",
+      "end": "2026-12-14",
+      "version": 1,
+      "total": 3,
+      "themes": [
+        {
+          "name": "KYC & onboarding",
+          "count": 1,
+          "action": "Check where users need clearer onboarding guidance."
+        },
+        {
+          "name": "Payments & SIPs",
+          "count": 1,
+          "action": "Review payment status and SIP guidance for recurring confusion."
+        },
+        {
+          "name": "Withdrawals",
+          "count": 1,
+          "action": "Inspect withdrawal status messages and explain the supported steps."
+        }
+      ],
+      "quotes": [
+        "The payment status remains confusing and needs clearer guidance for people waiting for confirmations.",
+        "The KYC verification steps were unclear and the application should explain the onboarding checks more clearly.",
+        "The withdrawal screen was confusing and users need clearer guidance about redemption status and the supported next steps."
+      ],
+      "signals": [
+        {
+          "title": "General support procedure",
+          "count": 5
+        }
+      ],
+      "partial": false,
+      "body": "App feedback for 2026-12-07 to 2026-12-14 (end exclusive): 3 reviewed submissions.\n\nKYC & onboarding: 1 reviews. Check where users need clearer onboarding guidance.\n\nPayments & SIPs: 1 reviews. Review payment status and SIP guidance for recurring confusion.\n\nWithdrawals: 1 reviews. Inspect withdrawal status messages and explain the supported steps.\n\n\u201cThe payment status remains confusing and needs clearer guidance for people waiting for confirmations.\u201d\n\n\u201cThe KYC verification steps were unclear and the application should explain the onboarding checks more clearly.\u201d\n\n\u201cThe withdrawal screen was confusing and users need clearer guidance about redemption status and the supported next steps.\u201d\n\nRecurring support questions are listed separately from app-review counts.",
+      "published_at": "2026-12-20T18:34:13.145422+00:00",
+      "counts": {
+        "Payments & SIPs": 1,
+        "KYC & onboarding": 1,
+        "Withdrawals": 1
+      },
+      "classified": 3
+    },
+    "run_identity": "a2cfde26f8536a144941cb9852bc4753176aad3fb1542efaedea99e378342c41",
+    "artifact_hash": "d4dc1adbc8e54babca880d0141b918da62f764c3bba39a0656c00f7010177389",
+    "reviewer_type": "fixture human-decision requests",
+    "before": {
+      "pulse_status": "draft",
+      "public_pulses": 0,
+      "public_explainers": 0
+    },
+    "after": {
+      "pulse_status": "published",
+      "public_pulses": 1,
+      "public_explainers": 1,
+      "actual_reuse_family": "approved-reuse-v1"
+    },
+    "source_retirement": {
+      "active_explainers": 0,
+      "reused_answer_withheld": true
+    },
+    "code_owned_total": 3,
+    "exact_quote_count": 3,
+    "recurrence_submissions": 5,
+    "elapsed_ms": 47.07,
+    "weekly_usage": {
+      "calls": 0,
+      "tools": 3,
+      "context": 336,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 4,
+      "active_seconds": 0.018229710025480017
+    },
+    "reuse_usage": {
+      "calls": 0,
+      "tools": 1,
+      "context": 84,
+      "repairs": 0,
+      "steps": 4,
+      "passages": 1,
+      "active_seconds": 0.01005087498924695
+    }
+  }
+}

@@ -3,16 +3,10 @@ WORKDIR /app
 COPY backend/requirements.txt backend/requirements.lock /tmp/
 RUN pip install --no-cache-dir -r /tmp/requirements.txt -c /tmp/requirements.lock
 COPY backend/src /app/backend/src
-COPY data/research/funds.json data/research/fund-expenses.json data/research/help-articles-final.json data/research/video-candidates.json /app/data/research/
-COPY data/preparation/p12-20261220-final/*.json /app/data/preparation/p12-20261220-final/
-COPY data/acquisition/p1-20261220-amfi-downloads/snapshots/ /app/data/acquisition/p1-20261220-amfi-downloads/snapshots/
-COPY data/acquisition/p1-20261220-amfi-investor/snapshots/ /app/data/acquisition/p1-20261220-amfi-investor/snapshots/
-COPY data/acquisition/p1-20261220-amfi-scheme-catalog/snapshots/ /app/data/acquisition/p1-20261220-amfi-scheme-catalog/snapshots/
-COPY data/acquisition/p1-20261220-catalogs/snapshots/ /app/data/acquisition/p1-20261220-catalogs/snapshots/
-COPY data/acquisition/p1-20261220-core/snapshots/ /app/data/acquisition/p1-20261220-core/snapshots/
-COPY data/acquisition/p1-20261220-document-catalogs/snapshots/ /app/data/acquisition/p1-20261220-document-catalogs/snapshots/
-COPY data/acquisition/p1-20261220-documents/snapshots/ /app/data/acquisition/p1-20261220-documents/snapshots/
-COPY data/acquisition/p1-20261220-education/snapshots/ /app/data/acquisition/p1-20261220-education/snapshots/
-COPY data/acquisition/p1-20261220-support/snapshots/ /app/data/acquisition/p1-20261220-support/snapshots/
-ENV PYTHONPATH=/app/backend/src INVESTORPULSE_DB_PATH=/data/investorpulse/app.sqlite
+# Build only the allowlisted context produced by scripts/prepare_deployment.py.
+# Requiring this file prevents an accidental build from the raw project/data tree.
+COPY deploy/candidate.json /app/deploy/candidate.json
+COPY data /app/data
+ENV PYTHONPATH=/app/backend/src INVESTORPULSE_DB_PATH=/data/investorpulse/app.sqlite INVESTORPULSE_CHECKPOINT_PATH=/data/investorpulse/checkpoints.sqlite INVESTORPULSE_QUOTA_PATH=/data/investorpulse/provider-usage.sqlite INVESTORPULSE_CANDIDATE_PATH=/app/deploy/candidate.json
+ENV INVESTORPULSE_EXTRA_PREPARATION_PATHS=/app/data/preparation/p3-20261221-autopay-definition,/app/data/preparation/p3-20261221-expense-context,/app/data/preparation/p4-20261221-exit-load-definition
 CMD ["python", "-m", "investorpulse.serve"]

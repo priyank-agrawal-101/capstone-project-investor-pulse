@@ -155,7 +155,7 @@ Apply [Research's expense matching rules](research.md#expense-basis-resolved): e
 
 - Extend the existing `Corpus`, question, store, weekly and API services; preserve the foundation instead of rebuilding it as an agent framework. Introduce narrow domain/port/adapter boundaries where provider, extraction, retrieval or storage variation makes them useful.
 - Keep settings/client construction at the composition root. Extraction, indexing, evidence reads, generation, review and publication remain separate responsibilities under [App Efficiency](app-efficiency.md#modular-design-with-oodesign-coder).
-- Save accepted privacy-safe questions, the single recurrence signal placeholder, and jobs atomically. Verify owner-scoped history, duplicate receipt, clarification revision, linked handoff and restart behavior.
+- Save accepted privacy-safe questions, the single recurrence signal placeholder, and jobs atomically. Verify owner-scoped history, duplicate receipt, clarification revision and restart behavior.
 - Keep unvalidated text transient; privacy enforcement precedes DB writes, logs, prompts and checkpoints, including reviewer edits and uploads. Use isolated stores and labelled fixtures.
 - Preserve the six-screen shell, one-shot hero-to-saved-chat flow, shared admitted FAQ/KB content and server-validated Reviewer Mode. Candidate sources and unpublished pulse/evidence remain protected.
 - Verify the protected feedback-import foundation with labelled fixtures. Activate real feedback only after P3's seed review; verify manifest/hash/count and immutable revisions through the backend path. This seed dependency does not block P2 factual retrieval.
@@ -228,7 +228,7 @@ Use [Architecture's code-owned reply release gate](architecture.md#reply-release
 - Recheck current source/dependency, input/artifact and policy/family state at publication commit. Save the exact release decision, method, artifact version/hash, evidence/check references and question pointer atomically.
 - Publish eligible complete or explicitly partial answers without a human wait. Queue uncertainty/complexity privately with safe status; hard-blocked content stays withheld.
 - Keep target-specific human edits/decisions, expected-version conflicts, withdrawal and audit history. Human edits never become automatic publications, and a valid older answer remains identifiable while an edit is pending.
-- Connect with Human upserts the existing question's ticket without another model run or contact store. It preserves a valid automatic answer and does not falsely complete human help.
+- Connect with Human is deferred by user decision; no investor handoff button, route or new ticket. Preserve saved answers/evidence and protected reviewer exceptions.
 
 **Response gate:** demonstrate a qualified automatic typed answer, a newly generated supported answer with semantic review, a private uncertainty exception, and a blocked/stale/ambiguous case. Verify delivery labels and no human wait for the eligible path. Exact approved-explainer reuse completes its end-to-end gate after P3 activation. Automatic reply publication does not activate knowledge, publish a pulse or approve MCP.
 
@@ -240,7 +240,7 @@ Use [Architecture's code-owned reply release gate](architecture.md#reply-release
 | Scope before ranking; bounded structural passages | Named-fund and condition coverage remains correct as official corpus size grows |
 | Versioned immutable indexes and dependency-aware caches | Cold/warm behavior improves without returning retired evidence or another owner's private result |
 | Compact graph state and shared budget reservations | No raw corpus/history dump, allowance reset or unbounded nested agent |
-| Stored reads, polling, exports and handoff | No repeated generation, recurrence inflation or external effect |
+| Stored reads, polling and exports | No repeated generation, recurrence inflation or external effect |
 
 Compare the deterministic/scoped baseline, live agentic path and approved reuse on a frozen workload. Record retrieval, provider/reviewer, queue, total displayed-answer time, calls/tokens/actual cost, reuse and failures in Evaluation. Human waiting time is separate. Report sample sizes and quality alongside efficiency; no savings or latency claim follows merely from the design.
 
@@ -270,7 +270,7 @@ Keep BM25 plus exact lookup for Release 1. Propose dense/hybrid retrieval only i
 
 ### P3.3 — Review, activate, publish, and prove the knowledge loop
 
-1. Count accepted question IDs once using verified canonical intent/scheme/field keys. Clarification moves the existing signal atomically when needed; reloads, retries, edits and handoff add no submissions.
+1. Count accepted question IDs once using verified canonical intent/scheme/field keys. Clarification moves the existing signal atomically when needed; reloads, retries and edits add no submissions.
 2. Surface R07 recurrence as a separate support-question signal. Do not imply unique investors or an app-review theme.
 3. Human-review the explainer's exact version, official claim/source dependencies and R03-compatible reuse excerpt before activation. Automatically answered text does not enter reusable knowledge without this decision.
 4. Submit a later equivalent accepted question; validate dependencies, reuse the active excerpt, pass the reply gate and record actual reuse. Then change/retire supporting evidence and verify stale withholding or supported regeneration.
@@ -300,7 +300,7 @@ Use [UX/design's post-test improvement plan](ux-design.md#post-test-release-1-ui
 | --- | --- | --- |
 | Homepage and saved chat | Refine question/starter layout, readable answer hierarchy, source/date labels and reachable composer | One submission on Enter/retry; saved chat/reload and mobile keyboard preserve the same question |
 | Evidence and learning | Make BER/TER, conditional terms, missing values and official resources easy to distinguish | Sources/dates remain accurate; learning links stay separate from the reply citation |
-| Review and handoff | Clarify exception versus answered history, existing-answer visibility, target version and reviewer actions | Handoff adds no question/model run; stale edits and blocked approvals remain clear |
+| Review and saved questions | Clarify exception versus answered history, existing-answer visibility, target version and reviewer actions | Saved reads add no question/model run; stale edits and blocked approvals remain clear |
 | Weekly Pulse | Improve theme/count/quote scanning, week selection, sparse/partial states and public preview | Headline/context remain separate; a pending draft never replaces the published week |
 | Mobile/accessibility | Fix narrow layouts, long text, keyboard/focus, status announcements and reduced motion | Inspect all six public screens and protected reviewer flows on desktop/mobile/zoom |
 | Loading and failures | Use accurate persisted states and restrained purposeful transitions | No invented progress, unchecked answer streaming or hidden retry/unknown-effect state |
@@ -320,7 +320,11 @@ Re-run changed browser/accessibility flows, contract/type/build checks and any a
 
 **Integration gate:** forced previews prove no effect; separately approved live acceptance proves only the actual confirmed action. Preserve failures/unknowns and action-specific state diffs in Evaluation. The package plan itself grants no external-action approval.
 
+The user requested that remote Google credential provisioning and live-action acceptance be completed during Railway deployment. Complete the local action boundary and authenticated no-effect previews first; carry the unexecuted remote/target/live checks into P4.4. This deferral does not count them as passed or authorize an external write.
+
 ### P4.4 — Deploy the locally verified candidate and verify hosting
+
+[Deployment plan](deployment-plan.md) owns the operational candidate, Railway/Vercel, state-transfer, hosted-runner and rollback commands.
 
 Prepare a reviewable deployment configuration and local evidence before publication. Keep Git initialization, commits/remotes, pushing and publishing subject to explicit user instruction under [AGENTS.md](../AGENTS.md); this documentation update is not a deployment command. Follow [Architecture's topology](architecture.md#2-deployment-and-trust-boundaries) and [durable recovery contracts](architecture.md#11-durable-work-consistency-and-recovery).
 
@@ -337,7 +341,7 @@ Prepare a reviewable deployment configuration and local evidence before publicat
 
 Test the real frontend/backend origin, cookie/origin protection, denied owner/reviewer requests, source/date rendering, long-running job receipts/polling, public published-only pulse and mobile flows. A successful build or health endpoint does not establish these journeys.
 
-Demonstrate hero submission → one saved question → automatic supported answer; uncertainty → private review → checked human answer; repeated handoff → same ticket/evidence; recurrence → approved explainer → later reuse. Verify actual scheduled weekly recovery and persistent restart. Measure hosted latency separately from local runs; keep provider/MCP availability separate from app readiness.
+Demonstrate hero submission → one saved question → automatic supported answer; uncertainty → private review → checked human answer; recurrence → approved explainer → later reuse. Verify actual scheduled weekly recovery and persistent restart. Measure hosted latency separately from local runs; keep provider/MCP availability separate from app readiness.
 
 **Deployment gate:** the exact locally verified candidate works on Railway/Vercel, private data remains protected, persistence/recovery and required hosted journeys have evidence, and remaining capability failures are stated. A preview or disabled integration cannot count as a confirmed external effect.
 
@@ -379,3 +383,20 @@ After each subpackage, record:
 - Measured usage/latency where available; unresolved gap, dependency and next package.
 
 Keep source inventory/provenance in the manifest, data rules in Research, actual checks/scores in Evaluation, changed contracts in Architecture/App Efficiency/Safety, and meaningful decisions/learnings in Project Documentation. Update current state and the next work once in README; do not create a second status table here.
+
+
+## PostDeployment Fixes
+
+The user deferred the remaining source-coverage pass until after deployment. This schedules unfinished work; it does not mark the full source/quality requirements complete or permit answers beyond admitted evidence. Maintain existing scope/privacy checks and honest limitations in the deployed candidate.
+
+### PD01 — Close official source coverage and validate broader answers
+
+1. Map every frozen retrieval miss to missing admitted evidence, a routing defect, or a stale/out-of-scope expected source. Preserve the original frozen datasets and add reviewed eligibility annotations separately.
+2. Prioritize KYC fees/reverification/procedures; mandate charges and SIP changes/cancellation; redemption destination/status and applicable statements/login/payment guidance. Validate whether each platform source applies to the agreed investor scope.
+3. Complete scheme-specific exit-load conditions, minimum SIP/lump-sum values, lock-ins and investment-mode availability using applicable AMC SID/KIM/addenda. Retain identity, units, effective dates, all conditions and explicit unresolved conflicts; unavailable values never become zero.
+4. Capture immutable official snapshots, select complete applicable spans, review the exact content/role and activate a new corpus version. Preserve earlier exclusions, approvals and dependency-withdrawal history.
+5. Fix intent/scope retrieval where evidence is eligible but not found. Distinguish generic explanations and safe troubleshooting from scheme rates, calculations and account diagnosis.
+6. Rerun the preserved suite and new held-out paraphrases/wrong-plan/date/condition controls, with separately measured live response checks and claim audits. Record new run names and failures; do not optimize by weakening source/safety checks.
+7. Expand and reconcile meaningful official sources actually used toward the required 30+ URLs. Keep optional resources separate; inventory entries alone do not count as qualified usage.
+
+**Exit:** agreed fields/topics have admitted evidence or a justified scope/availability disposition, broader answer/retrieval results are reported by family, and the used-source manifest matches the verified release. The original problem-statement completion gaps remain explicit until this work and its relevant validation pass.

@@ -1,0 +1,34 @@
+[
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_f33e028c038e3b67cdf4658d",
+    "canonical_url": "https://groww.in/help/my-account/ma-bank-accounts/what-does-autopay-mandate-limit-mean--49",
+    "role": "support",
+    "scheme_ids": [],
+    "topic_tags": [
+      "SIP/AutoPay",
+      "MF payments"
+    ],
+    "document_date": null,
+    "effective_dates": [],
+    "checked_at": "2026-12-20T16:01:47.996475+00:00",
+    "admission": "pending",
+    "text": "AutoPay allows the user to automate their SIP payments by setting up a UPI Autopay or ENach Mandate on the Groww app. A mandate is a consent given by user to Groww, that allows to deduct SIP Amount from user's bank account automatically on SIP date.",
+    "heading_ancestry": [
+      "SIP AutoPay mandate definition"
+    ],
+    "location": {
+      "format": "html",
+      "section": 1,
+      "anchor": null,
+      "parent_passage_id": "passage_d337a0e6f54f7a385117485c",
+      "start": 0,
+      "end": 249
+    },
+    "tables": [],
+    "links": [],
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "p3-autopay-definition-2a19ca6a4accccf5814eec38"
+  }
+]

@@ -35,7 +35,27 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     ".next-p2-journey/types/**/*.ts",
-    ".next-p2-journey/dev/types/**/*.ts"
+    ".next-p2-journey/dev/types/**/*.ts",
+    ".next-p3-final/types/**/*.ts",
+    ".next-p3-final/dev/types/**/*.ts",
+    ".next-p3-resumed/types/**/*.ts",
+    ".next-p3-resumed/dev/types/**/*.ts",
+    ".next-p4-local/types/**/*.ts",
+    ".next-p4-local/dev/types/**/*.ts",
+    ".next-p42-ui/types/**/*.ts",
+    ".next-p42-ui/dev/types/**/*.ts",
+    ".next-p42-final/types/**/*.ts",
+    ".next-p42-final/dev/types/**/*.ts",
+    ".next-p43-actions/types/**/*.ts",
+    ".next-p43-actions/dev/types/**/*.ts",
+    ".next-p43-final/types/**/*.ts",
+    ".next-p43-final/dev/types/**/*.ts",
+    ".next-p43-release/types/**/*.ts",
+    ".next-p43-release/dev/types/**/*.ts",
+    ".next-pulse-dashboard/types/**/*.ts",
+    ".next-pulse-dashboard/dev/types/**/*.ts",
+    ".next-home-nav/types/**/*.ts",
+    ".next-home-nav/dev/types/**/*.ts"
   ],
   "exclude": [
     "node_modules"

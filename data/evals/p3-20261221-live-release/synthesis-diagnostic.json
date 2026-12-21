@@ -1,0 +1,50 @@
+{
+  "selected": [
+    "App experience",
+    "Payments & SIPs",
+    "KYC & onboarding"
+  ],
+  "scope": "Diagnostic flags only; no unchecked generated text persisted.",
+  "action_themes": [
+    "App experience",
+    "Payments & SIPs",
+    "KYC & onboarding"
+  ],
+  "selected_match": true,
+  "flags": [
+    {
+      "theme": "App experience",
+      "chars": 112,
+      "scope_word": null,
+      "financial_word": null,
+      "digit": false,
+      "url_or_markup": false
+    },
+    {
+      "theme": "Payments & SIPs",
+      "chars": 115,
+      "scope_word": null,
+      "financial_word": null,
+      "digit": false,
+      "url_or_markup": false
+    },
+    {
+      "theme": "KYC & onboarding",
+      "chars": 122,
+      "scope_word": null,
+      "financial_word": null,
+      "digit": false,
+      "url_or_markup": false
+    }
+  ],
+  "status": "parsed",
+  "used": {
+    "calls": 1,
+    "tools": 0,
+    "context": 0,
+    "repairs": 0,
+    "steps": 0,
+    "passages": 0,
+    "active_seconds": 3.3414828330132877
+  }
+}

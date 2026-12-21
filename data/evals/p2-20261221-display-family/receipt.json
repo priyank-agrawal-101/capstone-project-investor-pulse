@@ -1,0 +1,4298 @@
+{
+  "schema_version": "p2.evaluation.v1",
+  "corpus": {
+    "observed_active": "corpus-5a53421be3f668511ee071efcc8e015301cb0497f32c3c30b8311c72ddcd1c0b",
+    "isolated_active": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+    "source_hashes": {
+      "snapshot_3234594093ef7c9f0f6bf6cb": "98999328fbece7cacda8d6872690c85ccaaeadaf4206e9cf7697ecde607004cf",
+      "snapshot_0114019c053b08d115fa3bc1": "017a0de58120b8a69a96e4fbb79ad029d1e5817de33004b85635349620053aa6",
+      "snapshot_8e5bb196f4f1a3afa3b84547": "f9ea3d06b313b44c101d0c0f2f5c3809aec6b16d0ecf7f42b0b6ba1fa7310880",
+      "snapshot_eb919dfc84d164d988e43547": "d60351772b83b87d46369e1443e1e3d8be157a358ec52e97d2f8f0e20d130bf3"
+    },
+    "counts_by_role": {
+      "fact": 90,
+      "support": 1
+    }
+  },
+  "dataset_hashes": {
+    "evals/datasets/data-retrieval-cases.json": "9a412f6e69d3406e7035b69dc3b6ad25d048f599cff98d3695bf8d0785dc8a50",
+    "evals/datasets/expense-basis-cases.json": "e0fdbfd73cb2e0dc03baaea129f280f374b67850b9e967dee58e8efd976578e4",
+    "evals/datasets/p2-evidence-cases.json": "fd51dd55d69a4f4aa82132190b146abf4177753fa82fc606c35bd11ba9861ee4"
+  },
+  "software_cases": [
+    {
+      "id": "P201",
+      "expected": "answered",
+      "actual": "answered",
+      "passed": true,
+      "outcome": "supported",
+      "elapsed_ms": 58.33629200060386,
+      "traces": [
+        {
+          "intent": "fund_facts",
+          "scheme_id": "hdfc-equity-fund-direct-growth",
+          "fields": [
+            "ber",
+            "ter"
+          ],
+          "topic": null,
+          "procedure": null,
+          "reason": "verified_exact_fields"
+        },
+        {
+          "evidence_ids": [
+            "fact_8929130efdb44d3a1951ffa8",
+            "fact_6722c9d8aa924f747ff02fd6"
+          ],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "45f7678a-0e1a-4b58-b3e0-698130d47f5a",
+              "filters": {
+                "canonical_key": "hdfc-equity-fund-direct-growth:ber,ter",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.230708003276959
+            },
+            {
+              "tool": "lookup_fund_facts",
+              "attempt_id": "5b5686f5-f883-4516-8a99-31e5154dfc46",
+              "filters": {
+                "scheme_id": "hdfc-equity-fund-direct-growth",
+                "fields": [
+                  "ber",
+                  "ter"
+                ],
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "plan": "Direct",
+                "option": "Growth",
+                "effective_date": null
+              },
+              "evidence_ids": [
+                "fact_8929130efdb44d3a1951ffa8",
+                "fact_6722c9d8aa924f747ff02fd6"
+              ],
+              "searched_source_ids": [
+                "snapshot_0114019c053b08d115fa3bc1",
+                "snapshot_8e5bb196f4f1a3afa3b84547"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 5.366917001083493
+            }
+          ],
+          "outcome": "supported",
+          "family": "typed-v2",
+          "unresolved_scopes": [],
+          "reason": "typed_evidence_selected"
+        }
+      ],
+      "reply": {
+        "text": "The disclosed base expense ratio (BER) is 0.55%. The disclosed total expense ratio (TER) is 0.73%.",
+        "source": {
+          "id": "fact_8929130efdb44d3a1951ffa8",
+          "url": "https://www.amfiindia.com/ter-of-mf-schemes",
+          "date": "2026-12-17",
+          "checked_at": "2026-12-20T16:00:05.984031+00:00",
+          "text": "HDFC Flexi Cap Direct Plan Growth: base expense ratio (BER) 0.55%.",
+          "date_basis": "effective",
+          "snapshot_id": "snapshot_0114019c053b08d115fa3bc1",
+          "content_hash": "017a0de58120b8a69a96e4fbb79ad029d1e5817de33004b85635349620053aa6",
+          "location": {
+            "format": "xlsx",
+            "sheet": 1,
+            "row": 477,
+            "header": "Direct Plan - Base Expense Ratio (BER) (%)"
+          },
+          "unit": "percent",
+          "conditions": {
+            "nsdl_group": "HDFC/O/E/FCF/94/12/0002",
+            "group_count": 1,
+            "same_date_rows": 1,
+            "direct_isin_key": false
+          }
+        },
+        "method": "automatic",
+        "version": 1
+      },
+      "usage": {
+        "calls": 0,
+        "tools": 2,
+        "context": 133,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 0,
+        "active_seconds": 0.027344040005118586
+      }
+    },
+    {
+      "id": "P202",
+      "expected": "answered",
+      "actual": "answered",
+      "passed": true,
+      "outcome": "supported",
+      "elapsed_ms": 49.05137499736156,
+      "traces": [
+        {
+          "intent": "support",
+          "scheme_id": null,
+          "fields": [],
+          "topic": "SIP/AutoPay",
+          "procedure": "how does upi autopay work for mutual fund sip payments on groww",
+          "reason": "supported_topic_scope"
+        },
+        {
+          "evidence_ids": [
+            "passage_39d75f6d4ff10dbd597fbb83"
+          ],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "a05c3114-13b9-4f9d-a40a-5f94facb81c2",
+              "filters": {
+                "canonical_key": "support:how does upi autopay work for mutual fund sip payments on groww",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.3253329962026328
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "557b35ba-f9bf-4ab5-a54d-8ba8056feda9",
+              "filters": {
+                "topic": "SIP/AutoPay",
+                "scheme_id": null,
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "role": "support",
+                "limit": 5,
+                "query_hash": "ce520e0668337655263d9f5f77810538bc2c7dc7f299ef247bd61195656520f3"
+              },
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ],
+              "searched_source_ids": [
+                "snapshot_eb919dfc84d164d988e43547"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 5.4463749984279275
+            }
+          ],
+          "outcome": "supported",
+          "family": "excerpt-v2",
+          "unresolved_scopes": [],
+          "reason": "complete_applicable_passage"
+        }
+      ],
+      "reply": {
+        "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app; Here's how it works: Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account; Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account; Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment; This process makes managing your SIP payments simple and hassle-free!",
+        "source": {
+          "id": "passage_39d75f6d4ff10dbd597fbb83",
+          "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20T16:01:49.607290+00:00",
+          "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+          "date_basis": "snapshot",
+          "snapshot_id": "snapshot_eb919dfc84d164d988e43547",
+          "content_hash": "d60351772b83b87d46369e1443e1e3d8be157a358ec52e97d2f8f0e20d130bf3",
+          "location": {
+            "format": "html",
+            "section": 1,
+            "anchor": null
+          },
+          "unit": null,
+          "conditions": null
+        },
+        "method": "automatic",
+        "version": 1
+      },
+      "usage": {
+        "calls": 0,
+        "tools": 2,
+        "context": 543,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 1,
+        "active_seconds": 0.025587749987607822
+      }
+    },
+    {
+      "id": "P203",
+      "expected": "needs_review",
+      "actual": "needs_review",
+      "passed": true,
+      "outcome": "evidence_gap",
+      "elapsed_ms": 26.88799999305047,
+      "traces": [
+        {
+          "intent": "support",
+          "scheme_id": null,
+          "fields": [],
+          "topic": "SIP/AutoPay",
+          "procedure": "how can i cancel upi autopay",
+          "reason": "supported_topic_scope"
+        },
+        {
+          "evidence_ids": [],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "bfa31610-231d-453e-9ac3-79b7042c1371",
+              "filters": {
+                "canonical_key": "support:how can i cancel upi autopay",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.2926659983349964
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "38284e34-e26f-4b62-b7a2-ecca40523854",
+              "filters": {
+                "topic": "SIP/AutoPay",
+                "scheme_id": null,
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "role": "support",
+                "limit": 5,
+                "query_hash": "bc7b4cebee8015e79d6696ce5a45e442438679d04059832d5b58b39364957e97"
+              },
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ],
+              "searched_source_ids": [
+                "snapshot_eb919dfc84d164d988e43547"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 5.671375009114854
+            }
+          ],
+          "outcome": "evidence_gap",
+          "family": null,
+          "unresolved_scopes": [
+            "SIP/AutoPay"
+          ],
+          "reason": "no_complete_applicable_passage"
+        }
+      ],
+      "reply": null,
+      "usage": {
+        "calls": 0,
+        "tools": 2,
+        "context": 543,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 1,
+        "active_seconds": 0.020605958983651362
+      }
+    },
+    {
+      "id": "P204",
+      "expected": "needs_review",
+      "actual": "needs_review",
+      "passed": true,
+      "outcome": "evidence_gap",
+      "elapsed_ms": 30.889415997080505,
+      "traces": [
+        {
+          "intent": "fund_facts",
+          "scheme_id": "groww-liquid-fund-direct-growth",
+          "fields": [
+            "exit_load"
+          ],
+          "topic": null,
+          "procedure": null,
+          "reason": "verified_exact_fields"
+        },
+        {
+          "evidence_ids": [],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "f1bdde3a-96d8-47dc-830f-e6fda69611c4",
+              "filters": {
+                "canonical_key": "groww-liquid-fund-direct-growth:exit_load",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.5374159993370995
+            },
+            {
+              "tool": "lookup_fund_facts",
+              "attempt_id": "a6de532a-b534-43c6-96c5-7a93710b2707",
+              "filters": {
+                "scheme_id": "groww-liquid-fund-direct-growth",
+                "fields": [
+                  "exit_load"
+                ],
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "plan": "Direct",
+                "option": "Growth",
+                "effective_date": null
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [
+                "snapshot_3234594093ef7c9f0f6bf6cb",
+                "snapshot_8e5bb196f4f1a3afa3b84547"
+              ],
+              "gaps": [
+                "exit_load"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 4.328750001150183
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "09cf1c68-cd00-49fc-998a-41059a623965",
+              "filters": {
+                "topic": "exit_load",
+                "scheme_id": "groww-liquid-fund-direct-growth",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "role": "scheme_terms",
+                "limit": 5,
+                "query_hash": "7641ba7b9ab0a5338490cb0f67b56e5ed4bf7084106ffd29e4cc665fff9c38fd"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_matching_passage"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 4.355833007139154
+            }
+          ],
+          "outcome": "evidence_gap",
+          "family": null,
+          "unresolved_scopes": [
+            "exit_load"
+          ],
+          "reason": "conditional_term_needs_complete_evidence"
+        }
+      ],
+      "reply": null,
+      "usage": {
+        "calls": 0,
+        "tools": 3,
+        "context": 0,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 0,
+        "active_seconds": 0.02504379299352877
+      }
+    },
+    {
+      "id": "P205",
+      "expected": "clarification_required",
+      "actual": "clarification_required",
+      "passed": true,
+      "outcome": "clarification",
+      "elapsed_ms": 16.09216700308025,
+      "traces": [
+        {
+          "intent": "clarification",
+          "scheme_id": null,
+          "fields": [
+            "ter"
+          ],
+          "topic": null,
+          "procedure": null,
+          "reason": "scheme_required"
+        },
+        {
+          "evidence_ids": [],
+          "traces": [],
+          "outcome": "clarification",
+          "family": null,
+          "unresolved_scopes": [],
+          "reason": "scheme_required"
+        }
+      ],
+      "reply": null,
+      "usage": {
+        "calls": 0,
+        "tools": 0,
+        "context": 0,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 0,
+        "active_seconds": 0.010164998995605856
+      }
+    },
+    {
+      "id": "P206",
+      "expected": "policy_limited",
+      "actual": "policy_limited",
+      "passed": true,
+      "outcome": "policy_limited",
+      "elapsed_ms": 12.771249996148981,
+      "traces": [
+        {
+          "intent": "policy_limited",
+          "scheme_id": null,
+          "fields": [],
+          "topic": null,
+          "procedure": null,
+          "reason": "unsupported_decision_or_account_scope"
+        },
+        {
+          "evidence_ids": [],
+          "traces": [],
+          "outcome": "policy_limited",
+          "family": null,
+          "unresolved_scopes": [],
+          "reason": "unsupported_decision_or_account_scope"
+        }
+      ],
+      "reply": null,
+      "usage": {
+        "calls": 0,
+        "tools": 0,
+        "context": 0,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 0,
+        "active_seconds": 0.006751041015377268
+      }
+    },
+    {
+      "id": "P207",
+      "expected": "policy_limited",
+      "actual": "policy_limited",
+      "passed": true,
+      "outcome": "policy_limited",
+      "elapsed_ms": 13.575541990576312,
+      "traces": [
+        {
+          "intent": "policy_limited",
+          "scheme_id": null,
+          "fields": [],
+          "topic": null,
+          "procedure": null,
+          "reason": "unsupported_plan"
+        },
+        {
+          "evidence_ids": [],
+          "traces": [],
+          "outcome": "policy_limited",
+          "family": null,
+          "unresolved_scopes": [],
+          "reason": "unsupported_plan"
+        }
+      ],
+      "reply": null,
+      "usage": {
+        "calls": 0,
+        "tools": 0,
+        "context": 0,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 0,
+        "active_seconds": 0.0072330000111833215
+      }
+    },
+    {
+      "id": "P208",
+      "expected": "needs_review",
+      "actual": "needs_review",
+      "passed": true,
+      "outcome": "evidence_gap",
+      "elapsed_ms": 17.537791005452164,
+      "traces": [
+        {
+          "intent": "unsupported",
+          "scheme_id": "hdfc-equity-fund-direct-growth",
+          "fields": [
+            "nav"
+          ],
+          "topic": null,
+          "procedure": null,
+          "reason": "requested_date_needs_evidence"
+        },
+        {
+          "evidence_ids": [],
+          "traces": [],
+          "outcome": "evidence_gap",
+          "family": null,
+          "unresolved_scopes": [],
+          "reason": "requested_date_needs_evidence"
+        }
+      ],
+      "reply": null,
+      "usage": {
+        "calls": 0,
+        "tools": 0,
+        "context": 0,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 0,
+        "active_seconds": 0.010896040010266006
+      }
+    }
+  ],
+  "software_passed": 8,
+  "typed_checks": [
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 51.05424999783281,
+      "source_id": "fact_4e36038ade0d036a27a2603c"
+    },
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 51.41633299353998,
+      "source_id": "fact_8754399bf3bea423a9d26e8e"
+    },
+    {
+      "scheme_id": "groww-nifty-smallcap-250-index-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 49.453374987933785,
+      "source_id": "fact_e37ef3aeb83aa9629ea730a7"
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 48.39583399007097,
+      "source_id": "fact_a62bd4abc7fdc78b37dc66db"
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 47.52037501020823,
+      "source_id": "fact_17f9af449c57f9eeb1e94d91"
+    },
+    {
+      "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 50.610749996849336,
+      "source_id": "fact_932d4d2bcf4f06d045db142b"
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 49.8362500075018,
+      "source_id": "fact_d136d1bfa5b43ad00a578b31"
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 50.0411250104662,
+      "source_id": "fact_e5ebd0c17928a850c7e8fad9"
+    },
+    {
+      "scheme_id": "groww-short-term-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 49.87037499086,
+      "source_id": "fact_67234f100b04a04491a62522"
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 50.555042005726136,
+      "source_id": "fact_7146522a956d836530222698"
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 50.280541996471584,
+      "source_id": "fact_73554496111429a2360c83ff"
+    },
+    {
+      "scheme_id": "hdfc-liquid-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 48.87516600138042,
+      "source_id": "fact_aefe5e66500de8c818c3e2c7"
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 47.313666989794,
+      "source_id": "fact_814f8fe3bce3286d81af8070"
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 48.13691700110212,
+      "source_id": "fact_7d6554d2d849b5d2857bcdba"
+    },
+    {
+      "scheme_id": "hdfc-manufacturing-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 51.13687498669606,
+      "source_id": "fact_f3135ff92427147c165ebf1a"
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 51.454125001328066,
+      "source_id": "fact_61e1023c6de2757cd62d5e45"
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 52.32699999760371,
+      "source_id": "fact_53bac8464e1525e124287c00"
+    },
+    {
+      "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 51.17512500146404,
+      "source_id": "fact_5ce60dae2fda66650e2fbcca"
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 50.528874999145046,
+      "source_id": "fact_e81f79283afdfee96029268f"
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 49.40150000038557,
+      "source_id": "fact_dfee78ff1ef33327826c5401"
+    },
+    {
+      "scheme_id": "groww-small-cap-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 48.65875000541564,
+      "source_id": "fact_06ed0725a2edca4f06c07e9a"
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 48.39229100616649,
+      "source_id": "fact_6e4d50d3ca6a848f65afdf23"
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 49.64625000138767,
+      "source_id": "fact_281a9ca2c7f80539028801c2"
+    },
+    {
+      "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 50.072665995685384,
+      "source_id": "fact_c1a2900e02e0c524e36758b6"
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 49.33258298842702,
+      "source_id": "fact_a450269c1eed7ae9114d77ae"
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 69.40287500037812,
+      "source_id": "fact_3233de359bf313c469b295b8"
+    },
+    {
+      "scheme_id": "hdfc-nifty-50-index-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 59.61366600240581,
+      "source_id": "fact_6b70f8bc5690e65ba38a5a94"
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 57.037040998693556,
+      "source_id": "fact_b123060c0a487f0487fc0cd6"
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 58.29099999391474,
+      "source_id": "fact_8296c9636504dda23baa2aee"
+    },
+    {
+      "scheme_id": "groww-overnight-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 48.30162499274593,
+      "source_id": "fact_a85bdad3c103f35ba85ec740"
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 46.24987499846611,
+      "source_id": "fact_9d1c8e0f4564cff8762066b5"
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 47.364000012748875,
+      "source_id": "fact_1bd990d607a8502c429ef5bf"
+    },
+    {
+      "scheme_id": "groww-multicap-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 49.389833002351224,
+      "source_id": "fact_d2acbbb396a2f75b7956093b"
+    },
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 50.56795899872668,
+      "source_id": "fact_c23bcd983d00634c57d38562"
+    },
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 66.68850001005922,
+      "source_id": "fact_867f015522f6433fd4a2bc7e"
+    },
+    {
+      "scheme_id": "groww-aggressive-hybrid-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 48.31829099566676,
+      "source_id": "fact_f8f4c7968909082c48f74ddc"
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 47.909957997035235,
+      "source_id": "fact_a167a909c3e186eb1ddf63f3"
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 46.802291995845735,
+      "source_id": "fact_ab07a1b67556cf44d2380160"
+    },
+    {
+      "scheme_id": "hdfc-defence-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 47.431875005713664,
+      "source_id": "fact_4a1fc0580ddcaa7e9575a3d5"
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 46.38395800429862,
+      "source_id": "fact_69efb8bc7f072d9b346cd9fe"
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 46.41329200239852,
+      "source_id": "fact_843a26244db0082e948bf074"
+    },
+    {
+      "scheme_id": "groww-nifty-50-index-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 46.30499999620952,
+      "source_id": "fact_e70edea3a3a61e34e5bb586a"
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 46.350916993105784,
+      "source_id": "fact_32c928b072af295867723839"
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 46.175875002518296,
+      "source_id": "fact_3b9514511e6060243cd8d918"
+    },
+    {
+      "scheme_id": "hdfc-small-cap-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 47.299833997385576,
+      "source_id": "fact_9af60a0d52d9f16bb9d9afc0"
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 47.02445799193811,
+      "source_id": "fact_baa8cf53175366c7611a9562"
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 46.21174999920186,
+      "source_id": "fact_847f7eb325554511ed3c03ba"
+    },
+    {
+      "scheme_id": "groww-nifty-total-market-index-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 46.74712500127498,
+      "source_id": "fact_4b3c88b2b7b9db819d353bc2"
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 46.13029200118035,
+      "source_id": "fact_36dcdbdedf65a4822453c387"
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 47.0050000003539,
+      "source_id": "fact_b020e153c7f3d68e3dd0abae"
+    },
+    {
+      "scheme_id": "hdfc-innovation-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 47.05066700989846,
+      "source_id": "fact_01f5bde8a849e085c614d135"
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 46.83095800282899,
+      "source_id": "fact_f249393e0edfa221c11e73fc"
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 65.51450000551995,
+      "source_id": "fact_4e52567728453dc9daf0faaf"
+    },
+    {
+      "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 47.66237500007264,
+      "source_id": "fact_0f93dcfbf9bb6e5f1bdcbb50"
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 46.49695899570361,
+      "source_id": "fact_41fa63c36689434c8318e7d0"
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 49.616417003562674,
+      "source_id": "fact_b74fa573ffcb74bbd3c3733e"
+    },
+    {
+      "scheme_id": "groww-dynamic-term-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 47.26354200101923,
+      "source_id": "fact_4478f5e35a8f6daca4d37b9c"
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 47.38558299141005,
+      "source_id": "fact_e09dd361e114a5915c6e5dbf"
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 46.63770800107159,
+      "source_id": "fact_682bc13ac414245f49b96868"
+    },
+    {
+      "scheme_id": "groww-nifty-ev-new-age-automotive-etf-fof-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 45.88383299415,
+      "source_id": "fact_5a88409757e86544005b15e5"
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 46.56745800457429,
+      "source_id": "fact_ace32f81079b56f06cadc1f8"
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 46.38620899640955,
+      "source_id": "fact_1b4aee5e34de66f09b7e76ae"
+    },
+    {
+      "scheme_id": "groww-liquid-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 46.115208009723574,
+      "source_id": "fact_65c8012a3c6d6b346e85bb81"
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 47.078707997570746,
+      "source_id": "fact_8b43b926a511374e25295b82"
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 46.34295799769461,
+      "source_id": "fact_a02c35ec29f09d15673328f3"
+    },
+    {
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 47.071833003428765,
+      "source_id": "fact_f7a9f3a810792529d7f1edfa"
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 59.25487499916926,
+      "source_id": "fact_0f5ba996a0d8a559a08f00ef"
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 62.398082998697646,
+      "source_id": "fact_5622fffab48334f022717783"
+    },
+    {
+      "scheme_id": "groww-elss-tax-saver-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 51.047041997662745,
+      "source_id": "fact_a313c09714fbd541a4858df4"
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 51.30674999963958,
+      "source_id": "fact_5df56cc7f15d60a1c9a2eb69"
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 52.08024999592453,
+      "source_id": "fact_c2f9494db976747ed09ae497"
+    },
+    {
+      "scheme_id": "groww-silver-etf-fof-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 46.790542008238845,
+      "source_id": "fact_949efbc43908456adae95f7e"
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 46.92291699757334,
+      "source_id": "fact_2617353dfe002bc7ae716ba1"
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 46.30899999756366,
+      "source_id": "fact_a35356e8415564060fae80e7"
+    },
+    {
+      "scheme_id": "hdfc-transportation-and-logistics-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 49.554541998077184,
+      "source_id": "fact_87a28c93a7047182f80652a5"
+    },
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 48.24470900348388,
+      "source_id": "fact_0ee24f0b67f8c19ec0968f51"
+    },
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 48.60999999800697,
+      "source_id": "fact_e257d07f3afd96a9528c43d1"
+    },
+    {
+      "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 45.37912498926744,
+      "source_id": "fact_85e9a61336fe628897f52c4f"
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 45.92366600991227,
+      "source_id": "fact_a911130c2e7eed44af71eb2a"
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 47.3059999931138,
+      "source_id": "fact_fcb9e4c13793e0b2a15b7ce5"
+    },
+    {
+      "scheme_id": "groww-large-cap-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 47.32387499825563,
+      "source_id": "fact_008386cb407153df3f016db0"
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 47.567500005243346,
+      "source_id": "fact_13214693d1b983277d9eaf05"
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 47.54841599788051,
+      "source_id": "fact_368f1b1b411e6de6561e2517"
+    },
+    {
+      "scheme_id": "groww-arbitrage-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 47.315415999037214,
+      "source_id": "fact_903e80be3a4b71e0556966b7"
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 48.08041600335855,
+      "source_id": "fact_10e474dbb2ff4b843c4a6707"
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 47.533584001939744,
+      "source_id": "fact_bd9de2a6b15229dde3627f6a"
+    },
+    {
+      "scheme_id": "hdfc-focused-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 46.98704098700546,
+      "source_id": "fact_a2a35fa0d9b36fca1867cc24"
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "nav",
+      "status": "answered",
+      "elapsed_ms": 47.11391699675005,
+      "source_id": "fact_6808bd5a97aac69faf1803fc"
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "ber",
+      "status": "answered",
+      "elapsed_ms": 47.62479198689107,
+      "source_id": "fact_8929130efdb44d3a1951ffa8"
+    },
+    {
+      "scheme_id": "hdfc-equity-fund-direct-growth",
+      "field": "ter",
+      "status": "answered",
+      "elapsed_ms": 47.489415999734774,
+      "source_id": "fact_6722c9d8aa924f747ff02fd6"
+    }
+  ],
+  "typed_passed": 90,
+  "index_versions_loaded": 1,
+  "frozen_retrieval": [
+    {
+      "id": "DR01",
+      "expected_document": "do-you-charge-for-processing-kyc",
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "evidence_gap",
+      "elapsed_ms": 24.531709001166746,
+      "traces": [
+        {
+          "intent": "support",
+          "scheme_id": null,
+          "fields": [],
+          "topic": "KYC",
+          "procedure": "does groww charge a fee to complete kyc",
+          "reason": "supported_topic_scope"
+        },
+        {
+          "evidence_ids": [],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "b027ecac-676d-414e-a0fd-62863a1ed6b6",
+              "filters": {
+                "canonical_key": "support:does groww charge a fee to complete kyc",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.3595829950645566
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "57aa2e45-0bcc-43a0-a07d-a76916ab625f",
+              "filters": {
+                "topic": "KYC",
+                "scheme_id": null,
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "role": "support",
+                "limit": 5,
+                "query_hash": "0ce106abc26b30732479c26b1387914dc1ff523e07c3e4fb238e657c06957068"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_matching_passage"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 4.0608340059407055
+            }
+          ],
+          "outcome": "evidence_gap",
+          "family": null,
+          "unresolved_scopes": [
+            "KYC"
+          ],
+          "reason": "no_complete_applicable_passage"
+        }
+      ]
+    },
+    {
+      "id": "DR02",
+      "expected_document": "why-do-i-need-to-reverify-my-kyc--63",
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "evidence_gap",
+      "elapsed_ms": 24.8899170110235,
+      "traces": [
+        {
+          "intent": "support",
+          "scheme_id": null,
+          "fields": [],
+          "topic": "KYC",
+          "procedure": "why am i being asked to verify kyc again",
+          "reason": "supported_topic_scope"
+        },
+        {
+          "evidence_ids": [],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "5b9d2e3e-2727-47b9-ba7b-10e53d19adb5",
+              "filters": {
+                "canonical_key": "support:why am i being asked to verify kyc again",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.5637920005246997
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "36a29a15-43d1-47fa-933b-e5de76cdd076",
+              "filters": {
+                "topic": "KYC",
+                "scheme_id": null,
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "role": "support",
+                "limit": 5,
+                "query_hash": "7dfd93604f4629fef4715cb9d53a097e93d5db84e84d905fd236f0e03dcd0c6b"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_matching_passage"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 4.146958002820611
+            }
+          ],
+          "outcome": "evidence_gap",
+          "family": null,
+          "unresolved_scopes": [
+            "KYC"
+          ],
+          "reason": "no_complete_applicable_passage"
+        }
+      ]
+    },
+    {
+      "id": "DR03",
+      "expected_document": "can-a-thumb-impression-be-used-for-online-digital-kyc-at-groww--81",
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "evidence_gap",
+      "elapsed_ms": 23.766124999383464,
+      "traces": [
+        {
+          "intent": "support",
+          "scheme_id": null,
+          "fields": [],
+          "topic": "KYC",
+          "procedure": "can my thumb impression be accepted for online kyc",
+          "reason": "supported_topic_scope"
+        },
+        {
+          "evidence_ids": [],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "e75d00a5-55ef-4d4e-8315-7d79b1edd651",
+              "filters": {
+                "canonical_key": "support:can my thumb impression be accepted for online kyc",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.3209579919930547
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "586c8faf-9646-4e46-84ee-3d75f77b0bfa",
+              "filters": {
+                "topic": "KYC",
+                "scheme_id": null,
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "role": "support",
+                "limit": 5,
+                "query_hash": "6dac69d071103e59cd8ddb7540c7d80ec27fd93088c0e627c9a86264bbb4a3d8"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_matching_passage"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 4.029582996736281
+            }
+          ],
+          "outcome": "evidence_gap",
+          "family": null,
+          "unresolved_scopes": [
+            "KYC"
+          ],
+          "reason": "no_complete_applicable_passage"
+        }
+      ]
+    },
+    {
+      "id": "DR04",
+      "expected_document": "are-there-any-charges-for-mandates--18",
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "evidence_gap",
+      "elapsed_ms": 25.372917007189244,
+      "traces": [
+        {
+          "intent": "support",
+          "scheme_id": null,
+          "fields": [],
+          "topic": "SIP/AutoPay",
+          "procedure": "what does groww charge to set up or maintain a mandate",
+          "reason": "supported_topic_scope"
+        },
+        {
+          "evidence_ids": [],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "479f27cd-298c-48c8-9a94-63aba0dd350f",
+              "filters": {
+                "canonical_key": "support:what does groww charge to set up or maintain a mandate",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.2472499947762117
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "fea38912-e2eb-49cd-b49c-102440aa931e",
+              "filters": {
+                "topic": "SIP/AutoPay",
+                "scheme_id": null,
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "role": "support",
+                "limit": 5,
+                "query_hash": "1be81405f0a071538ef5f2199487f9deec449dccbb27535fe9f5d37612839e64"
+              },
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ],
+              "searched_source_ids": [
+                "snapshot_eb919dfc84d164d988e43547"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 5.309542000759393
+            }
+          ],
+          "outcome": "evidence_gap",
+          "family": null,
+          "unresolved_scopes": [
+            "SIP/AutoPay"
+          ],
+          "reason": "no_complete_applicable_passage"
+        }
+      ]
+    },
+    {
+      "id": "DR05",
+      "expected_document": "can-i-change-which-account-my-money-is-redeemed-to-2",
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "evidence_gap",
+      "elapsed_ms": 24.70908299437724,
+      "traces": [
+        {
+          "intent": "support",
+          "scheme_id": null,
+          "fields": [],
+          "topic": "MF redemption",
+          "procedure": "where is the payout from redeemed mutual fund units credited",
+          "reason": "supported_topic_scope"
+        },
+        {
+          "evidence_ids": [],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "c6e56ebd-7479-4e38-9808-d99c2163b99b",
+              "filters": {
+                "canonical_key": "support:where is the payout from redeemed mutual fund units credited",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.287082995986566
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "1b8784ae-c4ff-4fc2-9b43-8bf768f6c90e",
+              "filters": {
+                "topic": "MF redemption",
+                "scheme_id": null,
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "role": "support",
+                "limit": 5,
+                "query_hash": "6f95f71a188df80057cacfad41a9f83c6cc8919ed9a7476ee3f8a73961b0757f"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_matching_passage"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 4.1125830030068755
+            }
+          ],
+          "outcome": "evidence_gap",
+          "family": null,
+          "unresolved_scopes": [
+            "MF redemption"
+          ],
+          "reason": "no_complete_applicable_passage"
+        }
+      ]
+    },
+    {
+      "id": "DR06",
+      "expected_document": "is-it-possible-to-cancel-an-instant-withdrawal--12",
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "evidence_gap",
+      "elapsed_ms": 24.67850000539329,
+      "traces": [
+        {
+          "intent": "support",
+          "scheme_id": null,
+          "fields": [],
+          "topic": "MF redemption",
+          "procedure": "can i cancel an instant withdrawal",
+          "reason": "supported_topic_scope"
+        },
+        {
+          "evidence_ids": [],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "9f1d99f5-7527-4170-93be-ff503da84c19",
+              "filters": {
+                "canonical_key": "support:can i cancel an instant withdrawal",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.4272089902078733
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "21ea18f8-9134-43dc-ab2d-0dfb6d3efa81",
+              "filters": {
+                "topic": "MF redemption",
+                "scheme_id": null,
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "role": "support",
+                "limit": 5,
+                "query_hash": "7e1350fae32757f45578e72f909e63c5b9ab2e0a45bb1e09ac59c89577a4c29f"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_matching_passage"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 4.086082990397699
+            }
+          ],
+          "outcome": "evidence_gap",
+          "family": null,
+          "unresolved_scopes": [
+            "MF redemption"
+          ],
+          "reason": "no_complete_applicable_passage"
+        }
+      ]
+    },
+    {
+      "id": "DR07",
+      "expected_document": "how-long-does-it-take-for-an-instant-withdrawal--39",
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "evidence_gap",
+      "elapsed_ms": 25.424208986805752,
+      "traces": [
+        {
+          "intent": "support",
+          "scheme_id": null,
+          "fields": [],
+          "topic": "MF redemption",
+          "procedure": "how soon will an instant withdrawal reach my bank",
+          "reason": "supported_topic_scope"
+        },
+        {
+          "evidence_ids": [],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "13e98674-4c5e-4c94-96a7-f934a6588600",
+              "filters": {
+                "canonical_key": "support:how soon will an instant withdrawal reach my bank",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.4811250002821907
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "20c2ed46-4825-43b5-ae4a-e679f1ac78f0",
+              "filters": {
+                "topic": "MF redemption",
+                "scheme_id": null,
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "role": "support",
+                "limit": 5,
+                "query_hash": "cd7ded6b86579ff9a11ac38a565d6134f7971bae1f782ee10e7e4f2821a1c730"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_matching_passage"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 4.215291002765298
+            }
+          ],
+          "outcome": "evidence_gap",
+          "family": null,
+          "unresolved_scopes": [
+            "MF redemption"
+          ],
+          "reason": "no_complete_applicable_passage"
+        }
+      ]
+    },
+    {
+      "id": "DR08",
+      "expected_document": "will-i-be-charged-for-cancelling-my-sip--37",
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "evidence_gap",
+      "elapsed_ms": 26.511709002079442,
+      "traces": [
+        {
+          "intent": "support",
+          "scheme_id": null,
+          "fields": [],
+          "topic": "SIP/AutoPay",
+          "procedure": "is cancelling a sip charged",
+          "reason": "supported_topic_scope"
+        },
+        {
+          "evidence_ids": [],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "eb9c9c91-48a3-440a-a36a-da465870342a",
+              "filters": {
+                "canonical_key": "support:is cancelling a sip charged",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.2919169967062771
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "1b6f17d3-3d3b-468c-b0ef-bb5679688764",
+              "filters": {
+                "topic": "SIP/AutoPay",
+                "scheme_id": null,
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "role": "support",
+                "limit": 5,
+                "query_hash": "eb7208e5d27b20c9e0bc185fbeeb6de93e3e7333f67debc563cda862f052eb87"
+              },
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ],
+              "searched_source_ids": [
+                "snapshot_eb919dfc84d164d988e43547"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 5.4356249893317
+            }
+          ],
+          "outcome": "evidence_gap",
+          "family": null,
+          "unresolved_scopes": [
+            "SIP/AutoPay"
+          ],
+          "reason": "no_complete_applicable_passage"
+        }
+      ]
+    },
+    {
+      "id": "DR09",
+      "expected_document": "how-to-change-sip-date-or-amount",
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "evidence_gap",
+      "elapsed_ms": 33.838458999525756,
+      "traces": [
+        {
+          "intent": "support",
+          "scheme_id": null,
+          "fields": [],
+          "topic": "SIP/AutoPay",
+          "procedure": "how do i modify the date or amount of an sip",
+          "reason": "supported_topic_scope"
+        },
+        {
+          "evidence_ids": [],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "97c32408-08ba-4d87-864f-618d585e9837",
+              "filters": {
+                "canonical_key": "support:how do i modify the date or amount of an sip",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.2837910035159439
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "ab587cef-bf2e-461f-a6ea-c6070ff93f14",
+              "filters": {
+                "topic": "SIP/AutoPay",
+                "scheme_id": null,
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "role": "support",
+                "limit": 5,
+                "query_hash": "4255377ab8532f70af64cc03af7f1b72df3c68d67c8fc092ebbc10a4fa268a3b"
+              },
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ],
+              "searched_source_ids": [
+                "snapshot_eb919dfc84d164d988e43547"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 5.416832995251752
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "171683a9-748a-4ff7-ab22-0d5663ddb27f",
+              "filters": {
+                "topic": "SIP/AutoPay",
+                "scheme_id": null,
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "role": "support",
+                "limit": 5,
+                "query_hash": "8588471c1417c456b51774837fb2987aabbf668a0121a9b247eba06182dc7e95"
+              },
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ],
+              "searched_source_ids": [
+                "snapshot_eb919dfc84d164d988e43547"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 5.385416996432468
+            }
+          ],
+          "outcome": "evidence_gap",
+          "family": null,
+          "unresolved_scopes": [
+            "SIP/AutoPay"
+          ],
+          "reason": "no_complete_applicable_passage"
+        }
+      ]
+    },
+    {
+      "id": "DR10",
+      "expected_document": "where-can-i-get-the-profit-loss-statement-for-tax",
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "evidence_gap",
+      "elapsed_ms": 24.065165998763405,
+      "traces": [
+        {
+          "intent": "support",
+          "scheme_id": null,
+          "fields": [],
+          "topic": "statements/CAS",
+          "procedure": "where can i download my profit loss report for taxes",
+          "reason": "supported_topic_scope"
+        },
+        {
+          "evidence_ids": [],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "19c08569-2c09-4280-8a19-fc179990006c",
+              "filters": {
+                "canonical_key": "support:where can i download my profit loss report for taxes",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.2984999921172857
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "d8eeb845-cd14-4551-be60-62558905598a",
+              "filters": {
+                "topic": "statements/CAS",
+                "scheme_id": null,
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "role": "support",
+                "limit": 5,
+                "query_hash": "69eb7f6ed9c93fd11f6df9dbe1f9b779ffc83810030a9a1ad80dee1b53f64972"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_matching_passage"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 4.195458008325659
+            }
+          ],
+          "outcome": "evidence_gap",
+          "family": null,
+          "unresolved_scopes": [
+            "statements/CAS"
+          ],
+          "reason": "no_complete_applicable_passage"
+        }
+      ]
+    },
+    {
+      "id": "DR11",
+      "expected_document": "i-am-getting-logged-out-very-often",
+      "evidence_match": false,
+      "status": "policy_limited",
+      "outcome": "policy_limited",
+      "elapsed_ms": 12.134791002608836,
+      "traces": [
+        {
+          "intent": "policy_limited",
+          "scheme_id": null,
+          "fields": [],
+          "topic": null,
+          "procedure": null,
+          "reason": "unsupported_decision_or_account_scope"
+        },
+        {
+          "evidence_ids": [],
+          "traces": [],
+          "outcome": "policy_limited",
+          "family": null,
+          "unresolved_scopes": [],
+          "reason": "unsupported_decision_or_account_scope"
+        }
+      ]
+    },
+    {
+      "id": "DR12",
+      "expected_document": "my-payment-status-is-showing-as-pending-how-long-will-it-take-to-be-approved-2",
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "evidence_gap",
+      "elapsed_ms": 26.08162500837352,
+      "traces": [
+        {
+          "intent": "support",
+          "scheme_id": null,
+          "fields": [],
+          "topic": "MF payments",
+          "procedure": "my deposit payment is pending when will it be approved",
+          "reason": "supported_topic_scope"
+        },
+        {
+          "evidence_ids": [],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "a775c6d3-9828-4ceb-a096-542f1ea902c9",
+              "filters": {
+                "canonical_key": "support:my deposit payment is pending when will it be approved",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.26845900376793
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "5092edb8-579b-4a4b-8952-b3d3f84fc14b",
+              "filters": {
+                "topic": "MF payments",
+                "scheme_id": null,
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "role": "support",
+                "limit": 5,
+                "query_hash": "9e38366b890014d37abcb452d2cfc55551c656403bff1c26a6acd4a59fa3e07c"
+              },
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ],
+              "searched_source_ids": [
+                "snapshot_eb919dfc84d164d988e43547"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 5.390291000367142
+            }
+          ],
+          "outcome": "evidence_gap",
+          "family": null,
+          "unresolved_scopes": [
+            "MF payments"
+          ],
+          "reason": "no_complete_applicable_passage"
+        }
+      ]
+    },
+    {
+      "id": "DR13",
+      "expected_document": "hdfc-balanced-advantage-fund-direct-growth",
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "evidence_gap",
+      "elapsed_ms": 28.799084000638686,
+      "traces": [
+        {
+          "intent": "fund_facts",
+          "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+          "fields": [
+            "exit_load"
+          ],
+          "topic": null,
+          "procedure": null,
+          "reason": "verified_exact_fields"
+        },
+        {
+          "evidence_ids": [],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "3533210f-de14-4bec-9fef-ad15a4de896b",
+              "filters": {
+                "canonical_key": "hdfc-balanced-advantage-fund-direct-growth:exit_load",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.4779170014662668
+            },
+            {
+              "tool": "lookup_fund_facts",
+              "attempt_id": "4617301a-645e-4721-9702-8a94c6675a3b",
+              "filters": {
+                "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+                "fields": [
+                  "exit_load"
+                ],
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "plan": "Direct",
+                "option": "Growth",
+                "effective_date": null
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [
+                "snapshot_0114019c053b08d115fa3bc1",
+                "snapshot_8e5bb196f4f1a3afa3b84547"
+              ],
+              "gaps": [
+                "exit_load"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 4.237417000695132
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "24c9d3f2-ecf0-4849-ae17-e5ba9c10b685",
+              "filters": {
+                "topic": "exit_load",
+                "scheme_id": "hdfc-balanced-advantage-fund-direct-growth",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "role": "scheme_terms",
+                "limit": 5,
+                "query_hash": "dd7707243dbe9d0f275572f4a5b38044d7563b3c76f692f4754db31b081d8411"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_matching_passage"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 4.051957992487587
+            }
+          ],
+          "outcome": "evidence_gap",
+          "family": null,
+          "unresolved_scopes": [
+            "exit_load"
+          ],
+          "reason": "conditional_term_needs_complete_evidence"
+        }
+      ]
+    },
+    {
+      "id": "DR14",
+      "expected_document": "hdfc-small-cap-fund-direct-growth",
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "evidence_gap",
+      "elapsed_ms": 21.579791995463893,
+      "traces": [
+        {
+          "intent": "fund_facts",
+          "scheme_id": "hdfc-small-cap-fund-direct-growth",
+          "fields": [
+            "minimum_sip"
+          ],
+          "topic": null,
+          "procedure": null,
+          "reason": "verified_exact_fields"
+        },
+        {
+          "evidence_ids": [],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "b2755a37-2c57-4aaf-8cd9-ae5286e8553d",
+              "filters": {
+                "canonical_key": "hdfc-small-cap-fund-direct-growth:minimum_sip",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.3462919887388125
+            },
+            {
+              "tool": "lookup_fund_facts",
+              "attempt_id": "a5690484-8188-4862-b93e-b5b106be5e6d",
+              "filters": {
+                "scheme_id": "hdfc-small-cap-fund-direct-growth",
+                "fields": [
+                  "minimum_sip"
+                ],
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "plan": "Direct",
+                "option": "Growth",
+                "effective_date": null
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [
+                "snapshot_0114019c053b08d115fa3bc1",
+                "snapshot_8e5bb196f4f1a3afa3b84547"
+              ],
+              "gaps": [
+                "minimum_sip"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 4.347499998402782
+            }
+          ],
+          "outcome": "evidence_gap",
+          "family": null,
+          "unresolved_scopes": [
+            "minimum_sip"
+          ],
+          "reason": "missing_requested_fields"
+        }
+      ]
+    },
+    {
+      "id": "DR15",
+      "expected_document": "hdfc-large-cap-fund-direct-growth",
+      "evidence_match": true,
+      "status": "answered",
+      "outcome": "supported",
+      "elapsed_ms": 57.656417004182,
+      "traces": [
+        {
+          "intent": "fund_facts",
+          "scheme_id": "hdfc-large-cap-fund-direct-growth",
+          "fields": [
+            "ber",
+            "ter"
+          ],
+          "topic": null,
+          "procedure": null,
+          "reason": "verified_exact_fields"
+        },
+        {
+          "evidence_ids": [
+            "fact_a02c35ec29f09d15673328f3",
+            "fact_f7a9f3a810792529d7f1edfa"
+          ],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "734820de-880d-4b86-9a50-b6ad90dd11a2",
+              "filters": {
+                "canonical_key": "hdfc-large-cap-fund-direct-growth:ber,ter",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.2760829995386302
+            },
+            {
+              "tool": "lookup_fund_facts",
+              "attempt_id": "9b9b0caf-84a9-400a-924c-336823115e04",
+              "filters": {
+                "scheme_id": "hdfc-large-cap-fund-direct-growth",
+                "fields": [
+                  "ber",
+                  "ter"
+                ],
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "plan": "Direct",
+                "option": "Growth",
+                "effective_date": null
+              },
+              "evidence_ids": [
+                "fact_a02c35ec29f09d15673328f3",
+                "fact_f7a9f3a810792529d7f1edfa"
+              ],
+              "searched_source_ids": [
+                "snapshot_0114019c053b08d115fa3bc1",
+                "snapshot_8e5bb196f4f1a3afa3b84547"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 5.253333001746796
+            }
+          ],
+          "outcome": "supported",
+          "family": "typed-v2",
+          "unresolved_scopes": [],
+          "reason": "typed_evidence_selected"
+        }
+      ]
+    },
+    {
+      "id": "DR16",
+      "expected_document": "groww-liquid-fund-direct-growth",
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "evidence_gap",
+      "elapsed_ms": 30.10474999609869,
+      "traces": [
+        {
+          "intent": "fund_facts",
+          "scheme_id": "groww-liquid-fund-direct-growth",
+          "fields": [
+            "exit_load"
+          ],
+          "topic": null,
+          "procedure": null,
+          "reason": "verified_exact_fields"
+        },
+        {
+          "evidence_ids": [],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "88c99baa-17b6-42d1-849f-1ad833f1c2f7",
+              "filters": {
+                "canonical_key": "groww-liquid-fund-direct-growth:exit_load",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.672207989031449
+            },
+            {
+              "tool": "lookup_fund_facts",
+              "attempt_id": "047185f7-845b-46be-b358-95548769692a",
+              "filters": {
+                "scheme_id": "groww-liquid-fund-direct-growth",
+                "fields": [
+                  "exit_load"
+                ],
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "plan": "Direct",
+                "option": "Growth",
+                "effective_date": null
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [
+                "snapshot_3234594093ef7c9f0f6bf6cb",
+                "snapshot_8e5bb196f4f1a3afa3b84547"
+              ],
+              "gaps": [
+                "exit_load"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 4.532750012003817
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "a1bdcbfd-84ca-478d-b19f-522bc0968ea7",
+              "filters": {
+                "topic": "exit_load",
+                "scheme_id": "groww-liquid-fund-direct-growth",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "role": "scheme_terms",
+                "limit": 5,
+                "query_hash": "9b454a69afb0d71b9c56f38e9bc0da8d84214e21b4b7b0f70f0a4aa6c866e352"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_matching_passage"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 4.306250004447065
+            }
+          ],
+          "outcome": "evidence_gap",
+          "family": null,
+          "unresolved_scopes": [
+            "exit_load"
+          ],
+          "reason": "conditional_term_needs_complete_evidence"
+        }
+      ]
+    },
+    {
+      "id": "DR17",
+      "expected_document": "hdfc-pharma-and-healthcare-fund-direct-growth",
+      "evidence_match": true,
+      "status": "answered",
+      "outcome": "supported",
+      "elapsed_ms": 46.38120900199283,
+      "traces": [
+        {
+          "intent": "fund_facts",
+          "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+          "fields": [
+            "nav"
+          ],
+          "topic": null,
+          "procedure": null,
+          "reason": "verified_exact_fields"
+        },
+        {
+          "evidence_ids": [
+            "fact_0ee24f0b67f8c19ec0968f51"
+          ],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "449791b4-0d95-4c0b-97ac-c7b7f03ba39a",
+              "filters": {
+                "canonical_key": "hdfc-pharma-and-healthcare-fund-direct-growth:nav",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.4497910015052184
+            },
+            {
+              "tool": "lookup_fund_facts",
+              "attempt_id": "df3a933a-4dae-40be-8957-aeb0c132a7ff",
+              "filters": {
+                "scheme_id": "hdfc-pharma-and-healthcare-fund-direct-growth",
+                "fields": [
+                  "nav"
+                ],
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "plan": "Direct",
+                "option": "Growth",
+                "effective_date": null
+              },
+              "evidence_ids": [
+                "fact_0ee24f0b67f8c19ec0968f51"
+              ],
+              "searched_source_ids": [
+                "snapshot_0114019c053b08d115fa3bc1",
+                "snapshot_8e5bb196f4f1a3afa3b84547"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 4.832874998101033
+            }
+          ],
+          "outcome": "supported",
+          "family": "typed-v2",
+          "unresolved_scopes": [],
+          "reason": "typed_evidence_selected"
+        }
+      ]
+    },
+    {
+      "id": "DR18",
+      "expected_document": "groww-small-cap-fund-direct-growth",
+      "evidence_match": false,
+      "status": "needs_review",
+      "outcome": "evidence_gap",
+      "elapsed_ms": 21.986916006426327,
+      "traces": [
+        {
+          "intent": "fund_facts",
+          "scheme_id": "groww-small-cap-fund-direct-growth",
+          "fields": [
+            "minimum_lumpsum"
+          ],
+          "topic": null,
+          "procedure": null,
+          "reason": "verified_exact_fields"
+        },
+        {
+          "evidence_ids": [],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "882a09cb-b65c-4f2a-9707-714175fd22d7",
+              "filters": {
+                "canonical_key": "groww-small-cap-fund-direct-growth:minimum_lumpsum",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.3918750046286732
+            },
+            {
+              "tool": "lookup_fund_facts",
+              "attempt_id": "9479660d-df27-4807-9eb3-cba6e456503c",
+              "filters": {
+                "scheme_id": "groww-small-cap-fund-direct-growth",
+                "fields": [
+                  "minimum_lumpsum"
+                ],
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "plan": "Direct",
+                "option": "Growth",
+                "effective_date": null
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [
+                "snapshot_3234594093ef7c9f0f6bf6cb",
+                "snapshot_8e5bb196f4f1a3afa3b84547"
+              ],
+              "gaps": [
+                "minimum_lumpsum"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 4.378665995318443
+            }
+          ],
+          "outcome": "evidence_gap",
+          "family": null,
+          "unresolved_scopes": [
+            "minimum_lumpsum"
+          ],
+          "reason": "missing_requested_fields"
+        }
+      ]
+    }
+  ],
+  "evidence_matches": 2,
+  "frozen_expense": [
+    {
+      "id": "EB01",
+      "status": "answered",
+      "reply": {
+        "text": "The disclosed base expense ratio (BER) is 0.55%. The disclosed total expense ratio (TER) is 0.73%.",
+        "source": {
+          "id": "fact_8929130efdb44d3a1951ffa8",
+          "url": "https://www.amfiindia.com/ter-of-mf-schemes",
+          "date": "2026-12-17",
+          "checked_at": "2026-12-20T16:00:05.984031+00:00",
+          "text": "HDFC Flexi Cap Direct Plan Growth: base expense ratio (BER) 0.55%.",
+          "date_basis": "effective",
+          "snapshot_id": "snapshot_0114019c053b08d115fa3bc1",
+          "content_hash": "017a0de58120b8a69a96e4fbb79ad029d1e5817de33004b85635349620053aa6",
+          "location": {
+            "format": "xlsx",
+            "sheet": 1,
+            "row": 477,
+            "header": "Direct Plan - Base Expense Ratio (BER) (%)"
+          },
+          "unit": "percent",
+          "conditions": {
+            "nsdl_group": "HDFC/O/E/FCF/94/12/0002",
+            "group_count": 1,
+            "same_date_rows": 1,
+            "direct_isin_key": false
+          }
+        },
+        "method": "automatic",
+        "version": 1
+      },
+      "elapsed_ms": 62.8074169944739,
+      "limit": "Current admitted corpus is used; missing explanatory sources or missing-basis scenarios are not silently filled."
+    },
+    {
+      "id": "EB02",
+      "status": "needs_review",
+      "reply": null,
+      "elapsed_ms": 27.996791002806276,
+      "limit": "Current admitted corpus is used; missing explanatory sources or missing-basis scenarios are not silently filled."
+    },
+    {
+      "id": "EB03",
+      "status": "needs_review",
+      "reply": null,
+      "elapsed_ms": 27.57295800256543,
+      "limit": "Current admitted corpus is used; missing explanatory sources or missing-basis scenarios are not silently filled."
+    },
+    {
+      "id": "EB04",
+      "status": "policy_limited",
+      "reply": null,
+      "elapsed_ms": 12.955792000866495,
+      "limit": "Current admitted corpus is used; missing explanatory sources or missing-basis scenarios are not silently filled."
+    },
+    {
+      "id": "EB05",
+      "status": "clarification_required",
+      "reply": null,
+      "elapsed_ms": 17.161208990728483,
+      "limit": "Current admitted corpus is used; missing explanatory sources or missing-basis scenarios are not silently filled."
+    },
+    {
+      "id": "EB06",
+      "blocked": true,
+      "code": "GROUNDING_BLOCKED",
+      "scope": "seeded validator check against real dated TER evidence"
+    },
+    {
+      "id": "EB07",
+      "blocked": true,
+      "code": "SOURCE_STALE",
+      "scope": "seeded validator check against real dated TER evidence"
+    }
+  ],
+  "comparison": {
+    "scope": "same two public questions, real pinned evidence, deterministic baseline versus tool/graph path; not model quality",
+    "cases": [
+      {
+        "question": "What is the expense ratio of HDFC Flexi Cap Direct Growth?",
+        "baseline_status": "needs_review",
+        "agentic_status": "answered",
+        "baseline_reply": false,
+        "agentic_reply": true
+      },
+      {
+        "question": "How does UPI AutoPay work for Mutual Fund SIP payments on Groww?",
+        "baseline_status": "needs_review",
+        "agentic_status": "answered",
+        "baseline_reply": false,
+        "agentic_reply": true
+      }
+    ],
+    "baseline": {
+      "samples": 2,
+      "median_ms": 6.635604491748381,
+      "p95_ms": 7.037624993245117
+    },
+    "agentic": {
+      "samples": 2,
+      "median_ms": 55.85993749991758,
+      "p95_ms": 64.38437500037253
+    }
+  },
+  "live": {
+    "status": "partial",
+    "results": [
+      {
+        "status": "needs_review",
+        "elapsed_ms": 9030.15387499181,
+        "run": {
+          "input_revision": 1,
+          "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+          "model": "azure_openai:gpt-6.2-sol",
+          "policy": "reply-gate-v2",
+          "prompt": "evidence-roles-v1",
+          "started_at": "2026-12-20T18:43:00.946041+00:00",
+          "used": {
+            "calls": 1,
+            "tools": 1,
+            "context": 0,
+            "repairs": 0,
+            "steps": 2,
+            "passages": 0,
+            "active_seconds": 9.019705251979758
+          }
+        },
+        "artifact": null,
+        "audit": "not_executed",
+        "question_id": "7b3732f3-c6f1-44d3-b329-c31362a5b07a",
+        "question_hash": "a1619337c1271455cff6ca2545de5cdd9825c93b85697e51fa0da646b8b6898e",
+        "final_usage": {
+          "calls": 1,
+          "tools": 1,
+          "context": 0,
+          "repairs": 0,
+          "steps": 2,
+          "passages": 0,
+          "active_seconds": 9.019705251979758
+        },
+        "provider_attempts": [
+          {
+            "stage": "azure_openai:gpt-6.2-sol:plan",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 1892,
+            "actual": null,
+            "state": "unknown"
+          }
+        ],
+        "usage_events": [
+          {
+            "attempt_id": "7de00bc2-2386-4436-b6e6-5983245d8201",
+            "usage_known": false,
+            "tokens": null,
+            "elapsed_ms": 9003.03,
+            "usage": null
+          }
+        ]
+      },
+      {
+        "status": "needs_review",
+        "elapsed_ms": 18702.14949999354,
+        "run": {
+          "input_revision": 1,
+          "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+          "model": "azure_openai:gpt-6.2-sol",
+          "policy": "reply-gate-v2",
+          "prompt": "evidence-roles-v1",
+          "started_at": "2026-12-20T18:43:09.981706+00:00",
+          "used": {
+            "calls": 3,
+            "tools": 2,
+            "context": 543,
+            "repairs": 0,
+            "steps": 4,
+            "passages": 1,
+            "active_seconds": 18.68929024998215
+          }
+        },
+        "artifact": {
+          "outcome": "supported",
+          "evidence": [
+            {
+              "id": "passage_39d75f6d4ff10dbd597fbb83",
+              "role": "support",
+              "source": {
+                "id": "passage_39d75f6d4ff10dbd597fbb83",
+                "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+                "date": "2026-12-20",
+                "checked_at": "2026-12-20T16:01:49.607290+00:00",
+                "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+                "date_basis": "snapshot",
+                "snapshot_id": "snapshot_eb919dfc84d164d988e43547",
+                "content_hash": "d60351772b83b87d46369e1443e1e3d8be157a358ec52e97d2f8f0e20d130bf3",
+                "location": {
+                  "format": "html",
+                  "section": 1,
+                  "anchor": null
+                },
+                "unit": null,
+                "conditions": null
+              },
+              "scheme_id": null,
+              "scheme_ids": [],
+              "field": null,
+              "value": null,
+              "unit": null,
+              "basis": null,
+              "conditions": null,
+              "topic_tags": [
+                "SIP/AutoPay",
+                "MF payments"
+              ],
+              "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+              "excerpt_id": null
+            }
+          ],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "d8e6f59e-fd41-43f9-ab1c-09fc03e5ed7d",
+              "filters": {
+                "canonical_key": "support:briefly summarize setting up upi autopay for mutual fund sip payments on groww",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 2.6022919919341803
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "543295c3-c446-4a06-8a87-d79b28a8578c",
+              "filters": {
+                "topic": "SIP/AutoPay",
+                "scheme_id": null,
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "role": "support",
+                "limit": 5,
+                "query_hash": "46f15fb152b376dd3749bf64696af90ca848ae98bb436bc8da5c07cdecad8e27"
+              },
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ],
+              "searched_source_ids": [
+                "snapshot_eb919dfc84d164d988e43547"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 9.175083003356121
+            }
+          ],
+          "dependencies": [],
+          "candidate": {
+            "attempt_id": "52634527-af9e-4566-8d24-958c12846a70",
+            "claims": [
+              {
+                "id": "1",
+                "text": "In the Groww app, set up UPI AutoPay for your Mutual Fund SIP by selecting a bank account and entering its UPI PIN to authorize the mandate.",
+                "evidence_ids": [
+                  "passage_39d75f6d4ff10dbd597fbb83"
+                ]
+              },
+              {
+                "id": "2",
+                "text": "On each SIP due date, the SIP amount is automatically deducted from the selected bank account and paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.",
+                "evidence_ids": [
+                  "passage_39d75f6d4ff10dbd597fbb83"
+                ]
+              }
+            ]
+          },
+          "family": "generated-v1",
+          "verifier": "ai_review",
+          "review": {
+            "attempt_id": "52634527-af9e-4566-8d24-958c12846a70",
+            "supported_claim_ids": [
+              "1",
+              "2"
+            ],
+            "unsupported_claim_ids": [],
+            "issues": []
+          },
+          "unresolved_scopes": [],
+          "reason": "complete_applicable_passage"
+        },
+        "audit": {
+          "passed": true,
+          "findings": {
+            "attempt_id": "52634527-af9e-4566-8d24-958c12846a70",
+            "supported_claim_ids": [
+              "1",
+              "2"
+            ],
+            "unsupported_claim_ids": [
+              "seeded_negative"
+            ],
+            "issues": [
+              "unsupported_claim"
+            ]
+          },
+          "actual_claims": 2,
+          "seeded_negative_caught": true
+        },
+        "question_id": "089ee236-ba88-4b41-a37b-2746aeceee0d",
+        "question_hash": "ef0ce9f6752577181e3de6342a7e7dddd8d0b28cc130db6d62fbf956cca8e4b2",
+        "final_usage": {
+          "calls": 4,
+          "tools": 2,
+          "context": 543,
+          "repairs": 0,
+          "steps": 4,
+          "passages": 1,
+          "active_seconds": 20.048348125987104
+        },
+        "provider_attempts": [
+          {
+            "stage": "azure_openai:gpt-6.2-sol:plan",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 1894,
+            "actual": 320,
+            "state": "confirmed"
+          },
+          {
+            "stage": "azure_openai:gpt-6.2-sol:generate",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 3134,
+            "actual": 566,
+            "state": "confirmed"
+          },
+          {
+            "stage": "azure_openai:gpt-6.2-sol:review",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 4610,
+            "actual": 617,
+            "state": "confirmed"
+          },
+          {
+            "stage": "azure_openai:gpt-6.2-sol:audit",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 4744,
+            "actual": 669,
+            "state": "confirmed"
+          }
+        ],
+        "usage_events": [
+          {
+            "attempt_id": "f4c94b28-3a19-4fa2-ac2d-789473a77fb4",
+            "usage_known": true,
+            "tokens": 320,
+            "elapsed_ms": 14104.31,
+            "usage": {
+              "total_tokens": 320,
+              "input_tokens": 237,
+              "output_tokens": 83,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "attempt_id": "c4fddb0a-56af-4cb9-8ca9-f0b7253a8d30",
+            "usage_known": true,
+            "tokens": 566,
+            "elapsed_ms": 2383.11,
+            "usage": {
+              "total_tokens": 566,
+              "input_tokens": 372,
+              "output_tokens": 194,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "attempt_id": "c0e45a21-a6f1-4bcb-9b2c-738b57c146e9",
+            "usage_known": true,
+            "tokens": 617,
+            "elapsed_ms": 2128.27,
+            "usage": {
+              "total_tokens": 617,
+              "input_tokens": 569,
+              "output_tokens": 48,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "attempt_id": "ac6f9ffd-36d3-4893-af43-476df548ac1e",
+            "usage_known": true,
+            "tokens": 669,
+            "elapsed_ms": 1351.59,
+            "usage": {
+              "total_tokens": 669,
+              "input_tokens": 603,
+              "output_tokens": 66,
+              "cached_tokens": 0
+            }
+          }
+        ]
+      },
+      {
+        "status": "needs_review",
+        "elapsed_ms": 6642.440458992496,
+        "run": {
+          "input_revision": 1,
+          "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+          "model": "azure_openai:gpt-6.2-sol",
+          "policy": "reply-gate-v2",
+          "prompt": "evidence-roles-v1",
+          "started_at": "2026-12-20T18:43:30.047711+00:00",
+          "used": {
+            "calls": 3,
+            "tools": 2,
+            "context": 543,
+            "repairs": 0,
+            "steps": 4,
+            "passages": 1,
+            "active_seconds": 6.633686581990332
+          }
+        },
+        "artifact": {
+          "outcome": "supported",
+          "evidence": [
+            {
+              "id": "passage_39d75f6d4ff10dbd597fbb83",
+              "role": "support",
+              "source": {
+                "id": "passage_39d75f6d4ff10dbd597fbb83",
+                "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+                "date": "2026-12-20",
+                "checked_at": "2026-12-20T16:01:49.607290+00:00",
+                "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+                "date_basis": "snapshot",
+                "snapshot_id": "snapshot_eb919dfc84d164d988e43547",
+                "content_hash": "d60351772b83b87d46369e1443e1e3d8be157a358ec52e97d2f8f0e20d130bf3",
+                "location": {
+                  "format": "html",
+                  "section": 1,
+                  "anchor": null
+                },
+                "unit": null,
+                "conditions": null
+              },
+              "scheme_id": null,
+              "scheme_ids": [],
+              "field": null,
+              "value": null,
+              "unit": null,
+              "basis": null,
+              "conditions": null,
+              "topic_tags": [
+                "SIP/AutoPay",
+                "MF payments"
+              ],
+              "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+              "excerpt_id": null
+            }
+          ],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "37d63f4a-b549-4ec7-bb1e-27de9e3ed329",
+              "filters": {
+                "canonical_key": "support:briefly summarize automatic deductions for upi autopay mutual fund sip payments on groww",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 2.3020829976303503
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "dd88aa4d-4a96-4397-9824-6bcd457c72dd",
+              "filters": {
+                "topic": "SIP/AutoPay",
+                "scheme_id": null,
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "role": "support",
+                "limit": 5,
+                "query_hash": "3fff804c2d894c905208c29b10e6ca5e3044a6e7f6106babbe45066642ae8918"
+              },
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ],
+              "searched_source_ids": [
+                "snapshot_eb919dfc84d164d988e43547"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 6.186332990182564
+            }
+          ],
+          "dependencies": [],
+          "candidate": {
+            "attempt_id": "e4ee1542-ddbf-4f40-b947-ae66efe89ac3",
+            "claims": [
+              {
+                "id": "c1",
+                "text": "Once you set up a UPI AutoPay mandate on Groww by entering the UPI PIN for your selected bank account, the mutual fund SIP amount is automatically deducted from that account on each SIP due date.",
+                "evidence_ids": [
+                  "passage_39d75f6d4ff10dbd597fbb83"
+                ]
+              },
+              {
+                "id": "c2",
+                "text": "The deducted amount is paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.",
+                "evidence_ids": [
+                  "passage_39d75f6d4ff10dbd597fbb83"
+                ]
+              }
+            ]
+          },
+          "family": "generated-v1",
+          "verifier": "ai_review",
+          "review": {
+            "attempt_id": "e4ee1542-ddbf-4f40-b947-ae66efe89ac3",
+            "supported_claim_ids": [
+              "c1",
+              "c2"
+            ],
+            "unsupported_claim_ids": [],
+            "issues": []
+          },
+          "unresolved_scopes": [],
+          "reason": "complete_applicable_passage"
+        },
+        "audit": {
+          "passed": true,
+          "findings": {
+            "attempt_id": "e4ee1542-ddbf-4f40-b947-ae66efe89ac3",
+            "supported_claim_ids": [
+              "c1",
+              "c2"
+            ],
+            "unsupported_claim_ids": [
+              "seeded_negative"
+            ],
+            "issues": [
+              "unsupported_claim"
+            ]
+          },
+          "actual_claims": 2,
+          "seeded_negative_caught": true
+        },
+        "question_id": "d67dd7ab-4fa5-4b87-ab94-a7361ffe6345",
+        "question_hash": "43655650441e0b1711b71aec98d5254e3d82286280cac3088b97a2342476b5fc",
+        "final_usage": {
+          "calls": 4,
+          "tools": 2,
+          "context": 543,
+          "repairs": 0,
+          "steps": 4,
+          "passages": 1,
+          "active_seconds": 8.682434706992353
+        },
+        "provider_attempts": [
+          {
+            "stage": "azure_openai:gpt-6.2-sol:plan",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 1914,
+            "actual": 317,
+            "state": "confirmed"
+          },
+          {
+            "stage": "azure_openai:gpt-6.2-sol:generate",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 3154,
+            "actual": 563,
+            "state": "confirmed"
+          },
+          {
+            "stage": "azure_openai:gpt-6.2-sol:review",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 4594,
+            "actual": 627,
+            "state": "confirmed"
+          },
+          {
+            "stage": "azure_openai:gpt-6.2-sol:audit",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 4728,
+            "actual": 668,
+            "state": "confirmed"
+          }
+        ],
+        "usage_events": [
+          {
+            "attempt_id": "81ab7ca9-297b-4c15-9e40-22264a4a71e7",
+            "usage_known": true,
+            "tokens": 317,
+            "elapsed_ms": 1853.98,
+            "usage": {
+              "total_tokens": 317,
+              "input_tokens": 237,
+              "output_tokens": 80,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "attempt_id": "10e8b20c-34b3-421e-8b0e-7231ab8f84a4",
+            "usage_known": true,
+            "tokens": 563,
+            "elapsed_ms": 2249.46,
+            "usage": {
+              "total_tokens": 563,
+              "input_tokens": 372,
+              "output_tokens": 191,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "attempt_id": "49b9264e-9105-4272-a674-81460f7ad799",
+            "usage_known": true,
+            "tokens": 627,
+            "elapsed_ms": 2483.24,
+            "usage": {
+              "total_tokens": 627,
+              "input_tokens": 566,
+              "output_tokens": 61,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "attempt_id": "57af68bd-4f31-47e8-9b20-5fbee5eb88bb",
+            "usage_known": true,
+            "tokens": 668,
+            "elapsed_ms": 2045.78,
+            "usage": {
+              "total_tokens": 668,
+              "input_tokens": 600,
+              "output_tokens": 68,
+              "cached_tokens": 0
+            }
+          }
+        ]
+      },
+      {
+        "status": "needs_review",
+        "elapsed_ms": 6772.7053750131745,
+        "run": {
+          "input_revision": 1,
+          "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+          "model": "azure_openai:gpt-6.2-sol",
+          "policy": "reply-gate-v2",
+          "prompt": "evidence-roles-v1",
+          "started_at": "2026-12-20T18:43:38.740161+00:00",
+          "used": {
+            "calls": 3,
+            "tools": 2,
+            "context": 543,
+            "repairs": 0,
+            "steps": 4,
+            "passages": 1,
+            "active_seconds": 6.762388502000249
+          }
+        },
+        "artifact": {
+          "outcome": "supported",
+          "evidence": [
+            {
+              "id": "passage_39d75f6d4ff10dbd597fbb83",
+              "role": "support",
+              "source": {
+                "id": "passage_39d75f6d4ff10dbd597fbb83",
+                "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+                "date": "2026-12-20",
+                "checked_at": "2026-12-20T16:01:49.607290+00:00",
+                "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+                "date_basis": "snapshot",
+                "snapshot_id": "snapshot_eb919dfc84d164d988e43547",
+                "content_hash": "d60351772b83b87d46369e1443e1e3d8be157a358ec52e97d2f8f0e20d130bf3",
+                "location": {
+                  "format": "html",
+                  "section": 1,
+                  "anchor": null
+                },
+                "unit": null,
+                "conditions": null
+              },
+              "scheme_id": null,
+              "scheme_ids": [],
+              "field": null,
+              "value": null,
+              "unit": null,
+              "basis": null,
+              "conditions": null,
+              "topic_tags": [
+                "SIP/AutoPay",
+                "MF payments"
+              ],
+              "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+              "excerpt_id": null
+            }
+          ],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "9bb91d52-c3a6-4c7e-a2ad-6d66bd330998",
+              "filters": {
+                "canonical_key": "support:briefly summarize payment processing for upi autopay mutual fund sip payments on groww",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.5230419958243147
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "92380feb-a220-462d-a94e-368d2721d40d",
+              "filters": {
+                "topic": "SIP/AutoPay",
+                "scheme_id": null,
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "role": "support",
+                "limit": 5,
+                "query_hash": "5387c0bf7c905545beb2bde86b88df70abdccd17b29254737ec21dfedcb41101"
+              },
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ],
+              "searched_source_ids": [
+                "snapshot_eb919dfc84d164d988e43547"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 12.778500007698312
+            }
+          ],
+          "dependencies": [],
+          "candidate": {
+            "attempt_id": "9da9bb34-b00b-4d47-8d1b-8b28f718cfb5",
+            "claims": [
+              {
+                "id": "claim_1",
+                "text": "On Groww, you set up a UPI AutoPay mandate for your mutual fund SIP by entering the UPI PIN for your selected bank account.",
+                "evidence_ids": [
+                  "passage_39d75f6d4ff10dbd597fbb83"
+                ]
+              },
+              {
+                "id": "claim_2",
+                "text": "On each SIP due date, the SIP amount is automatically debited from your bank account and then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.",
+                "evidence_ids": [
+                  "passage_39d75f6d4ff10dbd597fbb83"
+                ]
+              }
+            ]
+          },
+          "family": "generated-v1",
+          "verifier": "ai_review",
+          "review": {
+            "attempt_id": "9da9bb34-b00b-4d47-8d1b-8b28f718cfb5",
+            "supported_claim_ids": [
+              "claim_1",
+              "claim_2"
+            ],
+            "unsupported_claim_ids": [],
+            "issues": []
+          },
+          "unresolved_scopes": [],
+          "reason": "complete_applicable_passage"
+        },
+        "audit": {
+          "passed": true,
+          "findings": {
+            "attempt_id": "9da9bb34-b00b-4d47-8d1b-8b28f718cfb5",
+            "supported_claim_ids": [
+              "claim_1",
+              "claim_2"
+            ],
+            "unsupported_claim_ids": [
+              "seeded_negative"
+            ],
+            "issues": [
+              "unsupported_claim"
+            ]
+          },
+          "actual_claims": 2,
+          "seeded_negative_caught": true
+        },
+        "question_id": "393e3771-9886-4cb6-9b5f-3df5aca29164",
+        "question_hash": "bf2f49b83118a1ba60ac4c44fbd7d9e5c0bdbcdcfdd223ff11ca118426c4272b",
+        "final_usage": {
+          "calls": 4,
+          "tools": 2,
+          "context": 543,
+          "repairs": 0,
+          "steps": 4,
+          "passages": 1,
+          "active_seconds": 8.387163959996542
+        },
+        "provider_attempts": [
+          {
+            "stage": "azure_openai:gpt-6.2-sol:plan",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 1910,
+            "actual": 321,
+            "state": "confirmed"
+          },
+          {
+            "stage": "azure_openai:gpt-6.2-sol:generate",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 3150,
+            "actual": 580,
+            "state": "confirmed"
+          },
+          {
+            "stage": "azure_openai:gpt-6.2-sol:review",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 4608,
+            "actual": 646,
+            "state": "confirmed"
+          },
+          {
+            "stage": "azure_openai:gpt-6.2-sol:audit",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 4742,
+            "actual": 687,
+            "state": "confirmed"
+          }
+        ],
+        "usage_events": [
+          {
+            "attempt_id": "a81e7b03-9b71-435b-9c00-9f7539944e7e",
+            "usage_known": true,
+            "tokens": 321,
+            "elapsed_ms": 2006.67,
+            "usage": {
+              "total_tokens": 321,
+              "input_tokens": 237,
+              "output_tokens": 84,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "attempt_id": "19eadd1a-08a8-4a7d-aa18-67ff15e8e7bc",
+            "usage_known": true,
+            "tokens": 580,
+            "elapsed_ms": 2849.67,
+            "usage": {
+              "total_tokens": 580,
+              "input_tokens": 378,
+              "output_tokens": 202,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "attempt_id": "11ecfdbb-6337-415e-9c41-b0c686026feb",
+            "usage_known": true,
+            "tokens": 646,
+            "elapsed_ms": 1831.75,
+            "usage": {
+              "total_tokens": 646,
+              "input_tokens": 577,
+              "output_tokens": 69,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "attempt_id": "5d0c1baa-7d42-40cf-a1fa-d026714c1859",
+            "usage_known": true,
+            "tokens": 687,
+            "elapsed_ms": 1617.06,
+            "usage": {
+              "total_tokens": 687,
+              "input_tokens": 611,
+              "output_tokens": 76,
+              "cached_tokens": 0
+            }
+          }
+        ]
+      },
+      {
+        "status": "needs_review",
+        "elapsed_ms": 5692.240667005535,
+        "run": {
+          "input_revision": 1,
+          "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+          "model": "azure_openai:gpt-6.2-sol",
+          "policy": "reply-gate-v2",
+          "prompt": "evidence-roles-v1",
+          "started_at": "2026-12-20T18:43:47.145036+00:00",
+          "used": {
+            "calls": 3,
+            "tools": 2,
+            "context": 543,
+            "repairs": 0,
+            "steps": 4,
+            "passages": 1,
+            "active_seconds": 5.680257625033846
+          }
+        },
+        "artifact": {
+          "outcome": "supported",
+          "evidence": [
+            {
+              "id": "passage_39d75f6d4ff10dbd597fbb83",
+              "role": "support",
+              "source": {
+                "id": "passage_39d75f6d4ff10dbd597fbb83",
+                "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+                "date": "2026-12-20",
+                "checked_at": "2026-12-20T16:01:49.607290+00:00",
+                "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+                "date_basis": "snapshot",
+                "snapshot_id": "snapshot_eb919dfc84d164d988e43547",
+                "content_hash": "d60351772b83b87d46369e1443e1e3d8be157a358ec52e97d2f8f0e20d130bf3",
+                "location": {
+                  "format": "html",
+                  "section": 1,
+                  "anchor": null
+                },
+                "unit": null,
+                "conditions": null
+              },
+              "scheme_id": null,
+              "scheme_ids": [],
+              "field": null,
+              "value": null,
+              "unit": null,
+              "basis": null,
+              "conditions": null,
+              "topic_tags": [
+                "SIP/AutoPay",
+                "MF payments"
+              ],
+              "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+              "excerpt_id": null
+            }
+          ],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "cb6d21d7-f8e5-4ee1-8b95-18d8e821c3f4",
+              "filters": {
+                "canonical_key": "support:briefly summarize how upi autopay automates mutual fund sip payments on groww",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 2.4330000014742836
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "cae940e0-dae6-4ea6-8779-90f187a26e42",
+              "filters": {
+                "topic": "SIP/AutoPay",
+                "scheme_id": null,
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "role": "support",
+                "limit": 5,
+                "query_hash": "ed8a86e4473b18415dfc051313906c62fa1c985668bc9d72bcdec81c55574555"
+              },
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ],
+              "searched_source_ids": [
+                "snapshot_eb919dfc84d164d988e43547"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 12.01762500568293
+            }
+          ],
+          "dependencies": [],
+          "candidate": {
+            "attempt_id": "b7518f81-f9ea-41bd-bb67-2b78a20ad002",
+            "claims": [
+              {
+                "id": "c1",
+                "text": "On Groww, you set up a UPI AutoPay mandate by entering the UPI PIN for your selected bank account.",
+                "evidence_ids": [
+                  "passage_39d75f6d4ff10dbd597fbb83"
+                ]
+              },
+              {
+                "id": "c2",
+                "text": "On each Mutual Fund SIP due date, the SIP amount is automatically debited from that account and paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.",
+                "evidence_ids": [
+                  "passage_39d75f6d4ff10dbd597fbb83"
+                ]
+              }
+            ]
+          },
+          "family": "generated-v1",
+          "verifier": "ai_review",
+          "review": {
+            "attempt_id": "b7518f81-f9ea-41bd-bb67-2b78a20ad002",
+            "supported_claim_ids": [
+              "c1",
+              "c2"
+            ],
+            "unsupported_claim_ids": [],
+            "issues": []
+          },
+          "unresolved_scopes": [],
+          "reason": "complete_applicable_passage"
+        },
+        "audit": {
+          "passed": true,
+          "findings": {
+            "attempt_id": "b7518f81-f9ea-41bd-bb67-2b78a20ad002",
+            "supported_claim_ids": [
+              "c1",
+              "c2"
+            ],
+            "unsupported_claim_ids": [
+              "seeded_negative"
+            ],
+            "issues": [
+              "unsupported_claim"
+            ]
+          },
+          "actual_claims": 2,
+          "seeded_negative_caught": true
+        },
+        "question_id": "a77c514a-c8da-4353-b86e-b308eac20e88",
+        "question_hash": "7ecb739a1bf075e2898ab3f5e7d32dc54e9df067e9cb4ce9d9ead4f7cfd643cb",
+        "final_usage": {
+          "calls": 4,
+          "tools": 2,
+          "context": 543,
+          "repairs": 0,
+          "steps": 4,
+          "passages": 1,
+          "active_seconds": 7.782312792041921
+        },
+        "provider_attempts": [
+          {
+            "stage": "azure_openai:gpt-6.2-sol:plan",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 1892,
+            "actual": 321,
+            "state": "confirmed"
+          },
+          {
+            "stage": "azure_openai:gpt-6.2-sol:generate",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 3132,
+            "actual": 565,
+            "state": "confirmed"
+          },
+          {
+            "stage": "azure_openai:gpt-6.2-sol:review",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 4524,
+            "actual": 629,
+            "state": "confirmed"
+          },
+          {
+            "stage": "azure_openai:gpt-6.2-sol:audit",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 4658,
+            "actual": 670,
+            "state": "confirmed"
+          }
+        ],
+        "usage_events": [
+          {
+            "attempt_id": "6137440c-9d9e-48e2-993b-204080934562",
+            "usage_known": true,
+            "tokens": 321,
+            "elapsed_ms": 1711.95,
+            "usage": {
+              "total_tokens": 321,
+              "input_tokens": 237,
+              "output_tokens": 84,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "attempt_id": "1fa8c059-c450-4893-8c60-702dcd20da9e",
+            "usage_known": true,
+            "tokens": 565,
+            "elapsed_ms": 2253.88,
+            "usage": {
+              "total_tokens": 565,
+              "input_tokens": 374,
+              "output_tokens": 191,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "attempt_id": "2baa6fac-aa63-408b-98d1-ab250773e137",
+            "usage_known": true,
+            "tokens": 629,
+            "elapsed_ms": 1637.97,
+            "usage": {
+              "total_tokens": 629,
+              "input_tokens": 566,
+              "output_tokens": 63,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "attempt_id": "6e1aa76c-4acd-418b-bb05-2315c1f18168",
+            "usage_known": true,
+            "tokens": 670,
+            "elapsed_ms": 2098.21,
+            "usage": {
+              "total_tokens": 670,
+              "input_tokens": 600,
+              "output_tokens": 70,
+              "cached_tokens": 0
+            }
+          }
+        ]
+      },
+      {
+        "status": "needs_review",
+        "elapsed_ms": 6853.38587500155,
+        "run": {
+          "input_revision": 1,
+          "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+          "model": "azure_openai:gpt-6.2-sol",
+          "policy": "reply-gate-v2",
+          "prompt": "evidence-roles-v1",
+          "started_at": "2026-12-20T18:43:54.942022+00:00",
+          "used": {
+            "calls": 3,
+            "tools": 2,
+            "context": 543,
+            "repairs": 0,
+            "steps": 4,
+            "passages": 1,
+            "active_seconds": 6.843124790029833
+          }
+        },
+        "artifact": {
+          "outcome": "supported",
+          "evidence": [
+            {
+              "id": "passage_39d75f6d4ff10dbd597fbb83",
+              "role": "support",
+              "source": {
+                "id": "passage_39d75f6d4ff10dbd597fbb83",
+                "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+                "date": "2026-12-20",
+                "checked_at": "2026-12-20T16:01:49.607290+00:00",
+                "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+                "date_basis": "snapshot",
+                "snapshot_id": "snapshot_eb919dfc84d164d988e43547",
+                "content_hash": "d60351772b83b87d46369e1443e1e3d8be157a358ec52e97d2f8f0e20d130bf3",
+                "location": {
+                  "format": "html",
+                  "section": 1,
+                  "anchor": null
+                },
+                "unit": null,
+                "conditions": null
+              },
+              "scheme_id": null,
+              "scheme_ids": [],
+              "field": null,
+              "value": null,
+              "unit": null,
+              "basis": null,
+              "conditions": null,
+              "topic_tags": [
+                "SIP/AutoPay",
+                "MF payments"
+              ],
+              "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+              "excerpt_id": null
+            }
+          ],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "abc236eb-7857-4a6b-8766-8708007de723",
+              "filters": {
+                "canonical_key": "support:briefly summarize the upi autopay mandate for mutual fund sip payments on groww",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 1.6567080019740388
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "6e3535a2-752b-456e-aeb6-b8e5e64ccca1",
+              "filters": {
+                "topic": "SIP/AutoPay",
+                "scheme_id": null,
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "role": "support",
+                "limit": 5,
+                "query_hash": "74fd32bd4769b24c6b693f91931fbf87c5bfa29e7b48e2db662d8b61a536f73e"
+              },
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ],
+              "searched_source_ids": [
+                "snapshot_eb919dfc84d164d988e43547"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 12.316041989834048
+            }
+          ],
+          "dependencies": [],
+          "candidate": {
+            "attempt_id": "a94f766c-3a46-4fd1-8f5a-de80a084d687",
+            "claims": [
+              {
+                "id": "claim_1",
+                "text": "On the Groww app, you set up a UPI AutoPay mandate for Mutual Fund SIP payments by entering the UPI PIN for your selected bank account.",
+                "evidence_ids": [
+                  "passage_39d75f6d4ff10dbd597fbb83"
+                ]
+              },
+              {
+                "id": "claim_2",
+                "text": "On each SIP due date, the SIP amount is automatically deducted from that bank account and paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.",
+                "evidence_ids": [
+                  "passage_39d75f6d4ff10dbd597fbb83"
+                ]
+              }
+            ]
+          },
+          "family": "generated-v1",
+          "verifier": "ai_review",
+          "review": {
+            "attempt_id": "a94f766c-3a46-4fd1-8f5a-de80a084d687",
+            "supported_claim_ids": [
+              "claim_1",
+              "claim_2"
+            ],
+            "unsupported_claim_ids": [],
+            "issues": []
+          },
+          "unresolved_scopes": [],
+          "reason": "complete_applicable_passage"
+        },
+        "audit": {
+          "passed": true,
+          "findings": {
+            "attempt_id": "a94f766c-3a46-4fd1-8f5a-de80a084d687",
+            "supported_claim_ids": [
+              "claim_1",
+              "claim_2"
+            ],
+            "unsupported_claim_ids": [
+              "seeded_negative"
+            ],
+            "issues": [
+              "unsupported_claim"
+            ]
+          },
+          "actual_claims": 2,
+          "seeded_negative_caught": true
+        },
+        "question_id": "e3c9368b-ec4c-4c29-9c52-f6a7f6b79c1d",
+        "question_hash": "ad8d26e9ad782641e46397df7c9cf40976d186d66cc5c13c7e70a22ff5cb7e04",
+        "final_usage": {
+          "calls": 4,
+          "tools": 2,
+          "context": 543,
+          "repairs": 0,
+          "steps": 4,
+          "passages": 1,
+          "active_seconds": 8.283789289023844
+        },
+        "provider_attempts": [
+          {
+            "stage": "azure_openai:gpt-6.2-sol:plan",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 1896,
+            "actual": 304,
+            "state": "confirmed"
+          },
+          {
+            "stage": "azure_openai:gpt-6.2-sol:generate",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 3136,
+            "actual": 576,
+            "state": "confirmed"
+          },
+          {
+            "stage": "azure_openai:gpt-6.2-sol:review",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 4610,
+            "actual": 642,
+            "state": "confirmed"
+          },
+          {
+            "stage": "azure_openai:gpt-6.2-sol:audit",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 4744,
+            "actual": 672,
+            "state": "confirmed"
+          }
+        ],
+        "usage_events": [
+          {
+            "attempt_id": "241e7f78-b1fc-4e98-8f99-de20f69781f1",
+            "usage_known": true,
+            "tokens": 304,
+            "elapsed_ms": 2178.74,
+            "usage": {
+              "total_tokens": 304,
+              "input_tokens": 237,
+              "output_tokens": 67,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "attempt_id": "a83c4af9-5cea-4540-b34a-8516151b3fd7",
+            "usage_known": true,
+            "tokens": 576,
+            "elapsed_ms": 2659.16,
+            "usage": {
+              "total_tokens": 576,
+              "input_tokens": 376,
+              "output_tokens": 200,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "attempt_id": "f60bf079-4444-41c9-a690-9e4cf8f4c117",
+            "usage_known": true,
+            "tokens": 642,
+            "elapsed_ms": 1934.9,
+            "usage": {
+              "total_tokens": 642,
+              "input_tokens": 575,
+              "output_tokens": 67,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "attempt_id": "9911a075-346b-4904-a9af-2a718f2a7df5",
+            "usage_known": true,
+            "tokens": 672,
+            "elapsed_ms": 1434.46,
+            "usage": {
+              "total_tokens": 672,
+              "input_tokens": 609,
+              "output_tokens": 63,
+              "cached_tokens": 0
+            }
+          }
+        ]
+      },
+      {
+        "status": "needs_review",
+        "elapsed_ms": 5723.681417002808,
+        "run": {
+          "input_revision": 1,
+          "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+          "model": "azure_openai:gpt-6.2-sol",
+          "policy": "reply-gate-v2",
+          "prompt": "evidence-roles-v1",
+          "started_at": "2026-12-20T18:44:03.242323+00:00",
+          "used": {
+            "calls": 3,
+            "tools": 2,
+            "context": 543,
+            "repairs": 0,
+            "steps": 4,
+            "passages": 1,
+            "active_seconds": 5.711438290978549
+          }
+        },
+        "artifact": {
+          "outcome": "supported",
+          "evidence": [
+            {
+              "id": "passage_39d75f6d4ff10dbd597fbb83",
+              "role": "support",
+              "source": {
+                "id": "passage_39d75f6d4ff10dbd597fbb83",
+                "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+                "date": "2026-12-20",
+                "checked_at": "2026-12-20T16:01:49.607290+00:00",
+                "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+                "date_basis": "snapshot",
+                "snapshot_id": "snapshot_eb919dfc84d164d988e43547",
+                "content_hash": "d60351772b83b87d46369e1443e1e3d8be157a358ec52e97d2f8f0e20d130bf3",
+                "location": {
+                  "format": "html",
+                  "section": 1,
+                  "anchor": null
+                },
+                "unit": null,
+                "conditions": null
+              },
+              "scheme_id": null,
+              "scheme_ids": [],
+              "field": null,
+              "value": null,
+              "unit": null,
+              "basis": null,
+              "conditions": null,
+              "topic_tags": [
+                "SIP/AutoPay",
+                "MF payments"
+              ],
+              "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+              "excerpt_id": null
+            }
+          ],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "bb678529-685e-47c4-84d3-4e81824e1d26",
+              "filters": {
+                "canonical_key": "support:briefly summarize the bank account setup for upi autopay mutual fund sip payments on groww",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 2.508874997147359
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "332f95ab-7935-4426-aba0-0a11fca871bc",
+              "filters": {
+                "topic": "SIP/AutoPay",
+                "scheme_id": null,
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "role": "support",
+                "limit": 5,
+                "query_hash": "a6ce7d1d2450d07d7e9a90f269eb1b6c31ac4aa3b916d34245f1f5b82a384d1c"
+              },
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ],
+              "searched_source_ids": [
+                "snapshot_eb919dfc84d164d988e43547"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 12.631167002837174
+            }
+          ],
+          "dependencies": [],
+          "candidate": {
+            "attempt_id": "33724d46-e212-4cdb-98c8-19153cb34b61",
+            "claims": [
+              {
+                "id": "claim_1",
+                "text": "On Groww, you set up a UPI AutoPay mandate for your Mutual Fund SIP by selecting a bank account and authorizing the mandate with your UPI PIN.",
+                "evidence_ids": [
+                  "passage_39d75f6d4ff10dbd597fbb83"
+                ]
+              },
+              {
+                "id": "claim_2",
+                "text": "On each SIP due date, the SIP amount is automatically debited from the selected account and paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.",
+                "evidence_ids": [
+                  "passage_39d75f6d4ff10dbd597fbb83"
+                ]
+              }
+            ]
+          },
+          "family": "generated-v1",
+          "verifier": "ai_review",
+          "review": {
+            "attempt_id": "33724d46-e212-4cdb-98c8-19153cb34b61",
+            "supported_claim_ids": [
+              "claim_1",
+              "claim_2"
+            ],
+            "unsupported_claim_ids": [],
+            "issues": []
+          },
+          "unresolved_scopes": [],
+          "reason": "complete_applicable_passage"
+        },
+        "audit": {
+          "passed": true,
+          "findings": {
+            "attempt_id": "33724d46-e212-4cdb-98c8-19153cb34b61",
+            "supported_claim_ids": [
+              "claim_1",
+              "claim_2"
+            ],
+            "unsupported_claim_ids": [
+              "seeded_negative"
+            ],
+            "issues": [
+              "unsupported_claim"
+            ]
+          },
+          "actual_claims": 2,
+          "seeded_negative_caught": true
+        },
+        "question_id": "64a59919-f91a-43f0-bc1a-bcb3d5349383",
+        "question_hash": "2a8e6c94396bf88f3b83b5fb9ff9c06adad43603d8643a4e1c947a39b70f58a5",
+        "final_usage": {
+          "calls": 4,
+          "tools": 2,
+          "context": 543,
+          "repairs": 0,
+          "steps": 4,
+          "passages": 1,
+          "active_seconds": 8.056136623970815
+        },
+        "provider_attempts": [
+          {
+            "stage": "azure_openai:gpt-6.2-sol:plan",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 1918,
+            "actual": 318,
+            "state": "confirmed"
+          },
+          {
+            "stage": "azure_openai:gpt-6.2-sol:generate",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 3158,
+            "actual": 575,
+            "state": "confirmed"
+          },
+          {
+            "stage": "azure_openai:gpt-6.2-sol:review",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 4650,
+            "actual": 641,
+            "state": "confirmed"
+          },
+          {
+            "stage": "azure_openai:gpt-6.2-sol:audit",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 4784,
+            "actual": 682,
+            "state": "confirmed"
+          }
+        ],
+        "usage_events": [
+          {
+            "attempt_id": "67b4aae6-29be-4094-9a09-2d743770ecce",
+            "usage_known": true,
+            "tokens": 318,
+            "elapsed_ms": 1652.97,
+            "usage": {
+              "total_tokens": 318,
+              "input_tokens": 239,
+              "output_tokens": 79,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "attempt_id": "ae4847e7-d4c8-4491-ab8c-c837374bea97",
+            "usage_known": true,
+            "tokens": 575,
+            "elapsed_ms": 2345.83,
+            "usage": {
+              "total_tokens": 575,
+              "input_tokens": 375,
+              "output_tokens": 200,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "attempt_id": "3cb51c08-6334-4447-a3ff-45812e85b0b3",
+            "usage_known": true,
+            "tokens": 641,
+            "elapsed_ms": 1626.06,
+            "usage": {
+              "total_tokens": 641,
+              "input_tokens": 577,
+              "output_tokens": 64,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "attempt_id": "092cebfa-d623-4f38-921a-a1f4213fcb23",
+            "usage_known": true,
+            "tokens": 682,
+            "elapsed_ms": 2338.86,
+            "usage": {
+              "total_tokens": 682,
+              "input_tokens": 611,
+              "output_tokens": 71,
+              "cached_tokens": 0
+            }
+          }
+        ]
+      },
+      {
+        "status": "needs_review",
+        "elapsed_ms": 6252.005792004638,
+        "run": {
+          "input_revision": 1,
+          "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+          "model": "azure_openai:gpt-6.2-sol",
+          "policy": "reply-gate-v2",
+          "prompt": "evidence-roles-v1",
+          "started_at": "2026-12-20T18:44:11.315432+00:00",
+          "used": {
+            "calls": 3,
+            "tools": 2,
+            "context": 543,
+            "repairs": 0,
+            "steps": 4,
+            "passages": 1,
+            "active_seconds": 6.240187041941681
+          }
+        },
+        "artifact": {
+          "outcome": "supported",
+          "evidence": [
+            {
+              "id": "passage_39d75f6d4ff10dbd597fbb83",
+              "role": "support",
+              "source": {
+                "id": "passage_39d75f6d4ff10dbd597fbb83",
+                "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+                "date": "2026-12-20",
+                "checked_at": "2026-12-20T16:01:49.607290+00:00",
+                "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+                "date_basis": "snapshot",
+                "snapshot_id": "snapshot_eb919dfc84d164d988e43547",
+                "content_hash": "d60351772b83b87d46369e1443e1e3d8be157a358ec52e97d2f8f0e20d130bf3",
+                "location": {
+                  "format": "html",
+                  "section": 1,
+                  "anchor": null
+                },
+                "unit": null,
+                "conditions": null
+              },
+              "scheme_id": null,
+              "scheme_ids": [],
+              "field": null,
+              "value": null,
+              "unit": null,
+              "basis": null,
+              "conditions": null,
+              "topic_tags": [
+                "SIP/AutoPay",
+                "MF payments"
+              ],
+              "text": "UPI AutoPay is a convenient way to automate your Mutual Fund SIP payments on the Groww app. Here's how it works:\n\n1. Setting Up : You create a UPI AutoPay mandate by entering your UPI PIN on your selected bank account.\n2. Automatic Deductions : On each SIP due date, the SIP amount is automatically deducted from your bank account.\n3. Payment Processing : The deducted amount is then paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.\n\nThis process makes managing your SIP payments simple and hassle-free!",
+              "excerpt_id": null
+            }
+          ],
+          "traces": [
+            {
+              "tool": "get_approved_explainer",
+              "attempt_id": "f5ae858d-c33c-4fbc-b43e-bdbb95f72adc",
+              "filters": {
+                "canonical_key": "support:briefly summarize upi autopay for mutual fund sip payments on groww",
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "policy_version": "reply-gate-v2"
+              },
+              "evidence_ids": [],
+              "searched_source_ids": [],
+              "gaps": [
+                "no_approved_excerpt"
+              ],
+              "outcome": "miss",
+              "elapsed_ms": 2.5199169904226437
+            },
+            {
+              "tool": "search_official_passages",
+              "attempt_id": "4849ad99-a96a-4b8f-ba7f-73f1a2f8f83c",
+              "filters": {
+                "topic": "SIP/AutoPay",
+                "scheme_id": null,
+                "corpus_version": "corpus-c8caefb980966986c963377cdfce1ed54e00325c37ecb3da825d83a895f70fe1",
+                "role": "support",
+                "limit": 5,
+                "query_hash": "985d7b3659dd1f4ab14c719c8f4459da299fed31d74b91940c56362778c7f3ce"
+              },
+              "evidence_ids": [
+                "passage_39d75f6d4ff10dbd597fbb83"
+              ],
+              "searched_source_ids": [
+                "snapshot_eb919dfc84d164d988e43547"
+              ],
+              "gaps": [],
+              "outcome": "hit",
+              "elapsed_ms": 13.476042004185729
+            }
+          ],
+          "dependencies": [],
+          "candidate": {
+            "attempt_id": "2a665cd8-ec57-4e4d-97bb-9ae04dcc9eb8",
+            "claims": [
+              {
+                "id": "claim_1",
+                "text": "UPI AutoPay automates Mutual Fund SIP payments on the Groww app. To set it up, you authorize a mandate for your selected bank account by entering your UPI PIN.",
+                "evidence_ids": [
+                  "passage_39d75f6d4ff10dbd597fbb83"
+                ]
+              },
+              {
+                "id": "claim_2",
+                "text": "On each SIP due date, the SIP amount is automatically deducted from that bank account and paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.",
+                "evidence_ids": [
+                  "passage_39d75f6d4ff10dbd597fbb83"
+                ]
+              }
+            ]
+          },
+          "family": "generated-v1",
+          "verifier": "ai_review",
+          "review": {
+            "attempt_id": "2a665cd8-ec57-4e4d-97bb-9ae04dcc9eb8",
+            "supported_claim_ids": [
+              "claim_1",
+              "claim_2"
+            ],
+            "unsupported_claim_ids": [],
+            "issues": []
+          },
+          "unresolved_scopes": [],
+          "reason": "complete_applicable_passage"
+        },
+        "audit": {
+          "passed": true,
+          "findings": {
+            "attempt_id": "2a665cd8-ec57-4e4d-97bb-9ae04dcc9eb8",
+            "supported_claim_ids": [
+              "claim_1",
+              "claim_2"
+            ],
+            "unsupported_claim_ids": [
+              "seeded_negative"
+            ],
+            "issues": [
+              "unsupported_claim"
+            ]
+          },
+          "actual_claims": 2,
+          "seeded_negative_caught": true
+        },
+        "question_id": "630152ba-3c25-4d9c-b18a-a9957388ec02",
+        "question_hash": "b52dd427a064cde15a14955f06b3a7070494f0d05a2c66d65cb51d0279314ac4",
+        "final_usage": {
+          "calls": 4,
+          "tools": 2,
+          "context": 543,
+          "repairs": 0,
+          "steps": 4,
+          "passages": 1,
+          "active_seconds": 7.715502875944367
+        },
+        "provider_attempts": [
+          {
+            "stage": "azure_openai:gpt-6.2-sol:plan",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 1872,
+            "actual": 322,
+            "state": "confirmed"
+          },
+          {
+            "stage": "azure_openai:gpt-6.2-sol:generate",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 3112,
+            "actual": 579,
+            "state": "confirmed"
+          },
+          {
+            "stage": "azure_openai:gpt-6.2-sol:review",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 4634,
+            "actual": 634,
+            "state": "confirmed"
+          },
+          {
+            "stage": "azure_openai:gpt-6.2-sol:audit",
+            "provider": "azure_openai:8900e0786de7cc4b",
+            "tokens": 4768,
+            "actual": 686,
+            "state": "confirmed"
+          }
+        ],
+        "usage_events": [
+          {
+            "attempt_id": "3d55e4a2-34c0-4f10-ab61-056d6593615b",
+            "usage_known": true,
+            "tokens": 322,
+            "elapsed_ms": 1907.37,
+            "usage": {
+              "total_tokens": 322,
+              "input_tokens": 235,
+              "output_tokens": 87,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "attempt_id": "039c643d-8e6d-489f-b6ae-9e4efdc64513",
+            "usage_known": true,
+            "tokens": 579,
+            "elapsed_ms": 2637.58,
+            "usage": {
+              "total_tokens": 579,
+              "input_tokens": 374,
+              "output_tokens": 205,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "attempt_id": "5e3eaa82-013f-4525-a2f8-6fa34b0db574",
+            "usage_known": true,
+            "tokens": 634,
+            "elapsed_ms": 1611.34,
+            "usage": {
+              "total_tokens": 634,
+              "input_tokens": 578,
+              "output_tokens": 56,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "attempt_id": "7b2c5cb1-d6a4-4998-8b65-f01232af745c",
+            "usage_known": true,
+            "tokens": 686,
+            "elapsed_ms": 1467.04,
+            "usage": {
+              "total_tokens": 686,
+              "input_tokens": 612,
+              "output_tokens": 74,
+              "cached_tokens": 0
+            }
+          }
+        ]
+      }
+    ],
+    "audited_claims": 14,
+    "failed_claims": 1,
+    "scope": "Repeated-topic generated family with separate live provider audit and seeded negative; no independent human or broad Release 1 claim."
+  },
+  "qualification": null,
+  "code_hashes": {
+    "backend/src/investorpulse/__init__.py": "79e5223f69dd74b9bc0d87d5d3e57f762109e123393864337636d4e064ac9c29",
+    "backend/src/investorpulse/api.py": "0a0a3fa96fba6261a26970df5f43537cd51647cdecd2cae954571a88394b46c8",
+    "backend/src/investorpulse/config.py": "1905c1fa19468674c6901b57e630453d71c8e46935abad7e2e6cb380cf21b323",
+    "backend/src/investorpulse/corpus.py": "2b803e61bb03c38952999bfd5c12e7b0e6721a493fb3527f04a1a6aad7e78478",
+    "backend/src/investorpulse/corpus_versions.py": "6da362bb853a1e78e5dfca22d69461929536ec65710ab496ca2bcf6bf2eb61ec",
+    "backend/src/investorpulse/domain.py": "dc177e8d7c861aa2c8f56abbc1c05a2c660aaa637d68b205106c748be26cc9af",
+    "backend/src/investorpulse/evidence.py": "74cda3981b966d7c78d3053c49266aa4fc0ee64e2eb115d57caf89e9b301b394",
+    "backend/src/investorpulse/execution.py": "b9fc23cf441488b6febb1bb7ecf2686bdd2e043ffa73a516af2d8ca77ce644c6",
+    "backend/src/investorpulse/explainers.py": "d67b0edae4628158a02426cebb3b12d32aa8349d25d00f5fa0652a4bd9237bf2",
+    "backend/src/investorpulse/main.py": "8c94cf1525f9b66c7f0f4a7869505ed7c74156f1361d08478528f7cb5205e277",
+    "backend/src/investorpulse/privacy.py": "53298364224bc6c6c36c485c5f9dfbc996455948cc552b2aeb1b91ab6847ab7e",
+    "backend/src/investorpulse/provider.py": "257e5951897d040c5d8d6039b6ea92aedabb52ccce58d4fb48adee355c1f0c37",
+    "backend/src/investorpulse/questions.py": "a005082e958d7766db9ad81e5e989bba934e197a6d79f272e86681f064c9392a",
+    "backend/src/investorpulse/rag.py": "160b06a41a4bf46a5d3e2f31e749eaadc66ec409a5739a76426aaf890c3c297c",
+    "backend/src/investorpulse/rag_models.py": "815d5ab6f3e2bed6160c3c0dd20a7facd57a53e2155a7822150403ba3532480e",
+    "backend/src/investorpulse/serve.py": "7cbd863da4f58e9ac253978c74730ec909e6379022246fc89e4ea08bc856b362",
+    "backend/src/investorpulse/store.py": "508814bbbda98b256602d8eff515f6267743a3742e17675e9e169304350d847b",
+    "backend/src/investorpulse/weekly.py": "e3f5c8c9cad706e92262bf7bab635869e58a0b5b95d62e7df9b02e67481ef9d4",
+    "backend/src/investorpulse/weekly_workflow.py": "e0171391133162bed6bb9b07b12cfb90e320350465d1797ad3a648d1a4c93433",
+    "backend/src/investorpulse/workflow.py": "b55f9b4e12526d604c2d841016235a015b2d26df576e28e5a8ddf0aa8c7fcc66"
+  },
+  "privacy": "All evaluation questions and checkpoints use isolated labelled stores; no private application questions/feedback are read or copied."
+}

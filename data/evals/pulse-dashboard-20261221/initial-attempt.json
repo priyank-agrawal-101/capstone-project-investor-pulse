@@ -1,0 +1,7 @@
+{
+  "status": "not_executable",
+  "build_failure": "Narrow inferred test fixture type rejected a different count dictionary",
+  "browser_failure": "Production server was started before the failed build was corrected; connection refused",
+  "fix": "Use the public contract type for fixture and wait for a successful build before verification",
+  "live_app_on_3000_affected": false
+}

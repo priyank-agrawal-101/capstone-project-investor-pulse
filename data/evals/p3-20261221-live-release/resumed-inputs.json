@@ -1,0 +1,18 @@
+{
+  "prior_run": "p3-20261221-live-verified",
+  "import_id": "a7c74f08-03c3-400a-bb5c-ae96db72aa7c",
+  "controlled_question_ids": [
+    "aa1033b9-0e42-410b-a569-1ef613813ef4",
+    "1a01d34b-e58f-4f9c-9f55-4840f5fc2bfe",
+    "84debd94-d887-43be-a59c-c4d5d98495a1",
+    "553d5593-de60-4e82-96e5-2558199b907a",
+    "90c56ba0-2fac-4507-87be-2e8e2c7a08bd",
+    "f73c0b7c-2b66-4195-b46b-7191b07d9581",
+    "d54c1bad-61dd-46fa-b6be-1b592f05e1b5",
+    "26fe6f98-953c-46a2-95eb-4bf1a953b5ed",
+    "23d3c30d-65e7-4aa1-93da-50f3ecd8f163",
+    "7eeeaf79-a38d-4ea0-bbcf-def1671e2244"
+  ],
+  "new_submissions": 0,
+  "reason": "New compact classifier prompt identity; original failed run and usage preserved."
+}

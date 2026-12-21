@@ -1,0 +1,33 @@
+{
+  "status": "passed_scoped_local",
+  "software": {
+    "passed": 40,
+    "skipped": 2
+  },
+  "backend_tests": 111,
+  "actual_api": "passed",
+  "production_display": {
+    "path": "data/evals/p4-20261221-local-display/receipt.json",
+    "sha256": "611a96fce6c951395fc8d2272879dab693b4fe595272dd0f0d3977ec4653d2bd",
+    "verified": true
+  },
+  "live_response": {
+    "path": "data/evals/p4-20261221-response-family/live.json",
+    "sha256": "08b2188f23b3a5f50b2fd625dc2164a6da235d6e8165d04d6e288381eb34e11c",
+    "verified": true
+  },
+  "live_weekly": "passed",
+  "assignment_checks": {
+    "feasibility": "passed for admitted source/workflow scope",
+    "correctness_of_edits": "passed isolated target/version diffs; no external action qualification",
+    "grounding_compliance": "passed exact proofs and live generated audits; no held-out accuracy claim"
+  },
+  "next": "P4.2 UI improvements and affected local regression, subject to recorded limitations",
+  "limitations": [
+    "Frozen retrieval remains 2/18 on narrow admitted corpus; broader golden source coverage is incomplete",
+    "Live generated sample is repeated-topic and project-authored; no independent held-out accuracy score",
+    "New weekly synthesis is a private candidate, not approved publication",
+    "Authenticated MCP and hosted acceptance require P4.3/P4.4; external cases skipped",
+    "Official used-source inventory is below final 30+ URL requirement"
+  ]
+}

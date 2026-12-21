@@ -1,0 +1,15 @@
+{
+  "candidate": "p4-exit-load-definition-50dddc993fa97afe852bdea9",
+  "decision": {
+    "candidate_hash": "34710e01d5e17fad34581cf77cd14874baa856ea30c453355b7613b6f9b60f5b",
+    "decision": "approve",
+    "role": "education",
+    "currency": "snapshot",
+    "reviewed": true,
+    "reviewer": "implementation_review"
+  },
+  "previous_active": "corpus-9c18244bd2d6b904f69eed0b1b7add64754ae94a892a7ec44df4b44388fdef67",
+  "active": "corpus-16e63239b8980b8182d17dd6d43c919391eb6170bfc9f7467697647b26b06aee",
+  "source_url": "https://groww.in/help/mutual-funds/order/what-is-exit-load--71",
+  "scope": "Exact generic definition only; no scheme rate, calculation or automatic knowledge activation"
+}

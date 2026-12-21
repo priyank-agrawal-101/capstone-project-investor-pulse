@@ -1,0 +1,70 @@
+{
+  "human_decision": "Exact-version review explicitly confirmed by the user in this session.",
+  "activations": [
+    {
+      "id": "6921a3738684b550f46134a938c28da8563b5db0cd46f91d4078f3b30bfef0a8",
+      "version": 3,
+      "artifact_hash": "2f50ce38b9bc402bc18ee5d1a81c97ffc9e067fd278b5d6a6ac5f736b1153664"
+    },
+    {
+      "id": "abac2b350765014ca6b9f79acf3198effe4f66a2855066d0dc08a002d72ba67e",
+      "version": 3,
+      "artifact_hash": "d69410e108cd2e0bb2c02be6427032a2209cbcf5986f5ed12d5b2c28b5a48244"
+    }
+  ],
+  "public_projection": {
+    "id": "82114815c54df147ada857091fd5753ec8eca67c1ef282747d3ea9d51e257c6c",
+    "week": "2026-12-07",
+    "end": "2026-12-14",
+    "version": 1,
+    "total": 830,
+    "themes": [
+      {
+        "name": "App experience",
+        "count": 233,
+        "action": "Inspect reported app journeys and available recovery guidance."
+      },
+      {
+        "name": "Payments & SIPs",
+        "count": 13,
+        "action": "Review payment-status messages and available help guidance."
+      },
+      {
+        "name": "KYC & onboarding",
+        "count": 9,
+        "action": "Review onboarding steps and verification help."
+      }
+    ],
+    "quotes": [
+      "The chart never opens in one go with this app, the chart opens after trying 5-6 times, so how will anyone trade in such a situation, it is a very",
+      "I had negative balance on 5th November 2026 against that I had pledged my mf units , on 17th November 2026 my mf units was transferred to you guys ,but",
+      "I'm genuinely telling you guys please avoid to use groww for use f&O trading & also equity because on every trade too much charges & if you trading in f&O"
+    ],
+    "signals": [
+      {
+        "origin": "reviewer_validation",
+        "title": "HDFC Flexi Cap Direct Plan Growth \u00b7 BER,TER",
+        "count": 5,
+        "week": "2026-12-21"
+      },
+      {
+        "origin": "reviewer_validation",
+        "title": "UPI AutoPay overview",
+        "count": 5,
+        "week": "2026-12-21"
+      }
+    ],
+    "partial": true,
+    "body": "App feedback for 2026-12-07 to 2026-12-14 (end exclusive): 830 reviewed submissions.\n\nApp experience: 233 reviews. Inspect reported app journeys and available recovery guidance.\n\nPayments & SIPs: 13 reviews. Review payment-status messages and available help guidance.\n\nKYC & onboarding: 9 reviews. Review onboarding steps and verification help.\n\n\u201cThe chart never opens in one go with this app, the chart opens after trying 5-6 times, so how will anyone trade in such a situation, it is a very\u201d\n\n\u201cI had negative balance on 5th November 2026 against that I had pledged my mf units , on 17th November 2026 my mf units was transferred to you guys ,but\u201d\n\n\u201cI'm genuinely telling you guys please avoid to use groww for use f&O trading & also equity because on every trade too much charges & if you trading in f&O\u201d\n\nGeneric / unclassified: 566 reviews.\n\nRecurring support questions are listed separately from app-review counts for IST week 2026-12-21.\n\nValidation submissions are labelled separately from investor questions.\n\nThis partial report uses conservative action ideas; richer synthesis needs further review.",
+    "published_at": "2026-12-20T19:48:11.067829+00:00",
+    "counts": {
+      "Generic / unclassified": 566,
+      "App experience": 233,
+      "Statements & records": 5,
+      "Payments & SIPs": 13,
+      "KYC & onboarding": 9,
+      "Withdrawals": 4
+    },
+    "classified": 830
+  }
+}

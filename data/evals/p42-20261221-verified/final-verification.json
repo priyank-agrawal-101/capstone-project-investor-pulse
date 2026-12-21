@@ -1,0 +1,86 @@
+{
+  "phase": "P4.2",
+  "status": "passed_scoped_local",
+  "software": {
+    "backend_tests": 118,
+    "typecheck": "passed",
+    "production_build": "passed",
+    "openapi_contracts_match": true,
+    "production_browser_tests": 20,
+    "production_browser_skipped": 0,
+    "browser_scope": "19 labelled interface fixtures + one actual admitted-corpus/reviewer integration",
+    "browser_seconds": 10.4
+  },
+  "layouts": {
+    "checks": 21,
+    "screens": [
+      "home",
+      "chat",
+      "learn",
+      "pulse",
+      "support",
+      "about",
+      "reviewer login"
+    ],
+    "modes": [
+      "1440px desktop",
+      "320px mobile",
+      "CSS 200% zoom"
+    ],
+    "overflow": 0,
+    "page_errors": 0,
+    "reduced_motion": "enabled for capture"
+  },
+  "actual_general_question": {
+    "evidence": "../p42-20261221-general-question/receipt.json",
+    "one_question_job_signal_publication": true,
+    "source": "Exact reviewed Groww Help definition",
+    "fund_required": false,
+    "model_calls": 0,
+    "reload_handoff_owner_recovery": "passed"
+  },
+  "concept_variants": "../p4-20261221-ui-after/concept-checks.json",
+  "live_response_family": {
+    "evidence": "../p42-20261221-concept-final-family/live.json",
+    "cases": 8,
+    "audited_claims": 16,
+    "all_automatic_releases": true,
+    "scope": "Changed concept routing requalified; project-authored repeated-topic family, not broad held-out accuracy"
+  },
+  "runtime": {
+    "observed_store_counts": {
+      "reviews": 830,
+      "questions": 20,
+      "imports": 1,
+      "pulses": 3,
+      "weekly_jobs": 5
+    },
+    "published_pulse_matches_approved": true,
+    "active_explainers": 2,
+    "weekly_jobs_unchanged": true,
+    "question_count_note": "Current shared application state observed, not attributed to isolated evals; no existing questions deleted or rewritten"
+  },
+  "design_resources": {
+    "uiux": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/ui-ux-pro-max/SKILL.md",
+    "motion": "https://github.com/motiondivision/motion",
+    "applied": "Progressive disclosure, visible labels, focus/touch/zoom safeguards; Motion translation only on already checked answer, disabled under reduced motion"
+  },
+  "code_sha256": {
+    "frontend/src/components/chat.tsx": "1e7b1b08010a74e6db55886db6b456caf6187b1f3467f7a414a9b6ca72ec74af",
+    "frontend/src/components/corpus-review.tsx": "4be43464f5cda8b48054cda9c4029b12b90175fbb6a8b0f2e17523aadb196072",
+    "frontend/src/components/explainer-review.tsx": "1ce43422fe9848408ec6f8face2edacdfcc5542802546183a982892bf0d65c8a",
+    "frontend/src/components/insight-slider.tsx": "20edfc0d3ec72b1455d68e4f9309f50c3fa952013dc86fc77c32d71bf2463921",
+    "frontend/src/components/pulse-report.tsx": "fc09d4214f8b41148081641638088c9bf510b62fab2f3683962fa69eb6dd64ea",
+    "frontend/src/components/ui.tsx": "7e32561c85533b2ce24748ac170ecf9820ebe1d03f73974caaccc0e2904acb13",
+    "frontend/src/app/globals.css": "550571782633da0c393ce0552e74d21eaad224c2b960289507d5bab7681d83ea",
+    "backend/src/investorpulse/rag.py": "200d50cfd3973a58dbab2aa0dc74374d6e6da8aa2dcb0c1177184f871f6c1b02",
+    "frontend/tests/usability.spec.ts": "3a48c7d3761212781fa08ee7790591912cdf78adbeeeee776bc77d173d62f8fe"
+  },
+  "external_effects": 0,
+  "limits": [
+    "No broad usability study or accessibility certification",
+    "Broader source coverage, authenticated MCP and hosting remain independent gates"
+  ],
+  "final_condition_guard": "Only verified complete generic definition phrasings use the concept route; qualified time/unknown-scheme requests retain clarification",
+  "generated_family_qualified": true
+}

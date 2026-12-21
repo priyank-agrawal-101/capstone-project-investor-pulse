@@ -8,3 +8,5 @@ langgraph-checkpoint-sqlite==3.2.0
 groq==1.7.0
 mcp==1.30.0
 openai==3.74.1
+httpx==0.29.0
+jsonschema==4.26.0

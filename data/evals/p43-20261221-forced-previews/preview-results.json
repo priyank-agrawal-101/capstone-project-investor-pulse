@@ -1,0 +1,41 @@
+{
+  "scope": "Authenticated deployed schemas, synthetic no-effect placeholders; not target access or actual artifact approval",
+  "results": [
+    {
+      "tool": "google_docs_append_text",
+      "status": "dry_run",
+      "target_access_checked": false,
+      "policy_diagnostics": [
+        {
+          "code": "APPEND_DISABLED",
+          "message": "This live capability is disabled in local configuration."
+        },
+        {
+          "code": "POLICY_DENIED",
+          "message": "Document is not in DOCS_ALLOWED_DOCUMENT_IDS. Empty allowlists deny live append."
+        }
+      ],
+      "forced_dry_run": true,
+      "confirmation": false,
+      "external_effects": 0
+    },
+    {
+      "tool": "gmail_create_draft",
+      "status": "dry_run",
+      "target_access_checked": false,
+      "policy_diagnostics": [
+        {
+          "code": "DRAFT_DISABLED",
+          "message": "This live capability is disabled in local configuration."
+        },
+        {
+          "code": "POLICY_DENIED",
+          "message": "Every recipient must match an allowed exact address or domain. Empty allowlists deny live email actions."
+        }
+      ],
+      "forced_dry_run": true,
+      "confirmation": false,
+      "external_effects": 0
+    }
+  ]
+}

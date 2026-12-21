@@ -1,0 +1,152 @@
+{
+  "scope": "Actual production public pages and reviewer login; CSS 200% zoom, 320px and desktop; reduced motion",
+  "checks": [
+    {
+      "screen": "home",
+      "mode": "desktop",
+      "overflow": false,
+      "h1": 1,
+      "pageErrors": 0
+    },
+    {
+      "screen": "chat",
+      "mode": "desktop",
+      "overflow": false,
+      "h1": 1,
+      "pageErrors": 0
+    },
+    {
+      "screen": "learn",
+      "mode": "desktop",
+      "overflow": false,
+      "h1": 1,
+      "pageErrors": 0
+    },
+    {
+      "screen": "pulse",
+      "mode": "desktop",
+      "overflow": false,
+      "h1": 1,
+      "pageErrors": 0
+    },
+    {
+      "screen": "support",
+      "mode": "desktop",
+      "overflow": false,
+      "h1": 1,
+      "pageErrors": 0
+    },
+    {
+      "screen": "about",
+      "mode": "desktop",
+      "overflow": false,
+      "h1": 1,
+      "pageErrors": 0
+    },
+    {
+      "screen": "reviewer",
+      "mode": "desktop",
+      "overflow": false,
+      "h1": 1,
+      "pageErrors": 0
+    },
+    {
+      "screen": "home",
+      "mode": "mobile",
+      "overflow": false,
+      "h1": 1,
+      "pageErrors": 0
+    },
+    {
+      "screen": "chat",
+      "mode": "mobile",
+      "overflow": false,
+      "h1": 1,
+      "pageErrors": 0
+    },
+    {
+      "screen": "learn",
+      "mode": "mobile",
+      "overflow": false,
+      "h1": 1,
+      "pageErrors": 0
+    },
+    {
+      "screen": "pulse",
+      "mode": "mobile",
+      "overflow": false,
+      "h1": 1,
+      "pageErrors": 0
+    },
+    {
+      "screen": "support",
+      "mode": "mobile",
+      "overflow": false,
+      "h1": 1,
+      "pageErrors": 0
+    },
+    {
+      "screen": "about",
+      "mode": "mobile",
+      "overflow": false,
+      "h1": 1,
+      "pageErrors": 0
+    },
+    {
+      "screen": "reviewer",
+      "mode": "mobile",
+      "overflow": false,
+      "h1": 1,
+      "pageErrors": 0
+    },
+    {
+      "screen": "home",
+      "mode": "zoom",
+      "overflow": false,
+      "h1": 1,
+      "pageErrors": 0
+    },
+    {
+      "screen": "chat",
+      "mode": "zoom",
+      "overflow": false,
+      "h1": 1,
+      "pageErrors": 0
+    },
+    {
+      "screen": "learn",
+      "mode": "zoom",
+      "overflow": false,
+      "h1": 1,
+      "pageErrors": 0
+    },
+    {
+      "screen": "pulse",
+      "mode": "zoom",
+      "overflow": false,
+      "h1": 1,
+      "pageErrors": 0
+    },
+    {
+      "screen": "support",
+      "mode": "zoom",
+      "overflow": false,
+      "h1": 1,
+      "pageErrors": 0
+    },
+    {
+      "screen": "about",
+      "mode": "zoom",
+      "overflow": false,
+      "h1": 1,
+      "pageErrors": 0
+    },
+    {
+      "screen": "reviewer",
+      "mode": "zoom",
+      "overflow": false,
+      "h1": 1,
+      "pageErrors": 0
+    }
+  ]
+}

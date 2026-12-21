@@ -22,14 +22,16 @@ class Limits:
 
 
 class Budget:
-    def __init__(self, store: Store, run_id: str, limits: Limits, *, job_id: str | None = None, fence: int | None = None, ledger=None):
+    def __init__(self, store: Store, run_id: str, limits: Limits, *, job_id: str | None = None, fence: int | None = None, ledger=None, job_table: str = "jobs"):
         self.store,self.run_id,self.limits,self.job_id,self.fence=store,run_id,limits,job_id,fence
+        if job_table not in {"jobs", "weekly_jobs"}: raise ValueError("Unsupported job repository")
+        self.job_table=job_table
         self.ledger=ledger
         self.clock=time.monotonic()
 
     def _check_fence(self, db):
         if self.job_id is not None:
-            row=db.execute('SELECT state,fence FROM jobs WHERE id=?',(self.job_id,)).fetchone()
+            row=db.execute(f'SELECT state,fence FROM {self.job_table} WHERE id=?',(self.job_id,)).fetchone()
             if not row or row['state']!='running' or row['fence']!=self.fence:raise DomainError('LEASE_LOST','The current worker owns this saved job.',409)
 
     def _change(self, kind: str, amount: float = 1) -> dict:

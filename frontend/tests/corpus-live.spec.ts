@@ -7,7 +7,8 @@ test("live admitted corpus and protected reviewer pagination share the actual ba
   expect(library.ok()).toBeTruthy();
   const entries=await library.json();
   expect(entries.filter((item:{kind:string})=>item.kind==="fund")).toHaveLength(30);
-  expect(entries.filter((item:{kind:string})=>item.kind==="faq")).toHaveLength(1);
+  expect(entries.filter((item:{kind:string})=>item.kind==="faq").length).toBeGreaterThanOrEqual(1);
+  expect(entries.some((item:{id:string})=>item.id==="p4-exit-load-definition-50dddc993fa97afe852bdea9")).toBeTruthy();
   expect(entries.filter((item:{kind:string})=>item.kind==="fund").every((item:{facts:Record<string,string>})=>Object.keys(item.facts).sort().join(",")==="ber,nav,ter")).toBeTruthy();
   expect((await page.request.get("/api/internal/corpus/candidates")).status()).toBe(401);
   await page.goto("/reviewer");

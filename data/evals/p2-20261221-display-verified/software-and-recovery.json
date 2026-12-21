@@ -1,0 +1,45 @@
+{
+  "issue": "A public API response could replace the anonymous cookie between question submission and saved-question reads.",
+  "fix": [
+    "Establish signed anonymous cookie on the document response.",
+    "Do not persist new owner cookies on public API reads.",
+    "Recover saved-question polling from temporary read failures and provide a read refresh."
+  ],
+  "checks": {
+    "backend": {
+      "passed": 92,
+      "failed": 0
+    },
+    "frontend_typecheck": "passed",
+    "production_build": "passed",
+    "browser_regression": {
+      "passed": 11,
+      "skipped": 1,
+      "failed": 0,
+      "scope": "labelled fixtures plus actual unauthenticated proxy guard"
+    },
+    "real_typed_journey": {
+      "status": "passed",
+      "receipt": "../p2-20261221-display-typed-fixed/receipt.json"
+    },
+    "real_production_recovery": {
+      "status": "passed",
+      "receipt": "../p2-20261221-display-recovery/receipt.json",
+      "delayed_public_reads": 3,
+      "injected_read_failures": 1,
+      "owner_session_stable": true
+    }
+  },
+  "preserved_failure": "../p2-20261221-display-typed-before/failure.json",
+  "first_model_audit": {
+    "status": "partial",
+    "successful_cases": 7,
+    "total_cases": 8,
+    "audited_claims": 14,
+    "failed_claims": 1,
+    "receipt": "../p2-20261221-display-family/live.json",
+    "unknown_provider_usage_preserved": true
+  },
+  "external_effects": 0,
+  "private_feedback_imported": false
+}

@@ -51,7 +51,7 @@ flowchart TD
 
 “Confident” means the [release conditions](architecture.md#reply-release-gate) pass. A model's confidence score does not authorize publication. Reviewed snapshots are labelled with their dates; the app makes no live-price promise.
 
-An investor can select **Connect with Human** on the same question. Existing answers and evidence remain available. This is an anonymous in-app reviewer workflow, with no investor email-ticket pipeline in Release 1.
+**Connect with Human is deferred by user decision.** Investors retain their saved questions, answers and evidence; uncertainty still enters the protected reviewer workflow. Release 1 provides official Groww help links, with no investor-requested handoff or email-ticket pipeline.
 
 The homepage question bar starts this same saved-chat flow directly. The [six public interfaces](ux-design.md#public-screens-and-navigation) also include learning, published pulse reports, official support resources, and About.
 
@@ -70,7 +70,7 @@ Wider app-experience feedback can inform the pulse. It must not be represented a
 
 ### 3. Close the knowledge loop
 
-- Count each accepted question once; retries, reloads, edits, and handoff do not inflate recurrence.
+- Count each accepted question once; retries, reloads, and edits do not inflate recurrence.
 - Surface equivalent questions under the recurrence rule in R07.
 - Reuse a current, human-approved explainer for a later matching question while retaining its underlying official sources.
 - Record actual reuse and invalidate dependent content when its evidence becomes ineligible.

@@ -25,17 +25,24 @@ Below 768px, stack panels and use labelled mobile navigation. Support 320px scre
 
 | Screen | Route | Main experience |
 | --- | --- | --- |
-| Homepage | `/` | Large question bar, starter chips, featured questions, "Did you know?" myth/fact slider |
-| Chat & KB | `/chat`, `/chat/{id}` | Saved question/answer, citation/dates, optional fund, recent session questions, relevant knowledge, human help |
-| Weekly Pulse | `/pulse` | Published weeks, themes/counts, cleared quotes, suggested actions, recurring questions |
+| Homepage | `/` | Question-first hero, two dated NAV snapshots, featured questions, "Did you know?" myth/fact slider |
+| Chat & KB | `/chat`, `/chat/{id}` | Saved question/answer, citation/dates, conditional fund clarification, recent questions and related learning in disclosures, official help links |
+| Weekly Pulse | `/pulse` | Published week selection; overview coverage cards, full topic distribution, action ideas, question signals, weekly report and published-week totals |
 | FAQs & Learning | `/learn` | Shared reviewed knowledge, topic filtering, dated fund facts, optional official videos |
 | Groww Support | `/groww-support` | Verified external help/contact links and institutional email |
 | About | `/about` | Purpose, supported scope, records/privacy, source/review flow, independent-app identity |
 
-- Primary navigation: Ask & Learn, FAQs, Weekly Pulse; logo returns home. Groww Support is a utility link; About and Reviewer Mode are available in the footer.
+- Primary navigation: Ask, Learn, Weekly Pulse and Official help; logo returns home. About and Reviewer Mode remain in the footer.
 - FAQ/KB/home cards reuse one content library. Browsing and filtering create no question records or model calls.
 - Start with featured questions. Show popularity/counts only when actual records support them.
 - Source dates distinguish effective dates from snapshot/check dates. Individual fund facts show their own source/date.
+
+## Homepage NAV snapshots
+
+- The question box stays primary. A soft mint gradient and dotted texture frame two reviewed NAV cards alongside it on desktop; cards follow the question box on mobile. Background decoration has no financial meaning.
+- Select the newest eligible NAV within each reviewed house (Groww and HDFC), with title order as a neutral tie-breaker; never rank by NAV or performance. Preserve the exact stored decimal string, INR unit, official source link, effective date and check date.
+- Use only fund records with positive numeric NAV and field-specific INR/effective-date evidence. Omit the panel if none qualify; a loading state contains no invented values. Browsing makes no question record or model call.
+- Label these as examples and dated snapshots, not a live price feed. No gains, return arrows or fabricated history charts. Card entrance respects reduced motion; question input remains available immediately.
 
 ## Homepage myth/fact slider
 
@@ -80,7 +87,7 @@ sequenceDiagram
 
 - `/reviewer` uses one configured shared username/password. Investor use and published pulse reading need no login.
 - Reviewer tabs: Pulse, Question queue, Knowledge, Import, Actions. No individual-account management.
-- Question queue separates exceptions, human requests, and answered history. Existing published replies remain identifiable during human edits.
+- Question queue separates exceptions and answered history. Existing published replies remain identifiable during human edits.
 - Source candidates stay private until explicit source/context/use review. Publication labels never invent human review.
 - Inspect the pulse's full private evidence and exact public preview. **Approve & publish** binds that version and cleared public content.
 - Public reports show only the published projection. Drafts, raw records, private question text, and operation details stay private.
@@ -88,14 +95,14 @@ sequenceDiagram
 
 ## User psychology and copy
 
-- Reduce starting effort: prominent question bar, concrete examples, optional fund selection, anonymous use.
+- Reduce starting effort: one question bar, concrete examples and anonymous use. Fund selection appears only for a saved clarification or explicit context from a fund card.
 - Show an answer before detail. Keep citations/dates visible; expand additional evidence.
 - Show honest states: “Checking our sources…”, “Answered from our sources”, “Reviewed by support”, or “This needs a closer review.”
-- Keep an existing answer visible when human help is requested. Partial answers identify the answered and unresolved scope.
+- Keep an existing answer and evidence visible when reopened. Partial answers identify the answered and unresolved scope.
 - Keep learning optional: up to one relevant official video and two related FAQ links per answer.
-- Human handoff: “Human help requested. You can track your question here.” It is this project's queue; do not promise unmeasured availability.
+- Connect with Human is deferred; offer official Groww help links without promising a reviewer connection.
 - Do not show confidence percentages, invented activity counts, or a zero-latency promise.
-- Mobile chat switches between Chat and Knowledge while preserving the answer; the composer stays reachable above the keyboard.
+- Mobile chat keeps one question/answer column visible. Recent questions and related learning use native disclosures; focusing the composer brings it into view without a sticky overlay covering the answer.
 
 ## Data-led components
 
@@ -127,7 +134,7 @@ Official source · Last checked [date]
 - Use [shadcn's skill](https://github.com/shadcn-ui/ui/blob/main/skills/shadcn/SKILL.md) and accessible component sources when the Next.js UI exists.
 - Consider [Motion](https://github.com/motiondivision/motion) for purposeful transitions. Prefer simple CSS when sufficient; review dependency/license details at integration.
 - Frontend-design was applied to the initial UI; the existing palette and type direction were preserved. Shadcn/Motion remain optional later references.
-- Polish actual question, evidence, handoff, and approval flows. Use real job progress, subtle transitions, reduced motion, and keyboard support.
+- Polish actual question, evidence, and approval flows. Use real job progress, subtle transitions, reduced motion, and keyboard support.
 
 ## Post-test Release 1 UI improvements
 
@@ -141,7 +148,7 @@ Begin this pass after [P4's assembled local testing gate](implementation-plan.md
 | Recommended | Improve spacing, typography, contrast, navigation, question starters and theme/count scanning | Useful content is easy to find; extra decoration does not obscure evidence, status or controls |
 | Optional | Add restrained transitions or accessible components only where they improve a demonstrated interaction | Reduced motion works; no invented activity/progress, heavy dependency or delayed answer display |
 
-Walk through five practical tasks: submit and reopen a saved question; inspect its official source/date and learning links; request human help while retaining an answer; find a published week; log in and inspect an exact source/draft/publication/action preview. Include empty, partial, long-content and failure states. Source browsing and navigation must not submit questions or regenerate content.
+Walk through five practical tasks: submit and reopen a saved question; inspect its official source/date and learning links; find official help while retaining an answer; find a published week; log in and inspect an exact source/draft/publication/action preview. Include empty, partial, long-content and failure states. Source browsing and navigation must not submit questions or regenerate content.
 
 Keep a short before/after issue record and screenshots for the changed journeys. Verify all six public screens and the reviewer workbench on desktop, 320px/mobile layouts, zoom, keyboard and reduced motion. Check semantic headings, labels, contrast, focus restoration and status announcements. Keep the composer reachable above the mobile keyboard and preserve saved chat state during tab changes.
 
@@ -153,7 +160,7 @@ Rerun affected browser/API/eval assertions and contract/type/build checks after 
 | --- | --- |
 | Empty | Explain how content arrives; label demonstration data clearly |
 | Queued / working | Show persisted stage/elapsed time; no invented progress percentage |
-| Answer available | Show answer/citation/date and accurate delivery label; offer Connect with Human |
+| Answer available | Show answer/citation/date and accurate delivery label; offer official Groww help |
 | Awaiting review | Only for an actual exception or human edit; show reason/status and relevant approved knowledge |
 | Missing detail | Ask for the supported fund/plan; preserve the existing question |
 | Unsupported / policy limit | Brief explanation and relevant educational link; actual searched sources where applicable |
@@ -171,3 +178,27 @@ Automatic reply release, human reply review, explainer activation, Docs, and Gma
 - Colour never conveys status alone; test contrast and reduced motion.
 - Inspect mobile/desktop/zoom, long content, empty/error states, and recovery after implementation.
 
+
+
+## P4.2 question-first simplification
+
+- Ask for the question first. No routine fund dropdown appears on Home, new chat or an answered question. A fund picker belongs only to a genuine saved clarification; an explicit fund-card context is removable and is not inherited by the next question.
+- General exit-load meaning requests use a reviewed official definition without selecting a fund. A request for an exit-load rate still needs a verified scheme. Missing source evidence remains an accurate limitation, never a guessed value.
+- Keep recent questions collapsed and show related learning below the answer. Navigation uses short labels; the homepage avoids duplicate starter and library lists.
+- Learning uses one search field, visible content filters and collapsed reviewed explanations. Fund cards spell out NAV/BER/TER, retain exact dates/sources, and show unavailable values honestly.
+- Weekly reports lead with review counts/themes and exact quotes. Question signals sit in a separate disclosure with their origin and question week; partial reports point to the exact reviewed summary for limitations.
+- Motion is limited to a short positional transition for an already checked answer. Text appears immediately; reduced motion disables movement. Native disclosures and visible focus/keyboard navigation remain usable without animation.
+
+[Before/after evidence](../data/evals/p42-20261221-verified/README.md) owns screenshots and issue resolutions; Evaluation owns verification results. No user-study or broad accessibility certification is inferred from these checks.
+
+
+## Weekly Pulse dashboard details
+
+Adapt M3’s overview/stat/theme/trend hierarchy to this app’s existing brand and published data. Keep three simple views: Overview, Weekly report and Trends.
+
+- Overview shows included review totals, primary-label assignment coverage, reviews linked to topics and the number of approved quotes. Generic/unclassified labels are separate from topic counts; assignment coverage is not semantic accuracy or report completeness.
+- Show the full published topic distribution with code-derived shares of the review denominator; retain the top-three published inspection ideas without inventing actions for other categories.
+- Keep question origins/weeks and shown recurring-group totals distinct from review counts and unique investors. Show the current active knowledge library with a clear current-versus-historical label.
+- Trends show published weekly sample totals only. With one week, explain that another published week is needed; no synthetic previous week or app-quality claim. Theme/sentiment comparisons require comparable reviewed metadata.
+- Sentiment, star-rating, feature-request and journey analytics are not inferred from the available published fields. Methodology discloses those gaps. Raw reviews, full quote contexts, draft runs and private operations remain in Reviewer Mode.
+- Week changes reset the selected dashboard view. Tabs support keyboard navigation; charts retain visible counts/text and work on narrow screens without color-only meaning.

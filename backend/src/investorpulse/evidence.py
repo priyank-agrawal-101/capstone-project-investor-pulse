@@ -118,13 +118,14 @@ class EvidenceTools:
             sources=[Source.model_validate(s) for s in data.get('sources',[])]
             valid=(row['status']=='active' and digest(data)==row['hash'] and approval.get('artifact_hash')==row['hash'] and approval.get('version')==row['version']
                    and approval.get('excerpt_hash')==digest(data.get('excerpt','')) and approval.get('decision')=='approve' and data.get('policy_version')==request.policy_version
-                   and len({s.url for s in sources})>=2 and all(self.corpus.current_source(s,db) for s in sources))
+                   and len({s.url.split('#')[0].rstrip('/') for s in sources})>=2 and all(self.corpus.current_source(s,db) for s in sources))
             if not valid:
-                if row['status']=='active':db.execute("UPDATE approved_explainers SET status='stale' WHERE id=?",(row['id'],))
+                # Read-only: staleness is recomputed on every read; corpus retirement persists the status transition.
                 return self._result('get_approved_explainer',attempt,request.model_dump(),[],[s.id for s in sources],['stale_approved_excerpt'],start,'stale')
             excerpt_sources=[s for s in sources if s.id in data.get('excerpt_source_ids',[])]
             text=validate_evidence_reply(data['excerpt'],excerpt_sources)
-            selected=[Evidence(id='excerpt:'+row['id']+':'+row['hash'],role='approved_excerpt',source=excerpt_sources[0],text=text,excerpt_id=row['id'])]
+            base='excerpt:'+row['id']+':'+row['hash']
+            selected=[Evidence(id=base if index==0 else base+':'+source.id,role='approved_excerpt',source=source,text=text,excerpt_id=row['id']) for index,source in enumerate(excerpt_sources)]
         return self._result('get_approved_explainer',attempt,request.model_dump(),selected,[s.id for s in sources],[],start)
 
     def get_review_evidence(self, request: ReviewEvidenceRequest) -> ReviewEvidenceResult:

@@ -20,6 +20,7 @@ Cited investor support connected to a weekly product feedback loop. Start with t
 | [Feature requests](docs/feature-request.md) | New ideas and Release 1/Release 2 decisions |
 | [Positioning/brand](docs/product-positioning.md) | Positioning hypotheses, names, brand direction, public voice |
 | [Implementation plan](docs/implementation-plan.md) | Work packages, dependencies, completion gates |
+| [Deployment plan](docs/deployment-plan.md) | Candidate packaging, Railway/Vercel setup, private state transfer, hosted checks and rollback |
 | [Evaluation / evals report](docs/evaluation.md) | Golden/adversarial/edge cases, metrics, actual results, required checks and submitted Markdown report |
 | [Decisions](docs/decisions.md) | Claude-review dispositions and material changes |
 | Project history | Short conversation/build highlights and important learnings |
@@ -29,24 +30,27 @@ Cited investor support connected to a weekly product feedback loop. Start with t
 
 | Area | State |
 | --- | --- |
-| Publication | Published public GitHub submission snapshot. Repository: [capstone-project-investor-pulse](https://github.com/priyank-agrawal-101/capstone-project-investor-pulse). Vercel deployment will be performed manually; unresolved work remains documented. |
-| Product / architecture / UX | Updated for six screens, direct hero submission, public published pulse and shared Reviewer Mode |
+| Publication | Public GitHub source/docs publication: [capstone-project-investor-pulse](https://github.com/priyank-agrawal-101/capstone-project-investor-pulse). This update includes the final deployment plan, deployment preparation, current application/evaluation evidence and deferred Connect with Human scope. Railway/Vercel deployment and hosted acceptance remain pending. |
+| Product / architecture / UX | Updated for six screens, question-first chat, public Weekly Pulse dashboard and shared Reviewer Mode |
 | P0 audit / preflight | Coverage audit implemented and generated; local runtime/checkpoint and storage recovery verified. Provider, authenticated MCP, hosting acceptance and seed-use gates remain explicit independent blockers. [Evidence](data/audits/p0-20261220-verified/README.md) |
 | P1.1 official acquisition | Executed with immutable official snapshots, dated identity/expense joins, Groww SID/KIM/addenda and additional Help/education candidates. HDFC primary documents and candidate qualification remain pending. [Evidence](data/acquisition/p1-20261220-verified/README.md) |
-| P1.2 extraction / normalization | Implemented and executed locally: structural HTML/PDF passages, decimal facts with availability/conditions, unique identities, document/addendum references and explicit quarantine/conflicts. All records remain pending admission. [Evidence](data/preparation/p12-20261220-final/README.md) |
+| P1.2 extraction / normalization | Implemented and executed locally: structural HTML/PDF passages, decimal facts with availability/conditions, unique identities, document/addendum references and explicit quarantine/conflicts. Original preparation dispositions are preserved; subsequent admission is recorded below. [Evidence](data/preparation/p12-20261220-final/README.md) |
 | Data research | Sources/expense labels checked; new PDF/channel/contact references captured with scope limits |
-| Seed activation | Privacy/context and reuse review required before backend import |
-| P1.3 corpus / P1.4 services | Implemented and activated a conservatively reviewed local subset: 90 dated NAV/BER/TER facts across 30 schemes and one complete UPI AutoPay procedure. Immutable builds, scoped indexes, exact review, source retirement and durable question/import checks verified. Remaining terms, education and support are explicit gaps. [Evidence](data/admission/p13-p14-20261220-final/README.md) |
-| Application | Next.js screens (homepage includes a reviewer-admitted myth/fact slider) and FastAPI/SQLite foundation implemented; source admission, typed/excerpt answers, private edits/handoff, reviewed imports and pulse publication |
-| P2 evidence / response workflows | Four typed evidence tools, Orchestrator/RAG/Reviewer, bounded repair, durable LangGraph checkpoints, shared budgets/fencing, source-specific automatic release and usage reporting implemented. Azure OpenAI primary and Groq fallback capability verified; the live generated family qualifies on the tested official source. Real approved-explainer reuse awaits P3. [Evidence](data/evals/p2-20261220-release/README.md) |
-| Live UI integration | **Unresolved — user deferred debugging.** The real browser journey submits and opens saved chat, but did not display the answer. Backend/model tests do not qualify this G05 journey. [Record](data/evals/p2-20261220-release/verification.json) |
-| Evaluation | P2 software and live-role/source-family checks recorded with preserved failures, source/token/timing identities and narrowed-corpus gaps. Live UI, held-out/broad assembled-system, independent and hosted qualification remain incomplete. [Evidence](data/evals/p2-20261220-release/README.md) |
-| MCP | Live operations disabled; authenticated integration/reconciliation acceptance remains pending |
-| Deployment | Manual Vercel deployment next; frontend root is `frontend`. Full API behavior also requires a hosted backend. Hosted acceptance is not claimed. |
+| Seed activation | User cleared internal AI analysis and public quote reuse; 830 private Google Play reviews for 7–13 December imported with checked source/hash/count. Denied, duplicate and restart cases verified. [Evidence](data/evals/p3-20261221-review-ready/README.md) |
+| P1.3 corpus / P1.4 services | Implemented and activated a conservatively reviewed local subset: 90 dated NAV/BER/TER facts across 30 schemes and one complete UPI AutoPay procedure. Immutable builds, scoped indexes, exact review, source retirement and durable question/import checks verified. P3 additionally admitted two exact official context spans with preserved provenance; broader terms, education and support remain gaps. [Initial evidence](data/admission/p13-p14-20261220-final/README.md) / [P3 provenance](docs/source-manifest/README.md#p3-exact-context-admissions) |
+| P3 weekly / approved knowledge | Genuine feedback processed: 830 checked assignments, an explicitly partial pulse published after exact user approval, and two version-3 explainers activated. Actual later UPI and BER/TER questions reused approved evidence with zero model calls; isolated stale-source withholding and persisted schedule/restart verified. The revised evidence-linked synthesis now passes live independent review in an isolated P4 evaluation; its new candidate stays private. Public dashboard details use the existing published counts/quotes only. [Approved path](data/evals/p3-20261221-review-ready/README.md) / [P4 evidence](data/evals/p4-20261221-accepted/README.md) |
+| Application | Next.js screens (homepage includes dated NAV snapshots and a reviewer-admitted myth/fact slider) and FastAPI/SQLite foundation implemented; source admission, typed/excerpt answers, private reviewer edits, reviewed imports and pulse publication |
+| Investor handoff | Connect with Human deferred by user decision; button/status, public promises and API removed. Saved questions/evidence, official help and protected reviewer exceptions remain. [Evidence](data/evals/no-human-20261221-verified/README.md) |
+| P2 evidence / response workflows | Four typed evidence tools, Orchestrator/RAG/Reviewer, bounded repair, durable LangGraph checkpoints, shared budgets/fencing, source-specific automatic release and usage reporting implemented. Azure OpenAI capability and the tested generated source family requalified after P3 changes; earlier Groq evidence is preserved, with current fallback recheck separate. Actual approved-explainer reuse is now verified by P3 for UPI and HDFC BER/TER; broader generated-family and fallback qualification remain separate. [Evidence](data/evals/p2-20261220-release/README.md) |
+| Live UI integration | **Resolved locally.** Anonymous ownership now starts on the page response; public reads cannot replace it. Real production typed/generated answers, citations, reload, delayed/failed reads and ownership denial passed with exact submission/job/publication counts. [Evidence](data/evals/p2-20261221-display-verified/README.md) |
+| P4.1 local acceptance | Golden/adversarial/edge datasets and executable runner added; admitted-scope software, actual API state/approval/privacy checks, real production chat recovery, live generated replies and revised weekly synthesis verified. Initial harness/P0 expectation failures are preserved. Broad held-out source coverage, authenticated MCP and hosted acceptance remain incomplete. [Evidence](data/evals/p4-20261221-accepted/README.md) |
+| P4.2 usability | Question-first chat and simpler navigation/library/report implemented. Routine fund selection removed; exact exit-load meaning answers use a newly reviewed official definition, while rates retain scheme clarification. Reduced-motion-aware Motion, saved-question/keyboard recovery and desktop/mobile/zoom checks verified. [Evidence](data/evals/p42-20261221-verified/README.md) |
+| P4.3 MCP / effects | Existing MCP credential reused server-side; authenticated deployed schema discovery and forced Docs/Gmail previews passed. Exact immutable actions, separate approvals, durable intent and uncertainty reconciliation implemented. One exact Gmail action is previewed and unapproved; no Google effect occurred. Remote Google provisioning, Doc target and live acceptance are deferred to deployment at the user’s request. [Evidence](data/evals/p43-20261221-verified/README.md) |
+| P4.4 deployment | Public-assets-only candidate packaging, Railway configuration, private SQLite backup/restore with recovery fencing and real-origin verification runner implemented. Local tests/build and candidate startup verified; refreshed candidate after handoff removal is `.local/deployment/p44-20261221-no-human/context`. [Runbook](docs/deployment-plan.md) / [Preparation](data/evals/p44-20261221-prepared/README.md) / [Refreshed evidence](data/evals/no-human-20261221-verified/README.md). Docker is unavailable locally; image build and actual Railway/Vercel journeys remain unexecuted pending publication instruction. |
 
-**Next work:** implement [P3 reviewed feedback, weekly evidence and approved knowledge](docs/implementation-plan.md#p3--weekly-evidence-recurrence-and-approved-reuse). Keep the user-deferred saved-chat display issue open for the local G05/P4 gate. Broader sources, held-out retrieval, real approved-explainer reuse, authenticated MCP and hosting remain independent acceptance work; excluded terms and dates stay unused.
+**Next work:** Follow the [final deployment plan](docs/deployment-plan.md#next-actions-in-execution-order): confirm targets/authorize publication → build the frozen candidate → restore private state in Railway maintenance mode → start/verify backend → deploy matching Vercel frontend → run hosted recovery checks → separately qualify/approve MCP effects → finalize P4.5. The user deferred broader source work to [PostDeployment Fixes](docs/implementation-plan.md#postdeployment-fixes); those requirements remain incomplete. Connect with Human and Gmail sending remain unavailable. Publishing/deploying requires the user’s explicit instruction.
 
-Create missing evals during implementation. [P4](docs/implementation-plan.md#p4--local-acceptance-ui-improvements-deployment-and-submission) orders assembled local testing → UI improvements and regression → integration acceptance → authorized Railway/Vercel deployment → hosted verification and the final [submission artifacts](docs/product-brief.md#release-1-submission-deliverables).
+[Assembled datasets and runner](scripts/evaluate_system.py) now preserve separate software, live-provider and real local journey evidence. [P4](docs/implementation-plan.md#p4--local-acceptance-ui-improvements-deployment-and-submission) orders assembled local testing → UI improvements and regression → integration acceptance → authorized Railway/Vercel deployment → hosted verification and the final [submission artifacts](docs/product-brief.md#release-1-submission-deliverables).
 
 ## Run locally
 
@@ -63,7 +67,10 @@ python3.13 scripts/dev.py
 - The launcher creates strong local secrets in the ignored `.env` file with restricted permissions. Open it locally for the shared reviewer username/password; do not commit or publish it.
 - The local store contains the reviewed P1 subset. In Reviewer Mode → Knowledge, inspect exact prepared candidates, build admitted content and activate its version; uncertain content stays excluded. Fresh stores import candidates without automatic activation.
 - Imports require reviewed CSV columns `date,rating,text` and optional `review_id`. Raw identity columns are rejected; no private seed is copied to frontend assets.
-- Publish a reviewed weekly draft to make it visible publicly. Google actions remain unavailable pending MCP integration.
+- In Reviewer Mode → Import, supply the reviewed source/week and optional expected SHA-256/count. Seed preparation alone does not authorize import or public reuse.
+- Reviewer Mode → Pulse enqueues a saved weekly job and polls its state. Baseline makes no model calls; verified model mode is explicit. Inspect exact quotes/context and counts before publishing. A pending draft preserves the prior public week.
+- Reviewer Mode → Knowledge reviews supported two-source explainer candidates and their exact reply excerpts. Activation is separate from source admission and pulse publication; later equivalent questions reuse current evidence through the reply gate.
+- The protected `/internal/weekly-schedule` API enables/disables stored Monday 09:00 IST catchup for selected imports; scheduling starts disabled. Reviewer Mode → Actions prepares separate exact Docs/Gmail no-effect previews from published pulses. Google sending and document create/replace are unavailable; live action gates start disabled.
 
 ## Model provider configuration
 
@@ -82,27 +89,30 @@ backend/.venv/bin/python scripts/provider_preflight.py --provider fallback --out
 backend/.venv/bin/python scripts/evaluate_p2.py --output-name p2-next --live
 ```
 
-These commands make bounded live calls and retain previous runs. Successful checks update private capability receipts; the eval uses isolated questions/checkpoints and the shared account ledger. Generated release requires its source/family qualification receipt and `INVESTORPULSE_GENERATED_FAMILY_QUALIFIED=1`. Restart the backend after configuration changes. Reads, builds, imports and handoff make no model calls; source exclusions remain enforced.
+These commands make bounded live calls and retain previous runs. Successful checks update private capability receipts; the eval uses isolated questions/checkpoints and the shared account ledger. Generated release requires its source/family qualification receipt and `INVESTORPULSE_GENERATED_FAMILY_QUALIFIED=1`. Restart the backend after configuration changes. Reads, builds and imports make no model calls; source exclusions remain enforced.
 
-## Deploy the frontend manually on Vercel
+## Prepare deployment
 
-1. Open [Vercel New Project](https://vercel.com/new), import `priyank-agrawal-101/capstone-project-investor-pulse`, and use project name `capstone-project-investor-pulse`.
-2. Set **Root Directory** to `frontend`, **Framework Preset** to Next.js, **Node.js Version** to 22.x, **Install Command** to `npm ci`, and **Build Command** to `npm run build`. Keep the default output directory.
-3. Add these server-side environment variables from the existing local `.env`: `INVESTORPULSE_PROXY_TOKEN`, `INVESTORPULSE_SESSION_SECRET`, `INVESTORPULSE_REVIEWER_USERNAME`, and `INVESTORPULSE_REVIEWER_PASSWORD`. Do not use `NEXT_PUBLIC_` names or add Azure/Groq keys to the frontend.
-4. Set `INVESTORPULSE_BACKEND_URL` to the deployed backend's HTTPS origin when available. A localhost URL will not connect Vercel to your computer. Vercel deploys the frontend; the Python/SQLite backend needs separate hosting, as described in [Architecture](docs/architecture.md#2-deployment-and-trust-boundaries).
-5. Click **Deploy**, copy the production URL for submission, and check the homepage/About pages. Without a hosted backend this is a frontend preview; question, knowledge and reviewer API flows are unavailable. The saved-chat display issue also remains unresolved.
-
-Future pushes to `main` can redeploy the connected Vercel project. The submission links do not imply completion of P3 or hosted acceptance.
+Follow the [deployment runbook](docs/deployment-plan.md) for the frozen candidate, image build, Railway volume/service configuration, Vercel server secrets, private state transfer and rollback. Deploy the matching candidate after explicit publication instruction. The [hosted runner](scripts/verify_hosted.mjs) checks actual origins and records pending journeys separately; local builds and previews do not establish hosted acceptance.
 
 ## Verify
 
 ```sh
 backend/.venv/bin/python -m pytest -c backend/pyproject.toml backend/tests -q
+backend/.venv/bin/python scripts/evaluate_p3.py --output-name p3-next
 npm --prefix frontend run typecheck
 npm --prefix frontend run build
 npm --prefix frontend exec -- playwright install chromium
 npm --prefix frontend run test:e2e
 ```
+
+Run P4.1 with a new evidence name and separately executed response/display receipts:
+
+```sh
+backend/.venv/bin/python scripts/evaluate_system.py --output-name p4-next --response-run p4-20261221-response-family --display-run p4-20261221-local-display --weekly-run p4-20261221-assembled-checked
+```
+
+`--weekly-run` reuses matching pinned live evidence without new calls; use `--live-weekly` instead to explicitly run bounded paid synthesis in an isolated private store. Neither mode publishes a candidate or repeats existing approvals.
 
 Browser tests expect the local app to be running. They use labelled response fixtures; API tests use isolated stores. [Evaluation](docs/evaluation.md) owns results and limitations.
 
@@ -125,3 +135,6 @@ The command generates coverage, acquisition, safe asset/eval inventory, prefligh
 - [Shared project lessons](../common-folder/SOP/project-learnings.md): reusable architecture and delivery practices.
 
 Research commands live only in [Research](docs/research.md#reproduce-the-research). Source snapshots and failed experiments are preserved; no paid model call or external write has been performed by the research scripts.
+
+
+Workspace configuration is backend-only: `INVESTORPULSE_MCP_ENDPOINT`, `INVESTORPULSE_MCP_TOKEN`, `INVESTORPULSE_DOCS_DOCUMENT_ID`, optional `INVESTORPULSE_DOCS_TAB_ID`, and `INVESTORPULSE_GMAIL_RECIPIENTS`. Keep `INVESTORPULSE_EFFECTS_ENABLED=0` until remote Google authorization, server feature gates/allowlists and exact action approval are ready. The existing `mcp-server-learning` server remains a separate service; local Google consent does not provision its Railway credential store.

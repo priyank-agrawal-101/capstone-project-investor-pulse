@@ -1,0 +1,81 @@
+{
+  "status": "passed",
+  "scope": "Resolved local saved-chat G05 display/ownership/recovery cases; not full P2/P4 or hosted qualification",
+  "cause": "Anonymous session cookies were created by API reads as well as submission; a concurrent public response could replace the saved question owner cookie.",
+  "fix": "Establish the signed HttpOnly anonymous session on the document response; public API reads do not persist new owner cookies. Saved-question reads recover from temporary errors without resubmission.",
+  "checks": {
+    "backend_tests": 92,
+    "browser_tests_passed": 11,
+    "browser_tests_skipped": 1,
+    "typecheck": "passed",
+    "production_build": "passed",
+    "real_typed": "passed",
+    "real_production_recovery": "passed",
+    "real_production_generated": "passed"
+  },
+  "generated_browser": {
+    "typed_id": "e9f81873-c6c5-4fd6-8696-14424a2c5549",
+    "generated_id": "19324468-162c-4498-96ad-a8d10de09644",
+    "submissions": 2,
+    "owner_denial": 404,
+    "private_trace_denial": 401,
+    "generated_reply": "On the Groww app, you set up UPI AutoPay for Mutual Fund SIP payments by entering the UPI PIN for your selected bank account to authorize the mandate. On each SIP due date, the SIP amount is automatically deducted from that bank account and paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.",
+    "owner_session_stable": true,
+    "delayed_reads": 6,
+    "read_failures_injected": 1
+  },
+  "counts": {
+    "questions": 2,
+    "jobs": 2,
+    "question_signals": 2,
+    "publications": 2
+  },
+  "generated_model_calls": 3,
+  "recovery_browser": {
+    "typed_id": "9697c65f-9324-4c0d-a65a-88bcf03b7ed5",
+    "submissions": 1,
+    "owner_denial": 404,
+    "private_trace_denial": 401,
+    "typed_reply": "The disclosed base expense ratio (BER) is 0.55%. The disclosed total expense ratio (TER) is 0.73%.",
+    "owner_session_stable": true,
+    "delayed_reads": 3,
+    "read_failures_injected": 1
+  },
+  "family_audit": {
+    "status": "passed",
+    "cases": 8,
+    "audited_claims": 16,
+    "failed_claims": 0,
+    "automatic_releases": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "frontend_code_hashes": {
+    "frontend/src/proxy.ts": "3fc7c433f82cfb436c7404f8b8f8588c769ba15f9ade7ce1d7fb6cc20235397b",
+    "frontend/src/lib/session-token.ts": "1379c495a422c40dc037f6c29eeb58f9b804638875eae5b0aeba5f92290a47ee",
+    "frontend/src/lib/session.ts": "93af644b993851a2d3593ddfd8ca8520e79777db13be5c33612c98f2127adfe3",
+    "frontend/src/lib/api.ts": "0cf330d615dba99f07ef096306a6f66f951cefa722672054a2f2fca2ce4369cd",
+    "frontend/src/components/chat.tsx": "2562c88f5c1d9cf3948245f1f6e554c6cf9cdc8f3d22e059855025e0a06c0554",
+    "frontend/src/app/api/[...path]/route.ts": "00a04d968bf49f32bdf0cbde2cc6aa7ee73152eefa9e7e27d5440337b6897367"
+  },
+  "runner_hash": "48a1234cefbeee46eda27de7136491f46f3a5b25835437434939ebc1b4535ce1",
+  "preserved_runs": [
+    "../p2-20261221-display-typed-before/failure.json",
+    "../p2-20261221-display-family/live.json",
+    "../p2-20261220-release/verification.json"
+  ],
+  "limits": [
+    "Narrow official source family and project-authored cases; no held-out or broad semantic qualification.",
+    "Frozen retrieval remains 2/18 on the admitted subset.",
+    "Genuine feedback/weekly, current Groq fallback recheck, independent integrations and hosted acceptance remain separate."
+  ],
+  "private_feedback_imported": false,
+  "external_effects": 0
+}

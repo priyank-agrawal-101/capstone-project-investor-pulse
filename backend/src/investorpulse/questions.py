@@ -15,7 +15,8 @@ class Questions:
         self.store, self.corpus, self.workflow = store, corpus, workflow
         self._job_context = ContextVar("question_job", default=(None, None))
 
-    def ask(self, owner: str, request: Ask) -> Question:
+    def ask(self, owner: str, request: Ask, *, origin: str = "investor") -> Question:
+        if origin not in {"investor", "reviewer_validation"}: raise ValueError("Invalid question origin")
         text = safe_input(request.text)
         if request.fund_id:
             if self.corpus.get(request.fund_id, active=False).kind != "fund":
@@ -33,7 +34,7 @@ class Questions:
             queued = db.execute("SELECT COUNT(*) FROM jobs WHERE state IN ('queued','running')").fetchone()[0]
             if recent >= 15 or queued >= 50:
                 raise DomainError("RATE_LIMITED", "The question queue is busy. Wait briefly before another submission.", 429)
-            q = Question(id=str(uuid.uuid4()), text=text, fund_id=request.fund_id, created_at=now(), status=QuestionStatus.QUEUED)
+            q = Question(id=str(uuid.uuid4()), origin=origin, text=text, fund_id=request.fund_id, created_at=now(), status=QuestionStatus.QUEUED)
             db.execute("INSERT INTO questions VALUES(?,?,?,?,?,?,?)",
                        (q.id, owner, request.key, fingerprint, q.model_dump_json(), None, q.created_at))
             db.execute("INSERT INTO question_signals VALUES(?,NULL)", (q.id,))
@@ -41,12 +42,35 @@ class Questions:
         return q
 
     def get(self, id: str, owner: str | None = None) -> Question:
-        return Question.model_validate_json(self.store.question(id, owner)["data"])
+        return self.current_view(Question.model_validate_json(self.store.question(id, owner)["data"]))
 
     def recent(self, owner: str) -> list[Question]:
         with self.store.connection() as db:
             rows = db.execute("SELECT data FROM questions WHERE owner=? ORDER BY created_at DESC LIMIT 20", (owner,)).fetchall()
-        return [Question.model_validate_json(row["data"]) for row in rows]
+        return [self.current_view(Question.model_validate_json(row["data"])) for row in rows]
+
+    def current_view(self, q: Question) -> Question:
+        if not q.reply: return q
+        with self.store.connection() as db:
+            valid = all(self.corpus.current_source(s, db) for s in [q.reply.source, *q.evidence])
+            if q.reply.method == "automatic" and self.workflow:
+                row = db.execute("SELECT data FROM workflow_artifacts WHERE run_id=? AND id LIKE ? ORDER BY rowid DESC LIMIT 1", (q.id, q.id+":"+str(q.reply.version)+":%" )).fetchone()
+                if row:
+                    from .rag_models import RagResult
+                    result = RagResult.model_validate_json(row["data"])
+                    valid = valid and all(self.corpus.current_source(s, db) for s in result.dependencies)
+                    if result.family == "approved-reuse-v1":
+                        for evidence in result.evidence:
+                            active = db.execute("SELECT hash,status,data FROM approved_explainers WHERE id=?", (evidence.excerpt_id,)).fetchone()
+                            if active:
+                                refs=json.loads(active['data'])['excerpt_source_ids'];base='excerpt:'+evidence.excerpt_id+':'+active['hash']
+                                expected=base if refs and evidence.source.id==refs[0] else base+':'+evidence.source.id
+                                valid=valid and active['status']=='active' and evidence.source.id in refs and evidence.id==expected
+                            else:valid=False
+        if not valid:
+            q.reply = None; q.evidence_stale = True; q.status = QuestionStatus.NEEDS_REVIEW
+            q.notice = "Supporting evidence changed. This saved question needs fresh evidence or review."
+        return q
 
     def clarify(self, id: str, owner: str, request: Clarification) -> Question:
         if self.corpus.get(request.fund_id, active=False).kind != "fund":
@@ -59,21 +83,11 @@ class Questions:
             if q.version != request.version or q.status != QuestionStatus.CLARIFICATION:
                 raise DomainError("VERSION_CONFLICT", "Reload the current question.", 409)
             q.fund_id, q.status, q.notice = request.fund_id, QuestionStatus.QUEUED, None
+            q.signal_key = None
+            db.execute("UPDATE question_signals SET signal_key=NULL WHERE question_id=?", (id,))
             q.version += 1
             db.execute("UPDATE questions SET data=? WHERE id=?", (q.model_dump_json(), id))
             db.execute("INSERT INTO jobs(id,question_id,state) VALUES(?,?,'queued')", (str(uuid.uuid4()), id))
-        return q
-
-    def handoff(self, id: str, owner: str) -> Question:
-        with self.store.connection() as db:
-            row = db.execute("SELECT data FROM questions WHERE id=? AND owner=?", (id, owner)).fetchone()
-            if not row:
-                raise DomainError("NOT_FOUND", "Question not found.", 404)
-            q = Question.model_validate_json(row["data"])
-            if not q.human_status:
-                q.human_status = "requested"
-                db.execute("UPDATE questions SET data=? WHERE id=?", (q.model_dump_json(), id))
-                self.store.event(db, "human_requested", id, {})
         return q
 
     def route(self, q: Question) -> Question:

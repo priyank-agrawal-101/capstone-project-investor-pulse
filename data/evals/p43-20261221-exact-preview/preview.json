@@ -1,0 +1,19 @@
+{
+  "kind": "gmail_draft",
+  "id": "9bab68a5f081e44bfb1b8018c8149ff502e6186b0c27408b1b233311f1578a12",
+  "version": 1,
+  "payload_hash": "d2c25072a7e7466a383c925368d8f0ad0ad1378d3e8468d6f0a1973bcbca40d4",
+  "source_artifact": {
+    "kind": "pulse",
+    "id": "82114815c54df147ada857091fd5753ec8eca67c1ef282747d3ea9d51e257c6c",
+    "version": 1,
+    "hash": "00b7ec60bc021915e11170af3c86e5e784bbdb79d94a81ca590e6bfeead28f20"
+  },
+  "preview_status": "dry_run",
+  "state": "prepared",
+  "approval": null,
+  "recipient_configured": true,
+  "doc_configured": false,
+  "external_effects": 0,
+  "private_exact_package": ".local/p43-exact-actions.md"
+}

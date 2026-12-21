@@ -4,7 +4,7 @@ Owns incoming ideas and release decisions. Accepted behaviour lives in the [prod
 
 | ID | Request | Release decision | Dependency / owner |
 | --- | --- | --- | --- |
-| F01 | Connect with Human | **Release 1:** anonymous ticket linked to the existing question/draft; reviewer queue and in-app status/reply | R13; Architecture and UX |
+| F01 | Connect with Human | **Deferred — user decision, 21 December 2026:** remove the investor handoff button/API and requested-help queue; retain automatic answers, saved evidence and reviewer exceptions | R13; Architecture and UX |
 | F02 | Groww help/contact options | **Release 1:** official contact-page and verified institutional email links; no app email ingestion | R14; Research resolves conflicting phone presentations |
 | F03 | Additional AMFI/Groww PDFs | **Release 1 references:** scheme-specific SID and selected security guidance; no automatic extension of fund facts | Source applicability and admission in Research |
 | F04 | Get to Know Groww tutorials | **Release 1:** bounded relevant learning links after content review; no video library or transcript grounding | R14; UX and source manifest |
@@ -15,14 +15,12 @@ Owns incoming ideas and release decisions. Accepted behaviour lives in the [prod
 | F09 | Six interfaces and a large hero question bar | **Release 1:** direct saved-chat submission, shared learning/FAQ content and clear navigation | R16; UX |
 | F10 | Public pulse and simple reviewer access | **Release 1:** published reports public; one shared credential protects reviewer operations | R17; Architecture and Safety/security |
 | F11 | Homepage myth/fact slider (replaces the homepage pulse teaser) | **Release 1:** five official-source `insight` cards shown only on the homepage, reviewer-admitted like FAQs; captured by `scripts/research_insights.py` | Research (home-insights snapshot); UX |
+| F12 | Close the remaining official source coverage gaps | **PostDeployment Fixes — user decision:** defer the focused qualification/retrieval pass; existing honest limitations remain | [PostDeployment Fixes](implementation-plan.md#postdeployment-fixes); Research and Evaluation |
+| F13 | Weekly Pulse dashboard details inspired by M3 | **Release 1:** published coverage cards, topic distribution, action ideas, separate question signals, current approved library and weekly totals; preserve public/private separation | UX; use approved metrics only, with explicit unavailable-data states |
 
-## Human handoff
+## Deferred human handoff
 
-- One click preserves the question, published answer/draft, and evidence and marks that human help is requested.
-- A repeated handoff request reuses the same ticket; it does not create another question count or model run.
-- Show queue status accurately. A reviewer can inspect/edit/approve a facts-only response; the investor reads it in the app.
-- Keep an eligible automatic answer available while human help is pending.
-- This is our reviewer workflow. Do not claim it submits a ticket to Groww or reaches Groww staff.
+The user removed Connect with Human for now. Release 1 exposes no investor handoff button or API, requested-help queue tab, or human-connection promise. Saved questions, answers/evidence, official Groww resources and protected reviewer handling of uncertainty remain. Existing historical records are preserved; revisiting this feature needs an explicit scope decision.
 
 ## Deferred email flow
 

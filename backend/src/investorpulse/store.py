@@ -17,9 +17,10 @@ class Store:
         path.parent.mkdir(parents=True, exist_ok=True, mode=0o700)
         with self.connection() as db:
             version = db.execute("PRAGMA user_version").fetchone()[0]
-            if version not in (0, 1, 2, 3, 4):
+            if version not in (0, 1, 2, 3, 4, 5):
                 raise RuntimeError("Unsupported application database version.")
             db.executescript("""
+                BEGIN IMMEDIATE;
                 CREATE TABLE IF NOT EXISTS knowledge(id TEXT PRIMARY KEY, data TEXT NOT NULL, hash TEXT NOT NULL);
                 CREATE TABLE IF NOT EXISTS questions(id TEXT PRIMARY KEY, owner TEXT NOT NULL, caller_key TEXT NOT NULL,
                   hash TEXT NOT NULL, data TEXT NOT NULL, pending TEXT, created_at TEXT NOT NULL, UNIQUE(owner,caller_key));
@@ -50,13 +51,26 @@ class Store:
                 CREATE TABLE IF NOT EXISTS approved_explainers(id TEXT PRIMARY KEY, canonical_key TEXT NOT NULL,
                   version INTEGER NOT NULL, hash TEXT NOT NULL, data TEXT NOT NULL, status TEXT NOT NULL,
                   approval TEXT NOT NULL);
-                CREATE TABLE IF NOT EXISTS workflow_runs(id TEXT PRIMARY KEY REFERENCES questions(id), data TEXT NOT NULL);
+                CREATE TABLE IF NOT EXISTS workflow_runs(id TEXT PRIMARY KEY, data TEXT NOT NULL);
                 CREATE TABLE IF NOT EXISTS workflow_stages(id TEXT PRIMARY KEY, run_id TEXT NOT NULL, data TEXT NOT NULL);
                 CREATE TABLE IF NOT EXISTS workflow_artifacts(id TEXT PRIMARY KEY, run_id TEXT NOT NULL, hash TEXT NOT NULL, data TEXT NOT NULL);
                 CREATE TABLE IF NOT EXISTS usage_reservations(id TEXT PRIMARY KEY, run_id TEXT NOT NULL, day TEXT NOT NULL,
                   stage TEXT NOT NULL, tokens INTEGER NOT NULL, actual INTEGER, state TEXT NOT NULL, provider TEXT NOT NULL DEFAULT 'app');
-                PRAGMA user_version=4;
+                CREATE TABLE IF NOT EXISTS weekly_runs(id TEXT PRIMARY KEY, data TEXT NOT NULL, inputs TEXT NOT NULL);
+                CREATE TABLE IF NOT EXISTS weekly_jobs(id TEXT PRIMARY KEY REFERENCES weekly_runs(id), state TEXT NOT NULL,
+                  lease_until REAL NOT NULL DEFAULT 0, fence INTEGER NOT NULL DEFAULT 0);
+                CREATE TABLE IF NOT EXISTS weekly_assignments(id TEXT PRIMARY KEY, data TEXT NOT NULL);
+                CREATE TABLE IF NOT EXISTS weekly_batches(id TEXT PRIMARY KEY, run_id TEXT NOT NULL, data TEXT NOT NULL);
+                CREATE TABLE IF NOT EXISTS weekly_schedule(id INTEGER PRIMARY KEY CHECK(id=1), data TEXT NOT NULL);
+                CREATE TABLE IF NOT EXISTS weekly_due(week TEXT PRIMARY KEY, run_id TEXT NOT NULL);
+                CREATE TABLE IF NOT EXISTS explainer_candidates(id TEXT PRIMARY KEY, data TEXT NOT NULL);
+                PRAGMA user_version=5;
             """)
+            if db.execute("PRAGMA foreign_key_list(workflow_runs)").fetchall():
+                db.execute("CREATE TABLE workflow_runs_v5(id TEXT PRIMARY KEY, data TEXT NOT NULL)")
+                db.execute("INSERT INTO workflow_runs_v5 SELECT * FROM workflow_runs")
+                db.execute("DROP TABLE workflow_runs")
+                db.execute("ALTER TABLE workflow_runs_v5 RENAME TO workflow_runs")
             columns = {row[1] for row in db.execute("PRAGMA table_info(jobs)")}
             if "fence" not in columns:
                 db.execute("ALTER TABLE jobs ADD COLUMN fence INTEGER NOT NULL DEFAULT 0")

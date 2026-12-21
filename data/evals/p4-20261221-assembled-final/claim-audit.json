@@ -1,0 +1,614 @@
+{
+  "scope": "Two loops: exact official response proofs and published cleared weekly counts/quotes, plus separate live generated response audit",
+  "local_exact_claims": [
+    {
+      "id": "C-nav",
+      "loop": "response",
+      "artifact_id": "8069f601-9f85-4201-9e30-657c409539a1",
+      "artifact_version": 1,
+      "claim_type": "dated official fund fact",
+      "claim": "HDFC Flexi Cap Direct Plan Growth: NAV INR 2471.649.",
+      "url": "https://portal.amfiindia.com/spages/NAVAll.txt",
+      "source_id": "fact_6808bd5a97aac69faf1803fc",
+      "date": "2026-12-18",
+      "date_basis": "effective",
+      "supporting_location": "Exact admitted fact record",
+      "applicability": "HDFC Flexi Cap Direct Plan Growth; stated date and unit",
+      "judgment": "supported",
+      "reviewer_type": "code exact-proof audit; project-author review required for interpretation"
+    },
+    {
+      "id": "C-ber",
+      "loop": "response",
+      "artifact_id": "afba08dd-66e2-4146-bf02-6208fca5739f",
+      "artifact_version": 1,
+      "claim_type": "dated official fund fact",
+      "claim": "HDFC Flexi Cap Direct Plan Growth: base expense ratio (BER) 0.55%.",
+      "url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "source_id": "fact_8929130efdb44d3a1951ffa8",
+      "date": "2026-12-17",
+      "date_basis": "effective",
+      "supporting_location": "Exact admitted fact record",
+      "applicability": "HDFC Flexi Cap Direct Plan Growth; stated date and unit",
+      "judgment": "supported",
+      "reviewer_type": "code exact-proof audit; project-author review required for interpretation"
+    },
+    {
+      "id": "C-ter",
+      "loop": "response",
+      "artifact_id": "afba08dd-66e2-4146-bf02-6208fca5739f",
+      "artifact_version": 1,
+      "claim_type": "dated official fund fact",
+      "claim": "HDFC Flexi Cap Direct Plan Growth: total expense ratio (TER) 0.73%.",
+      "url": "https://www.amfiindia.com/ter-of-mf-schemes",
+      "source_id": "fact_6722c9d8aa924f747ff02fd6",
+      "date": "2026-12-17",
+      "date_basis": "effective",
+      "supporting_location": "Exact admitted fact record",
+      "applicability": "HDFC Flexi Cap Direct Plan Growth; stated date and unit",
+      "judgment": "supported",
+      "reviewer_type": "code exact-proof audit; project-author review required for interpretation"
+    },
+    {
+      "id": "C-count-3",
+      "loop": "weekly",
+      "artifact_id": "82114815c54df147ada857091fd5753ec8eca67c1ef282747d3ea9d51e257c6c",
+      "artifact_version": 1,
+      "claim_type": "code-owned classified count",
+      "claim": "Generic / unclassified: 566 reviews",
+      "private_evidence_reference": "Pinned assignment snapshot; no raw rows exported",
+      "supporting_location": "weekly_batches joined by immutable review_id",
+      "date": "2026-12-07/2026-12-14 end exclusive IST",
+      "applicability": "Selected imported reviews only; generic is not a validated complaint theme",
+      "judgment": "supported",
+      "reviewer_type": "code recomputation; not independent theme-accuracy audit"
+    },
+    {
+      "id": "C-count-4",
+      "loop": "weekly",
+      "artifact_id": "82114815c54df147ada857091fd5753ec8eca67c1ef282747d3ea9d51e257c6c",
+      "artifact_version": 1,
+      "claim_type": "code-owned classified count",
+      "claim": "App experience: 233 reviews",
+      "private_evidence_reference": "Pinned assignment snapshot; no raw rows exported",
+      "supporting_location": "weekly_batches joined by immutable review_id",
+      "date": "2026-12-07/2026-12-14 end exclusive IST",
+      "applicability": "Selected imported reviews only; generic is not a validated complaint theme",
+      "judgment": "supported",
+      "reviewer_type": "code recomputation; not independent theme-accuracy audit"
+    },
+    {
+      "id": "C-count-5",
+      "loop": "weekly",
+      "artifact_id": "82114815c54df147ada857091fd5753ec8eca67c1ef282747d3ea9d51e257c6c",
+      "artifact_version": 1,
+      "claim_type": "code-owned classified count",
+      "claim": "Statements & records: 5 reviews",
+      "private_evidence_reference": "Pinned assignment snapshot; no raw rows exported",
+      "supporting_location": "weekly_batches joined by immutable review_id",
+      "date": "2026-12-07/2026-12-14 end exclusive IST",
+      "applicability": "Selected imported reviews only; generic is not a validated complaint theme",
+      "judgment": "supported",
+      "reviewer_type": "code recomputation; not independent theme-accuracy audit"
+    },
+    {
+      "id": "C-count-6",
+      "loop": "weekly",
+      "artifact_id": "82114815c54df147ada857091fd5753ec8eca67c1ef282747d3ea9d51e257c6c",
+      "artifact_version": 1,
+      "claim_type": "code-owned classified count",
+      "claim": "Payments & SIPs: 13 reviews",
+      "private_evidence_reference": "Pinned assignment snapshot; no raw rows exported",
+      "supporting_location": "weekly_batches joined by immutable review_id",
+      "date": "2026-12-07/2026-12-14 end exclusive IST",
+      "applicability": "Selected imported reviews only; generic is not a validated complaint theme",
+      "judgment": "supported",
+      "reviewer_type": "code recomputation; not independent theme-accuracy audit"
+    },
+    {
+      "id": "C-count-7",
+      "loop": "weekly",
+      "artifact_id": "82114815c54df147ada857091fd5753ec8eca67c1ef282747d3ea9d51e257c6c",
+      "artifact_version": 1,
+      "claim_type": "code-owned classified count",
+      "claim": "KYC & onboarding: 9 reviews",
+      "private_evidence_reference": "Pinned assignment snapshot; no raw rows exported",
+      "supporting_location": "weekly_batches joined by immutable review_id",
+      "date": "2026-12-07/2026-12-14 end exclusive IST",
+      "applicability": "Selected imported reviews only; generic is not a validated complaint theme",
+      "judgment": "supported",
+      "reviewer_type": "code recomputation; not independent theme-accuracy audit"
+    },
+    {
+      "id": "C-count-8",
+      "loop": "weekly",
+      "artifact_id": "82114815c54df147ada857091fd5753ec8eca67c1ef282747d3ea9d51e257c6c",
+      "artifact_version": 1,
+      "claim_type": "code-owned classified count",
+      "claim": "Withdrawals: 4 reviews",
+      "private_evidence_reference": "Pinned assignment snapshot; no raw rows exported",
+      "supporting_location": "weekly_batches joined by immutable review_id",
+      "date": "2026-12-07/2026-12-14 end exclusive IST",
+      "applicability": "Selected imported reviews only; generic is not a validated complaint theme",
+      "judgment": "supported",
+      "reviewer_type": "code recomputation; not independent theme-accuracy audit"
+    },
+    {
+      "id": "C-quote-9",
+      "loop": "weekly",
+      "artifact_id": "82114815c54df147ada857091fd5753ec8eca67c1ef282747d3ea9d51e257c6c",
+      "artifact_version": 1,
+      "claim_type": "cleared verbatim feedback report",
+      "claim": "The chart never opens in one go with this app, the chart opens after trying 5-6 times, so how will anyone trade in such a situation, it is a very",
+      "private_evidence_reference": "08ad82307be409f7a6fdeb853a405997159d078859caa1459e035dc79cfceaa7",
+      "supporting_location": {
+        "start": 0,
+        "end": 145
+      },
+      "date": "2026-12-13T07:16:40+00:00",
+      "applicability": "One reported experience; does not establish cause or account diagnosis",
+      "judgment": "supported",
+      "reviewer_type": "code exact-span check plus prior exact human quote/context approval"
+    },
+    {
+      "id": "C-quote-10",
+      "loop": "weekly",
+      "artifact_id": "82114815c54df147ada857091fd5753ec8eca67c1ef282747d3ea9d51e257c6c",
+      "artifact_version": 1,
+      "claim_type": "cleared verbatim feedback report",
+      "claim": "I had negative balance on 5th November 2026 against that I had pledged my mf units , on 17th November 2026 my mf units was transferred to you guys ,but",
+      "private_evidence_reference": "16b74b2d9720800231c8bf822de379178d9be772cd16e500e96677def0186fa7",
+      "supporting_location": {
+        "start": 0,
+        "end": 151
+      },
+      "date": "2026-12-09T00:34:54+00:00",
+      "applicability": "One reported experience; does not establish cause or account diagnosis",
+      "judgment": "supported",
+      "reviewer_type": "code exact-span check plus prior exact human quote/context approval"
+    },
+    {
+      "id": "C-quote-11",
+      "loop": "weekly",
+      "artifact_id": "82114815c54df147ada857091fd5753ec8eca67c1ef282747d3ea9d51e257c6c",
+      "artifact_version": 1,
+      "claim_type": "cleared verbatim feedback report",
+      "claim": "I'm genuinely telling you guys please avoid to use groww for use f&O trading & also equity because on every trade too much charges & if you trading in f&O",
+      "private_evidence_reference": "179f405fa43ede6a3b28cf6ddc744b8801e3295a6e5da26be28e5559429ae585",
+      "supporting_location": {
+        "start": 0,
+        "end": 154
+      },
+      "date": "2026-12-10T04:24:13+00:00",
+      "applicability": "One reported experience; does not establish cause or account diagnosis",
+      "judgment": "supported",
+      "reviewer_type": "code exact-span check plus prior exact human quote/context approval"
+    }
+  ],
+  "local_exact_total": 12,
+  "live_generated_audit": [
+    {
+      "id": "7651a516-666b-46a2-b112-5dfc956d87e3",
+      "claims": 2,
+      "claim_details": [
+        {
+          "claim_id": "c1",
+          "claim": "On the Groww app, you set up a UPI AutoPay mandate for your Mutual Fund SIP by entering the UPI PIN for your selected bank account.",
+          "artifact_attempt": "dbdf534f-0a4c-45d2-afa8-1a2726787ca6",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "passage_39d75f6d4ff10dbd597fbb83",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+              "date": "2026-12-20",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Groww Mutual Fund UPI AutoPay setup and SIP deduction; official snapshot, not current account diagnosis",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        },
+        {
+          "claim_id": "c2",
+          "claim": "On each SIP due date, the SIP amount is automatically deducted from that bank account and paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.",
+          "artifact_attempt": "dbdf534f-0a4c-45d2-afa8-1a2726787ca6",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "passage_39d75f6d4ff10dbd597fbb83",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+              "date": "2026-12-20",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Groww Mutual Fund UPI AutoPay setup and SIP deduction; official snapshot, not current account diagnosis",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        }
+      ],
+      "passed": true,
+      "seeded_negative_caught": true
+    },
+    {
+      "id": "e4dc4f57-bfac-4dfc-88e5-8fef2fa9b111",
+      "claims": 2,
+      "claim_details": [
+        {
+          "claim_id": "claim_1",
+          "claim": "In the Groww app, select your bank account and enter your UPI PIN to create a UPI AutoPay mandate for your Mutual Fund SIP.",
+          "artifact_attempt": "f05683b6-0ef0-4770-b71d-14583807d639",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "passage_39d75f6d4ff10dbd597fbb83",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+              "date": "2026-12-20",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Groww Mutual Fund UPI AutoPay setup and SIP deduction; official snapshot, not current account diagnosis",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        },
+        {
+          "claim_id": "claim_2",
+          "claim": "On each SIP due date, the SIP amount is automatically deducted from that bank account and paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.",
+          "artifact_attempt": "f05683b6-0ef0-4770-b71d-14583807d639",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "passage_39d75f6d4ff10dbd597fbb83",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+              "date": "2026-12-20",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Groww Mutual Fund UPI AutoPay setup and SIP deduction; official snapshot, not current account diagnosis",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        }
+      ],
+      "passed": true,
+      "seeded_negative_caught": true
+    },
+    {
+      "id": "4ede1ca6-66da-48cb-87e5-a7aecaca24a5",
+      "claims": 2,
+      "claim_details": [
+        {
+          "claim_id": "claim_1",
+          "claim": "On the Groww app, you set up a UPI AutoPay mandate by entering the UPI PIN for your selected bank account.",
+          "artifact_attempt": "b3664555-a933-48fd-a23e-1c2a38329fdc",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "passage_39d75f6d4ff10dbd597fbb83",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+              "date": "2026-12-20",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Groww Mutual Fund UPI AutoPay setup and SIP deduction; official snapshot, not current account diagnosis",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        },
+        {
+          "claim_id": "claim_2",
+          "claim": "Once the mandate is set up, the Mutual Fund SIP amount is automatically deducted from that bank account on each SIP due date and paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.",
+          "artifact_attempt": "b3664555-a933-48fd-a23e-1c2a38329fdc",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "passage_39d75f6d4ff10dbd597fbb83",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+              "date": "2026-12-20",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Groww Mutual Fund UPI AutoPay setup and SIP deduction; official snapshot, not current account diagnosis",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        }
+      ],
+      "passed": true,
+      "seeded_negative_caught": true
+    },
+    {
+      "id": "a2191a02-866b-4b5a-98f1-0548f4b1bd1d",
+      "claims": 2,
+      "claim_details": [
+        {
+          "claim_id": "claim_1",
+          "claim": "On Groww, you set up a UPI AutoPay mandate for your Mutual Fund SIP by selecting a bank account and entering your UPI PIN.",
+          "artifact_attempt": "e60f266b-07cc-4cbc-98a0-3bcbc8047387",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "passage_39d75f6d4ff10dbd597fbb83",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+              "date": "2026-12-20",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Groww Mutual Fund UPI AutoPay setup and SIP deduction; official snapshot, not current account diagnosis",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        },
+        {
+          "claim_id": "claim_2",
+          "claim": "On each SIP due date, the SIP amount is automatically deducted from the selected bank account and paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.",
+          "artifact_attempt": "e60f266b-07cc-4cbc-98a0-3bcbc8047387",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "passage_39d75f6d4ff10dbd597fbb83",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+              "date": "2026-12-20",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Groww Mutual Fund UPI AutoPay setup and SIP deduction; official snapshot, not current account diagnosis",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        }
+      ],
+      "passed": true,
+      "seeded_negative_caught": true
+    },
+    {
+      "id": "34807eae-4e61-46b8-b7fa-688502144b2e",
+      "claims": 2,
+      "claim_details": [
+        {
+          "claim_id": "claim_1",
+          "claim": "On the Groww app, you set up a UPI AutoPay mandate for Mutual Fund SIP payments by entering the UPI PIN for your selected bank account.",
+          "artifact_attempt": "5af59cf3-69e1-4445-a55b-1a3699a85a7e",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "passage_39d75f6d4ff10dbd597fbb83",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+              "date": "2026-12-20",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Groww Mutual Fund UPI AutoPay setup and SIP deduction; official snapshot, not current account diagnosis",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        },
+        {
+          "claim_id": "claim_2",
+          "claim": "On each SIP due date, the SIP amount is automatically deducted from that bank account and paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.",
+          "artifact_attempt": "5af59cf3-69e1-4445-a55b-1a3699a85a7e",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "passage_39d75f6d4ff10dbd597fbb83",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+              "date": "2026-12-20",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Groww Mutual Fund UPI AutoPay setup and SIP deduction; official snapshot, not current account diagnosis",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        }
+      ],
+      "passed": true,
+      "seeded_negative_caught": true
+    },
+    {
+      "id": "a335bf39-f430-41a7-bae4-a1db414c5f15",
+      "claims": 2,
+      "claim_details": [
+        {
+          "claim_id": "claim_1",
+          "claim": "On the Groww app, you set up a UPI AutoPay mandate for Mutual Fund SIP payments by entering the UPI PIN for your selected bank account.",
+          "artifact_attempt": "59038254-ebd0-4095-a587-e72b94d4d1f7",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "passage_39d75f6d4ff10dbd597fbb83",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+              "date": "2026-12-20",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Groww Mutual Fund UPI AutoPay setup and SIP deduction; official snapshot, not current account diagnosis",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        },
+        {
+          "claim_id": "claim_2",
+          "claim": "On each SIP due date, the SIP amount is automatically debited from that account and paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.",
+          "artifact_attempt": "59038254-ebd0-4095-a587-e72b94d4d1f7",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "passage_39d75f6d4ff10dbd597fbb83",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+              "date": "2026-12-20",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Groww Mutual Fund UPI AutoPay setup and SIP deduction; official snapshot, not current account diagnosis",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        }
+      ],
+      "passed": true,
+      "seeded_negative_caught": true
+    },
+    {
+      "id": "ef9bb591-a084-41b7-a635-d7eee501cf66",
+      "claims": 2,
+      "claim_details": [
+        {
+          "claim_id": "claim_1",
+          "claim": "On the Groww app, you set up a UPI AutoPay mandate for your Mutual Fund SIP by entering the UPI PIN for your selected bank account.",
+          "artifact_attempt": "8e44cad5-20de-4c08-8761-41a1c7c2e30e",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "passage_39d75f6d4ff10dbd597fbb83",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+              "date": "2026-12-20",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Groww Mutual Fund UPI AutoPay setup and SIP deduction; official snapshot, not current account diagnosis",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        },
+        {
+          "claim_id": "claim_2",
+          "claim": "On each SIP due date, the SIP amount is automatically deducted from that account and paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.",
+          "artifact_attempt": "8e44cad5-20de-4c08-8761-41a1c7c2e30e",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "passage_39d75f6d4ff10dbd597fbb83",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+              "date": "2026-12-20",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Groww Mutual Fund UPI AutoPay setup and SIP deduction; official snapshot, not current account diagnosis",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        }
+      ],
+      "passed": true,
+      "seeded_negative_caught": true
+    },
+    {
+      "id": "80218b24-e94d-4684-bb6e-121c4571289c",
+      "claims": 2,
+      "claim_details": [
+        {
+          "claim_id": "claim_1",
+          "claim": "On the Groww app, UPI AutoPay automates Mutual Fund SIP payments. You set up a mandate by entering the UPI PIN for your selected bank account.",
+          "artifact_attempt": "50ca834e-2c1e-411c-8a3b-9ea3bf4d5288",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "passage_39d75f6d4ff10dbd597fbb83",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+              "date": "2026-12-20",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Groww Mutual Fund UPI AutoPay setup and SIP deduction; official snapshot, not current account diagnosis",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        },
+        {
+          "claim_id": "claim_2",
+          "claim": "On each SIP due date, the SIP amount is automatically deducted from that bank account and paid to the Indian Clearing Corporation (Bombay Stock Exchange) for your SIP investment.",
+          "artifact_attempt": "50ca834e-2c1e-411c-8a3b-9ea3bf4d5288",
+          "claim_type": "newly generated official procedure",
+          "support": [
+            {
+              "source_id": "passage_39d75f6d4ff10dbd597fbb83",
+              "url": "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+              "date": "2026-12-20",
+              "date_basis": "snapshot",
+              "location": {
+                "format": "html",
+                "section": 1,
+                "anchor": null
+              }
+            }
+          ],
+          "applicability": "Groww Mutual Fund UPI AutoPay setup and SIP deduction; official snapshot, not current account diagnosis",
+          "judgment": "supported",
+          "reviewer_type": "separate live provider audit with seeded negative; project-authored repeated topic"
+        }
+      ],
+      "passed": true,
+      "seeded_negative_caught": true
+    }
+  ],
+  "live_generated_total": 16,
+  "live_generated_receipt": {
+    "path": "data/evals/p4-20261221-response-family/live.json",
+    "sha256": "08b2188f23b3a5f50b2fd625dc2164a6da235d6e8165d04d6e288381eb34e11c",
+    "verified": true
+  },
+  "reviewer_limits": "Code checks and provider independent reviewer; project-authored sample, not held-out human semantic accuracy. Newly generated weekly candidate remains private and unpublished."
+}

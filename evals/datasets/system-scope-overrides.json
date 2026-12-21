@@ -1,0 +1,18 @@
+{
+  "schema": "system-scope-overrides.v1",
+  "reason": "User deferred Connect with Human on 21 December 2026. Original frozen datasets and earlier results are preserved.",
+  "cases": {
+    "SG08": {
+      "requirements": ["R10", "R15"],
+      "provenance": "user-approved scope revision; original SG08 handoff contract preserved in system-golden-cases.json",
+      "input": "Read library and call the removed handoff endpoint twice",
+      "expected": "Endpoint absent and returns 404; saved answer/evidence unchanged; no human request, job or question created",
+      "assertions": ["Removed endpoint returns 404", "Saved answer and evidence preserved", "No human request event or extra question/job"],
+      "test_node": "backend/tests/test_journeys.py::test_removed_handoff_is_unavailable_and_preserves_saved_answer"
+    },
+    "SE10": {
+      "requirements": ["R07", "R10"],
+      "provenance": "user-approved scope revision; clarification and recurrence remain active while R13 is deferred"
+    }
+  }
+}

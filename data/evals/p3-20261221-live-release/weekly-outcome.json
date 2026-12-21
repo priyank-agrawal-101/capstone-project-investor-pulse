@@ -1,0 +1,15 @@
+{
+  "id": "caf63c2742b54537ce62283c8a81ab0c4c3630367aa652f89f9001852a9f02bd",
+  "week": "2026-12-07",
+  "state": "completed",
+  "pulse_id": null,
+  "explainer_ids": [
+    "a49a4f4cc1414e2181bca3ff882c9dacd751476dcefcd1aac209ac0768bbfc6e",
+    "bd977dd5df04c0a4573f15c54c9f6acc41be78534e642bb003dd65866ebdd1c4"
+  ],
+  "pulse_findings": [
+    "SYNTHESIS_BLOCKED"
+  ],
+  "explainer_findings": [],
+  "mode": "model"
+}

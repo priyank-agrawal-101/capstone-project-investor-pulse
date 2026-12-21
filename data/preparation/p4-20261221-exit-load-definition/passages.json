@@ -1,0 +1,31 @@
+[
+  {
+    "schema_version": "p1.passage.v1",
+    "source_id": "snapshot_p4_458f73f10a205eaf96651b93",
+    "canonical_url": "https://groww.in/help/mutual-funds/order/what-is-exit-load--71",
+    "role": "education",
+    "scheme_ids": [],
+    "topic_tags": [
+      "MF expenses"
+    ],
+    "document_date": null,
+    "effective_dates": [],
+    "checked_at": "2026-12-21T04:48:28.488001+00:00",
+    "admission": "pending",
+    "text": "Exit load is a fee payable to a mutual fund house for exiting a fund (fully or partially) before the completion of a specified period from the date of investment.",
+    "heading_ancestry": [
+      "What is exit load?"
+    ],
+    "location": {
+      "format": "html",
+      "section": "Help answer",
+      "start": 86,
+      "end": 248
+    },
+    "tables": [],
+    "links": [],
+    "quality_reasons": [],
+    "disposition": "reviewable",
+    "passage_id": "p4-exit-load-definition-50dddc993fa97afe852bdea9"
+  }
+]

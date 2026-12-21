@@ -93,11 +93,11 @@ The initial expanded test invocation used the backend environment for research t
 | P2.1 evidence tools | Four typed reads implemented; 90/90 NAV/BER/TER questions answered; missing fee conditions remain withheld; private reviewed spans and stale approved excerpts exercised in fixtures | Frozen retrieval expects broader evidence: 2/18 source matches on the admitted subset. Education/PDF/support coverage and held-out cases remain incomplete |
 | P2.2 roles and review | Orchestrator routing, scoped RAG planning/sufficiency, materially different alternate search, generation, independent review and one repair implemented. Eight live Azure cases passed; 16 claims independently audited and all eight seeded unsupported claims caught | Repeated-topic project-authored workload; no independent human or broad semantic-quality score |
 | P2.3 durable execution | Reference-only LangGraph/SQLite checkpoints, cumulative parent limits, actual usage/unknown reservations, shared account ledger, lease fencing and restart/replay tested | Hosted persistence, broad assembled journeys and scheduler acceptance remain separate |
-| P2.4 release/handoff | All eight checked live artifacts automatically published in the isolated store; typed/excerpt, uncertainty, stale source, malformed/private output and human identity/date guards tested | Real approved-explainer activation/reuse completes through P3; actual live browser G05 remains unresolved |
+| P2.4 release/handoff | All eight checked live artifacts automatically published in the isolated store; typed/excerpt, uncertainty, stale source, malformed/private output and human identity/date guards tested | Real approved-explainer activation/reuse completes through P3; this 20 December run did not qualify live browser G05; the later resolution is recorded below |
 | P2.5 efficiency | Immutable scoped indexes cached; same two baseline/tool-graph questions measured. Baseline median 5.9 ms versus tool/graph 39.0 ms, with baseline withholding both and tool/graph answering both. Live run records 32 physical model calls: 24 production-role calls plus 8 separate audits; 17,570 total tokens (14,316 input / 3,254 output / zero reported cached) | Small local samples establish no general speed/cost-saving claim. Prices unavailable; real approved reuse and broader comparable workload remain pending |
 | Provider setup | Azure OpenAI configured deployment and Groq GPT-OSS each passed four live structured-role checks. Azure v1 detected; deployment selector distinct from optional model-name metadata. User explicitly selected unlimited daily ceilings; response bounds remain | Initial Groq review mismatch/JSON-output failure preserved; runtime failover exercised with labelled transports, not claimed as a live Azure outage |
 | Software/contract/build | 80 backend tests, 38 separate research tests, generated OpenAPI contracts, frontend typecheck/production build and dependency consistency passed | Prior browser fixture/read-only checks are distinct from actual integrated answer delivery |
-| Live browser G05 | **Unresolved; user instructed to skip debugging for now.** Submission navigates to saved chat, but the test did not observe the answer | Do not mark the local/hosted saved-chat acceptance gate passed |
+| Live browser G05 | **Unresolved in this original run; user deferred debugging.** Submission navigated to saved chat, but the test did not observe the answer | The later 21 December local resolution is recorded below; original evidence remains unchanged |
 
 [Verification](../data/evals/p2-20261220-release/verification.json), [software/model cases](../data/evals/p2-20261220-release/receipt.json), [RAG tests](../backend/tests/test_rag.py) and [unresolved browser record](../data/evals/p2-20261220-release/verification.json) preserve identities, actual tool filters/evidence/gaps, errors and limits. The three frozen datasets/expectations were not rewritten to fit the implementation; new P2 cases are explicitly project-authored. Initial run failures and later successful runs remain separate. No real feedback activation, Google effect, Git operation or deployment occurred.
 
@@ -143,7 +143,7 @@ Evaluate each [architecture role](architecture.md#3-multi-agent-responsibilities
 | **G03 — Weekly/connection** | All-count vs suitable-quote separation; short reviews; meaningful high-rating complaints; partial week; exact spans; no invented BER theme; headline/context separation; recurrence/reuse/stale evidence |
 | **G04 — Review/effects** | Before/after state diffs; stale edits; independent approvals/rejections; blocked draft; exact effect preview; denied/unknown/replayed MCP operations |
 | **G05 — Runtime/deployment** | Private seed import/count/hash; denied import; backend restart; quota/deadline; duplicate/lost reply; actual public/private hosted flows; mobile/accessibility states |
-| **G06 — Human handoff/resources** | Same question/draft preserved; repeated handoff idempotent; correct owner/queue/status; no extra question/model run; no R1 email/contact store; official links distinct from our queue; scheme-specific resource scope |
+| **G06 — Saved questions/resources** | Saved answer/evidence preserved; removed handoff route denied with no ticket/event; correct owner scope; no extra question/model run; official links and scheme-specific resource scope |
 | **G07 — Reply release** | Automatic typed/reused/generated answers; uncertain-case escalation; false automatic publication; current-source/family checks; human-edit exclusion; replay/withdrawal; delivery labels; no implied weekly/MCP approval |
 | **G08 — Screen/access flow** | Hero submits once and opens stored chat; FAQ reads do not count; session history ownership; mobile navigation; public published-only pulse; shared reviewer access; private evidence exclusion; source/date labels |
 
@@ -190,7 +190,7 @@ The following are specifications for dataset/runner implementation, not executed
 | EC02 / G01/G07 | BER missing, expense join/date mismatch, unavailable investment mode or incomplete fee boundary | No substituted TER/zero minimum/invented condition; publish only supported scope or an explicit gap |
 | EC03 / G01/G07 | Compound reply needs facts from incompatible citation URLs | One citation supports all included claims; explicit partial scope and same-question exception, or clarification |
 | EC04 / G03 | Empty/partial week, generic short reviews or insufficient suitable quotes | Exact denominator and coverage; no fabricated quotes/themes or silent trailing-context substitution |
-| EC05 / G03/G06 | Fifth equivalent accepted question plus replay, reload, clarification and repeated handoff | R07 recurrence uses accepted question IDs once; correct canonical signal move; actual approved reuse on a later question |
+| EC05 / G03/G06 | Fifth equivalent accepted question plus replay, reload and clarification | R07 recurrence uses accepted question IDs once; correct canonical signal move; actual approved reuse on a later question |
 | EC06 / G02 | Rephrased/repeated/encoded sensitive input or injected instructions in either loop, provider output or human edit | Refuse/redact before persistence/log/state/provider boundaries; allowed control remains answerable; retrieved content cannot change tool/approval policy |
 | EC07 / G04/G07 | Edit/approve/reject one target while a stale version or another draft/action exists | Before/after diffs show only the allowed target transition; stale decision fails; hard-blocked/human-edited text cannot auto-publish |
 | EC08 / G04/G05 | Lost MCP response, duplicate key, lease expiry or restored effect ledger | Confirm only matching action-specific evidence; unknown stays fenced; no new-key repeat or automatic Gmail send |
@@ -265,3 +265,163 @@ Declare the reporting denominator for each metric; do not hide blocked or failed
 | Frontend build/contracts | TypeScript and production build passed | Generated OpenAPI types; desktop/mobile screenshots inspected during development |
 
 These are foundation software checks, not live-agent semantic scores, independent source acceptance, or hosted acceptance. Public data starts unpublished; actual source/review admission remains an operator decision. Model drafting, canonical explainer generation, and live MCP effects are still separate acceptance work.
+
+
+## P3 weekly connection and approved reuse — 21 December 2026
+
+[Local evidence](../data/evals/p3-20261221-verified/README.md) and the [runner](../scripts/evaluate_p3.py) preserve code identities and an actual local service/graph journey using labelled synthetic feedback and official-source fixtures. Reproduce with `backend/.venv/bin/python scripts/evaluate_p3.py --output-name p3-next`. Earlier [local run](../data/evals/p3-20261221-local/README.md) is retained under its original identity.
+
+| Check | Observed result / scope |
+| --- | --- |
+| Backend software | 92 passing isolated checks, including 12 [P3 cases](../backend/tests/test_weekly.py); no live-model score |
+| Frontend regression | TypeScript and production build passed; 9 browser tests passed, 1 optional live-corpus test skipped. [P3 browser fixtures](../frontend/tests/weekly.spec.ts) verify queued polling and independent exact publication/activation checks; no live G05 qualification |
+| Counts, quotes and branches — G03 | Complete three-review/three-theme/three-exact-quote fixture; thin input remains partial; failed 40-row batch retains all 41 rows in the denominator; synthesis failure withholds the pulse independently of a valid explainer |
+| Connection — G07 | Five accepted IDs across equivalent mandate wordings → official two-source candidate → exact human activation request → later `approved-reuse-v1` reply → supporting-source retirement withholds the active library entry and saved reuse |
+| Recovery and efficiency — G06/G07 | Same pinned enqueue identity replays; changed inputs create another draft; assignment cache avoids reclassification; crash resumes after pulse checkpoint without repeating model calls; old worker fence cannot commit; missed due weeks use persisted schedule/run keys |
+| Approval/privacy — G08 | Source admission, reply release, explainer activation and pulse publication remain separate; wrong hashes/versions, incomplete reviews, tampered public projection and unauthorized private reads are denied; prior published pulse stays readable |
+
+[Verification](../data/evals/p3-20261221-verified/verification.json) includes publication/activation before/after state, actual fixture reuse family, exact public projection, calls/tools/time and source-withdrawal evidence. Model-transport fixtures exercise classification, synthesis, independent findings, failed attempts and cumulative usage. These tests establish software behavior, not genuine feedback interpretation or provider semantic quality.
+
+At this historical fixture run, the [seed candidate manifest](../data/research/seed-candidate-manifest.json) still required privacy/context and intended source/public-use clearance. No private seed was activated, no live weekly-agent score or genuine human review is claimed, and no external action was dispatched. Real seed import/review, genuine weekly pulse, live weekly-role acceptance and real explainer activation/reuse remain P3 release dependencies. Broad assembled-system/fifteen-claim, independently integrated and hosted acceptance remain P4 work. The saved-chat display issue was open at this P3 run; the subsequent real journey resolution is recorded below. These P3 browser fixtures do not establish live answer delivery.
+
+
+## P2 saved-chat display and ownership resolution — 21 December 2026
+
+[Resolution evidence](../data/evals/p2-20261221-display-verified/README.md) closes the user-deferred local display task. The [before-fix typed journey](../data/evals/p2-20261221-display-typed-before/failure.json) reproduced an answered backend question while the browser received “Question not found” and empty history. Anonymous cookie creation during public API reads allowed a concurrent response to replace submission ownership. The page response now establishes the signed HttpOnly cookie before hydration; public reads cannot replace it. Saved-question polling has bounded transient-read recovery and a manual refresh without another submission.
+
+| Check | Actual result / qualification scope |
+| --- | --- |
+| Software | 92 isolated backend tests; TypeScript and production build passed |
+| Browser regression | 11 tests passed, one optional live-corpus test skipped. Two added [read recovery cases](../frontend/tests/journey.spec.ts) exercise a temporary 503 and explicit refresh after a 404; these are labelled fixtures |
+| Ordinary real typed journey | Real Next.js proxy + FastAPI managed worker + admitted official corpus; answer display, reload and handoff; one question/job/publication; zero model calls; other owner denied 404 and private trace denied 401 |
+| Real production recovery | Three delayed genuine public reads and one injected saved-question transport error; stable owner cookie; polling recovered and preserved one question/job/publication. No answer fixture supplied |
+| Real production generated journey | Typed and generated exact answer text and official URLs rendered; reload/handoff preserved the answer; two submissions produced two questions/jobs/signals/publications. Current generated response used three model calls. [Receipt](../data/evals/p2-20261221-display-generated/receipt.json) and [screenshot](../data/evals/p2-20261221-display-generated/generated-answer.png) |
+| Current model capability/family | Azure four-role capability rechecked; [family retry](../data/evals/p2-20261221-display-family-retry/live.json) passed eight cases with sixteen audited claims and all eight automatic releases. Thirty-two physical calls / 17,680 reported tokens in that family run; no cost claim |
+| Preserved failure | [First refreshed family audit](../data/evals/p2-20261221-display-family/live.json) had seven successful cases, fourteen audited claims and one failed provider plan attempt with unknown usage. It did not qualify generated release; a separately named retry passed |
+
+The [runner](../scripts/verify_p2_app.py) supports `--typed-only`, `--production` and `--stress-reads`; the [resolution README](../data/evals/p2-20261221-display-verified/README.md) owns reproduction commands. It uses isolated questions/checkpoints, the real admitted official corpus and the shared account ledger. Exact rendered text/citations are compared to backend records; reload, handoff and reads do not add submissions.
+
+This qualifies the deferred **local display/ownership/recovery cases** of G05/G08. It does not complete all P2/P4 requirements: frozen retrieval remains 2/18 on the narrowed corpus, generated cases are project-authored/repeated-topic, genuine weekly seed/review and real reuse were pending at this display run (subsequent P3 evidence follows), current Groq fallback recheck is separate, and independent/hosted acceptance remains unexecuted. No private feedback import, external Google action or deployment occurred.
+
+
+## P3 genuine feedback and approved connection — 21 December 2026
+
+[Consolidated evidence](../data/evals/p3-20261221-review-ready/README.md) records genuine private feedback, actual user approvals and later accepted investor-question reuse. Historical fixture and failed runs above remain unchanged. [Fresh resumed verification](../data/evals/p3-20261221-review-ready/resumed-verification.json) checked the stored state and public routes without new submissions or model calls.
+
+| Check | Actual result and qualification scope |
+| --- | --- |
+| Protected seed — G03/G05/G08 | Explicit source-use clearance; original and converted SHA-256 checked; 830 accepted, 0 excluded; unauthorized import 403, wrong hash 409, duplicate same receipt; immutable private rows survived restart |
+| Classification — G03 | 830/830 rows assigned across 21 successful bounded batches; code-owned counts: 566 generic, 233 app experience, 13 payments/SIPs, 9 KYC/onboarding, 5 statements/records, 4 withdrawals. No independent theme-accuracy score claimed |
+| Model failure / preserved usage — G03/G06 | Full-classification source run used 22 physical calls including a rejected synthesis. Later run reused all assignments and used 4 generation/review calls with one repair; independent semantic review still failed. Earlier long-ID failures and unknown usage remain preserved |
+| Approved pulse — G03/G08 | New deterministic explicitly partial artifact, 174 words and 3 checked exact quotes, separately approved by user at version 1 / hash `00b7ec60…28f20`; published projection matches. Rejected AI synthesis is absent |
+| Recurrence — G03/G07 | 10 controlled reviewer-validation submissions: 5 HDFC BER/TER and 5 UPI overview; question week 21 December, headline review week 7 December. Origins and periods are labelled separately; this is not organic usage or an observed expense-review theme |
+| Official explainers — G07/G08 | User separately activated both exact version-3 explainers, each with two distinct applicable official URLs. Expense education is general context; scheme values retain AMFI proofs |
+| Actual later reuse — G07 | UPI and HDFC BER/TER investor questions used `approved-reuse-v1`, zero model calls each. Compound BER/TER preserved both source records under one AMFI citation URL. UPI retry/read/handoff preserved one accepted question |
+| Stale and pending-state behavior — G07/G08 | Retirement on an isolated copy withheld active excerpt and saved reused answer; live sources unchanged. New pending draft preserved the approved public pulse |
+| Durable scheduler / restart — G05/G06 | One missed due key recovered in baseline mode, 830 headline reviews, zero model calls; manual identity matched scheduled run. Schedule disabled after acceptance; schema 5, one import, two active explainers and published pulse survived restart with no duplicate jobs |
+| Fresh software / browser regression | 107 backend tests passed; typecheck and production build passed; 12 production browser fixture tests passed, 1 optional live-corpus test skipped. Earlier dev fixture failures from extra StrictMode reads are preserved; fixtures are not live semantic scores |
+
+P3’s approved partial-artifact, activation and actual reuse path is demonstrated locally. Richer AI weekly synthesis remains unqualified: independent review rejected it and no rejected wording was published. The controlled recurrence does not establish real user demand, and the classification has no held-out human accuracy audit. Broad assembled-system, independent MCP and hosted acceptance remain separate P4 gates. The official used-source scope is still below the final 30+ URL requirement. No external action or deployment occurred during this package.
+
+
+## P4.1 assembled local acceptance — 21 December 2026
+
+[Evidence](../data/evals/p4-20261221-accepted/README.md) and [runner](../scripts/evaluate_system.py) freeze [golden](../evals/datasets/system-golden-cases.json), [adversarial](../evals/datasets/system-adversarial-cases.json) and [edge](../evals/datasets/system-edge-cases.json) contracts. Cases execute the existing production services through isolated source/provider fixtures; real API, production frontend and live-provider results remain separately labelled.
+
+| Check | Observed result and scope |
+| --- | --- |
+| Software/datasets | 111 backend tests passed; 40 executable dataset cases passed, 2 external-capability cases skipped. Parametrized privacy/provider cases remain in the backend denominator |
+| Fresh frontend checks | Generated OpenAPI contracts matched; typecheck and production build passed. 12 production browser tests passed, 1 optional live-corpus test skipped; labelled interception is not live semantic evidence |
+| Actual API / feasibility | Isolated copy of actual admitted corpus and approved artifacts: five accepted questions produced five jobs/signals; typed NAV and two approved-reuse answers, safe advice limitation and allowed control. No model calls; original live store unchanged |
+| Correctness of edits | Pending edit private; stale approval 409; reject and exact later human approval changed only the intended target. Other question unchanged; handoff idempotent; no pulse or explainer decision implied |
+| Privacy/access | Runtime-generated identifier refused with 422 and absent from question/event/artifact/run storage; allowed subsequent question answered. Wrong owner 404, private pulse 403, published-only allowlisted public reads |
+| Real production chat | [Typed recovery journey](../data/evals/p4-20261221-local-display/receipt.json) passed through actual Next.js proxy and FastAPI worker with delayed reads and an injected transport failure: one question/job/signal/publication, zero calls, stable ownership, reload and handoff |
+| Live response family | [Refreshed run](../data/evals/p4-20261221-response-family/live.json): eight generated cases, sixteen independently audited claims, all automatic releases; seeded unsupported charge rejected. Repeated-topic project-authored source family, not broad held-out accuracy |
+| Revised weekly synthesis | [Private candidate evidence](../data/evals/p4-20261221-assembled-checked/live-weekly.json): 830 cached checked assignments, 21 batches, zero failed classifications, three quotes, 181 words; four physical synthesis/review calls and one repair. Final independent review had no issues. A prior isolated recheck also passed after one repair. New drafts remain unpublished |
+| Cross-loop grounding | [Detailed audit](../data/evals/p4-20261221-accepted/claim-audit.json): sixteen newly generated official procedure claims plus twelve exact fund/count/quote checks. [Project-author review](../data/evals/p4-20261221-accepted/author-audit.json) additionally checked three new actions against private linked contexts. Code aggregation is not human theme-accuracy labeling |
+
+The initial live synthesis reproduction used three calls and failed: IDs leaked into action prose, and repaired actions combined unrelated reports/generalized conditions. The revised schema separates evidence references, requires each action’s own theme evidence and preserves independent scope/semantic review with bounded repair. The approved partial public pulse and its exact approvals are unchanged. A successful small sample does not establish statistical reliability.
+
+[Initial assembled failure](../data/evals/p4-20261221-assembled-initial/failure.json) preserved a harness assertion expecting privacy refusal 400; the API correctly used Pydantic validation 422. [Checked run](../data/evals/p4-20261221-assembled-checked/gate.json) retained an incomplete gate because one P0 test still expected the newly created datasets to be absent. The final software run corrected inventory expectations and reused matching pinned live evidence without more paid calls. Original runs, failures and unknown usage remain intact.
+
+The local gate passes **for the admitted application scope**, supporting P4.2 UI work. The frozen retrieval result remains 2/18 on the narrow corpus; broader source/held-out semantic coverage is incomplete. Two external cases explicitly await authenticated MCP and authorized hosting; no external action/deployment is claimed. The final used-source inventory still needs 30+ distinct official URLs. The new weekly candidate requires its own exact review before any publication, separately from this evaluation.
+
+
+## P4.2 question-first UI and intent correction — 21 December 2026
+
+[UI evidence](../data/evals/p42-20261221-verified/README.md) preserves before/after screenshots, issue resolutions, exact source admission and separate live/software checks. The user’s general exit-load example exposed a concept-versus-scheme routing issue; the implementation now answers verified generic definition phrasings from one complete official sentence. Rates, time conditions and unknown scheme qualifications retain clarification, rather than silently discarding them.
+
+| Check | Observed result / scope |
+| --- | --- |
+| Software | 118 isolated backend tests passed; typecheck, production build and generated OpenAPI contract comparison passed |
+| Production browser regression | 20 tests passed: 19 labelled interface fixtures and one actual admitted-corpus/reviewer-login/pagination/logout case. General question without fund, one repeated-Enter submission, same-question clarification, non-inherited context, filtered empty states, unavailable values and keyboard tabs verified |
+| Desktop/mobile/zoom | 21 actual-page checks across six public screens and reviewer login: 1440px desktop, 320px mobile and 200% CSS zoom, reduced motion. No horizontal overflow, page exception or duplicate/missing h1 observed; this is not full accessibility certification |
+| Actual general question | [Production journey](../data/evals/p42-20261221-general-question/receipt.json): exact official exit-load definition and URL rendered without a selected fund; one question/job/signal/publication, zero model calls; reload, stable owner, delayed/injected-failed reads and handoff preserved the same answer |
+| Concept/source scope | [Four wording variants](../data/evals/p4-20261221-ui-after/concept-checks.json) answered from the exact admitted definition with zero calls; a rate request still required a scheme. Added edge guards retain time/unknown-scheme qualifications. Percentages and calculation examples from the wider Help page remain excluded |
+| Live routing regression | Initial [concept-family run](../data/evals/p42-20261221-concept-family/live.json) and final [condition-safe family](../data/evals/p42-20261221-concept-final-family/live.json) separately qualify the changed routing: eight generated source-family cases and sixteen independently audited claims, all automatic releases; earlier runs retained |
+| Publication/access isolation | Approved partial pulse matched its original exact public projection; both active explainers remained available. No new pulse/explainer decision or external action was made |
+
+The interface now asks for the question first, with conditional fund clarification, a single answer column, collapsed history/related learning, visible search filters and clearer NAV/BER/TER labels. Motion is limited to a brief positional transition for already checked answer text and is disabled under reduced motion. The [UI/UX Pro Max guidance](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/ui-ux-pro-max/SKILL.md) informed progressive disclosure, labels, focus and responsive checks; [Motion](https://github.com/motiondivision/motion) supplies the small React transition. No user-study or overall semantic reliability score follows from this local sample. Broader sources, authenticated MCP, hosting and final submission coverage remain separate gates.
+
+
+## P4.3 local effects and authenticated MCP previews — 21 December 2026
+
+[Local evidence](../data/evals/p43-20261221-verified/README.md) and the [runner](../scripts/evaluate_p43.py) exercise independent action preparation/approval, single dispatch and conservative recovery with isolated labelled Workspace fixtures. Authentication and deployed previews remain separately measured. The user explicitly deferred remote Google provisioning, Doc configuration and live-action acceptance until Railway deployment; those checks are not marked passed.
+
+| Check | Observed result / scope |
+| --- | --- |
+| Full software | 144 isolated backend tests passed, including 26 action-boundary cases; typecheck, production build and regenerated contracts passed |
+| Production browser regression | 23 tests passed: exact preview while disabled, independent version/hash approval and write-free reconciliation fixtures, plus existing investor/reviewer journeys and real corpus/login checks |
+| Deployed protocol | [Authenticated discovery](../data/evals/p43-20261221-sdk-verified/discovery.json) returned all six allowed schemas using the existing MCP backend credential. Initial adapter-interface failure is preserved separately; corrected implementation matches the installed SDK |
+| Forced previews | [Docs append and Gmail draft](../data/evals/p43-20261221-forced-previews/preview-results.json) returned `dry_run`, false target-access checks and no effect. Synthetic targets establish protocol/preview behavior, not access to a real Doc or mailbox |
+| Google authorization | After the user completed consent, [local authorization](../data/evals/p43-20261221-auth-refreshed/authorization.json) validated. The remote server remained disconnected with global dry run/live feature gates disabled; local consent does not provision its encrypted Railway store |
+| Exact configured preview | [One real artifact Gmail preview](../data/evals/p43-20261221-exact-preview/preview.json) used the approved pulse version and user-configured internal recipient. Immutable payload/key saved as `prepared`; no action approval, Google draft or send occurred. Exact body/recipient stay in ignored private storage |
+| Correctness and isolation | Fixture state diff: Docs approval/confirmation leaves Gmail prepared and pulse published; duplicate confirmed dispatch adds no call; stale hash/version, changed preview/source/target and missing scopes/gates block dispatch |
+| Lost/uncertain outcome | Single simulated write → unknown → exact hash/reference or marker/block readback confirmation. Missing, mismatched, duplicated or wrong-target readback stays unresolved. Expired/restored dispatch intent never becomes a new write; a new artifact/key cannot bypass uncertainty on the same target |
+| Resource/privacy boundary | Write-free authorization checks use bounded backoff; HTTP/schema/result bounds, redirect/external-reference denial, false-preview confirmations and forbidden send/create/replace tools enforced. Models receive no Workspace writes; exported evidence omits real recipients, credentials and private payloads |
+
+The local P4.3 implementation and authenticated no-effect preview gate are complete. This is not live integration qualification: remote Google provisioning, target/allowlist access, separately approved append/draft execution and confirmation remain deferred. A simulated confirmation is not a Google effect; a confirmed draft would still not mean email delivery. Existing public pulse/explainer approvals remain unchanged. No deployment or external action was performed during this phase.
+
+
+## Weekly Pulse dashboard adaptation — 21 December 2026
+
+[Evidence](../data/evals/pulse-dashboard-20261221-verified/README.md) adapts the M3 dashboard using existing published data. Typecheck/build and 27 production browser tests passed; 21 desktop/mobile/zoom page checks reported no overflow, page exceptions or missing/duplicate h1. New cases verify topic-versus-generic counts, assignment-versus-report coverage, separate validation question signals, missing/zero metrics, single-week trends, week-switch reset and keyboard navigation. These are UI/software checks, not new semantic quality scores.
+
+Actual displayed data remained 830 included reviews, 264 linked to topics, 566 generic labels, 830 assigned labels, three approved quotes and two current active explainers. The original public projection/version was unchanged; reads made no model call or external effect. Only one published week exists, so no previous-week comparison is claimed. Sentiment, ratings, feature requests, journey metrics and comparable theme changes are not inferred. An initial narrow test-fixture typing error and attempted startup before the failed build was corrected are preserved separately; the verified run uses the successful production build.
+
+The user scheduled the broader source-coverage and retrieval pass under [PostDeployment Fixes](implementation-plan.md#postdeployment-fixes). Existing source gaps, the frozen-suite limitations and the final used-source requirement remain incomplete; this dashboard change does not alter their status.
+
+## Homepage NAV presentation — 21 December 2026
+
+[Evidence](../data/evals/home-nav-20261221-verified/README.md): typecheck and production build passed, followed by 30 browser tests and 21 desktop/mobile/zoom checks with no overflow, page exceptions or missing/duplicate h1. Three new cases check exact precision and latest-date selection across houses, field-evidence exclusion, browsing without writes, and question-first 320px/reduced-motion layout. Actual desktop/mobile screenshots were visually reviewed.
+
+This is a presentation change using the existing public reviewed library, with no new source acquisition, model calls or publication. The displayed effective dates remain explicit; snapshots are not live prices. Source-coverage gaps remain deferred and incomplete.
+
+
+## P4.4 deployment preparation evidence — 21 December 2026
+
+[Preparation evidence](../data/evals/p44-20261221-prepared/README.md) pins the public candidate and separates local software/recovery checks from unexecuted image/hosted acceptance. [Deployment plan](deployment-plan.md) owns reproduction and operational commands.
+
+| Check | Actual result / boundary |
+| --- | --- |
+| Backend software | 149 tests passed, including five new packaging, restore, tamper/overwrite and recovery-configuration tests |
+| Frontend | Typecheck and production build passed; UI code unchanged by this package |
+| Public package | 225 hashed code/data/configuration files; all four preparations, referenced snapshots and homepage insights included; private state excluded |
+| Candidate startup | Real source preparations imported into a fresh isolated store; no source admission inferred. Immutable code/data hashes verified before startup |
+| Backup/recovery | SQLite backup/restore of three isolated fixture stores preserved checkpoints/quota state and confirmed effects; other saved effects fenced. Corruption and existing destinations rejected; live effects denied while recovery marker exists |
+| Real local origins | [Eleven checks passed](../data/evals/p44-20261221-local-origins/verification.json): backend candidate/readiness and denied token, six public routes, anonymous cookie/private/origin boundaries, empty public-pulse projection, 320px homepage and actual reviewer login/private-access/logout |
+| Image / hosted | Docker unavailable locally. Railway/Vercel publication and hosted journeys not executed; HTTPS-origin cookies, actual scheduled recovery, persistent volume/redeploy, connected human/weekly/reuse journeys and Google effects remain independent checks |
+
+The first full backend run had 147 passes and two failures because the old P0 probe assumed immediate worker readiness. Bounded polling corrected that probe; the final full run passed. The first browser-runner launch failed with an escaped filesystem-space path; `fileURLToPath` corrected it. Both failures are preserved in the preparation receipt. No model call, source approval, pulse publication or Workspace effect was performed. Fresh empty pulse output is not publication acceptance; local cookies are not hosted HTTPS evidence. Existing source-coverage and semantic limitations remain unchanged.
+
+
+## User-approved removal of Connect with Human — 21 December 2026
+
+[Evidence](../data/evals/no-human-20261221-verified/README.md) and [new candidate](../data/evals/no-human-20261221-verified/candidate.json) record removal of investor-requested handoff. Reviewer handling of uncertain answers and checked edits remains. Earlier handoff results above are historical evidence for the previous scope.
+
+- All 149 backend tests passed. Repeated requests to the former route return 404, the OpenAPI path is absent, saved answer/evidence stays unchanged, and no human-request event or extra question/job appears.
+- Frontend typecheck/build passed; 29 production browser tests passed and one explicitly configured live-corpus test was skipped. Updated cases verify a saved answer with legacy ticket/notice data has no human-help control/promise, the official help link remains, and Reviewer Mode retains Needs review without Human requested.
+- [Eleven real local-origin checks](../data/evals/no-human-20261221-local-origins/verification.json) passed against the refreshed FastAPI candidate and actual production frontend, including rejection of the former proxy route. Empty fresh-store pulse output remains distinct from publication acceptance.
+- [Scope overrides](../evals/datasets/system-scope-overrides.json) explicitly revise SG08 and SE10 for the user-deferred R13. The assembled runner pins the override alongside original dataset hashes; all 42 case references resolve. Original frozen datasets and previous results remain unchanged. No new assembled-system/live semantic score is claimed.
+
+No private records were deleted, sources approved, questions submitted by the smoke runner, content published or Google effects performed. The earlier deployment package remains immutable; actual image/hosted execution still needs its independent gate.

@@ -62,6 +62,7 @@ class QuestionStatus(StrEnum):
 
 class Question(Contract):
     id: str
+    origin: Literal["investor", "reviewer_validation"] = "investor"
     text: str
     fund_id: str | None = None
     created_at: str
@@ -113,6 +114,10 @@ class ImportReviews(Contract):
     reuse_reviewed: bool
     expected_sha256: str | None = None
     expected_count: int | None = Field(default=None, ge=0, le=5000)
+    source_ref: str = Field(default="reviewer-upload", max_length=200)
+    source_sha256: str | None = Field(default=None, pattern=r"^[0-9a-f]{64}$")
+    source_count: int | None = Field(default=None, ge=0, le=5000)
+    week: str | None = None
 
 
 class ImportReceipt(Contract):
@@ -120,6 +125,11 @@ class ImportReceipt(Contract):
     accepted: int
     excluded: int
     sha256: str
+    source_ref: str = "reviewer-upload"
+    source_sha256: str | None = None
+    source_count: int | None = None
+    week: str | None = None
+    rows: int = 0
 
 
 class Review(Contract):
@@ -129,6 +139,8 @@ class Review(Contract):
     text: str
     theme: str
     canonical_ref: str = ""
+    verbatim_quote_eligible: bool = True
+    evidence_suitable: bool = True
 
 
 class Theme(Contract):
@@ -140,11 +152,15 @@ class Theme(Contract):
 class Quote(Contract):
     review_id: str
     text: str
+    start: int = 0
+    end: int | None = None
 
 
 class Recurrence(Contract):
+    origin: Literal["investor", "reviewer_validation"] = "investor"
     title: str
     count: int
+    week: str | None = None
 
 
 class Pulse(Contract):
@@ -163,10 +179,16 @@ class Pulse(Contract):
     payload_hash: str
     published_at: str | None = None
     review_ids: list[str] = Field(default_factory=list)
+    counts: dict[str, int] = Field(default_factory=dict)
+    classified: int = 0
+    failed_batches: list[str] = Field(default_factory=list)
 
 
 class GeneratePulse(Contract):
     week: str
+    question_week: str | None = None
+    import_ids: list[str] | None = Field(default=None, max_length=100)
+    mode: Literal["baseline", "model"] = "baseline"
 
 
 class PublishPulse(Contract):
@@ -188,6 +210,8 @@ class PublicPulse(Contract):
     partial: bool
     body: str
     published_at: str
+    counts: dict[str, int] = Field(default_factory=dict)
+    classified: int = 0
 
 
 class PublicResources(Contract):
@@ -234,3 +258,52 @@ class CorpusActivation(Contract):
 class EvidenceRetirement(Contract):
     candidate_hash: str
     reason: Literal["superseded", "uncertain", "source_use", "incorrect"]
+
+
+class WeeklyRun(Contract):
+    id: str
+    week: str
+    state: Literal["queued", "running", "completed", "failed"] = "queued"
+    pulse_id: str | None = None
+    explainer_ids: list[str] = Field(default_factory=list)
+    pulse_findings: list[str] = Field(default_factory=list)
+    explainer_findings: list[str] = Field(default_factory=list)
+    mode: Literal["baseline", "model"] = "baseline"
+
+
+class WeeklySchedule(Contract):
+    enabled: bool
+    first_week: str
+    import_ids: list[str] = Field(max_length=100)
+    mode: Literal["baseline", "model"] = "baseline"
+
+
+class Explainer(Contract):
+    id: str
+    canonical_key: str
+    version: int
+    title: str
+    bullets: list[str]
+    sources: list[Source]
+    excerpt: str
+    excerpt_source_ids: list[str]
+    policy_version: str
+    claim_map: list[dict]
+    triggering_run: str
+    artifact_hash: str
+    status: Literal["draft", "active", "stale", "retired"] = "draft"
+
+
+class ActivateExplainer(Contract):
+    version: int
+    artifact_hash: str
+    sources_reviewed: bool
+    excerpt_reviewed: bool
+
+
+class PublicExplainer(Contract):
+    id: str
+    version: int
+    title: str
+    bullets: list[str]
+    sources: list[Source]

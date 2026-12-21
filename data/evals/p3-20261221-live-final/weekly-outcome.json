@@ -1,0 +1,15 @@
+{
+  "id": "549e2e94a25943c88ee94771516d2a5fc2c7248d8469ca8490f0bf8197eb214f",
+  "week": "2026-12-07",
+  "state": "completed",
+  "pulse_id": null,
+  "explainer_ids": [
+    "3636554ee4fef1367f85e19dad6a86f6cc0fedd5387d62b9892268a2d4eed181",
+    "5450955aff184e7c37864815c82b6d773f99de2fc5adbddb0ecfb9e9c70fc3fa"
+  ],
+  "pulse_findings": [
+    "PROVIDER_RESPONSE_INVALID"
+  ],
+  "explainer_findings": [],
+  "mode": "model"
+}

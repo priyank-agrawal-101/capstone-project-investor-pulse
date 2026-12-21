@@ -1,0 +1,25 @@
+[
+  {
+    "source_id": "src_3ec55b7485f6",
+    "url": "https://groww.in/help/my-account/ma-bank-accounts/what-does-autopay-mandate-limit-mean--49",
+    "resolved_url": "https://groww.in/help/my-account/ma-bank-accounts/what-does-autopay-mandate-limit-mean--49",
+    "canonical_url": "https://groww.in/help/my-account/ma-bank-accounts/what-does-autopay-mandate-limit-mean--49",
+    "authority": "Groww official platform",
+    "kind": "help_article",
+    "content_type": "text/html; charset=utf-8",
+    "checked_at": "2026-12-20T16:01:47.996475+00:00",
+    "snapshot_path": "data/acquisition/p1-20261220-support/snapshots/6cf40d1438d13594d51a3d884ae549eeea86ade2346f7b262e18ff438924156d.bin",
+    "sha256": "6cf40d1438d13594d51a3d884ae549eeea86ade2346f7b262e18ff438924156d",
+    "discovered_from": "data/research/help-candidates.json",
+    "redirects": [],
+    "last_modified": null,
+    "attempt_id": "p1-20261220-support:src_3ec55b7485f6",
+    "snapshot_id": "snapshot_f33e028c038e3b67cdf4658d",
+    "admission": "pending",
+    "extractor_version": "p1.extract.v1",
+    "normalizer_version": "p1.normalize.v1",
+    "date_basis": "source dates remain independent of fetch/catalog modification times",
+    "citation_url": "https://groww.in/help/my-account/ma-bank-accounts/what-does-autopay-mandate-limit-mean--49",
+    "publisher_date": null
+  }
+]

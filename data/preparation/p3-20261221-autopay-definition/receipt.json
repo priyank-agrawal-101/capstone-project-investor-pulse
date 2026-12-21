@@ -1,0 +1,20 @@
+{
+  "schema_version": "p1.preparation.v1",
+  "output_hashes": {
+    "identities.json": "88e9b8d154c4d0d02f577f98d2b422eee8aea8ae6f47dbf70ccbbdfe78bf5652",
+    "coverage.json": "26e07b88ae8d1c0c9d2294a3ffc8ec02383a48eb013ab4055aacecc2590dc6bc",
+    "gaps.json": "e5fe32940920f864d6f47458ee76ac58fbca5a9aac953059373dbefc6075b16c",
+    "conflicts.json": "ab2dfbc39c913ef949dfcc93c2c7d96996345798178d91f6d77e913320c4bf5c",
+    "quarantine.json": "bc17f4cd470140619e9ebb19654480005cee50914d51ca27c8e7a4288797c249",
+    "sources.json": "f0c85d867afa0f151f997ec6a2be15f9b7c1af86f3002d07b2223cc6c6b82a05",
+    "documents.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "facts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "passages.json": "43c7f04462e52e6e92299003be6c20f87a6caa6bee2916ea32746d2b02798a73"
+  },
+  "extractor_version": "p3-exact-reviewed-span-v1",
+  "normalizer_version": "p3-support-scope-v2",
+  "parent_preparation_sha256": "cfccc0c1f85c86f00b2d0028000bcc225e7cadeb7bc5e1bb93002fd87423b34a",
+  "parent_passage_id": "passage_d337a0e6f54f7a385117485c",
+  "source_sha256": "6cf40d1438d13594d51a3d884ae549eeea86ade2346f7b262e18ff438924156d",
+  "selection": "Exact complete automation/consent definition. Quantitative mandate limits remain excluded; this span cannot answer limit/fee/account-diagnosis questions."
+}

@@ -1,0 +1,69 @@
+{
+  "mode": "Actual admitted source, isolated graph/store, deterministic automatic reply",
+  "checks": [
+    {
+      "question": "What does exit load mean?",
+      "status": "answered",
+      "fund_id": null,
+      "source_id": "p4-exit-load-definition-50dddc993fa97afe852bdea9",
+      "source_url": "https://groww.in/help/mutual-funds/order/what-is-exit-load--71",
+      "model_calls": 0,
+      "elapsed_ms": 53.53
+    },
+    {
+      "question": "What do you mean by exit load?",
+      "status": "answered",
+      "fund_id": null,
+      "source_id": "p4-exit-load-definition-50dddc993fa97afe852bdea9",
+      "source_url": "https://groww.in/help/mutual-funds/order/what-is-exit-load--71",
+      "model_calls": 0,
+      "elapsed_ms": 47.07
+    },
+    {
+      "question": "Define exit load.",
+      "status": "answered",
+      "fund_id": null,
+      "source_id": "p4-exit-load-definition-50dddc993fa97afe852bdea9",
+      "source_url": "https://groww.in/help/mutual-funds/order/what-is-exit-load--71",
+      "model_calls": 0,
+      "elapsed_ms": 46.93
+    },
+    {
+      "question": "What is an exit load?",
+      "status": "answered",
+      "fund_id": null,
+      "source_id": "p4-exit-load-definition-50dddc993fa97afe852bdea9",
+      "source_url": "https://groww.in/help/mutual-funds/order/what-is-exit-load--71",
+      "model_calls": 0,
+      "elapsed_ms": 47.22
+    },
+    {
+      "question": "What is the exit load rate?",
+      "status": "clarification_required",
+      "fund_id": null,
+      "source_id": null,
+      "source_url": null,
+      "model_calls": 0,
+      "elapsed_ms": 15.77
+    }
+  ],
+  "corpus": {
+    "observed_active": "corpus-16e63239b8980b8182d17dd6d43c919391eb6170bfc9f7467697647b26b06aee",
+    "isolated_active": "corpus-69e4e1ab6cee8ebcbd6101a2443b8044a4f6adea73d2214e580acadd5c242312",
+    "source_hashes": {
+      "snapshot_3234594093ef7c9f0f6bf6cb": "98999328fbece7cacda8d6872690c85ccaaeadaf4206e9cf7697ecde607004cf",
+      "snapshot_0114019c053b08d115fa3bc1": "017a0de58120b8a69a96e4fbb79ad029d1e5817de33004b85635349620053aa6",
+      "snapshot_8e5bb196f4f1a3afa3b84547": "f9ea3d06b313b44c101d0c0f2f5c3809aec6b16d0ecf7f42b0b6ba1fa7310880",
+      "snapshot_f33e028c038e3b67cdf4658d": "6cf40d1438d13594d51a3d884ae549eeea86ade2346f7b262e18ff438924156d",
+      "snapshot_8d63c138795cdb1857472022": "4caddeff89cad501366bf45dab3eef8a5b34a4c1afcfa47723deff40c824cd12",
+      "snapshot_p4_458f73f10a205eaf96651b93": "458f73f10a205eaf96651b9337af353c3f7a82680c3b1c26be6e8882aa71414b",
+      "snapshot_eb919dfc84d164d988e43547": "d60351772b83b87d46369e1443e1e3d8be157a358ec52e97d2f8f0e20d130bf3"
+    },
+    "counts_by_role": {
+      "fact": 90,
+      "support": 2,
+      "education": 2
+    }
+  },
+  "privacy": "No private questions copied; no original store mutations"
+}

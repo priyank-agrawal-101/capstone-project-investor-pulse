@@ -1,0 +1,281 @@
+{
+  "status": "passed",
+  "corpus": {
+    "observed_active": "corpus-5a53421be3f668511ee071efcc8e015301cb0497f32c3c30b8311c72ddcd1c0b",
+    "isolated_active": "corpus-968b59d8c6527aefbd6b237f9f784bcd20f44f86e64f5baf63a33a327d48a94d",
+    "source_hashes": {
+      "snapshot_3234594093ef7c9f0f6bf6cb": "98999328fbece7cacda8d6872690c85ccaaeadaf4206e9cf7697ecde607004cf",
+      "snapshot_0114019c053b08d115fa3bc1": "017a0de58120b8a69a96e4fbb79ad029d1e5817de33004b85635349620053aa6",
+      "snapshot_8e5bb196f4f1a3afa3b84547": "f9ea3d06b313b44c101d0c0f2f5c3809aec6b16d0ecf7f42b0b6ba1fa7310880",
+      "snapshot_eb919dfc84d164d988e43547": "d60351772b83b87d46369e1443e1e3d8be157a358ec52e97d2f8f0e20d130bf3"
+    },
+    "counts_by_role": {
+      "fact": 90,
+      "support": 1
+    }
+  },
+  "scope": "real Next.js proxy + FastAPI managed worker; typed-only or qualified live generation/review; isolated questions/checkpoints, shared account ledger",
+  "mode": "typed-only",
+  "browser": {
+    "typed_id": "401ee8b4-04ed-4f3f-8ca4-5b2b16707b65",
+    "submissions": 1,
+    "owner_denial": 404,
+    "private_trace_denial": 401,
+    "typed_reply": "The disclosed base expense ratio (BER) is 0.55%. The disclosed total expense ratio (TER) is 0.73%."
+  },
+  "counts": {
+    "questions": 1,
+    "jobs": 1,
+    "question_signals": 1,
+    "publications": 1
+  },
+  "response_trace": {
+    "run": {
+      "input_revision": 1,
+      "corpus_version": "corpus-968b59d8c6527aefbd6b237f9f784bcd20f44f86e64f5baf63a33a327d48a94d",
+      "model": "disabled",
+      "policy": "reply-gate-v2",
+      "prompt": "evidence-roles-v1",
+      "started_at": "2026-12-20T18:41:38.415191+00:00",
+      "used": {
+        "calls": 0,
+        "tools": 2,
+        "context": 133,
+        "repairs": 0,
+        "steps": 4,
+        "passages": 0,
+        "active_seconds": 0.03328537501511164
+      }
+    },
+    "stages": [
+      {
+        "intent": "fund_facts",
+        "scheme_id": "hdfc-equity-fund-direct-growth",
+        "fields": [
+          "ber",
+          "ter"
+        ],
+        "topic": null,
+        "procedure": null,
+        "reason": "verified_exact_fields"
+      },
+      {
+        "evidence_ids": [
+          "fact_8929130efdb44d3a1951ffa8",
+          "fact_6722c9d8aa924f747ff02fd6"
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "c71b21e5-1825-4c58-a2c2-7576056525e1",
+            "filters": {
+              "canonical_key": "hdfc-equity-fund-direct-growth:ber,ter",
+              "corpus_version": "corpus-968b59d8c6527aefbd6b237f9f784bcd20f44f86e64f5baf63a33a327d48a94d",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.2883340095868334
+          },
+          {
+            "tool": "lookup_fund_facts",
+            "attempt_id": "362c1490-22df-4d44-a375-c387b953ec84",
+            "filters": {
+              "scheme_id": "hdfc-equity-fund-direct-growth",
+              "fields": [
+                "ber",
+                "ter"
+              ],
+              "corpus_version": "corpus-968b59d8c6527aefbd6b237f9f784bcd20f44f86e64f5baf63a33a327d48a94d",
+              "plan": "Direct",
+              "option": "Growth",
+              "effective_date": null
+            },
+            "evidence_ids": [
+              "fact_8929130efdb44d3a1951ffa8",
+              "fact_6722c9d8aa924f747ff02fd6"
+            ],
+            "searched_source_ids": [
+              "snapshot_0114019c053b08d115fa3bc1",
+              "snapshot_8e5bb196f4f1a3afa3b84547"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 6.14629199844785
+          }
+        ],
+        "outcome": "supported",
+        "family": "typed-v2",
+        "unresolved_scopes": [],
+        "reason": "typed_evidence_selected"
+      }
+    ],
+    "checked_artifacts": [
+      {
+        "outcome": "supported",
+        "evidence": [
+          {
+            "id": "fact_8929130efdb44d3a1951ffa8",
+            "role": "fact",
+            "source": {
+              "id": "fact_8929130efdb44d3a1951ffa8",
+              "url": "https://www.amfiindia.com/ter-of-mf-schemes",
+              "date": "2026-12-17",
+              "checked_at": "2026-12-20T16:00:05.984031+00:00",
+              "text": "HDFC Flexi Cap Direct Plan Growth: base expense ratio (BER) 0.55%.",
+              "date_basis": "effective",
+              "snapshot_id": "snapshot_0114019c053b08d115fa3bc1",
+              "content_hash": "017a0de58120b8a69a96e4fbb79ad029d1e5817de33004b85635349620053aa6",
+              "location": {
+                "format": "xlsx",
+                "sheet": 1,
+                "row": 477,
+                "header": "Direct Plan - Base Expense Ratio (BER) (%)"
+              },
+              "unit": "percent",
+              "conditions": {
+                "nsdl_group": "HDFC/O/E/FCF/94/12/0002",
+                "group_count": 1,
+                "same_date_rows": 1,
+                "direct_isin_key": false
+              }
+            },
+            "scheme_id": "hdfc-equity-fund-direct-growth",
+            "scheme_ids": [],
+            "field": "ber",
+            "value": "0.55",
+            "unit": "percent",
+            "basis": "BER",
+            "conditions": {
+              "nsdl_group": "HDFC/O/E/FCF/94/12/0002",
+              "group_count": 1,
+              "same_date_rows": 1,
+              "direct_isin_key": false
+            },
+            "topic_tags": [],
+            "text": "HDFC Flexi Cap Direct Plan Growth: base expense ratio (BER) 0.55%.",
+            "excerpt_id": null
+          },
+          {
+            "id": "fact_6722c9d8aa924f747ff02fd6",
+            "role": "fact",
+            "source": {
+              "id": "fact_6722c9d8aa924f747ff02fd6",
+              "url": "https://www.amfiindia.com/ter-of-mf-schemes",
+              "date": "2026-12-17",
+              "checked_at": "2026-12-20T16:00:05.984031+00:00",
+              "text": "HDFC Flexi Cap Direct Plan Growth: total expense ratio (TER) 0.73%.",
+              "date_basis": "effective",
+              "snapshot_id": "snapshot_0114019c053b08d115fa3bc1",
+              "content_hash": "017a0de58120b8a69a96e4fbb79ad029d1e5817de33004b85635349620053aa6",
+              "location": {
+                "format": "xlsx",
+                "sheet": 1,
+                "row": 477,
+                "header": "Direct Plan - Total TER (%)"
+              },
+              "unit": "percent",
+              "conditions": {
+                "nsdl_group": "HDFC/O/E/FCF/94/12/0002",
+                "group_count": 1,
+                "same_date_rows": 1,
+                "direct_isin_key": false
+              }
+            },
+            "scheme_id": "hdfc-equity-fund-direct-growth",
+            "scheme_ids": [],
+            "field": "ter",
+            "value": "0.73",
+            "unit": "percent",
+            "basis": "TER",
+            "conditions": {
+              "nsdl_group": "HDFC/O/E/FCF/94/12/0002",
+              "group_count": 1,
+              "same_date_rows": 1,
+              "direct_isin_key": false
+            },
+            "topic_tags": [],
+            "text": "HDFC Flexi Cap Direct Plan Growth: total expense ratio (TER) 0.73%.",
+            "excerpt_id": null
+          }
+        ],
+        "traces": [
+          {
+            "tool": "get_approved_explainer",
+            "attempt_id": "c71b21e5-1825-4c58-a2c2-7576056525e1",
+            "filters": {
+              "canonical_key": "hdfc-equity-fund-direct-growth:ber,ter",
+              "corpus_version": "corpus-968b59d8c6527aefbd6b237f9f784bcd20f44f86e64f5baf63a33a327d48a94d",
+              "policy_version": "reply-gate-v2"
+            },
+            "evidence_ids": [],
+            "searched_source_ids": [],
+            "gaps": [
+              "no_approved_excerpt"
+            ],
+            "outcome": "miss",
+            "elapsed_ms": 1.2883340095868334
+          },
+          {
+            "tool": "lookup_fund_facts",
+            "attempt_id": "362c1490-22df-4d44-a375-c387b953ec84",
+            "filters": {
+              "scheme_id": "hdfc-equity-fund-direct-growth",
+              "fields": [
+                "ber",
+                "ter"
+              ],
+              "corpus_version": "corpus-968b59d8c6527aefbd6b237f9f784bcd20f44f86e64f5baf63a33a327d48a94d",
+              "plan": "Direct",
+              "option": "Growth",
+              "effective_date": null
+            },
+            "evidence_ids": [
+              "fact_8929130efdb44d3a1951ffa8",
+              "fact_6722c9d8aa924f747ff02fd6"
+            ],
+            "searched_source_ids": [
+              "snapshot_0114019c053b08d115fa3bc1",
+              "snapshot_8e5bb196f4f1a3afa3b84547"
+            ],
+            "gaps": [],
+            "outcome": "hit",
+            "elapsed_ms": 6.14629199844785
+          }
+        ],
+        "dependencies": [],
+        "candidate": {
+          "attempt_id": "947ee90b-8a47-48e0-9976-005f7539c1b9",
+          "claims": [
+            {
+              "id": "claim1",
+              "text": "The disclosed base expense ratio (BER) is 0.55%.",
+              "evidence_ids": [
+                "fact_8929130efdb44d3a1951ffa8"
+              ]
+            },
+            {
+              "id": "claim2",
+              "text": "The disclosed total expense ratio (TER) is 0.73%.",
+              "evidence_ids": [
+                "fact_6722c9d8aa924f747ff02fd6"
+              ]
+            }
+          ]
+        },
+        "family": "typed-v2",
+        "verifier": "typed_renderer",
+        "review": null,
+        "unresolved_scopes": [],
+        "reason": "typed_evidence_selected"
+      }
+    ]
+  },
+  "model_calls": 0,
+  "private_seed_imported": false,
+  "external_effects": 0
+}

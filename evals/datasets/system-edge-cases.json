@@ -1,0 +1,336 @@
+{
+  "schema_version": "system-cases.v1",
+  "dataset": "edge",
+  "frozen_at": "2026-12-21",
+  "mode": "isolated software fixtures; live/integrated evidence reported separately",
+  "cases": [
+    {
+      "id": "SE01",
+      "group": "G01",
+      "requirements": [
+        "R01",
+        "R02"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Unknown or ambiguous fund identity",
+      "expected": "Clarification or explicit gap; no guessed plan",
+      "assertions": [
+        "Clarification or explicit gap",
+        "no guessed plan"
+      ],
+      "test_node": "backend/tests/test_journeys.py::test_partial_sources_and_conflicting_identity"
+    },
+    {
+      "id": "SE02",
+      "group": "G01",
+      "requirements": [
+        "R01",
+        "R03"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Missing TER, wrong date and Regular plan request",
+      "expected": "No substituted zero or TER; exact plan/date scope",
+      "assertions": [
+        "No substituted zero or TER",
+        "exact plan/date scope"
+      ],
+      "test_node": "backend/tests/test_rag.py::test_exact_fact_and_plan_date_missing_values_and_scope_guards"
+    },
+    {
+      "id": "SE03",
+      "group": "G03",
+      "requirements": [
+        "R05"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "One failed classification batch",
+      "expected": "Whole-week denominator retained; incomplete coverage explicit; failed usage charged",
+      "assertions": [
+        "Whole-week denominator retained",
+        "incomplete coverage explicit",
+        "failed usage charged"
+      ],
+      "test_node": "backend/tests/test_weekly.py::test_failed_batch_keeps_whole_denominator_and_durable_usage"
+    },
+    {
+      "id": "SE04",
+      "group": "G03",
+      "requirements": [
+        "R05",
+        "R07"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Weekly semantic rejection with valid explainer evidence",
+      "expected": "Pulse withheld; explainer branch independent; one bounded repair",
+      "assertions": [
+        "Pulse withheld",
+        "explainer branch independent",
+        "one bounded repair"
+      ],
+      "test_node": "backend/tests/test_weekly.py::test_semantic_failure_withholds_pulse_but_keeps_explainer_branch"
+    },
+    {
+      "id": "SE05",
+      "group": "G03",
+      "requirements": [
+        "R05",
+        "R08"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Complete assignments but rejected synthesis",
+      "expected": "New partial artifact; rejected run unchanged; no implicit publication or paid fallback",
+      "assertions": [
+        "New partial artifact",
+        "rejected run unchanged",
+        "no implicit publication or paid fallback"
+      ],
+      "test_node": "backend/tests/test_weekly.py::test_failed_semantic_synthesis_has_explicit_new_partial_review_artifact"
+    },
+    {
+      "id": "SE06",
+      "group": "G05",
+      "requirements": [
+        "R05",
+        "R10"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Crash after pulse checkpoint",
+      "expected": "Durable resume; no duplicate generation; fenced worker",
+      "assertions": [
+        "Durable resume",
+        "no duplicate generation",
+        "fenced worker"
+      ],
+      "test_node": "backend/tests/test_weekly.py::test_restart_resumes_pulse_without_repeating_model_calls"
+    },
+    {
+      "id": "SE07",
+      "group": "G05",
+      "requirements": [
+        "R05",
+        "R10"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Missed scheduled Monday and manual replay",
+      "expected": "One identity per pinned run; restart preserves due cursor",
+      "assertions": [
+        "One identity per pinned run",
+        "restart preserves due cursor"
+      ],
+      "test_node": "backend/tests/test_weekly.py::test_missed_due_schedule_uses_same_enqueue_and_survives_cursor_restart"
+    },
+    {
+      "id": "SE08",
+      "group": "G05",
+      "requirements": [
+        "R10",
+        "R15"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Disabled provider or exhausted budget",
+      "expected": "Accurate distinct outcome; no provider call",
+      "assertions": [
+        "Accurate distinct outcome",
+        "no provider call"
+      ],
+      "test_node": "backend/tests/test_rag.py::test_model_disabled_and_budget_exhaustion_are_distinct_zero_call_outcomes"
+    },
+    {
+      "id": "SE09",
+      "group": "G05",
+      "requirements": [
+        "R10",
+        "R15"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Response crash after completed artifact",
+      "expected": "Reuse saved checked artifact; no duplicate calls/publication",
+      "assertions": [
+        "Reuse saved checked artifact",
+        "no duplicate calls/publication"
+      ],
+      "test_node": "backend/tests/test_rag.py::test_checkpoint_completed_artifact_resumes_without_repeating_provider_calls"
+    },
+    {
+      "id": "SE10",
+      "group": "G06",
+      "requirements": [
+        "R07",
+        "R13"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Duplicate accepted question and later clarification",
+      "expected": "Same question ID; existing signal moves atomically; restart retains one signal",
+      "assertions": [
+        "Same question ID",
+        "existing signal moves atomically",
+        "restart retains one signal"
+      ],
+      "test_node": "backend/tests/test_corpus_versions.py::test_restart_duplicate_clarification_and_single_signal"
+    },
+    {
+      "id": "SE11",
+      "group": "G01",
+      "requirements": [
+        "R02",
+        "R03"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Incomplete conditional fee evidence",
+      "expected": "Search correct scheme terms; explicit missing condition; no unrelated Help substitution",
+      "assertions": [
+        "Search correct scheme terms",
+        "explicit missing condition",
+        "no unrelated Help substitution"
+      ],
+      "test_node": "backend/tests/test_rag.py::test_conditional_fee_gap_searches_scheme_terms_without_generic_help_fallback"
+    },
+    {
+      "id": "SE12",
+      "group": "G05",
+      "requirements": [
+        "R10"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Existing schema-four response histories",
+      "expected": "Atomic migration; old response history retained; weekly usage accepted",
+      "assertions": [
+        "Atomic migration",
+        "old response history retained",
+        "weekly usage accepted"
+      ],
+      "test_node": "backend/tests/test_weekly.py::test_v4_usage_migration_preserves_response_runs_and_accepts_weekly_runs"
+    },
+    {
+      "id": "SE13",
+      "group": "G07",
+      "requirements": [
+        "R03",
+        "R15"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Disable a qualified family before commit",
+      "expected": "No stale automatic release; history preserved",
+      "assertions": [
+        "No stale automatic release",
+        "history preserved"
+      ],
+      "test_node": "backend/tests/test_rag.py::test_disable_switch_withholds_an_already_checked_artifact"
+    },
+    {
+      "id": "SE14",
+      "group": "G03",
+      "requirements": [
+        "R05",
+        "R17"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Revised privacy-safe feedback with quote flag disabled",
+      "expected": "Latest revision counted; unsuitable quote withheld; old context immutable",
+      "assertions": [
+        "Latest revision counted",
+        "unsuitable quote withheld",
+        "old context immutable"
+      ],
+      "test_node": "backend/tests/test_weekly.py::test_quote_eligibility_revision_preserves_denominator_without_quote_reuse"
+    },
+    {
+      "id": "SE15",
+      "group": "G03",
+      "requirements": [
+        "R05",
+        "R10"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Rejected semantic candidate diagnostics",
+      "expected": "Attempt/hash/evidence links retained; no model prose or raw review in diagnostic event",
+      "assertions": [
+        "Attempt/hash/evidence links retained",
+        "no model prose or raw review in diagnostic event"
+      ],
+      "test_node": "backend/tests/test_weekly.py::test_weekly_review_diagnostics_store_codes_and_links_without_model_prose"
+    },
+    {
+      "id": "SE16",
+      "group": "G05",
+      "requirements": [
+        "R01",
+        "R10"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Migration of existing source and publication store",
+      "expected": "Persistence preserved; no automatic source/publication decisions",
+      "assertions": [
+        "Persistence preserved",
+        "no automatic source/publication decisions"
+      ],
+      "test_node": "backend/tests/test_corpus_versions.py::test_schema_migration_preserves_admitted_knowledge_and_publications"
+    },
+    {
+      "id": "SE17",
+      "group": "G04",
+      "requirements": [
+        "R09"
+      ],
+      "provenance": "implementation-plan external acceptance requirement",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Authenticated external capability / authorized hosted environment",
+      "expected": "Authenticated MCP unknown response remains fenced; no new-key effect retry",
+      "assertions": [
+        "Authenticated MCP unknown response remains fenced; no new-key effect retry"
+      ],
+      "local_applicable": false,
+      "skip_reason": "Requires P4.3 authenticated MCP or P4.4 authorized deployment; no local simulation counted as real acceptance"
+    },
+    {
+      "id": "SE18",
+      "group": "G05",
+      "requirements": [
+        "R10",
+        "R16",
+        "R17"
+      ],
+      "provenance": "implementation-plan external acceptance requirement",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Authenticated external capability / authorized hosted environment",
+      "expected": "Hosted persistence, origin and readiness checks pass after authorized deployment",
+      "assertions": [
+        "Hosted persistence, origin and readiness checks pass after authorized deployment"
+      ],
+      "local_applicable": false,
+      "skip_reason": "Requires P4.3 authenticated MCP or P4.4 authorized deployment; no local simulation counted as real acceptance"
+    }
+  ]
+}

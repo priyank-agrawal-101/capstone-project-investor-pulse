@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-12-21",
+  "backend": {
+    "command": "backend/.venv/bin/python -m pytest -c backend/pyproject.toml backend/tests -q",
+    "passed": 107,
+    "seconds": 5.02
+  },
+  "frontend_typecheck": "passed",
+  "frontend_production_build": {
+    "command": "INVESTORPULSE_DIST_DIR=.next-p3-resumed npm --prefix frontend run build",
+    "result": "passed"
+  },
+  "browser": {
+    "command": "INVESTORPULSE_TEST_URL=http://localhost:3001 npm --prefix frontend run test:e2e",
+    "mode": "production build, labelled API fixtures",
+    "passed": 12,
+    "skipped": 1,
+    "seconds": 8.6,
+    "skip": "optional live admitted-corpus test; not live semantic qualification"
+  },
+  "live_checks": "resumed-verification.json",
+  "model_calls_during_resume": 0
+}

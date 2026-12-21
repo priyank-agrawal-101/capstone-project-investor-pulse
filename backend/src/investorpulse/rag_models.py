@@ -3,6 +3,7 @@ from typing import Literal
 from pydantic import Field
 from .domain import Contract, Source
 
+FAMILIES = ('typed-v2','excerpt-v2','approved-reuse-v1','generated-v1')
 FactField = Literal['nav','ber','ter','exit_load','lock_in','minimum_sip','minimum_lumpsum','minimum_application','sip_allowed','lumpsum_allowed']
 ToolName = Literal['lookup_fund_facts','search_official_passages','get_approved_explainer','get_review_evidence']
 Outcome = Literal['supported','partial','clarification','policy_limited','evidence_gap','stale_source','service_failure','budget_exhausted','needs_review']

@@ -42,7 +42,7 @@ def eval_inventory(root: Path) -> dict:
                         "contract": "docs/evaluation.md#golden-adversarial-and-edge-case-creation"})
     return {"frozen": frozen, "groups": {group: {"existing_fixture_tests": [path + "::" + name for path, name in tests if any(part in name for part in parts)],
             "qualification": "partial fixture coverage only; assembled dataset/harness and live/hosted cases pending"} for group, parts in GROUP_TESTS.items()},
-            "scheduled_datasets": missing, "runner": {"path": "evals/run_system.py", "present": (root / "evals/run_system.py").exists(), "package": "P1–P3 implementation; P4.1 acceptance"}}
+            "scheduled_datasets": missing, "runner": {"path": "scripts/evaluate_system.py", "present": (root / "scripts/evaluate_system.py").exists(), "package": "P1–P3 implementation; P4.1 acceptance"}}
 
 
 def collect(root: Path, store: Path) -> dict:

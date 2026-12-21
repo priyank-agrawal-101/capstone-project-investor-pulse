@@ -1,0 +1,19 @@
+{
+  "ready": true,
+  "private_action_read_denied": 403,
+  "exact_gmail_action_state": "prepared",
+  "approved_pulse_unchanged": true,
+  "active_explainers": 2,
+  "live_effects_enabled": false,
+  "remote_google_and_live_acceptance": "Deferred to deployment by user",
+  "external_effects": 0,
+  "software": {
+    "backend_tests": 144,
+    "effect_cases": 26,
+    "production_browser_tests": 23,
+    "browser_seconds": 11.4,
+    "typecheck": "passed",
+    "production_build": "passed",
+    "contracts": "regenerated and typechecked"
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "local": {
+    "connected": true,
+    "gmail_draft_enabled": true,
+    "gmail_send_enabled": true,
+    "docs_create_enabled": false,
+    "docs_replace_enabled": false,
+    "docs_append_enabled": false,
+    "dry_run": true,
+    "validation": "validated"
+  },
+  "remote": {
+    "tools": {
+      "google_auth_status": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gmail_create_draft": {
+        "type": "object",
+        "properties": {
+          "to": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "maxLength": 254
+            }
+          },
+          "subject": {
+            "type": "string",
+            "maxLength": 100000
+          },
+          "body": {
+            "type": "string",
+            "maxLength": 100000000
+          },
+          "cc": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "maxLength": 254
+            }
+          },
+          "bcc": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "maxLength": 254
+            }
+          },
+          "reply_to": {
+            "type": "string",
+            "maxLength": 254
+          },
+          "dry_run": {
+            "type": "boolean"
+          },
+          "idempotency_key": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "confirm_create_draft": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "to",
+          "subject",
+          "body"
+        ],
+        "additionalProperties": false
+      },
+      "google_docs_get_document_info": {
+        "type": "object",
+        "properties": {
+          "document_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2048
+          },
+          "tab_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          }
+        },
+        "required": [
+          "document_id"
+        ],
+        "additionalProperties": false
+      },
+      "google_docs_append_text": {
+        "type": "object",
+        "properties": {
+          "document_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2048
+          },
+          "tab_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100000000
+          },
+          "separator": {
+            "type": "string",
+            "enum": [
+              "none",
+              "newline",
+              "blank_line"
+            ]
+          },
+          "confirm_append": {
+            "type": "boolean"
+          },
+          "dry_run": {
+            "type": "boolean"
+          },
+          "idempotency_key": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          }
+        },
+        "required": [
+          "document_id",
+          "text"
+        ],
+        "additionalProperties": false
+      },
+      "google_docs_read_document": {
+        "type": "object",
+        "properties": {
+          "document_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2048
+          },
+          "tab_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          }
+        },
+        "required": [
+          "document_id"
+        ],
+        "additionalProperties": false
+      },
+      "gmail_get_operation_status": {
+        "type": "object",
+        "properties": {
+          "tool": {
+            "type": "string",
+            "enum": [
+              "gmail_create_draft",
+              "gmail_send_draft"
+            ]
+          },
+          "idempotency_key": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          }
+        },
+        "required": [
+          "tool",
+          "idempotency_key"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "authorization": {
+      "connected": false,
+      "gmail_draft_enabled": false,
+      "gmail_send_enabled": false,
+      "docs_create_enabled": false,
+      "docs_replace_enabled": false,
+      "docs_append_enabled": false,
+      "dry_run": true,
+      "validation": "not_connected"
+    },
+    "http_requests": 4
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "connected": false,
+  "gmail_draft_enabled": true,
+  "gmail_send_enabled": true,
+  "docs_create_enabled": false,
+  "docs_replace_enabled": false,
+  "docs_append_enabled": false,
+  "dry_run": true,
+  "validation": "not_connected"
+}

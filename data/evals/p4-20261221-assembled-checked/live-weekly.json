@@ -1,0 +1,68 @@
+{
+  "id": "a55ec5a78d12a96daa6eabb3f4d5fbc4bbe12bc40529612406c9225c5d5e453e",
+  "mode": "live provider; actual cleared feedback in isolated private store",
+  "status": "passed",
+  "pulse_findings": [],
+  "explainer_findings": [],
+  "usage": {
+    "calls": 4,
+    "tools": 4,
+    "context": 7629,
+    "repairs": 1,
+    "steps": 24,
+    "passages": 6,
+    "active_seconds": 10.628185873982147
+  },
+  "elapsed_ms": 10639.42,
+  "batch_count": 21,
+  "cache_hits": 830,
+  "classification_failures": 0,
+  "diagnostics": [
+    {
+      "kind": "weekly_synthesis_review",
+      "attempt": 0,
+      "candidate_hash": "aa462121f3efab2700c5f6a93efee0767a5c734339c58fded58ca47523314189",
+      "issues": [
+        "unsupported_claim"
+      ],
+      "linked_reviews": {
+        "App experience": [
+          "54a969cb1514322e250ffe7218a4484b0b01ce10c7b2c7d26cc43aa02908cc19"
+        ],
+        "Payments & SIPs": [
+          "b05520887b4b0f5012cc7a725b5750195a7334e7bb065fd2b41103c981856494"
+        ],
+        "KYC & onboarding": [
+          "81a34e036484a07c9c81e75fc2f61afcd6aafe7411b95e3a10466520d1837586"
+        ]
+      }
+    },
+    {
+      "kind": "weekly_synthesis_review",
+      "attempt": 1,
+      "candidate_hash": "ad9c12c2a92ab538493a0c09ad58a64671a59dd78c637b5ed89523e6ef81a95b",
+      "issues": [],
+      "linked_reviews": {
+        "App experience": [
+          "54a969cb1514322e250ffe7218a4484b0b01ce10c7b2c7d26cc43aa02908cc19"
+        ],
+        "Payments & SIPs": [
+          "b05520887b4b0f5012cc7a725b5750195a7334e7bb065fd2b41103c981856494"
+        ],
+        "KYC & onboarding": [
+          "81a34e036484a07c9c81e75fc2f61afcd6aafe7411b95e3a10466520d1837586"
+        ]
+      }
+    }
+  ],
+  "published": false,
+  "original_live_store_mutated": false,
+  "independent_human_semantic_score": null,
+  "private_candidate_location": "Ignored .local/evals/p4-20261221-assembled-checked/weekly/; no pending action text exported",
+  "total": 830,
+  "quotes": 3,
+  "words": 181,
+  "pulse_hash": "cd6a4388add4943cc7dd881aba2557166965486595a31575c6d947f5d659cc1c",
+  "partial": false,
+  "status_in_store": "draft"
+}

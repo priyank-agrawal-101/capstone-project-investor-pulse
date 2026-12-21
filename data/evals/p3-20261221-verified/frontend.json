@@ -1,0 +1,19 @@
+{
+  "scope": "production build, TypeScript and labelled Playwright fixtures against local production server on port 3033; no live integrated backend qualification",
+  "typecheck": "passed",
+  "production_build": "passed",
+  "browser": {
+    "passed": 9,
+    "skipped": 1,
+    "failed": 0,
+    "elapsed_seconds": 5.8,
+    "skip": "optional live admitted-corpus journey requires explicit configured integration run"
+  },
+  "code_hashes": {
+    "frontend/src/app/reviewer/page.tsx": "df49ec8639c2d986992c4415f25a3fd0299a70c25b6098950237e8f5e1ae5c9e",
+    "frontend/src/app/learn/page.tsx": "e5be12bb08436083aafbe24c5e5830f311246c877372d127a65e1fe887169e66",
+    "frontend/src/components/explainer-review.tsx": "1ce43422fe9848408ec6f8face2edacdfcc5542802546183a982892bf0d65c8a",
+    "frontend/tests/weekly.spec.ts": "a1708fc9bfb7bce2e76f02dca394b5b857c6d72ab1ecc0f24e1b71ffaab4b18e",
+    "frontend/src/contracts/api.d.ts": "a2ef89d66ef6ab96b862dd8a0b9959e1c56bef1179d9e80790a3acfaf1df9588"
+  }
+}

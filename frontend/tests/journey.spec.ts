@@ -1,7 +1,7 @@
 import { test, expect, type Page } from "@playwright/test";
 
 const source={id:"fixture-source",url:"https://www.amfiindia.com/ter-of-mf-schemes",date:"2026-12-17",checked_at:"2026-12-20",text:"Fixture evidence"};
-const question={id:"00000000-0000-4000-8000-000000000001",text:"What is the TER for this fixture fund?",fund_id:null,created_at:"2026-12-20",status:"answered",version:1,reply:{text:"The disclosed total expense ratio (TER) is 0.75%.",source,method:"automatic",version:1},notice:null,human_status:null,signal_key:null,evidence:[source],coverage:"full",unresolved_scopes:[]};
+const question={id:"00000000-0000-4000-8000-000000000001",text:"What is the TER for this fixture fund?",fund_id:null,created_at:"2026-12-20",status:"answered",version:1,reply:{text:"The disclosed total expense ratio (TER) is 0.75%.",source,method:"automatic",version:1},notice:"You can request human help.",human_status:"requested",signal_key:null,evidence:[source],coverage:"full",unresolved_scopes:[]};
 
 async function fixtures(page:Page) {
   let submissions=0;
@@ -10,7 +10,6 @@ async function fixtures(page:Page) {
     let data:unknown=[];
     if(path==="/api/questions" && route.request().method()==="POST"){submissions++;data={...question,status:"queued",reply:null};}
     else if(path==="/api/questions"){data=[question];}
-    else if(path.endsWith("/handoff")){data={...question,human_status:"requested"};}
     else if(path.startsWith("/api/questions/")){data=question;}
     else if(path==="/api/resources"){data={help_url:"https://groww.in/help",contact_url:"https://groww.in/help/my-account/searchable/how-to-call-groww-customer-care",email:"support@groww.in",checked_at:"2026-12-20",phone_available:false};}
     else if(path==="/api/knowledge"){data=[{id:"fixture-faq",kind:"faq",title:"How does a fixture statement work?",topic:"Statements",text:"Open the statement section.",source,active:true,facts:{},field_sources:{}}];}
@@ -19,7 +18,7 @@ async function fixtures(page:Page) {
   return ()=>submissions;
 }
 
-test("hero submits once, opens stored question, survives reload and preserves answer on handoff",async({page})=>{
+test("hero submits once, opens stored question, survives reload and offers official help without human handoff",async({page})=>{
   const count=await fixtures(page);
   await page.goto("/");
   await page.getByRole("textbox",{name:"Your question"}).fill(question.text);
@@ -30,8 +29,10 @@ test("hero submits once, opens stored question, survives reload and preserves an
   await page.reload();
   await expect(page.getByText(question.reply.text,{exact:true})).toBeVisible();
   expect(count()).toBe(1);
-  await page.getByRole("button",{name:"Connect with Human"}).click();
-  await expect(page.getByRole("button",{name:"Human help requested"})).toBeDisabled();
+  await expect(page.getByRole("button",{name:/Connect with Human|Human help/})).toHaveCount(0);
+  await expect(page.getByText(/reviewer will look at this question|request human help/)).toHaveCount(0);
+  await expect(page.getByText("Browse reviewed knowledge or official Groww help.",{exact:true})).toBeVisible();
+  await expect(page.getByRole("link",{name:"Official Groww help ↗"})).toHaveAttribute("href","/groww-support");
   await expect(page.getByText(question.reply.text,{exact:true})).toBeVisible();
 });
 
@@ -111,4 +112,33 @@ test("public visitors cannot spoof reviewer access through the proxy",async({req
   const response=await request.get("/api/internal/dashboard",{headers:{"X-Role":"reviewer"}});
   expect(response.status()).toBe(401);
   expect(await response.text()).not.toContain("knowledge");
+});
+
+test("saved-question polling recovers a temporary read failure without another submission",async({page})=>{
+  const count=await fixtures(page);let reads=0;
+  await page.route("**/api/questions/"+question.id,async route=>{
+    reads++;
+    if(reads===1)await route.fulfill({status:503,json:{message:"Temporary read failure."}});
+    else await route.fulfill({status:200,json:reads===2 ? {...question,status:"queued",reply:null} : question});
+  });
+  await page.goto("/");
+  await page.getByRole("textbox",{name:"Your question"}).fill(question.text);
+  await page.getByRole("button",{name:"Ask",exact:true}).click();
+  await expect(page.getByText("Temporary read failure.",{exact:true})).toBeVisible();
+  await expect(page.getByText(question.reply.text,{exact:true})).toBeVisible();
+  expect(count()).toBe(1);expect(reads).toBe(3);
+});
+
+test("an unavailable saved question shows a read retry without presenting a new conversation",async({page})=>{
+  const count=await fixtures(page);let reads=0;
+  await page.route("**/api/questions/"+question.id,async route=>{
+    reads++;
+    await route.fulfill({status:reads===1 ? 404 : 200,json:reads===1 ? {message:"Question not found."} : question});
+  });
+  await page.goto("/chat/"+question.id);
+  await expect(page.getByText("Question not found.",{exact:true})).toBeVisible();
+  await expect(page.getByText("What would you like to understand?")).toHaveCount(0);
+  await page.getByRole("button",{name:"Refresh saved question"}).click();
+  await expect(page.getByText(question.reply.text,{exact:true})).toBeVisible();
+  expect(count()).toBe(0);expect(reads).toBe(2);
 });

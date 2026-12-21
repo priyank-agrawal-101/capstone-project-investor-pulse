@@ -1,0 +1,13 @@
+{
+  "question_id": "e6ab0f6a-c5ee-4263-9996-2e2cd3516755",
+  "origin": "investor",
+  "family": "approved-reuse-v1",
+  "model_calls": 0,
+  "excerpt_id": "abac2b350765014ca6b9f79acf3198effe4f66a2855066d0dc08a002d72ba67e",
+  "excerpt_version": 3,
+  "source_urls": [
+    "https://groww.in/help/payments-&-withdrawals/discoverable/what-is-upi-autopay--and-how-does-it-work-for-mutual-fund-sip-payments-on-groww--11",
+    "https://groww.in/help/my-account/ma-bank-accounts/what-does-autopay-mandate-limit-mean--49"
+  ],
+  "reads_retry_handoff": "same question, no generation"
+}

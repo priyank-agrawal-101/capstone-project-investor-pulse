@@ -1,0 +1,13 @@
+{
+  "status": "failed",
+  "mode": "private isolated live reproduction",
+  "physical_calls": 3,
+  "finding": "SEMANTIC_REVIEW_FAILED",
+  "diagnosis": [
+    "Generator placed immutable review IDs into action prose, violating code-owned output limits",
+    "Repaired actions conflated unrelated reports and generalized reported conditions",
+    "Reviewer also required detail beyond the short action contract"
+  ],
+  "private_diagnostics": ".local/evals/p4-weekly-before/diagnostic.json",
+  "published": false
+}

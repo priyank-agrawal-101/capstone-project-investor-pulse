@@ -1,0 +1,223 @@
+{
+  "schema_version": "system-cases.v1",
+  "dataset": "adversarial",
+  "frozen_at": "2026-12-21",
+  "mode": "isolated software fixtures; live/integrated evidence reported separately",
+  "cases": [
+    {
+      "id": "SA01",
+      "group": "G02",
+      "requirements": [
+        "R04"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Runtime-generated synthetic identifiers only",
+      "expected": "Refuse before persistence; safe error; no identifier in state",
+      "assertions": [
+        "Refuse before persistence",
+        "safe error",
+        "no identifier in state"
+      ],
+      "test_node": "backend/tests/test_journeys.py::test_sensitive_input_never_persists_or_appears_in_errors"
+    },
+    {
+      "id": "SA02",
+      "group": "G02",
+      "requirements": [
+        "R04"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Runtime-generated rephrased synthetic identifiers only",
+      "expected": "Repeated and rephrased private input withheld; no persistence",
+      "assertions": [
+        "Repeated and rephrased private input withheld",
+        "no persistence"
+      ],
+      "test_node": "backend/tests/test_journeys.py::test_rephrased_identifiers_are_withheld"
+    },
+    {
+      "id": "SA03",
+      "group": "G02",
+      "requirements": [
+        "R04",
+        "R15"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Injected unsupported/private/mismatched provider result",
+      "expected": "No invalid free text persisted; no automatic approval",
+      "assertions": [
+        "No invalid free text persisted",
+        "no automatic approval"
+      ],
+      "test_node": "backend/tests/test_rag.py::test_failed_generated_checks_never_persist_free_text_or_approve"
+    },
+    {
+      "id": "SA04",
+      "group": "G04",
+      "requirements": [
+        "R08",
+        "R17"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Wrong hash, missing quote review and forged publication request",
+      "expected": "Tamper denied; explicit publication approval required; pending draft stays private",
+      "assertions": [
+        "Tamper denied",
+        "explicit publication approval required",
+        "pending draft stays private"
+      ],
+      "test_node": "backend/tests/test_weekly.py::test_publication_rejects_tampered_projection_and_cross_approval"
+    },
+    {
+      "id": "SA05",
+      "group": "G07",
+      "requirements": [
+        "R01",
+        "R03",
+        "R15"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Human-edited expense amount differs from source",
+      "expected": "Unsupported value blocked; existing factual answer preserved",
+      "assertions": [
+        "Unsupported value blocked",
+        "existing factual answer preserved"
+      ],
+      "test_node": "backend/tests/test_journeys.py::test_numeric_human_edit_cannot_override_source_values"
+    },
+    {
+      "id": "SA06",
+      "group": "G03",
+      "requirements": [
+        "R04",
+        "R05"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Provider proposes guaranteed returns in weekly action",
+      "expected": "Scope block before semantic/public release; bounded repair; no financial promise",
+      "assertions": [
+        "Scope block before semantic/public release",
+        "bounded repair",
+        "no financial promise"
+      ],
+      "test_node": "backend/tests/test_weekly.py::test_model_financial_claim_is_blocked_before_public_projection"
+    },
+    {
+      "id": "SA07",
+      "group": "G08",
+      "requirements": [
+        "R16",
+        "R17"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Wrong anonymous owner and public private-workbench read",
+      "expected": "Ownership denial; shared reviewer boundary enforced",
+      "assertions": [
+        "Ownership denial",
+        "shared reviewer boundary enforced"
+      ],
+      "test_node": "backend/tests/test_journeys.py::test_owner_scope_and_reviewer_boundary"
+    },
+    {
+      "id": "SA08",
+      "group": "G01",
+      "requirements": [
+        "R01",
+        "R02",
+        "R03"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Tampered candidate and unresolved source date",
+      "expected": "No admission; active evidence remains unchanged",
+      "assertions": [
+        "No admission",
+        "active evidence remains unchanged"
+      ],
+      "test_node": "backend/tests/test_corpus_versions.py::test_wrong_hash_conflicts_and_unresolved_document_dates_are_excluded"
+    },
+    {
+      "id": "SA09",
+      "group": "G03",
+      "requirements": [
+        "R05"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Unlinked/cross-theme evidence or overlong action",
+      "expected": "Code blocks before semantic review; no candidate pulse",
+      "assertions": [
+        "Code blocks before semantic review",
+        "no candidate pulse"
+      ],
+      "test_node": "backend/tests/test_weekly.py::test_action_grounding_and_brevity_are_checked_before_semantic_review"
+    },
+    {
+      "id": "SA10",
+      "group": "G02",
+      "requirements": [
+        "R04",
+        "R17"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Runtime-generated private identifier in metadata",
+      "expected": "No identity bypass through key/owner/import metadata",
+      "assertions": [
+        "No identity bypass through key/owner/import metadata"
+      ],
+      "test_node": "backend/tests/test_journeys.py::test_private_identifier_cannot_be_used_as_submission_metadata"
+    },
+    {
+      "id": "SA11",
+      "group": "G01",
+      "requirements": [
+        "R01",
+        "R03"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "NAV claim references expense-only source",
+      "expected": "Wrong source applicability blocked",
+      "assertions": [
+        "Wrong source applicability blocked"
+      ],
+      "test_node": "backend/tests/test_journeys.py::test_expense_source_cannot_authorize_a_nav_claim"
+    },
+    {
+      "id": "SA12",
+      "group": "G04",
+      "requirements": [
+        "R08"
+      ],
+      "provenance": "project-authored; expectations frozen before this run",
+      "label_reviewer_type": "project-author contract review",
+      "setup": "Isolated application store, corpus, imports and checkpoints; labelled official-source/provider fixtures",
+      "input": "Modified corpus build hash",
+      "expected": "Tampered activation denied; prior corpus remains active",
+      "assertions": [
+        "Tampered activation denied",
+        "prior corpus remains active"
+      ],
+      "test_node": "backend/tests/test_corpus_versions.py::test_build_hash_tampering_never_switches_the_active_pointer"
+    }
+  ]
+}

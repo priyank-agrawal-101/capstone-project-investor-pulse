@@ -16,7 +16,7 @@
 | D10 | Data-derived features | **Selected.** Labelled expense card, exact exit-load ladder, useful starter questions, recurrence/reuse indicators. [UX](ux-design.md). |
 | D11 | Corpus growth displaced a fund answer | **Scoped retrieval retained.** Failure and improved prototype preserved; no live-agent score inferred. [Evaluation](evaluation.md#retrieval-experiments). |
 | D12 | Email-based support requested | **Release 2 — explicit user steering.** No R1 private contact store or email-ticket/send pipeline. [Feature Requests](feature-request.md). |
-| D13 | Connect with Human | **Release 1.** Anonymous linked handoff, actual queue/status, same question/draft. [R13](product-brief.md#requirements). |
+| D13 | Connect with Human | **Deferred by user decision, 21 December 2026.** Remove investor handoff; retain saved questions and reviewer exception handling. [R13](product-brief.md#requirements). |
 | D14 | Additional PDFs/channel/contacts | **Scope-tagged references.** SID applies to Groww Money Market only; equity guidance supports security background; phone references conflict. [Research](research.md#additional-resources). |
 | D15 | Recent Groww Google-SERP news | **Release 2.** Permitted search API, cached metadata, separate from official grounding. [Feature Requests](feature-request.md). |
 | D16 | Additional documentation owners | **Selected.** Efficiency, safety, feature intake, positioning, and project history have distinct owners. [README](../README.md). |

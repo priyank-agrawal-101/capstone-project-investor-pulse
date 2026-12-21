@@ -110,12 +110,16 @@ def storage_probe(root: Path) -> dict:
             question_count = db.execute("SELECT count(*) FROM questions").fetchone()[0]
             version = db.execute("PRAGMA user_version").fetchone()[0]
             app_tables = [r[0] for r in db.execute("SELECT name FROM sqlite_master WHERE type='table'")]
-        checks = {"schema_reopened": version == 4, "expired_lease_recovered": worked and jobs[0]["state"] == "completed",
+        checks = {"schema_reopened": version == 5, "expired_lease_recovered": worked and jobs[0]["state"] == "completed",
                   "replay_same_question": replay.id == question.id and question_count == 1,
                   "no_checkpoint_tables_in_app_store": "checkpoints" not in app_tables, "no_second_job": len(jobs) == 1 and jobs[0][1] == 1}
         settings = Settings(path, empty, "p0-fixture-proxy-token-" + "x" * 40)
         app = create_app(settings)
         with TestClient(app) as client:
+            import time
+            deadline = time.monotonic() + 5
+            while client.get("/readyz").status_code != 200 and time.monotonic() < deadline:
+                time.sleep(0.05)
             checks["managed_worker_started"] = client.get("/readyz").status_code == 200
             health = client.get("/healthz")
             checks["health_no_generation"] = health.status_code == 200 and health.json().get("model_drafting") is False
@@ -130,7 +134,7 @@ def storage_probe(root: Path) -> dict:
             checks["unsupported_migration_denied"] = True
     return {"status": "partial" if all(checks.values()) else "failed", "local_status": "passed" if all(checks.values()) else "failed", "checks": checks,
             "scope": "isolated application store + managed local worker; no source admission/import", "remaining":
-            ["Weekly scheduler/durable run keys not implemented", "Lease has no fence token; stale-worker commit acceptance pending P2", "Hosted volume and backup/redeploy not verified"]}
+            ["Weekly recovery and fenced response acceptance have separate P2/P3 checks", "Hosted volume and backup/redeploy not verified"]}
 
 
 def safe_probe(function, *args) -> dict:

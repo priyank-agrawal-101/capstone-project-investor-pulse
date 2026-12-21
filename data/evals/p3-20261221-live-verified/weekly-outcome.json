@@ -1,0 +1,12 @@
+{
+  "id": "524176ff2188cf183e8326500df3e2f4836209234802b4e45b06fe1c21bc3cb2",
+  "week": "2026-12-07",
+  "state": "failed",
+  "pulse_id": null,
+  "explainer_ids": [],
+  "pulse_findings": [
+    "CLASSIFIER_OUTPUT_BUDGET"
+  ],
+  "explainer_findings": [],
+  "mode": "model"
+}

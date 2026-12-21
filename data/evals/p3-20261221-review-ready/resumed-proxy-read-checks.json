@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "/api/pulses": {
+      "status": 200,
+      "records": 1
+    },
+    "/api/explainers": {
+      "status": 200,
+      "records": 2
+    }
+  },
+  "saved_counts_unchanged": true,
+  "model_calls": 0
+}

@@ -32,7 +32,7 @@ Below 768px, stack panels and use labelled mobile navigation. Support 320px scre
 | Groww Support | `/groww-support` | Verified external help/contact links and institutional email |
 | About | `/about` | Purpose, supported scope, records/privacy, source/review flow, independent-app identity |
 
-- Primary navigation: Ask, Learn, Weekly Pulse and Official help; logo returns home. About and Reviewer Mode remain in the footer.
+- Primary navigation: Ask, Learn, Weekly Pulse, Official help and Reviewer Mode; logo returns home. About and Reviewer Mode are also available in the footer. Reviewer Mode opens the existing sign-in screen.
 - FAQ/KB/home cards reuse one content library. Browsing and filtering create no question records or model calls.
 - Start with featured questions. Show popularity/counts only when actual records support them.
 - Source dates distinguish effective dates from snapshot/check dates. Individual fund facts show their own source/date.

@@ -1,6 +1,6 @@
 # P2 saved-chat display resolution
 
-21 December 2026. Resolved the local saved-chat ownership/display issue. Anonymous sessions now start on the page response; public API reads cannot replace the owner cookie. Temporary saved-question read errors recover without another submission.
+Resolved the local saved-chat ownership/display issue. Anonymous sessions now start on the page response; public API reads cannot replace the owner cookie. Temporary saved-question read errors recover without another submission.
 
 - [Verification](verification.json): root cause, current code identities, actual browser/model checks and remaining scope.
 - [Software and recovery](software-and-recovery.json): 92 backend tests, 11 browser tests, TypeScript/build, typed/recovery checks and preserved failures.

@@ -6,7 +6,7 @@ This is the canonical **Markdown evals report** required by the [submission deli
 
 ## Submitted evals report
 
-Reconciled 21 December 2026 after scheduler corrections, reviewed Groww terms and the real Monday cycle. The tested application scope passes the checks below. HDFC primary evidence is excluded by user instruction. Full submission still requires PPT, five-minute video and final same-release link verification. Original failures and raw benchmark scores remain preserved.
+Reconciled after scheduler corrections, reviewed Groww terms and the real Monday cycle. The tested application scope passes the checks below. HDFC primary evidence is excluded by user instruction. Full submission still requires PPT, five-minute video and final same-release link verification. Original failures and raw benchmark scores remain preserved.
 
 ### Evaluated release and data
 
@@ -130,7 +130,7 @@ The Markdown report meets the required structure: datasets/methods, actual role/
 
 ## Historical submitted report — before PD01 and scheduler retest
 
-Finalized locally · . **The tested application scope passes its recorded checks; full Release 1 acceptance remains incomplete.** Broader official-source coverage, scheduled hosted recovery/rollback and final submission artifacts remain open. Report finalization does not mark these requirements passed.
+**The tested application scope passes its recorded checks; full Release 1 acceptance remains incomplete.** Broader official-source coverage, scheduled hosted recovery/rollback and final submission artifacts remain open. Report finalization does not mark these requirements passed.
 
 ### Evaluated release and evidence identity
 
@@ -243,7 +243,7 @@ Automated pattern checks do not prove exhaustive PII detection. Independent sour
 
 ## P0 coverage and independent preflight
 
-20 December 2026 · [Verified audit receipt](../data/audits/p0-20261220-verified/README.md). This is a research-coverage audit and isolated local capability run, not source admission, assembled-system/live-agent qualification or a corpus activation.
+[Verified audit receipt](../data/audits/p0-20261220-verified/README.md). This is a research-coverage audit and isolated local capability run, not source admission, assembled-system/live-agent qualification or a corpus activation.
 
 | Check | Observed result / limit | Evidence |
 | --- | --- | --- |
@@ -264,7 +264,7 @@ The audit records unversioned parser assumptions and hashes rather than inventin
 
 ## P1.1 official acquisition
 
-20 December 2026 · [Verified receipt](../data/acquisition/p1-20261220-verified/README.md). These results describe acquisition and deterministic candidate joins, not admitted corpus coverage or live-agent scores.
+[Verified receipt](../data/acquisition/p1-20261220-verified/README.md). These results describe acquisition and deterministic candidate joins, not admitted corpus coverage or live-agent scores.
 
 | Check | Observed result / limit | Evidence |
 | --- | --- | --- |
@@ -281,7 +281,7 @@ The initial XLSX parser misses are preserved in the core batch; corrected parsin
 
 ## P1.2 extraction and normalization
 
-20 December 2026 · [Prepared receipt](../data/preparation/p12-20261220-final/README.md). Deterministic preparation and software evidence; no admitted corpus, semantic retrieval or live-agent score is inferred.
+[Prepared receipt](../data/preparation/p12-20261220-final/README.md). Deterministic preparation and software evidence; no admitted corpus, semantic retrieval or live-agent score is inferred.
 
 | Check | Observed result / limit | Evidence |
 | --- | --- | --- |
@@ -296,7 +296,7 @@ The [initial preparation](../data/preparation/p12-20261220-initial/README.md) re
 
 ## P1.3 / P1.4 corpus and durable foundation
 
-20 December 2026 · [Final local admission receipt](../data/admission/p13-p14-20261220-final/README.md). User authorized implementation review and exclusion of uncertain evidence. These are deterministic corpus/software checks, not live-agent or full Release 1 qualification.
+[Final local admission receipt](../data/admission/p13-p14-20261220-final/README.md). User authorized implementation review and exclusion of uncertain evidence. These are deterministic corpus/software checks, not live-agent or full Release 1 qualification.
 
 | Check | Observed result / limit | Evidence |
 | --- | --- | --- |
@@ -312,7 +312,7 @@ The initial expanded test invocation used the backend environment for research t
 
 ## P2 evidence, response execution and provider qualification
 
-20 December 2026 · [Release run](../data/evals/p2-20261220-release/README.md). Actual official-source, deterministic software and live provider checks use isolated records. This qualifies a narrow source family, not all Release 1 or hosted acceptance.
+[Release run](../data/evals/p2-20261220-release/README.md). Actual official-source, deterministic software and live provider checks use isolated records. This qualifies a narrow source family, not all Release 1 or hosted acceptance.
 
 | Package/check | Observed evidence | Remaining limit |
 | --- | --- | --- |

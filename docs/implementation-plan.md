@@ -283,7 +283,7 @@ Keep BM25 plus exact lookup for Release 1. Propose dense/hybrid retrieval only i
 
 ### P4.1 — Test the assembled app locally and run evals
 
-1. Use [README's verification commands](../README.md#verify) for API/domain/storage tests, generated contract/type checks, production build and browser journeys. Verify the actual locally running frontend/backend as well as isolated fixtures; fixture interception does not prove a live integrated journey.
+1. Follow the [evaluation checks](evaluation.md#application-foundation-checks) for API/domain/storage tests, generated contract/type checks, production build and browser journeys. Verify the actual locally running frontend/backend as well as isolated fixtures; fixture interception does not prove a live integrated journey.
 2. Create the missing assembled-system golden, adversarial and edge-case datasets and runner during P1–P3, following [Evaluation](evaluation.md#golden-adversarial-and-edge-case-creation). Keep the existing frozen datasets unchanged. Use synthetic privacy inputs generated at execution time and isolated stores, imports and checkpoints.
 3. Exercise automatic typed/generated replies, uncertainty/human edits, scoped retrieval/replanning, weekly evidence, recurrence and approved reuse. Test each important failure/recovery path and G01–G08 rather than only the happy-path demo.
 4. Run the assignment's three minimum assembled-system checks: **feasibility**, **correctness of edits**, and **grounding/compliance**. Capture before/after state diffs and the fifteen-claim audit across both loops under [Evaluation's assignment mapping](evaluation.md#minimum-assignment-checks).

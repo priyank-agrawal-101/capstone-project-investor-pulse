@@ -301,7 +301,7 @@ flowchart LR
 - The separate account ledger is shared by app, preflight and isolated live evals. Application and checkpoint stores remain separate. Worker claims/commits use a fencing token; public reads, imports and builds create no generation.
 - The protected trace endpoint exposes safe stages, tool filters/IDs/gaps, checked artifacts and provider usage to reviewers. Human edits use the same identity/date/unit/citation/current-source checks, exact input version and independent publication decision.
 
-Provider setup is owned by [README](../README.md#model-provider-configuration) and [.env.example](../.env.example). Client choices follow the [OpenAI quickstart](https://developers.openai.com/api/docs/quickstart), [Azure client migration guide](https://learn.microsoft.com/en-us/azure/ai-foundry/openai/how-to/migration) and [Azure structured outputs guide](https://learn.microsoft.com/en-us/azure/ai-foundry/openai/how-to/structured-outputs). These implementation references do not enter the financial corpus.
+Provider setup follows [.env.example](../.env.example) and the [Railway configuration](deployment-plan.md#railway-configuration). Client choices follow the [OpenAI quickstart](https://developers.openai.com/api/docs/quickstart), [Azure client migration guide](https://learn.microsoft.com/en-us/azure/ai-foundry/openai/how-to/migration) and [Azure structured outputs guide](https://learn.microsoft.com/en-us/azure/ai-foundry/openai/how-to/structured-outputs). These implementation references do not enter the financial corpus.
 
 ### Four read-only evidence tools
 

@@ -1,4 +1,4 @@
-# Scheduler review and whole-application retest — 21 December 2026
+# Scheduler review and whole-application retest
 
 The existing application passes its recorded core regression checks. **The local scheduler is not ready to enable, and full Release 1 acceptance is incomplete.** No application fix, deployment, production import, publication or Google effect was performed during this review.
 

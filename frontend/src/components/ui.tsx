@@ -7,7 +7,7 @@ import { api, type Knowledge, type Question, type Source } from "@/lib/api";
 
 export function Header() {
   const path = usePathname();
-  const links = [["/chat", "Ask"], ["/learn", "Learn"], ["/pulse", "Weekly Pulse"], ["/groww-support", "Official help"]];
+  const links = [["/chat", "Ask"], ["/learn", "Learn"], ["/pulse", "Weekly Pulse"], ["/groww-support", "Official help"], ["/reviewer", "Reviewer Mode"]];
   return <header className="site-header"><div className="nav-shell"><Link href="/" className="brand" aria-label="InvestorPulse home"><span className="brand-mark" aria-hidden="true">i</span>InvestorPulse</Link><nav aria-label="Main navigation">{links.map(([href, title]) => <Link key={href} href={href} aria-current={path === href ? "page" : undefined}>{title}</Link>)}</nav></div></header>;
 }
 export function Footer() {
